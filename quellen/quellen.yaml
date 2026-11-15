@@ -144,3 +144,23 @@ quellen:
     exzerpt: quellen/exzerpte/Q0006.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
+
+  - id: Q0007
+    typ: text
+    titel: "Sammelung einiger husumischen Nachrichten : von ... bis ... inclusive, aus unterschiedenen Manuscripten und Documenten etc. zusammen getragen. 1701/50, Juni"
+    kurztitel: "Laß, Husumische Nachrichten 1701–1750"
+    urheber: "Johann Laß"
+    datierung: "1750"
+    bezugszeit: "1700-1750"
+    standort: "Bayerische Staatsbibliothek, 4 Hols. 37-1089/1752. Digitalisat MDZ bsb10363161, https://www.digitale-sammlungen.de/de/view/bsb10363161, urn:nbn:de:bvb:12-bsb10363161-0"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Flensburg: Holwein 1750. Annalen Jahr für Jahr, beginnend mit 1700 (S. 1), mit vielen
+      Verordnungen und Urkunden im Wortlaut. Laß nennt Kämmereirechnungen und ein Diarium
+      als Vorlagen; die Jahre ab etwa 1720 vermutlich selbst erlebt. Deckt beide
+      Stichjahr-Kandidaten ab (Personal, Bauten, Tore, Fluten, Brände). Digitalisat
+      gemeinfrei, Lizenz NoC-NC. Datei noch nicht abgelegt (Größe, Entscheidung offen).
+      Registriert auf Vorschlag V-024, Freigabe Projektleitung 2026-11-15.
+    exzerpt: quellen/exzerpte/Q0007.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
