@@ -164,3 +164,24 @@ quellen:
     exzerpt: quellen/exzerpte/Q0007.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
+
+  - id: Q0008
+    typ: text
+    titel: "J. Laß' Sammlung husumscher Nachrichten : ... Fortsetzung (1752)"
+    kurztitel: "Laß, Husumische Nachrichten, Fortsetzung 1752"
+    urheber: "Johann Laß"
+    datierung: "1752"
+    bezugszeit: "1602-1752"
+    standort: "Bayerische Staatsbibliothek, 4 Hols. 37-1089/1752. Digitalisat MDZ bsb10363162, https://www.digitale-sammlungen.de/de/view/bsb10363162, urn:nbn:de:bvb:12-bsb10363162-5; VD18 90292529"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Flensburg: Holwein 1752 (BSB: „1752 = Bd. 2“; ob „Zweyte Fortsetzung“, am Titelblatt
+      prüfen). Beschreibung von Stadt, Kirche und Ämtern um 1750 mit Rückblicken.
+      S. 15: Höhenrechnung des Kirchturms 1602–1731 (am Scan geprüft); welches Fußmaß,
+      ist offen. Bezugszeit 1602–1752 nach den ausgewerteten Stellen; andere Stellen
+      reichen weiter zurück. Digitalisat gemeinfrei, Lizenz NoC-NC. Datei noch nicht
+      abgelegt (Größe, Entscheidung offen). Registriert auf Vorschlag V-017, Freigabe
+      Projektleitung 2026-11-15.
+    exzerpt: quellen/exzerpte/Q0008.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
