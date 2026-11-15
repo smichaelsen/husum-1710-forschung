@@ -124,3 +124,23 @@ quellen:
     exzerpt: quellen/exzerpte/Q0005.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
+
+  - id: Q0006
+    typ: text
+    titel: "Sammelung einiger husumischen Nachrichten : von ... bis ... inclusive, aus unterschiedenen Manuscripten und Documenten etc. zusammen getragen. 1089/1700"
+    kurztitel: "Laß, Husumische Nachrichten I (1089–1700)"
+    urheber: "Johann Laß"
+    datierung: "1750"
+    bezugszeit: "1089-1700"
+    standort: "Bayerische Staatsbibliothek, 4 Hols. 37-1089/1752. Digitalisat MDZ bsb10363160, https://www.digitale-sammlungen.de/de/view/bsb10363160, urn:nbn:de:bvb:12-bsb10363160-5"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Flensburg: Holwein 1750. Annalen mit Anhängen zu Bildnissen und Epitaphien in der
+      Kirche. Kompilation aus älteren Chroniken (Heimreich, Holmer, Diarium Jacob Sax)
+      und Urkunden; für 1700 etwa 50 Jahre Abstand. Widerspruch zu Q0008 beim Turmverdeck
+      (1669 oder 1731), siehe Exzerpte. Digitalisat gemeinfrei, Lizenz NoC-NC. Datei noch
+      nicht abgelegt (Größe, Entscheidung offen). Registriert auf Vorschlag V-023,
+      Freigabe Projektleitung 2026-11-15.
+    exzerpt: quellen/exzerpte/Q0006.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
