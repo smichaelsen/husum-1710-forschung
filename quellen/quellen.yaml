@@ -103,3 +103,24 @@ quellen:
     exzerpt: quellen/exzerpte/Q0004.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
+
+  - id: Q0005
+    typ: text
+    titel: "Ein Zweyfaches Zwey-Hundert-Jähriges Jubel-Gedächtnis … Dem beygefüget ist I. Eine Zwey-Hundert-Jährige Husumische Kirchen- und Schul-Historie, II. Eine ausführliche Lebens-Beschreibung … Jacobi Fabricii"
+    kurztitel: "Krafft, Husumische Kirchen- und Schulhistorie 1723"
+    urheber: "Johann Melchior Krafft (1673–1751), Hauptpastor in Husum"
+    datierung: "1723"
+    bezugszeit: "1522-1722"
+    standort: "Augsburg, Staats- und Stadtbibliothek, 4 Th H 1586. Digitalisat MDZ bsb11226536, https://www.digitale-sammlungen.de/de/view/bsb11226536, urn:nbn:de:bvb:12-bsb11226536-7; VD18 11053445-003"
+    zuverlaessigkeit: hoch
+    anmerkung: >
+      Hamburg: Fickweiler 1723, [17] Bl., 621 S.; Kirchen- und Schulhistorie ab S. 102.
+      Krafft war ab 1709 Archidiakon, ab 1712 Hauptpastor in Husum (Q0007) und für diese
+      Jahre Zeitzeuge; für ältere Zeit Auswertung von Akten und Urkunden, viele im
+      Wortlaut. Schwerpunkt Personen und Ämter, kaum Baubeschreibung. Digitalisat
+      gemeinfrei, Lizenz NoC-NC (keine kommerzielle Nutzung der Scans). Datei noch nicht
+      abgelegt (Größe, Entscheidung offen). Registriert auf Vorschlag V-001, Freigabe
+      Projektleitung 2026-11-15.
+    exzerpt: quellen/exzerpte/Q0005.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
