@@ -9,17 +9,28 @@ feature:
     Norderstraße). Alle Werte erfunden.'
   attribute:
     existenz_stichjahr:
-      wert: true
-      text: 'Platzhalter: An dieser Stelle steht im Stichjahr ein Haus.'
+      wert: false
+      text: 'Platzhalter entfällt: ersetzt durch Häuser entlang der Häuserreihen nach Q0001.'
       belegstufe: erfunden
-      begruendung: Lückenfüller für den Low-Fi-Build. Die heutige Bebauung (Q0002) dient nur als Anhalt
-        für eine dichte Altstadtbebauung.
+      begruendung: Die OSM-Platzhalter (heutige Grundrisse) werden durch Häuser nach Mejers Häuserreihen
+        ersetzt (E-026).
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: 'Platzhalter: An dieser Stelle steht im Stichjahr ein Haus.'
+        belegstufe: erfunden
+        begruendung: Lückenfüller für den Low-Fi-Build. Die heutige Bebauung (Q0002) dient nur als Anhalt
+          für eine dichte Altstadtbebauung.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Ersetzt durch Häuser nach Q0001 (E-026)
     grundriss:
       wert:
         polygon:

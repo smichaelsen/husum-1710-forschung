@@ -1,0 +1,138 @@
+feature:
+  id: GEB-0271
+  typ: wohnhaus
+  name: Haus an der Nordseite (Süderstraße, Reihe R12)
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 1047251259
+  beschreibung: Parametrisches Haus in der Häuserreihe R12 nach Q0001; Maße und Details erfunden.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Haus in der Häuserreihe an der Nordseite (Süderstraße).
+      belegstufe: historisch_erfunden
+      begruendung: Q0001 zeigt an dieser Straßenseite eine Häuserreihe (Reihe R12 in gis/mejer_haeuserreihen.yaml).
+        Das einzelne Haus ist innerhalb der Reihe erfunden. Q0001 zeigt den Zustand 1651; Kontinuität
+        bis zum Stichjahr ist nicht belegt (Regel 9).
+      quellen:
+      - &id001
+        id: Q0001
+        fundstelle: Q0001 entzerrt, E 503440–503650, N 6036605–6036622
+        aussage: geschlossene Häuserreihe an der Nordseite der Suderſtraße
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    front:
+      wert:
+        strasse: STR-0004
+        reihe: R12
+        azimut_grad: 180.3
+      text: Front zur Straße (Nordseite).
+      belegstufe: historisch_erfunden
+      begruendung: Straßenseite und Reihe nach Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum
+        Stichjahr ist nicht belegt (Regel 9).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503611.3, 6036612.7]
+        - [503619.4, 6036612.6]
+        - [503619.4, 6036624.7]
+        - [503611.3, 6036624.8]
+      text: Rechteckiger Grundriss, Front an der Straßenkante.
+      belegstufe: erfunden
+      begruendung: Breite und Tiefe per Seed innerhalb der Haustyp-Grenzen gezogen; Lage in der Reihe
+        nach Q0001.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage entlang der Reihe ±10 m; Breite und Tiefe erfunden
+    haustyp:
+      wert: buergerhaus_giebel
+      text: Haustyp Giebelständiges Bürgerhaus.
+      belegstufe: historisch_erfunden
+      begruendung: An Hauptstraßen und Markt standen in norddeutschen Kleinstädten typischerweise giebelständige
+        Bürgerhäuser; für Husum unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: giebel
+      text: Giebelständig.
+      belegstufe: historisch_erfunden
+      begruendung: Q0001 zeichnet die Häuserreihen der Hauptstraßen als Folge von Giebeln; ob das eine
+        Zeichenkonvention ist, bleibt offen.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 3
+      text: 3 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 9.0
+      text: Traufhöhe etwa 9 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 55
+        firstrichtung_grad: 0.3
+        deckung: ziegel
+      text: Satteldach, 55° Neigung, ziegel.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus der Stellung zur Straße.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°
+    material:
+      wert:
+        mauer: backstein
+      text: 'Mauerwerk: backstein.'
+      belegstufe: erfunden
+      begruendung: Aus der Darstellungsvorgabe des Haustyps.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

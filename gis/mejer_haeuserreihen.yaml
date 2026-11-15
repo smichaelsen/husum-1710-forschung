@@ -1,0 +1,109 @@
+# Häuserreihen nach Q0001 (Mejer, Grundriss Husum 1651), abgegriffen auf dem entzerrten
+# Plan (gis/georef/Q0001_georef.tif, Thin-Plate-Spline nach E-023) mit 10-m-Raster.
+#
+# Erfasst: claude-opus-5-5, 2026-11-15, ungeprüft.
+# Belegstufe der Reihen: wahrscheinlich (Q0001 zeigt den Zustand 1651, Regel 9).
+# Die Reihen werden an die modellierten Straßen gesetzt (Straße + Seite + Abschnitt),
+# nicht an die entzerrten Linien selbst, weil die Entzerrung örtlich bis zu 30 m abweicht.
+#
+# seite: Himmelsrichtung der Straßenseite (nord, sued, west, ost)
+# abschnitt: Koordinatenbereich entlang der Straße, achse E oder N (EPSG:25832)
+# art: hauptstrasse → giebelständige Bürgerhäuser; nebenstrasse → gemischt
+# fundstelle: Ausschnitt auf dem entzerrten Plan, E/N in EPSG:25832
+
+autor: {typ: ki, name: claude-opus-5-5}
+erfasst_am: 2026-11-15
+belegstufe: wahrscheinlich
+
+reihen:
+  - id: R01
+    strasse: STR-0001
+    seite: nord
+    abschnitt: {achse: E, von: 503150, bis: 503236}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503150–503240, N 6036605–6036630"
+    aussage: "geschlossene Häuserreihe an der Nordseite der Straße westlich der Nord-Süd-Straße"
+  - id: R02
+    strasse: STR-0001
+    seite: nord
+    abschnitt: {achse: E, von: 503252, bis: 503305}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503260–503340, N 6036605–6036630"
+    aussage: "Häuserreihe an der Nordseite zwischen Nord-Süd-Straße und Markt"
+  - id: R03
+    strasse: STR-0001
+    seite: sued
+    abschnitt: {achse: E, von: 503150, bis: 503236}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503150–503240, N 6036555–6036580"
+    aussage: "geschlossene Häuserreihe an der Südseite westlich der Nord-Süd-Straße"
+  - id: R04
+    strasse: STR-0001
+    seite: sued
+    abschnitt: {achse: E, von: 503252, bis: 503300}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503255–503310, N 6036578–6036590"
+    aussage: "Nordseite eines Blocks mit Innenhof zwischen Nord-Süd-Straße und Markt"
+  - id: R05
+    strasse: STR-0011
+    seite: west
+    abschnitt: {achse: N, von: 6036600, bis: 6036795}
+    art: nebenstrasse
+    fundstelle: "Q0001 entzerrt, E 503217–503230, N 6036640–6036800"
+    aussage: "Häuserreihe an der Westseite der Nord-Süd-Straße nördlich der Großstraße"
+  - id: R06
+    strasse: STR-0011
+    seite: ost
+    abschnitt: {achse: N, von: 6036600, bis: 6036790}
+    art: nebenstrasse
+    fundstelle: "Q0001 entzerrt, E 503243–503248, N 6036650–6036790"
+    aussage: "Häuserreihe an der Ostseite der Nord-Süd-Straße nördlich der Großstraße"
+  - id: R07
+    strasse: STR-0011
+    seite: west
+    abschnitt: {achse: N, von: 6036512, bis: 6036575}
+    art: nebenstrasse
+    fundstelle: "Q0001 entzerrt, E 503230–503245, N 6036510–6036575"
+    aussage: "Häuserreihe an der Westseite der Nord-Süd-Straße südlich der Großstraße"
+  - id: R08
+    strasse: STR-0011
+    seite: ost
+    abschnitt: {achse: N, von: 6036512, bis: 6036575}
+    art: nebenstrasse
+    fundstelle: "Q0001 entzerrt, E 503250–503260, N 6036510–6036590"
+    aussage: "Westseite des Blocks mit Innenhof an der Nord-Süd-Straße südlich der Großstraße"
+  - id: R09
+    strasse: STR-0012
+    seite: sued
+    abschnitt: {achse: E, von: 503300, bis: 503650}
+    art: nebenstrasse
+    fundstelle: "Q0001 entzerrt, E 503300–503650, N 6036770–6036810"
+    aussage: "Häuserreihe an der Südseite des Wegs südlich des Schlossbezirks (heute Asmussenstraße), Giebel nach Norden"
+  - id: R10
+    strasse: STR-0003
+    seite: nord
+    abschnitt: {achse: E, von: 503370, bis: 503660}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503380–503650, N 6036660–6036760 (Reihe nördlich der Straße)"
+    aussage: "geschlossene Häuserreihe an der Nordseite der Norderſtraße, dahinter Gärten"
+  - id: R11
+    strasse: STR-0003
+    seite: sued
+    abschnitt: {achse: E, von: 503420, bis: 503660}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503400–503650, N 6036640–6036740 (Reihe südlich der Straße)"
+    aussage: "geschlossene Häuserreihe an der Südseite der Norderſtraße östlich der Kirche"
+  - id: R12
+    strasse: STR-0004
+    seite: nord
+    abschnitt: {achse: E, von: 503440, bis: 503650}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503440–503650, N 6036605–6036622"
+    aussage: "geschlossene Häuserreihe an der Nordseite der Suderſtraße"
+  - id: R13
+    strasse: STR-0004
+    seite: sued
+    abschnitt: {achse: E, von: 503420, bis: 503560}
+    art: hauptstrasse
+    fundstelle: "Q0001 entzerrt, E 503420–503560, N 6036572–6036595"
+    aussage: "Häuserreihe an der Südseite der Suderſtraße, östlich davon Gärten"

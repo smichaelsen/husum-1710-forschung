@@ -1,0 +1,136 @@
+feature:
+  id: GEB-0171
+  typ: wohnhaus
+  name: Haus an der Südseite (Weg südlich des Schlossbezirks, Reihe R09)
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 3910737339
+  beschreibung: Parametrisches Haus in der Häuserreihe R09 nach Q0001; Maße und Details erfunden.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Haus in der Häuserreihe an der Südseite (Weg südlich des Schlossbezirks).
+      belegstufe: historisch_erfunden
+      begruendung: Q0001 zeigt an dieser Straßenseite eine Häuserreihe (Reihe R09 in gis/mejer_haeuserreihen.yaml).
+        Das einzelne Haus ist innerhalb der Reihe erfunden. Q0001 zeigt den Zustand 1651; Kontinuität
+        bis zum Stichjahr ist nicht belegt (Regel 9).
+      quellen:
+      - &id001
+        id: Q0001
+        fundstelle: Q0001 entzerrt, E 503300–503650, N 6036770–6036810
+        aussage: Häuserreihe an der Südseite des Wegs südlich des Schlossbezirks (heute Asmussenstraße),
+          Giebel nach Norden
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    front:
+      wert:
+        strasse: STR-0012
+        reihe: R09
+        azimut_grad: 359.2
+      text: Front zur Straße (Südseite).
+      belegstufe: historisch_erfunden
+      begruendung: Straßenseite und Reihe nach Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum
+        Stichjahr ist nicht belegt (Regel 9).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503484.9, 6036829.3]
+        - [503493.9, 6036829.4]
+        - [503494.1, 6036815.5]
+        - [503485.1, 6036815.4]
+      text: Rechteckiger Grundriss, Front an der Straßenkante.
+      belegstufe: erfunden
+      begruendung: Breite und Tiefe per Seed innerhalb der Haustyp-Grenzen gezogen; Lage in der Reihe
+        nach Q0001.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage entlang der Reihe ±10 m; Breite und Tiefe erfunden
+    haustyp:
+      wert: buergerhaus_giebel
+      text: Haustyp Giebelständiges Bürgerhaus.
+      belegstufe: erfunden
+      begruendung: An Nebenstraßen per Seed gemischt; unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: giebel
+      text: Giebelständig.
+      belegstufe: erfunden
+      begruendung: Folgt aus dem zugewiesenen Haustyp.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 3
+      text: 3 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 9.9
+      text: Traufhöhe etwa 9.9 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 54
+        firstrichtung_grad: 179.2
+        deckung: ziegel
+      text: Satteldach, 54° Neigung, ziegel.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus der Stellung zur Straße.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°
+    material:
+      wert:
+        mauer: backstein
+      text: 'Mauerwerk: backstein.'
+      belegstufe: erfunden
+      begruendung: Aus der Darstellungsvorgabe des Haustyps.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
