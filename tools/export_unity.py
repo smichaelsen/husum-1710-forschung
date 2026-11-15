@@ -44,6 +44,7 @@ BELAG_MATERIAL = {"feldsteinpflaster": ("belag_feldstein", 0.04), "unbefestigt":
 BELAG_STANDARD = ("pflaster", 0.035)
 TEXTUR_HERKUNFT = ROOT / "unity/Assets/Husum/Texturen/herkunft.yaml"
 LANDMARKEN_FBX = "Assets/Husum/Generiert/Landmarken"   # von blender/build.py erzeugt
+HAEUSER_FBX = "Assets/Husum/Generiert/Haeuser/Haeuser.fbx"
 
 
 def belag_material(attribute):
@@ -287,6 +288,12 @@ class Export:
         lokal = [self.lokal(p) for p in poly]
         az = dach["firstrichtung_grad"]
         mitte, laenge, breite = geo.ausgerichtetes_rechteck(lokal, az)
+        if (ROOT / "unity" / HAEUSER_FBX).exists():
+            # Geometrie kommt aus Blender (blender/haustypen/haeuser.py)
+            self.haus_index.add(len(self.hindernisse))
+            self.hindernisse.append((mitte, az, laenge, breite))
+            self.feature_info(f)
+            return
         mauern, dn = Netz(), Netz()
         quader(mauern, mitte, az, laenge, breite, 0, traufe)
         satteldach(mauern, dn, mitte, az, laenge, breite, traufe, dach.get("neigung_grad", 50))
@@ -405,10 +412,14 @@ def main() -> int:
         },
         "belegstufen": [{"id": s["id"], "bezeichnung": s["bezeichnung"], "farbe": s["farbe"]}
                         for s in sorted(stufen.stufen, key=lambda s: s["rang"])],
-        "texturen": [{"material": t["verwendung"], "id": t["id"], "kachel_m": t["kachel_m"]}
-                     for t in common.lade_yaml(TEXTUR_HERKUNFT)["texturen"]],
+        "texturen": [{"material": verwendung, "id": t["id"], "kachel_m": t["kachel_m"],
+                      "kachel_y_m": t.get("kachel_y_m", t["kachel_m"]), "toenung": toenung}
+                     for t in common.lade_yaml(TEXTUR_HERKUNFT)["texturen"]
+                     for verwendung, toenung in [(t["verwendung"], t.get("toenung", "#ffffff"))]
+                     + list((t.get("weitere_verwendung") or {}).items())],
         "features": ex.features,
         "landmarken": ex.landmarken,
+        "gruppen": [{"fbx": HAEUSER_FBX}] if (ROOT / "unity" / HAEUSER_FBX).exists() else [],
         "teile": ex.teile,
     }
     ziel.parent.mkdir(parents=True, exist_ok=True)

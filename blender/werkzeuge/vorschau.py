@@ -16,8 +16,11 @@ el = math.radians(float(argv[3]) if len(argv) > 3 else 18)
 for ob in list(bpy.data.objects):
     bpy.data.objects.remove(ob, do_unlink=True)
 bpy.ops.import_scene.fbx(filepath=fbx)
-obs = [o for o in bpy.data.objects if o.type == "MESH"]
-farben = {"mauer_backstein": (0.55, 0.25, 0.17, 1), "dach_ziegel": (0.45, 0.16, 0.11, 1), "fenster": (0.08, 0.09, 0.11, 1)}
+obs = [o for o in bpy.data.objects if o.type == "MESH" and not o.name.startswith("Kalibrierung")]
+for o in [o for o in bpy.data.objects if o.name.startswith("Kalibrierung")]:
+    bpy.data.objects.remove(o, do_unlink=True)
+farben = {"mauer_backstein": (0.55, 0.25, 0.17, 1), "mauer_backstein_hell": (0.72, 0.47, 0.34, 1),
+          "dach_ziegel": (0.45, 0.16, 0.11, 1), "fenster": (0.08, 0.09, 0.11, 1), "tuer": (0.3, 0.2, 0.12, 1)}
 for o in obs:
     o.color = farben.get(o.get("material", ""), (0.7, 0.7, 0.7, 1))
 pts = [o.matrix_world @ Vector(c) for o in obs for c in o.bound_box]
