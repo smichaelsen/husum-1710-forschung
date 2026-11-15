@@ -142,6 +142,13 @@ brauchen:
   - der Innenhof-Block zwischen Nord-Süd-Straße und Markt.
 
   Sie sind noch keine Features; ihre Häuser fehlen deshalb.
+- [ ] **Geometrie für Boden und Wasser (Wunsch der Darstellung, E-030):** Diese Features
+      haben noch keine Fläche oder Linie und erscheinen deshalb nicht im Modell:
+      WAS-0001 Au, WAS-0002 Binnenhafen, WAS-0003 Hafenzufahrt, WAS-0004 Seedeich,
+      WAS-0006 Schlossgraben, GEL-0001 Schlossgarten, GEL-0002 Marsch, GEL-0003 Geest.
+      Gärten und Höfe hinter den Häuserreihen (Mejer zeigt sie) wären als GEL-Flächen
+      mit `nutzung` nützlich. Die Darstellung würde je Nutzung einen eigenen Boden
+      zeigen: Wasser, Weide, Acker, Garten, Hof.
 - [ ] **Parzellen:** Hausbreiten sind erfunden. Eine Katasterkarte (V-008) würde sie
       als `wahrscheinlich` stützen.
 - [ ] **Fassaden:** Treppengiebel, Fachwerk, Utluchten? Eine Stadtansicht aus der Nähe

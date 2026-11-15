@@ -30,7 +30,7 @@ from common import ROOT  # noqa: E402
 
 MAX_DACHHOEHE_M = 14.0
 DACHUEBERSTAND_M = 0.3
-BODEN_HALB_M = 350.0
+BODEN_HALB_M = 2400.0   # Boden bis zum Horizont (im Nebel), E-030
 
 MAUER_MATERIAL = {
     "backstein": "mauer_backstein",
@@ -45,6 +45,22 @@ BELAG_STANDARD = ("pflaster", 0.035)
 TEXTUR_HERKUNFT = ROOT / "unity/Assets/Husum/Texturen/herkunft.yaml"
 LANDMARKEN_FBX = "Assets/Husum/Generiert/Landmarken"   # von blender/build.py erzeugt
 HAEUSER_FBX = "Assets/Husum/Generiert/Haeuser/Haeuser.fbx"
+
+
+# Darstellungsregeln für Straßen (E-030, erfunden, schema/haustypen.yaml → darstellung_boden)
+BODEN_REGELN = {
+    "schritt_m": 1.0,              # Abtastung der Straßenachse
+    "rand_rauschen_m": 0.25,       # Unregelmäßigkeit der Pflasterkante
+    "rand_rauschen_weg_m": 0.45,   # Unregelmäßigkeit unbefestigter Wege
+    "randstreifen_m": (0.3, 1.1),  # Erdstreifen am Pflaster: unter das Pflaster / darüber hinaus
+    "randstreifen_rauschen_m": 0.5,
+    "randstreifen_hoehe": 0.02,
+    "rinnstein": "beidseitig",     # beidseitig | mittig | keine
+    "rinnstein_m": (0.25, 0.55),   # Abstand der Innen-/Außenkante zur Pflasterkante (beidseitig)
+    "rinnstein_mittig_breite_m": 0.6,
+    "rinnstein_hoehe": 0.043,
+}
+REGEL = "darstellungsregel"
 
 
 def belag_material(attribute):
@@ -170,6 +186,70 @@ def band(netz: Netz, linie, breite, hoehe):
         netz.flaeche(ecken, (0, 1, 0))
 
 
+def rauschen(seed: str, kanal: int):
+    """Glatte, reproduzierbare 1D-Funktion im Bereich etwa −1…1 (Summe zweier Sinus)."""
+    h = sum(ord(c) * (i + 1) for i, c in enumerate(f"{seed}/{kanal}"))
+    p1, p2 = (h % 628) / 100.0, (h * 7 % 628) / 100.0
+    l1, l2 = 2.5 + (h % 17) / 10.0, 0.9 + (h % 11) / 20.0
+    return lambda s: 0.65 * math.sin(s / l1 + p1) + 0.35 * math.sin(s / l2 + p2)
+
+
+def abtasten(linie, schritt, verlaengern):
+    """Linienzug gleichmäßig abtasten; Enden um `verlaengern` verlängern.
+
+    Rückgabe: Liste (Punkt, Normale links, Bogenlänge). Normalen an Knicken gemittelt.
+    """
+    pts = list(linie)
+    if len(pts) < 2:
+        return []
+    for i0, i1 in ((0, 1), (-1, -2)):
+        dx, dz = pts[i0][0] - pts[i1][0], pts[i0][1] - pts[i1][1]
+        l = math.hypot(dx, dz)
+        if l > 0:
+            pts[i0] = (pts[i0][0] + dx / l * verlaengern, pts[i0][1] + dz / l * verlaengern)
+    proben, s = [], 0.0
+    for a, b in zip(pts, pts[1:]):
+        dx, dz = b[0] - a[0], b[1] - a[1]
+        l = math.hypot(dx, dz)
+        if l < 0.01:
+            continue
+        n = max(1, round(l / schritt))
+        for i in range(n):
+            t = i / n
+            proben.append([(a[0] + dx * t, a[1] + dz * t), (dx / l, dz / l), s + l * t])
+        s += l
+    if not proben:
+        return []
+    letzte = proben[-1]
+    proben.append([pts[-1], letzte[1], s])
+    # Richtung an jedem Punkt: Mittel der angrenzenden Segmente
+    richtungen = [pr[1] for pr in proben]
+    for i, pr in enumerate(proben):
+        r0 = richtungen[i - 1] if i > 0 else richtungen[i]
+        r1 = richtungen[i]
+        rx, rz = r0[0] + r1[0], r0[1] + r1[1]
+        l = math.hypot(rx, rz) or 1.0
+        rx, rz = rx / l, rz / l
+        # Gehrung: Versatz so strecken, dass die Breite am Knick erhalten bleibt (begrenzt)
+        cos_halb = max(0.5, rx * r1[0] + rz * r1[1])
+        pr[1] = (-rz / cos_halb, rx / cos_halb)
+    return proben
+
+
+def streifen(netz: Netz, proben, links, rechts, hoehe):
+    """Streifen zwischen zwei Abständen von der Achse; links/rechts: Funktionen der Bogenlänge.
+
+    Positiver Abstand liegt links der Laufrichtung.
+    """
+    for p, q in zip(proben, proben[1:]):
+        ecken = []
+        for (pt, nrm, s) in (p, q):
+            ecken.append(((pt[0] + nrm[0] * links(s), hoehe, pt[1] + nrm[1] * links(s)),
+                          (pt[0] + nrm[0] * rechts(s), hoehe, pt[1] + nrm[1] * rechts(s))))
+        (a_l, a_r), (b_l, b_r) = ecken
+        netz.flaeche([a_l, b_l, b_r, a_r], (0, 1, 0))
+
+
 def flaeche_eben(netz: Netz, poly, hoehe):
     poly = geo.ohne_doppelte(poly)
     for i, j, k in geo.ohrenschneiden(poly):
@@ -201,7 +281,7 @@ class Export:
             "feature_id": feature["id"],
             "teil": teil,
             "attribut": attribut,
-            "belegstufe": a.get("belegstufe", "unbekannt"),
+            "belegstufe": "erfunden" if attribut == REGEL else a.get("belegstufe", "unbekannt"),
             "material": material,
             "kollider": kollider,
             "vertices": netz.v,
@@ -311,12 +391,39 @@ class Export:
         if not linien or breite is None:
             return  # Straße ohne Geometrie: im Low-Fi-Ausschnitt nicht enthalten
         material, hoehe = belag_material(a)
-        n = Netz()
-        for linie in linien:
+        R = BODEN_REGELN
+        gepflastert = material == "belag_feldstein"
+        n, rand, rinne = Netz(), Netz(), Netz()
+        h = breite / 2
+        for k, linie in enumerate(linien):
             lok = [self.lokal(p) for p in linie]
-            band(n, lok, breite, hoehe)
             self.strassen_segmente += list(zip(lok, lok[1:]))
+            proben = abtasten(lok, R["schritt_m"], h)
+            if not proben:
+                continue
+            r = R["rand_rauschen_m"] if gepflastert else R["rand_rauschen_weg_m"]
+            nl, nr = rauschen(f["id"], 4 * k), rauschen(f["id"], 4 * k + 1)
+            streifen(n, proben, lambda s: h + r * nl(s), lambda s: -h - r * nr(s), hoehe)
+            if gepflastert:
+                # Erdstreifen als Übergang zwischen Pflaster und Gras
+                ri, ra = R["randstreifen_m"]
+                rr = R["randstreifen_rauschen_m"]
+                ml, mr = rauschen(f["id"], 4 * k + 2), rauschen(f["id"], 4 * k + 3)
+                hr = R["randstreifen_hoehe"]
+                streifen(rand, proben, lambda s: h + ra + rr * ml(s), lambda s: h - ri, hr)
+                streifen(rand, proben, lambda s: -h + ri, lambda s: -h - ra - rr * mr(s), hr)
+                # Rinnsteine
+                hz = R["rinnstein_hoehe"]
+                if R["rinnstein"] == "beidseitig" and breite >= 5:
+                    i_, a_ = R["rinnstein_m"]
+                    streifen(rinne, proben, lambda s: h - i_, lambda s: h - a_, hz)
+                    streifen(rinne, proben, lambda s: -h + a_, lambda s: -h + i_, hz)
+                elif R["rinnstein"] == "mittig":
+                    b2 = R["rinnstein_mittig_breite_m"] / 2
+                    streifen(rinne, proben, lambda s: b2, lambda s: -b2, hz)
         self.teil(f, "Straße", "verlauf", material, n, kollider=False)
+        self.teil(f, "Straßenrand", REGEL, "belag_erde", rand, kollider=False)
+        self.teil(f, "Rinnstein", REGEL, "rinnstein", rinne, kollider=False)
         self.feature_info(f)
 
     def platz(self, f):

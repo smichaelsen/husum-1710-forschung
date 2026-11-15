@@ -3,6 +3,23 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-15 – Boden: Straßenränder, Erdstreifen, Rinnsteine, Horizont (E-030)
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung.
+
+- **Exporter:**
+  - Straßen werden entlang der Achse abgetastet; die Kanten sind unregelmäßig.
+  - Erdstreifen als Übergang zum Gras.
+  - Rinnsteine beidseitig.
+  - Der Boden reicht bis zum Horizont.
+- **Unity:**
+  - Parallaxe fürs Pflaster (Höhenkarte von PavingStones141 nachgeladen).
+  - Prozedurales Helligkeitsrauschen gegen Kachelmuster.
+  - Himmel unten in Dunstfarbe; Dunst und Sichtweite angepasst.
+- **Datenwunsch:** In `docs/offene_fragen.md` stehen Flächen und Linien für Au,
+  Hafen, Deich, Schlossgraben, Gärten, Marsch und Geest.
+- Die Feature-Daten sind unverändert.
+
 ## 2026-11-15 – Fassadenbausteine für die parametrischen Häuser (E-029)
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung.

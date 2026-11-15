@@ -36,6 +36,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-027 | 2026-11-15 | Darstellungsregeln des parametrischen Hauses | vorgelegt |
 | E-028 | 2026-11-15 | Zwei Darstellungsmodi: immersiv und lehrreich (Abweichung von der London Charter) | freigegeben (Projektleitung 2026-11-15); Ausgestaltung vorgelegt |
 | E-029 | 2026-11-15 | Fassadenbausteine des parametrischen Hauses (Fenster, Tür, Sockel, Gesims) | vorgelegt |
+| E-030 | 2026-11-15 | Darstellung des Bodens: Straßenränder, Erdstreifen, Rinnsteine, Horizont | vorgelegt |
 
 ---
 
@@ -475,3 +476,42 @@ oder erhaltene Häuser in Husum sollen die Regeln ersetzen.
 - Fensterläden.
 - Klöntür, also eine Tür mit getrennt zu öffnendem Ober- und Unterteil: Ist sie für Husum
   um 1700 typisch?
+
+## E-030 Darstellung des Bodens
+
+**Entscheidung** (`tools/export_unity.py` → `BODEN_REGELN`, gespiegelt in
+`schema/haustypen.yaml` → `darstellung_boden`). Alles ist Darstellung und `erfunden`,
+Autor claude-opus-5-5:
+- **Straßenbänder:**
+  - Die Achse wird alle 1 m abgetastet; an Knicken gibt es Gehrungen statt sich
+    überlappender Rechtecke.
+  - Die Kanten folgen einer glatten, reproduzierbaren Unregelmäßigkeit: ±0,25 m bei
+    Pflaster, ±0,45 m bei unbefestigten Wegen. Der Seed ist die Feature-ID.
+  - Die Breite aus dem Attribut `breite` bleibt der Mittelwert.
+- **Erdstreifen:** Gepflasterte Straßen bekommen an beiden Seiten einen Streifen aus
+  Erde (Ground049C), 1,1 m über die Pflasterkante hinaus und unregelmäßig. Er bildet
+  den Übergang zum Gras.
+- **Rinnsteine:** beidseitig, 0,25 bis 0,55 m innerhalb der Pflasterkante, also vor
+  den Hausfronten. Sie sind dunkler (Pflastertextur getönt) und glänzen feucht. Als
+  Alternative ist eine Mittelrinne vorgesehen (`rinnstein: mittig`).
+- **Pflaster:** Höhenkarte von PavingStones141 als Parallaxe (Relief der Steine).
+- **Kachelmuster:** Ein großflächiges, prozedural erzeugtes Helligkeitsrauschen
+  (Detailtextur, ±14 %) bricht die Wiederholung von Gras, Erde und Pflaster auf.
+- **Horizont:** Der Boden reicht 2,4 km in jede Richtung, der Dunst endet bei 1,4 km,
+  und der Himmel hat unten die Dunstfarbe. Die graue Kante am Ende der Welt entfällt.
+- **Belegstufen-Modus:** Erdstreifen und Rinnsteine tragen das Attribut
+  `darstellungsregel` und erscheinen als `erfunden`. Die Pflasterfläche hängt weiter
+  an `verlauf`.
+
+**Begründung:** E-028, also das Typische statt des Malerischen. Lineal-gerade
+Pflasterkanten und hart an Gras stoßendes Pflaster wirken künstlich. Ungepflasterte
+Ränder und Gossen vor den Häusern sind für Kleinstädte der Zeit eine zurückhaltende
+Annahme (KI-Weltwissen, Quelle ausstehend).
+
+**Offen:**
+- Lage der Rinnsteine: beidseitig vor den Häusern oder als Mittelrinne?
+- Gibt es Rinnsteinbrücken (Bohlen vor den Türen)?
+- Die Flächen außerhalb der Straßen bleiben einheitlich Gras, bis Gärten, Höfe, Au,
+  Hafen, Marsch und Geest Geometrie haben (siehe `docs/offene_fragen.md`, Abschnitt 5).
+- Das feine Kachelmuster der Grastextur bleibt aus der Höhe sichtbar. Eine saubere
+  Lösung ist zufällig variierte Kachelung im Shader; sie gehört in die Engine-Entscheidung.

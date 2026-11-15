@@ -42,6 +42,17 @@ darstellung_regeln:
   giebel: "Luken im Giebeldreieck; Traufseiten geschlossen (Brandwände)"
   trauf: "Fenster in der Traufseite zur Straße; Luke im Giebel"
 
+# Darstellungsregeln für Boden und Straßen (E-030), erfunden.
+# Maßgeblich im Code: tools/export_unity.py (BODEN_REGELN); hier gespiegelt.
+darstellung_boden:
+  strassenachse_abtastung_m: 1.0
+  rand_unregelmaessigkeit_m: {pflaster: 0.25, unbefestigt: 0.45}
+  erdstreifen_m: {unter_pflaster: 0.3, ausserhalb: 1.1, unregelmaessigkeit: 0.5}
+  rinnstein: {lage: beidseitig, abstand_zur_kante_m: [0.25, 0.55], alternative: mittig, breite_mittig_m: 0.6}
+  pflaster_relief: "Parallaxe aus der Höhenkarte von PavingStones141"
+  kachelmuster: "großflächiges Helligkeitsrauschen ±14 % (Gras 53 m, Pflaster 29 m, Erde 23 m)"
+  horizont: {boden_halbe_kante_m: 2400, dunst_bis_m: 1400}
+
 darstellung_lowfi_meta:
   belegstufe: erfunden
   begruendung: "Lückenfüller für den Low-Fi-Build; keine Quelle."
