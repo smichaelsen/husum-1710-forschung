@@ -3,6 +3,37 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-15 – Marienkirche als Blender-Einzelmodell
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung.
+
+- **Recherche:**
+  - Stich „Den gamle Kirke i Husum (nedrevet 1807.)“ gefunden (V-016,
+    Registrierung empfohlen).
+  - Literaturhinweise V-017 bis V-022 (Laß 1752, Kunstdenkmäler 1939, Iben,
+    Appuhn, Dehio, Wikipedia).
+- **[GEB-0001]:**
+  - `turm` erfunden → wahrscheinlich (Q0001), Helmform präzisiert, mit Alternative.
+  - Neu: `dachreiter` (wahrscheinlich, Q0001); `oeffnungen` und `strebepfeiler`
+    (erfunden, Hinweis V-016).
+  - `bautyp` (Hallenlanghaus mit basilikalem Chor), `abmessungen` (Turm gesamt 80 m)
+    und `lage` (Westturm am Tinebrunnen) neu, alle erfunden.
+  - Widerspruch zur Dachfarbe bei `material`. Alte Werte stehen in `historie`.
+- **Blender-Pipeline** (E-024): `blender/build.py`, `blender/landmarken/marienkirche.py`,
+  `blender/werkzeuge/vorschau.py`. Unity setzt die FBX ein; der Startpunkt liegt auf
+  der Großstraße mit Blick auf die Kirche. Der Selbsttest ist bestanden.
+- Entscheidungen E-024, E-025 vorgelegt.
+
+Belegstufen (`report.py --vergleich 4fe3517`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 0 (0 %) | 0 (0 %) | +0 |
+| `wahrscheinlich` | 15 (2 %) | 17 (3 %) | +2 |
+| `historisch_erfunden` | 19 (3 %) | 19 (3 %) | +0 |
+| `erfunden` | 634 (95 %) | 635 (95 %) | +1 |
+| **gesamt** | 668 | 671 | +3 |
+
 ## 2026-11-15 – [Q0003] registriert, Georeferenzierung überarbeitet
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung.

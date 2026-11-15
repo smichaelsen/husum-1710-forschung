@@ -91,6 +91,19 @@ brauchen:
       rund 140–150 m östlich des heutigen Schlosses, am heutigen Standort zeigt er
       Nebengebäude. War die Anlage 1651 anders angeordnet, oder hat Mejer verschoben?
       Ein Plan oder eine Ansicht des Schlossbezirks aus dem 17./18. Jh. würde helfen.
+- [ ] **Marienkirche, Registrierung empfohlen:** V-016 (Stich vor 1807) als Quelle
+      aufnehmen. Danach lassen sich Bautyp, Gliederung, Fenster und Dachreiter
+      hochstufen. Die Literatur V-017 bis V-021 beschaffen, besonders Laß 1752
+      (zeitlich nah am Stichjahr) und Brauer 1939 (Kunstdenkmäler, vermutlich mit
+      Grundriss).
+- [ ] **Marienkirche, Turmhelm im Stichjahr:** Q0001 (1651) zeigt einen hohen, schlanken
+      Spitzhelm, V-016 (vor 1807) einen geschweiften Helm mit barocker Laterne. Wann
+      wurde der Helm umgebaut?
+- [ ] **Marienkirche, Dachdeckung:** Ziegel, Schiefer oder Blei? Q0001 koloriert das
+      Dach blau (Widerspruch bei `material`).
+- [ ] **Marienkirche, Lage:** Turm am Tinebrunnen (unregistrierter Hinweis); die
+      Georadarmessung 2006 (V-019) würde Lage und Achse klären. Danach Passpunkt P1
+      der Georeferenzierung anpassen.
 - [ ] **Kloster (GEB-0006):** Mejers „Closter“ liegt wie das heutige Kloster St. Jürgen
       zwischen Norder- und Suderstraße östlich des Kohſtiegs. Kandidat für die
       nächste Hochstufung.

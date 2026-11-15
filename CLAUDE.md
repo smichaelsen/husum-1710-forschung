@@ -385,7 +385,8 @@ uv run tools/report.py                # Belegstufen-Statistik und Lücken (Markd
 uv run tools/report.py --vergleich REF  # Vorher/Nachher für docs/changelog.md
 git config core.hooksPath tools/hooks # einmal pro Klon: validate.py vor jedem Commit
 uv run tools/export_unity.py          # Features → unity/Assets/Husum/Generiert/husum_lowfi.json
-tools/build_unity.sh [--test]         # Export, Szene, Mac-App (unity/Build/), optional Selbsttest
+uv run blender/build.py               # Landmarken (Blender, ohne Oberfläche) → FBX für Unity
+tools/build_unity.sh [--test]         # Blender, Export, Szene, Mac-App (unity/Build/), optional Selbsttest
 uv run tools/georef.py Q0001          # Georeferenzierung (TPS) aus gis/georef/Q0001_passpunkte.yaml, --geotiff
 tools/gis_aktualisieren.sh            # GeoTIFF, features.geojson, gis/husum1700.qgz für QGIS
 ```

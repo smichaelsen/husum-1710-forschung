@@ -30,6 +30,8 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-021 | 2026-11-15 | Belegstufen für Aussagen aus Q0001 | freigegeben (Projektleitung 2026-11-15) |
 | E-022 | 2026-11-15 | Belag-Werte und Vorgabe für die Darstellung | freigegeben (Projektleitung 2026-11-15) |
 | E-023 | 2026-11-15 | Georeferenzierung von Q0001 per Thin-Plate-Spline (ersetzt E-020) | vorgelegt |
+| E-024 | 2026-11-15 | Landmarken als Blender-Einzelmodelle, Übergabe per FBX | vorgelegt |
+| E-025 | 2026-11-15 | Hinweise aus unregistrierten Quellen nur als `erfunden` mit Verweis | vorgelegt |
 
 ---
 
@@ -307,3 +309,40 @@ sich:
 **Widerspruch:** Das Schloss liegt heute rund 140–150 m westlich von Mejers
 Graben-Quadrat. Als Passpunkt erzwingt es eine Faltung und wird deshalb nur als
 Prüfpunkt geführt (siehe `docs/offene_fragen.md`).
+
+## E-024 Landmarken als Blender-Einzelmodelle, Übergabe per FBX
+
+**Entscheidung:**
+- **Ablauf:** Landmarken (zuerst GEB-0001) baut `blender/build.py` reproduzierbar mit
+  Blender ohne Oberfläche (5.3, Homebrew). Je Landmarke gibt es ein Skript unter
+  `blender/landmarken/`. Es liest ausschließlich die Feature-Attribute und erfindet
+  keine Werte; fehlt ein Attribut, entfällt das Bauteil.
+- **Übergabe:** FBX nach `unity/Assets/Husum/Generiert/Landmarken/`, also erzeugt und
+  nicht im Repository.
+- **Verknüpfung:** Jedes Objekt trägt Feature-ID, Attribut, Belegstufe, Teil und
+  Material als Custom Properties, zusätzlich im Namen („Teil__Attribut__Material“).
+  Unity liest den Namen, setzt das Projektmaterial und verknüpft die Belegstufe aus
+  den Feature-Daten.
+- **Ausrichtung:** Unity bestimmt die Drehung aus der Geometrie (Turm → Chor =
+  `abmessungen.achse_grad`). Achsenkonventionen zwischen Blender und Unity können
+  sich so nicht unbemerkt einschleichen.
+- **Darstellung:** Fenster und Portale sind dunkle, leicht vorstehende
+  Spitzbogenflächen ohne Maßwerk. Die Apsis ist ein Achteck-Schluss.
+- **Kontrolle:** `blender/werkzeuge/vorschau.py` rendert eine Kontrollansicht.
+- Der Exporter liefert für Landmarken mit FBX nur noch Lage und Metadaten. Fehlt die
+  FBX, fällt er auf das Low-Fi-Modell zurück.
+
+**Begründung:** Phase 3 in CLAUDE.md, ergänzt um eine robuste Verknüpfung über
+Objektnamen.
+
+## E-025 Hinweise aus unregistrierten Quellen nur als `erfunden` mit Verweis
+
+**Entscheidung:** Was ich aus Quellenvorschlägen gelesen habe, die noch nicht im
+Register stehen, darf als Darstellungswert in die Daten. Es bleibt aber `erfunden`,
+die Begründung nennt den Vorschlag („Hinweis aus V-016, nicht registriert“), und
+`quellen` bleibt leer. Das gilt etwa für Bautyp, Maße und Fenster der Marienkirche
+nach dem Stich V-016. Nach der Registrierung wird hochgestuft.
+
+**Begründung:** Regel 1 verbietet Referenzen auf nicht registrierte Quellen. Den
+Hinweis zu verschweigen, wäre aber intransparent, und ihn nicht zu nutzen, ergäbe
+ein schlechteres Modell als nötig. So bleibt erkennbar, woher der Wert kommt.
