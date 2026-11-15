@@ -40,16 +40,31 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
 | 8 | **Deich- und Sielakten / Deichkarten** | Verlauf des Seedeichs, Existenz und Lage eines Siels, Hafenzufahrt | WAS-0003, WAS-0004, WAS-0005 |
 
 **Stand der Recherche (2026-11-15):**
-- Nr. 4 (Krafft 1723) und die drei Bände von Laß (1750–1752) sind als gemeinfreie
-  Digitalisate beim MDZ gefunden (V-001, V-017, V-023, V-024). Die Registereinträge
-  sind vorgeschlagen und warten auf die Freigabe.
-- **Turmhelm der Marienkirche (unregistrierter Hinweis, noch nicht verwendbar):**
-  Laß 1752, S. 15 rechnet die Turmhöhe vor. 1602 riss der Sturm die Spitze ab, 1604
-  kam eine neue, 1669 wurde sie nach einem Blitzschlag abgehauen, und erst 1731 wurde
-  ein „Verdeck“ von 12 Fuß über das Gitterwerk gesetzt (Bestätigung bei Laß 1701–1750,
-  S. 103). Danach hätte der Turm **im Stichjahr keine Spitze**, sowohl 1700 als auch
-  1710. Q0001 (1651) und Q0004 (nach 1731) zeigen dann beide nicht den Zustand im
-  Stichjahr. Einarbeiten erst nach der Registrierung.
+- Nr. 4 (Krafft 1723) und die drei Bände von Laß sind registriert: **Q0005** (Krafft),
+  **Q0006** (Laß 1089–1700), **Q0007** (Laß 1701–1750), **Q0008** (Laß 1752).
+  Exzerpte mit Fundstellen liegen unter `quellen/exzerpte/`. Zur Einarbeitung bereit
+  (Features-Session):
+  - **Turm der Marienkirche:** 1669 Spitze nach Blitzschlag abgehauen, Turm danach
+    240 Fuß bis zum Gitterwerk; neuer Aufsatz („Verdeck“, 12 Fuß, Kupfer) erst 1731
+    (Q0008 S. 15, Q0007 S. 103). Im Stichjahr also **keine hohe Spitze**, sowohl 1700
+    als auch 1710. Widerspruch: Q0006 S. 129 nennt schon für 1669 ein „Verdeck“.
+    Q0001 (1651) und Q0004 (nach 1731) zeigen beide nicht den Zustand im Stichjahr.
+  - **Dachreiter** = „Schüler-Glockenthurm“, 1588/1591 errichtet, 1592 mit Kupfer
+    gedeckt (Q0006 S. 71).
+  - **Schanze und Graben 1700:** Schanze beim Finckenteich (ab 1696), am 11.4.1700
+    erobert und geschleift; Graben „26 Fuß breit und 10 biß 12 Fuß tief“ zwischen
+    Husum und Nordhusum zum Porrenkoog (Q0006 S. 145). Für Abschnitt 4 relevant.
+  - **Tore:** Wachen an den Toren 1700 (Q0006 S. 146), Schlagbäume an allen Toren 1712,
+    Norder Thor 1724, Tor bei der Schiffbrücke 1731 (Q0007). Betrifft die Frage
+    „Befestigung“ in Abschnitt 3.
+  - **Personal 1700 gegen 1710:** Archidiakon 1700 Joachim Giese (seit 1691), ab
+    24.6.1709 Krafft; Hauptpastor Simon Rachelius (bis 1712); Diakon ab 1706 Johann von
+    Strassen; Bürgermeister u. a. Peter Ipsen, Simon Petersen; Amtmann von Bassewitz
+    1712 als Präsident belegt (Q0007 S. 20, 35, 38; Q0005).
+  - **Q0004:** Die Laterne stammt nach Q0007/Q0008 von 1731. Die Bezugszeit von Q0004
+    kann auf „1731-1807“ eingegrenzt werden (Vorschlag, wartet auf Freigabe).
+- Die PDFs der vier Digitalisate sind noch nicht unter `quellen/dateien/` abgelegt:
+  zusammen etwa 900 MB. Entscheidung offen (Auszüge, Git LFS oder außerhalb von Git).
 - Kirchenbücher (Nr. 6) sind bei Archion digitalisiert und kostenpflichtig (V-004).
 - Bibliotheksliteratur zu Nr. 4, 7 und zu Hafen, Schule und Kloster: V-018, V-020,
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
