@@ -35,6 +35,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-026 | 2026-11-15 | Häuser entlang Mejers Häuserreihen statt OSM-Platzhaltern | vorgelegt |
 | E-027 | 2026-11-15 | Darstellungsregeln des parametrischen Hauses | vorgelegt |
 | E-028 | 2026-11-15 | Zwei Darstellungsmodi: immersiv und lehrreich (Abweichung von der London Charter) | freigegeben (Projektleitung 2026-11-15); Ausgestaltung vorgelegt |
+| E-029 | 2026-11-15 | Fassadenbausteine des parametrischen Hauses (Fenster, Tür, Sockel, Gesims) | vorgelegt |
 
 ---
 
@@ -432,3 +433,45 @@ Teile Hypothese sind. Ausgleich:
 5. **Bausteine:** Hochwertige Bausteine (Fenster, Türen, Pflaster, Requisiten) dürfen
    aufwendig modelliert oder als CC0 übernommen sein. Lage, Maße und Auswahl kommen
    immer aus den Daten oder aus Darstellungsregeln.
+
+## E-029 Fassadenbausteine des parametrischen Hauses
+
+**Entscheidung** (`blender/bauteile/fassade.py`, Maße in `schema/haustypen.yaml` →
+`darstellung_regeln`). Alles ist Darstellung und `erfunden`, Autor claude-opus-5-5:
+- **Wände mit echten Öffnungen:** Fenster und Türen sind Löcher mit Laibung (Fenster
+  0,18 m tief, Türen 0,24 m). Bisher waren es dunkle Flächen vor der Wand.
+- **Fenster:** Kreuzstockfenster (1,0 × 1,6 m) mit Mittelpfosten, Kämpfer und
+  Bleiverglasung in Rautenfeldern, Rahmen in dunklem Eichenholz, Sohlbank aus Backstein.
+  Unter 1,2 m Höhe gibt es nur einen Mittelpfosten. Ein halbes Geschoss ist ein Drempel
+  mit kleinen Fenstern.
+- **Tür:** senkrechtes Bretterblatt, waagerecht geteilt, mit Zarge und einer Stufe aus
+  Werkstein. Ein Oberlicht mit zwei Sprossen kommt dazu, wenn das Erdgeschoss hoch
+  genug ist.
+- **Luken** im Giebel als Bretterluken mit Sohlbank.
+- **Sockel:** 0,55 m hoch, 0,05 m vorstehend, aus dunklerem Backstein, an der Tür
+  unterbrochen.
+- **Traufgesims:** umlaufend knapp unter der Traufe, auch über die Giebelseiten.
+- **Belegstufen-Modus:** Diese Teile tragen statt eines Feature-Attributs das Attribut
+  `darstellungsregel`. Unity zeigt sie als `erfunden` und verweist in der Info auf
+  diese Entscheidung. Die Fenster hängen damit nicht mehr an `geschosse` und die Tür
+  nicht mehr an `front` (Änderung gegenüber E-027): Wird ein Attribut hochgestuft,
+  bleibt die Form der Öffnung trotzdem erfunden.
+- **Texturen:**
+  - Tür und Luken: Planks023A (CC0, ambientCG), mit gedrehten UVs, damit die Bretter
+    senkrecht stehen.
+  - Bleiglas: wird in Unity prozedural erzeugt (keine Fremdtextur).
+  - Sockel: Bricks094, dunkler getönt.
+  - UVs entstehen jetzt im lokalen Hauskoordinatensystem. Damit ist das Mauerwerk auch
+    an schräg stehenden Häusern unverzerrt.
+
+**Begründung:** E-028 verlangt im immersiven Modus das Typische statt des Malerischen.
+Kreuzstockfenster mit Bleiverglasung, Bretterhaustüren, Backsteinsockel und schlichte
+Traufgesimse sind für norddeutsche Backsteinstädte des 17. Jahrhunderts eine typische,
+zurückhaltende Annahme (KI-Weltwissen, Quelle ausstehend). Ansichten, Bauaufnahmen
+oder erhaltene Häuser in Husum sollen die Regeln ersetzen.
+
+**Offen:**
+- Farbe der Rahmen (naturdunkles Holz, Ochsenblut oder Weiß).
+- Fensterläden.
+- Klöntür, also eine Tür mit getrennt zu öffnendem Ober- und Unterteil: Ist sie für Husum
+  um 1700 typisch?

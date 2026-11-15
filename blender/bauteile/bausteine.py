@@ -9,8 +9,11 @@ import math
 import bmesh
 import bpy
 
-def box_uv(bm, massstab=1.0):
-    """UVs in Metern per Box-Projektion: Projektion auf die Ebene der dominanten Normalenachse."""
+def box_uv(bm, massstab=1.0, tauschen=False):
+    """UVs in Metern per Box-Projektion: Projektion auf die Ebene der dominanten Normalenachse.
+
+    tauschen: U und V vertauschen (z. B. senkrechte statt waagerechte Bretter).
+    """
     uv = bm.loops.layers.uv.verify()
     for f in bm.faces:
         n = f.normal
@@ -18,18 +21,25 @@ def box_uv(bm, massstab=1.0):
         for loop in f.loops:
             c = loop.vert.co
             if az >= ax and az >= ay:
-                loop[uv].uv = (c.x * massstab, c.y * massstab)
+                w = (c.x * massstab, c.y * massstab)
             elif ax >= ay:
-                loop[uv].uv = (c.y * massstab, c.z * massstab)
+                w = (c.y * massstab, c.z * massstab)
             else:
-                loop[uv].uv = (c.x * massstab, c.z * massstab)
+                w = (c.x * massstab, c.z * massstab)
+            loop[uv].uv = (w[1], w[0]) if tauschen else w
 
 
-def objekt(name, bm, eigenschaften):
-    """Erzeugt ein Mesh-Objekt mit Normalen, Box-UVs und Custom Properties."""
-    bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+def objekt(name, bm, eigenschaften, normalen=True, uv=True):
+    """Erzeugt ein Mesh-Objekt mit Normalen, Box-UVs und Custom Properties.
+
+    normalen=False: Flächen sind bereits richtig orientiert (offene Meshes, siehe fassade.py).
+    uv=False: UVs wurden schon gesetzt (z. B. im lokalen Hauskoordinatensystem).
+    """
+    if normalen:
+        bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
     bm.normal_update()
-    box_uv(bm)
+    if uv:
+        box_uv(bm)
     me = bpy.data.meshes.new(name)
     bm.to_mesh(me)
     bm.free()

@@ -3,6 +3,28 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-15 – Fassadenbausteine für die parametrischen Häuser (E-029)
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung.
+
+- **Entscheidungen:**
+  - E-028: Zwei Darstellungsmodi, immersiv und lehrreich, freigegeben.
+  - E-029: Fassadenbausteine, vorgelegt.
+- **Blender:** neues Modul `blender/bauteile/fassade.py`:
+  - Wände mit echten Öffnungen und Laibungen,
+  - Kreuzstockfenster mit Bleiverglasung,
+  - Tür mit Stufe und Oberlicht,
+  - Bretterluken, Sockel, umlaufendes Traufgesims.
+
+  UVs entstehen im lokalen Hauskoordinatensystem.
+- **Unity:**
+  - neue Materialien: Rahmen, prozedurales Bleiglas, Werkstein, Sockel und eine
+    Holztextur Planks023A (CC0) für die Türen;
+  - Teile mit dem Attribut `darstellungsregel` erscheinen im Belegstufen-Modus als
+    `erfunden`;
+  - neue Selbsttest-Ansichten `9_haus_nah` und `10_strasse`.
+- Die Feature-Daten sind unverändert, die Belegstufen-Statistik also auch.
+
 ## 2026-11-15 – [Q0004] registriert, Häuser nach Mejer, parametrische Häuser
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung.

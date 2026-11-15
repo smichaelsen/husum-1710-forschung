@@ -18,11 +18,26 @@ meta:
 # Sie sind erfunden: Lückenfüller für die Darstellung, ohne Quelle, Autor KI.
 # Werte einzelner Häuser werden per Seed innerhalb dieser Grenzen gezogen und im
 # Feature als erfunden mit Unsicherheit gespeichert (Regel 6).
-# Feste Regeln des parametrischen Hauses in Blender (E-027), erfunden:
+# Feste Regeln des parametrischen Hauses in Blender (E-027, E-029), erfunden.
+# Maßgeblich im Code: blender/bauteile/fassade.py (REGELN); hier gespiegelt.
 darstellung_regeln:
   fensterachse_m: 2.3
-  fenster_m: {breite: 0.95, hoehe: 1.35, bruestung: 0.85}
-  tuer_m: {breite: 1.15, hoehe: 2.15, lage: "mittig in der Front zur Straße"}
+  fenster:                           # E-029: Kreuzstockfenster mit Bleiverglasung
+    form: "Kreuzstock (Mittelpfosten und Kämpfer); unter 1,2 m Höhe nur Mittelpfosten"
+    m: {breite: 1.0, hoehe: 1.6, bruestung: 0.85, abstand_oben: 0.55, laibung: 0.18}
+    rahmen_m: {breite: 0.07, pfosten: 0.08, kaempfer_anteil: 0.62}
+    sohlbank: "Backstein, 0,07 m hoch, 0,05 m vor der Wand"
+    verglasung: "Rautenfelder in Blei, 0,14 × 0,20 m"
+    farbe_rahmen: "#4a3a2c (dunkles Eichenholz)"
+  drempel: "halbes Geschoss als Drempel mit halber Geschosshöhe und kleinen Fenstern (0,8 m breit)"
+  tuer:                              # E-029
+    m: {breite: 1.15, hoehe: 2.1, laibung: 0.24, oberlicht: 0.4}
+    lage: "mittig in der Front zur Straße"
+    form: "Bretterblatt (senkrecht), waagerecht geteilt; Oberlicht mit zwei Sprossen, wenn Platz ist"
+    stufe_m: {hoehe: 0.18, tiefe: 0.45, ueberstand_seitlich: 0.15}
+  luke_m: {breite: 0.7, hoehe: 0.9, laibung: 0.12}
+  sockel_m: {hoehe: 0.55, ueberstand: 0.05}
+  traufgesims_m: {unterkante_unter_traufe: 0.5, oberkante_unter_traufe: 0.34, ueberstand: 0.14}
   dachueberstand_m: 0.35
   giebel: "Luken im Giebeldreieck; Traufseiten geschlossen (Brandwände)"
   trauf: "Fenster in der Traufseite zur Straße; Luke im Giebel"
