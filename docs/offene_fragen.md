@@ -29,6 +29,22 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
 | 7 | **Baugeschichte des Schlosses** | Gestalt um 1700/1710 im Unterschied zum heutigen Zustand, Torhaus, Garten, Gräben | GEB-0002, GEB-0003, GEL-0001, WAS-0006 |
 | 8 | **Deich- und Sielakten / Deichkarten** | Verlauf des Seedeichs, Existenz und Lage eines Siels, Hafenzufahrt | WAS-0003, WAS-0004, WAS-0005 |
 
+**Stand der Recherche (2026-11-15):**
+- Nr. 4 (Krafft 1723) und die drei Bände von Laß (1750–1752) sind als gemeinfreie
+  Digitalisate beim MDZ gefunden (V-001, V-017, V-023, V-024). Die Registereinträge
+  sind vorgeschlagen und warten auf die Freigabe.
+- **Turmhelm der Marienkirche (unregistrierter Hinweis, noch nicht verwendbar):**
+  Laß 1752, S. 15 rechnet die Turmhöhe vor. 1602 riss der Sturm die Spitze ab, 1604
+  kam eine neue, 1669 wurde sie nach einem Blitzschlag abgehauen, und erst 1731 wurde
+  ein „Verdeck“ von 12 Fuß über das Gitterwerk gesetzt (Bestätigung bei Laß 1701–1750,
+  S. 103). Danach hätte der Turm **im Stichjahr keine Spitze**, sowohl 1700 als auch
+  1710. Q0001 (1651) und Q0004 (nach 1731) zeigen dann beide nicht den Zustand im
+  Stichjahr. Einarbeiten erst nach der Registrierung.
+- Kirchenbücher (Nr. 6) sind bei Archion digitalisiert und kostenpflichtig (V-004).
+- Bibliotheksliteratur zu Nr. 4, 7 und zu Hafen, Schule und Kloster: V-018, V-020,
+  V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
+  der Projektleitung bei der Stadtbibliothek Husum.
+
 ## 3. Zu prüfende KI-Annahmen
 
 Alles in der Featureliste stammt aus dem KI-Weltwissen. Diese Annahmen wiegen am
