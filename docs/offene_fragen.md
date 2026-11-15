@@ -73,9 +73,9 @@ brauchen:
 
 ## 5. Schema und Werkzeuge
 
-- [ ] **Low-Fi-Build im Fenster testen:** Der Selbsttest läuft im Batchmode (der
-      Bildschirm war gesperrt). Steuerung mit Maus und Tastatur, OnGUI-Anzeige und
-      Fensterbetrieb hat noch niemand interaktiv geprüft.
+- [ ] **Low-Fi-Build von Hand testen:** Selbsttest im Fenster am 2026-11-15
+      erfolgreich (Laufen, Anzeige, Info-Feld, Belegstufen-Modus, Legende). Steuerung
+      mit Maus und Tastatur hat noch kein Mensch geprüft.
 - [ ] **Q0001 einarbeiten (Phase 2):** georeferenzieren (QGIS ist nicht installiert),
       Lage von Kirche, Straßen, Kloster, Schloss, Au und Mühlen prüfen, neue Features
       anlegen. Danach die OSM-Platzhalter gegen Q0001 abgleichen.
