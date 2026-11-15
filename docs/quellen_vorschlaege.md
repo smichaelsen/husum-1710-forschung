@@ -21,3 +21,31 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-009 | Peter Sax (17. Jh.), Schriften zur Geschichte Nordfrieslands | Beschreibungen von Stadt und Umland vor dem Stichjahr | KI-Weltwissen | offen |
 | V-010 | Bestände des Nordfriesland Museums / Nissenhaus Husum (Ansichten, Pläne, Modelle) | Stadtansichten, Schloss, Hafen | KI-Weltwissen | offen |
 | V-011 | Apollonio et al., Heritage 2024, 7(8), 209 | Methode (Unsicherheitsskala), keine Quelle zur Stadt | CLAUDE.md | offen |
+| V-012 | Johannes Mejer: „Grundriß der Stadt Undt des Schloßes Husum“ mit Ansicht „HUSUM ao 1651“, Stich Matthias u. Nicolaus Peters, Husum. Digitalisat: [Wikimedia Commons, File:Husum1651.jpg](https://commons.wikimedia.org/wiki/File:Husum1651.jpg), 3238 × 2198 px, gemeinfrei | Stadtgrundriss mit Straßen, Schloss, Garten, Au, Hafen, Mühlen, Maßstab in Ruten; Ansicht mit Kirchturm, Schloss, Hafen. Bezugszeit 1651, also höchstens `wahrscheinlich` (Regel 9) | Internetrecherche 2026-11-15 im Auftrag der Projektleitung; **nicht historisch kuratiert** (Vorgabe der Projektleitung) | Registereintrag vorgeschlagen, siehe unten |
+| V-013 | Laurids de Thura: *Den danske Vitruvius*, 1746–1749, Kupferstich des Schlosses vor Husum. Digitalisat: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Husum,_Den_danske_Vitruvius.JPG) | Gestalt des Schlosses vor dem Umbau im 18. Jh. | Internetrecherche 2026-11-15 | offen |
+| V-014 | Braun & Hogenberg, Ansichten von Husum in hoher Auflösung (zu V-003): [BnF Gallica btv1b53235821q via Commons](https://commons.wikimedia.org/wiki/File:Toninga_Eiderstadiae_;_Husum_-_btv1b53235821q_(1_of_3).jpg) (ca. 1640), [Polona via Commons](https://commons.wikimedia.org/wiki/File:Vrbivm_praecipvarvm_Mvndi_theatrvm_qvintvm_1617_(112120146).jpg) (1617) | Silhouette um 1600, Bezugszeit deutlich vor dem Stichjahr | Internetrecherche 2026-11-15 | offen |
+
+## Vorschlag Registereintrag zu V-012
+
+Wartet auf die Freigabe durch die Projektleitung. Die Datei liegt noch nicht unter
+`quellen/dateien/`.
+
+```yaml
+  - id: Q0001
+    typ: karte
+    titel: "Grundriß der Stadt Undt des Schloßes Husum (mit Ansicht „HUSUM ao 1651“)"
+    kurztitel: "Mejer, Grundriss Husum 1651"
+    urheber: "Johannes Mejer (Entwurf, laut Commons); Matthias und Nicolaus Peters, Goldschmiede, Husum (Stich, laut Signatur auf dem Blatt)"
+    datierung: "1651"
+    bezugszeit: "1651"
+    standort: "Digitalisat Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Husum1651.jpg; Vorlage laut Commons aus der „Neuen Landesbeschreibung der zwei Herzogtümer Schleswig und Holstein“; besitzende Institution des Exemplars nicht angegeben"
+    zuverlaessigkeit: gering
+    anmerkung: >
+      Internetfund, nicht historisch kuratiert (Vorgabe Projektleitung 2026-11-15).
+      Handkolorierter Druck; Exemplar, Auflage und Farbgebung ungeklärt. Bezugszeit
+      1651 liegt vor dem Stichjahr, Belege daher höchstens `wahrscheinlich` (Regel 9).
+      Soll später durch ein kuratiertes Exemplar ersetzt werden.
+    dateien: [quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg]
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
+```
