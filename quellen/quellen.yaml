@@ -60,3 +60,24 @@ quellen:
     exzerpt: quellen/exzerpte/Q0002.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
+
+  - id: Q0003
+    typ: karte
+    titel: "OpenStreetMap-Auszug Husum, Innenstadt mit Schloss, Hafen, Osterhusum (Stand 2026-11-15)"
+    kurztitel: "OSM Husum gesamt 2026"
+    urheber: "OpenStreetMap-Mitwirkende"
+    datierung: "2026"
+    bezugszeit: "2026"
+    standort: "https://api.openstreetmap.org/api/0.6/map?bbox=9.035,54.470,9.085,54.492 (abgerufen 2026-11-15)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Heutiger Zustand, kein historischer Beleg. Größerer Ausschnitt als Q0002, vor allem
+      für Passpunkte der Georeferenzierung (Schloss, Hafen, Mühlendamm). Für das Stichjahr
+      belegt er nichts ohne Kontinuitätsbeleg (Regel 9). Lizenz ODbL 1.0: Namensnennung
+      „© OpenStreetMap-Mitwirkende“. Registriert auf Vorschlag V-015, Freigabe
+      Projektleitung 2026-11-15. Jüngste Änderung im Auszug: 2026-11-14T11:40:55Z.
+      SHA-256 der Datei: b9c388358e28549e76e4a167b9d1c428a5fda78c074e6790fe7fde8ed2612e1c
+    dateien: [quellen/dateien/Q0003_osm_husum_gesamt_2026-11-15.osm]
+    exzerpt: quellen/exzerpte/Q0003.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15

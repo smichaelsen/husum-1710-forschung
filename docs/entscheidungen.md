@@ -26,9 +26,9 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-017 | 2026-11-15 | Erzeugte Unity-Dateien nicht im Repository | vorgelegt |
 | E-018 | 2026-11-15 | Darstellungsmaße als eigenes Attribut `abmessungen` | vorgelegt |
 | E-019 | 2026-11-15 | CC0-Texturen von ambientCG, Herkunft außerhalb des Quellenregisters | freigegeben (Projektleitung 2026-11-15) |
-| E-020 | 2026-11-15 | Georeferenzierung von Q0001 per Ähnlichkeitstransformation | vorgelegt |
-| E-021 | 2026-11-15 | Belegstufen für Aussagen aus Q0001 | vorgelegt |
-| E-022 | 2026-11-15 | Belag-Werte und Vorgabe für die Darstellung | vorgelegt |
+| E-020 | 2026-11-15 | Georeferenzierung von Q0001 per Ähnlichkeitstransformation | freigegeben (Projektleitung 2026-11-15) |
+| E-021 | 2026-11-15 | Belegstufen für Aussagen aus Q0001 | freigegeben (Projektleitung 2026-11-15) |
+| E-022 | 2026-11-15 | Belag-Werte und Vorgabe für die Darstellung | freigegeben (Projektleitung 2026-11-15) |
 
 ---
 
