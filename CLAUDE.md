@@ -384,6 +384,8 @@ uv run tools/validate.py --streng     # Warnungen zählen als Fehler
 uv run tools/report.py                # Belegstufen-Statistik und Lücken (Markdown)
 uv run tools/report.py --vergleich REF  # Vorher/Nachher für docs/changelog.md
 git config core.hooksPath tools/hooks # einmal pro Klon: validate.py vor jedem Commit
+uv run tools/export_unity.py          # Features → unity/Assets/Husum/Generiert/husum_lowfi.json
+tools/build_unity.sh [--test]         # Export, Szene, Mac-App (unity/Build/), optional Selbsttest
 ```
 
 ---

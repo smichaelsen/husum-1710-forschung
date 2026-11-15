@@ -73,6 +73,16 @@ brauchen:
 
 ## 5. Schema und Werkzeuge
 
+- [ ] **Low-Fi-Build im Fenster testen:** Der Selbsttest läuft im Batchmode (der
+      Bildschirm war gesperrt). Steuerung mit Maus und Tastatur, OnGUI-Anzeige und
+      Fensterbetrieb hat noch niemand interaktiv geprüft.
+- [ ] **Q0001 einarbeiten (Phase 2):** georeferenzieren (QGIS ist nicht installiert),
+      Lage von Kirche, Straßen, Kloster, Schloss, Au und Mühlen prüfen, neue Features
+      anlegen. Danach die OSM-Platzhalter gegen Q0001 abgleichen.
+- [ ] **Platzhalterhäuser:** Große heutige Gebäude (> 350 m²) und Gebäude außerhalb
+      von 130 m fehlen; dadurch gibt es Lücken in den Häuserzeilen. Ist das für die
+      erste Version in Ordnung?
+
 - [ ] `tools/export_unity.py` und `tools/npc_generator.py` sind erst für Phase 3 bzw.
       sobald Statistiken vorliegen geplant und noch nicht geschrieben.
 - [ ] Personen: Für Krafft und Bassewitz noch keine Einträge anlegen, solange keine

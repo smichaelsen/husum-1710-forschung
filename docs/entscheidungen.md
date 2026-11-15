@@ -20,6 +20,11 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-011 | 2026-11-15 | Gewichte und Farben der Belegstufen sind Platzhalter | vorgelegt |
 | E-012 | 2026-11-15 | Anpassungen beim Übernehmen von GEB-0001 | vorgelegt |
 | E-013 | 2026-11-15 | Haustyp-Parameter ohne Zahlen | vorgelegt |
+| E-014 | 2026-11-15 | Low-Fi-Build ohne Blender: Geometrie aus dem Exporter | freigegeben (Projektleitung 2026-11-15) |
+| E-015 | 2026-11-15 | Built-in Render Pipeline statt URP für den Low-Fi-Build | vorgelegt |
+| E-016 | 2026-11-15 | OSM (Q0002) als Lagebasis, Platzhalterhäuser auf heutigen Grundrissen | freigegeben (Projektleitung 2026-11-15) |
+| E-017 | 2026-11-15 | Erzeugte Unity-Dateien nicht im Repository | vorgelegt |
+| E-018 | 2026-11-15 | Darstellungsmaße als eigenes Attribut `abmessungen` | vorgelegt |
 
 ---
 
@@ -168,3 +173,62 @@ nur die Geschosszahlen aus der Tabelle in CLAUDE.md. Die Liste trägt als Ganzes
 
 **Begründung:** Regel 6. Die Grenzen werden mit Quellen (Ansichten, Kataster,
 Vergleichsbauten) gefüllt.
+
+## E-014 Low-Fi-Build ohne Blender: Geometrie aus dem Exporter
+
+**Entscheidung:** Für den ersten Low-Fi-Build erzeugt `tools/export_unity.py` die
+Dreiecksnetze direkt:
+- Häuser als Rechteck entlang der Firstrichtung mit Satteldach,
+- die Kirche aus Langhaus, Chor, Westturm und achtseitigem Helm,
+- Straßen als Bänder, den Markt als triangulierte Fläche.
+
+Unity baut daraus mit `unity/Assets/Husum/Editor/HusumAufbau.cs` Szene und App.
+Jedes Teil trägt Feature-ID, Attribut und Belegstufe (Komponente `BelegTeil`).
+
+**Abweichung von CLAUDE.md:** Phase 3 sieht Blender mit Geometry Nodes vor. Blender
+ist nicht installiert, und die Projektleitung hat die erste Version ohne Blender
+freigegeben. Der Datenweg bleibt derselbe (Feature-Dateien → Export → Unity), sodass
+Blender später den Netzteil des Exporters ersetzen kann.
+
+## E-015 Built-in Render Pipeline statt URP für den Low-Fi-Build
+
+**Entscheidung:** Das Unity-Projekt (Unity 6000.0.85f2) nutzt vorerst die Built-in
+Render Pipeline und den alten Input Manager.
+
+**Begründung:** Beides ist bei einem leeren Projekt voreingestellt. Damit lassen sich
+Szene und Build ohne Zusatzpakete im Batchmode erzeugen. URP kann später eingeführt
+werden.
+
+## E-016 OSM (Q0002) als Lagebasis, Platzhalterhäuser auf heutigen Grundrissen
+
+**Entscheidung:** `tools/platzhalter_aus_osm.py` übernimmt aus Q0002 die heutigen
+Straßenachsen und die Fläche des Marktplatzes. Außerdem legt es für heutige Gebäude
+im Umkreis von 130 m um die Kirche (25–350 m² Grundfläche, außerhalb der Kirche samt
+8 m Kirchhofrand) Platzhalterhäuser an (GEB-0007 bis GEB-0076).
+
+Haustyp, Geschosse, Traufhöhe und Dach werden per Seed (= OSM-Weg-ID) innerhalb der
+Darstellungsgrenzen in `schema/haustypen.yaml` gezogen. Alles ist `erfunden`, die
+Straßenverläufe sind `historisch_erfunden`.
+
+**Begründung:** Für eine erste begehbare Version braucht es Koordinaten, und vor der
+Georeferenzierung von Q0001 gibt es keine andere Grundlage. Sobald Q0001 oder bessere
+Quellen eingearbeitet sind, werden die Platzhalter ersetzt; nach E-007 werden sie
+nicht gelöscht, sondern über `existenz_stichjahr: false` ausgeschlossen.
+
+## E-017 Erzeugte Unity-Dateien nicht im Repository
+
+**Entscheidung:** `unity/Assets/Husum/Generiert/` (JSON, Szene, Netze, Materialien),
+`unity/Build/` und `unity/Library/` stehen in `.gitignore`.
+`tools/build_unity.sh` erzeugt alles neu.
+
+**Begründung:** Maßgeblich sind die Feature-Dateien. Erzeugte Dateien im Repository
+könnten von den Daten abweichen.
+
+## E-018 Darstellungsmaße als eigenes Attribut `abmessungen`
+
+**Entscheidung:** GEB-0001 hat ein neues Attribut `abmessungen` mit Zahlen für die
+Darstellung (`erfunden`, mit Unsicherheit je Wert). Historische Maßangaben wie
+`turm.hoehe_m` bleiben `null`, bis eine Quelle sie trägt.
+
+**Begründung:** Regel 6. So wird ein Darstellungswert nicht mit einer historischen
+Aussage verwechselt.
