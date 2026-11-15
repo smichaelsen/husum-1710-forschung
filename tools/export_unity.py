@@ -39,6 +39,15 @@ MAUER_MATERIAL = {
     "holz": "mauer_holz",
 }
 DACH_MATERIAL = {"ziegel": "dach_ziegel", "reet": "dach_reet"}
+# Belag → Material und Höhe über dem Boden (gegen Z-Fighting an Einmündungen)
+BELAG_MATERIAL = {"feldsteinpflaster": ("belag_feldstein", 0.04), "unbefestigt": ("belag_erde", 0.03)}
+BELAG_STANDARD = ("pflaster", 0.035)
+TEXTUR_HERKUNFT = ROOT / "unity/Assets/Husum/Texturen/herkunft.yaml"
+
+
+def belag_material(attribute):
+    wert = str((attribute.get("belag") or {}).get("wert") or "").lower()
+    return BELAG_MATERIAL.get(wert, BELAG_STANDARD)
 
 
 # --------------------------------------------------------------------------- Netz
@@ -277,21 +286,23 @@ class Export:
         breite = (a.get("breite") or {}).get("wert")
         if not linien or breite is None:
             return  # Straße ohne Geometrie: im Low-Fi-Ausschnitt nicht enthalten
+        material, hoehe = belag_material(a)
         n = Netz()
         for linie in linien:
-            band(n, [self.lokal(p) for p in linie], breite, 0.03)
-        self.teil(f, "Straße", "verlauf", "pflaster", n, kollider=False)
+            band(n, [self.lokal(p) for p in linie], breite, hoehe)
+        self.teil(f, "Straße", "verlauf", material, n, kollider=False)
         self.feature_info(f)
 
     def platz(self, f):
         lage = (f["attribute"].get("lage", {}).get("wert") or {})
         if not lage.get("flaeche"):
             return
+        material, hoehe = belag_material(f["attribute"])
         n = Netz()
-        flaeche_eben(n, [self.lokal(p) for p in lage["flaeche"]], 0.02)
+        flaeche_eben(n, [self.lokal(p) for p in lage["flaeche"]], hoehe - 0.005)
         for linie in lage.get("linien") or []:
-            band(n, [self.lokal(p) for p in linie], lage.get("linien_breite_m", 8.0), 0.025)
-        self.teil(f, "Platz", "lage", "pflaster", n, kollider=False)
+            band(n, [self.lokal(p) for p in linie], lage.get("linien_breite_m", 8.0), hoehe)
+        self.teil(f, "Platz", "lage", material, n, kollider=False)
         self.feature_info(f)
         self.markt_lokal = geo.schwerpunkt([self.lokal(p) for p in geo.ohne_doppelte(lage["flaeche"])])
 
@@ -363,6 +374,8 @@ def main() -> int:
         },
         "belegstufen": [{"id": s["id"], "bezeichnung": s["bezeichnung"], "farbe": s["farbe"]}
                         for s in sorted(stufen.stufen, key=lambda s: s["rang"])],
+        "texturen": [{"material": t["verwendung"], "id": t["id"], "kachel_m": t["kachel_m"]}
+                     for t in common.lade_yaml(TEXTUR_HERKUNFT)["texturen"]],
         "features": ex.features,
         "teile": ex.teile,
     }
