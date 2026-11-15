@@ -386,6 +386,8 @@ uv run tools/report.py --vergleich REF  # Vorher/Nachher für docs/changelog.md
 git config core.hooksPath tools/hooks # einmal pro Klon: validate.py vor jedem Commit
 uv run tools/export_unity.py          # Features → unity/Assets/Husum/Generiert/husum_lowfi.json
 tools/build_unity.sh [--test]         # Export, Szene, Mac-App (unity/Build/), optional Selbsttest
+uv run tools/georef.py Q0001          # Georeferenzierung aus gis/georef/Q0001_passpunkte.yaml
+tools/gis_aktualisieren.sh            # World-File, features.geojson, gis/husum1700.qgz für QGIS
 ```
 
 ---

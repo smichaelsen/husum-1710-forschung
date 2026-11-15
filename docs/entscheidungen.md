@@ -25,6 +25,10 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-016 | 2026-11-15 | OSM (Q0002) als Lagebasis, Platzhalterhäuser auf heutigen Grundrissen | freigegeben (Projektleitung 2026-11-15) |
 | E-017 | 2026-11-15 | Erzeugte Unity-Dateien nicht im Repository | vorgelegt |
 | E-018 | 2026-11-15 | Darstellungsmaße als eigenes Attribut `abmessungen` | vorgelegt |
+| E-019 | 2026-11-15 | CC0-Texturen von ambientCG, Herkunft außerhalb des Quellenregisters | freigegeben (Projektleitung 2026-11-15) |
+| E-020 | 2026-11-15 | Georeferenzierung von Q0001 per Ähnlichkeitstransformation | vorgelegt |
+| E-021 | 2026-11-15 | Belegstufen für Aussagen aus Q0001 | vorgelegt |
+| E-022 | 2026-11-15 | Belag-Werte und Vorgabe für die Darstellung | vorgelegt |
 
 ---
 
@@ -232,3 +236,49 @@ Darstellung (`erfunden`, mit Unsicherheit je Wert). Historische Maßangaben wie
 
 **Begründung:** Regel 6. So wird ein Darstellungswert nicht mit einer historischen
 Aussage verwechselt.
+
+## E-019 CC0-Texturen von ambientCG, Herkunft außerhalb des Quellenregisters
+
+**Entscheidung:** Für Oberflächen werden CC0-Texturen von ambientCG genutzt (1K-JPG:
+Farbe, Normal Map OpenGL, Ambient Occlusion). Herkunft, Lizenz, Abrufdatum und
+Kachelgröße stehen in `unity/Assets/Husum/Texturen/herkunft.yaml`, nicht in
+`quellen/quellen.yaml`.
+
+**Begründung:** Texturen sind Darstellungsmittel, keine historischen Belege. Welche
+Textur gezeigt wird, folgt aus dem Attribut (z. B. `belag`) und dessen Belegstufe.
+
+## E-020 Georeferenzierung von Q0001 per Ähnlichkeitstransformation
+
+**Entscheidung:** Q0001 wird mit einer Ähnlichkeitstransformation (Verschiebung,
+Drehung, ein Maßstab) georeferenziert. Die Passpunkte stehen in
+`gis/georef/Q0001_passpunkte.yaml`, jeder mit eigener Belegstufe; berechnet wird mit
+`tools/georef.py`. Ergebnis: 0,558 m/px, Drehung −12°, RMS 10,5 m.
+
+**Begründung:** Die Karte ist schematisch. Eine Affin- oder höhere Transformation
+würde die Zeichenfehler bei nur vier Passpunkten überanpassen. Mejers Blatt ist
+gegen Gitternord gedreht; die Drehung ergibt sich bei drei und bei vier Passpunkten
+übereinstimmend (−10° bzw. −12°).
+
+**Vorbehalte:** P1 (Kirche) setzt voraus, dass die alte Kirche am Platz der heutigen
+stand. K2 (Koßtieg = Schulstraße) ist eine Hypothese, die sich nur durch die Passung
+stützt. Mehr Passpunkte außerhalb des Q0002-Ausschnitts (Schloss, Mühlenteich,
+Osterhusum) bräuchten einen größeren OSM-Auszug (Vorschlag V-015).
+
+## E-021 Belegstufen für Aussagen aus Q0001
+
+**Entscheidung:** Was Q0001 zeigt, wird höchstens `wahrscheinlich` (Bezugszeit 1651,
+Regel 9). Das gilt für Existenz, Lage und Verlauf von Straßen sowie für Namen in
+Originalschreibung (langes s: „Norderſtraße“, „Suderſtraße“). Verläufe aus Q0002, die
+mit Q0001 im Rahmen der Georeferenzierung übereinstimmen, werden ebenfalls
+`wahrscheinlich`. Linien, die nur aus Q0001 abgegriffen sind, bekommen eine
+Unsicherheit von ±20 m.
+
+## E-022 Belag-Werte und Vorgabe für die Darstellung
+
+**Entscheidung:** `belag` hat vorerst die Werte `feldsteinpflaster` und
+`unbefestigt`. Hauptstraßen, Markt und Hafenstraße bekommen `feldsteinpflaster`
+(`historisch_erfunden`), Nebenwege und Feldwege `unbefestigt` (`erfunden` bzw.
+`historisch_erfunden`). Der Exporter wählt danach die Textur.
+
+**Begründung:** Für Husum gibt es noch keinen Beleg zum Pflaster. Die Vorgabe folgt
+dem typischen Bild norddeutscher Kleinstädte und wird durch Quellen ersetzt.

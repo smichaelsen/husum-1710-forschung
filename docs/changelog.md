@@ -3,6 +3,37 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-15 – Q0001 georeferenziert, Straßen eingearbeitet, Texturen
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung.
+
+- **[Q0001] Georeferenzierung:** 4 Passpunkte aus Q0002, Ähnlichkeitstransformation,
+  RMS 10,5 m, Drehung −12° (E-020).
+- **QGIS-Projekt** `gis/husum1700.qgz`, erzeugt mit `tools/gis_aktualisieren.sh`:
+  Mejer entzerrt, OSM, Features nach Belegstufe eingefärbt.
+- **[Q0001] Straßen:**
+  - STR-0001 Großstraße, STR-0003 Norderſtraße, STR-0004 Suderſtraße: Existenz und
+    Verlauf hochgestuft auf `wahrscheinlich`; bei Norder- und Suderſtraße zusätzlich
+    der Name in Originalschreibung (E-021).
+  - Neu nur aus Q0001: STR-0011 Nord-Süd-Straße westlich der Kirche, STR-0012 Weg
+    nördlich der Norderstraße, STR-0013 Koßtieg.
+  - `belag` für alle Straßen und den Markt (E-022).
+- **Texturen:** CC0 von ambientCG für Feldsteinpflaster, Erdwege und Boden (E-019).
+  Der Selbsttest ist bestanden.
+- Befunde zur Au (Lage der heutigen Ludwig-Nissen-Straße) und zu später angelegten
+  Straßen stehen in `docs/offene_fragen.md`.
+
+Belegstufen (`report.py --vergleich 86a91a7`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 0 (0 %) | 0 (0 %) | +0 |
+| `wahrscheinlich` | 0 (0 %) | 15 (2 %) | +15 |
+| `historisch_erfunden` | 16 (2 %) | 19 (3 %) | +3 |
+| `erfunden` | 631 (98 %) | 634 (95 %) | +3 |
+| **gesamt** | 647 | 668 | +21 |
+| gewichtet | 0,01 | 0,02 | +0,01 |
+
 ## 2026-11-15 – Erster Low-Fi-Unity-Build
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung.

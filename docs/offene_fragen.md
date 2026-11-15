@@ -76,9 +76,24 @@ brauchen:
 - [ ] **Low-Fi-Build von Hand testen:** Selbsttest im Fenster am 2026-11-15
       erfolgreich (Laufen, Anzeige, Info-Feld, Belegstufen-Modus, Legende). Steuerung
       mit Maus und Tastatur hat noch kein Mensch geprüft.
-- [ ] **Q0001 einarbeiten (Phase 2):** georeferenzieren (QGIS ist nicht installiert),
-      Lage von Kirche, Straßen, Kloster, Schloss, Au und Mühlen prüfen, neue Features
-      anlegen. Danach die OSM-Platzhalter gegen Q0001 abgleichen.
+- [x] **Q0001 georeferenziert** (2026-11-15, E-020) und für die Straßen im
+      Low-Fi-Ausschnitt eingearbeitet.
+- [ ] **Q0001 weiter einarbeiten:**
+  - Kirche und Kirchplatz (Mejer zeigt eine Freifläche westlich der Kirche; der
+    heutige Marktplatz liegt anders),
+  - „Closter“ (GEB-0006), Schloss mit Garten und Graben, Au, Mühlen, Kleykuhle,
+  - Platzhalterhäuser gegen Mejers Häuserreihen abgleichen (z. B. Häuserreihe am Weg
+    nördlich der Norderstraße).
+- [ ] **Befund Au:** Mejers Au verläuft südlich der Stadt dort, wo heute die
+      Ludwig-Nissen-Straße liegt. WAS-0001 sollte danach einen Verlauf bekommen. Wann
+      wurde die Au verlegt bzw. überbaut?
+- [ ] **Krämerstraße (STR-0002):** Bei Mejer ist eine Verbindung vom Markt zur Au
+      erkennbar, der Verlauf weicht aber ab. Bleibt vorerst `erfunden`.
+- [ ] **Später angelegt?** Herzog-Adolf-Straße südlich der Norderstraße und Rote
+      Pforte fehlen bei Mejer. Für das Modell werden sie nicht dargestellt.
+- [ ] **Koßtieg:** Lesung der Beschriftung prüfen (Koßtieg, Kohstieg, Kuhstieg?).
+- [ ] **Pflaster:** Quellen zum Straßenbelag um 1700 (Stadtrechnungen,
+      Pflasterordnungen, Reiseberichte)?
 - [ ] **Platzhalterhäuser:** Große heutige Gebäude (> 350 m²) und Gebäude außerhalb
       von 130 m fehlen; dadurch gibt es Lücken in den Häuserzeilen. Ist das für die
       erste Version in Ordnung?
