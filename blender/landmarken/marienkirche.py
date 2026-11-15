@@ -246,9 +246,13 @@ def baue():
     if o:
         bm = bmesh.new()
         lh = verteilt(x_w + 1.5, x_o - 1.5, o.get("langhaus_fenster_je_seite", 0))
+        portale = " ".join(o.get("portale", []))
+        portal_unter_2 = "zweiten Fenster" in portale and len(lh) > 1
         for seite in (-1, 1):
-            for x in lh:
-                oeffnung(bm, ("y", seite * B / 2, seite), x, 2.6, 3.0, 8.0)
+            for i, x in enumerate(lh):
+                # über dem Südportal sitzt ein kürzeres Fenster (Q0004)
+                sohle = 5.2 if (seite == -1 and i == 1 and portal_unter_2) else 3.0
+                oeffnung(bm, ("y", seite * B / 2, seite), x, 2.6, sohle, 8.0)
             for x in verteilt(x_o + 1.0, x_c - 2.0, o.get("chor_fenster_unten_je_seite", 0)):
                 oeffnung(bm, ("y", seite * Bc / 2, seite), x, 2.2, 2.4, 6.6)
             for x in verteilt(x_o + 1.0, x_c - 1.0, o.get("obergaden_fenster_je_seite", 0)):
@@ -262,12 +266,10 @@ def baue():
             for seite in (-1, 1):
                 oeffnung(bm, ("y", seite * T / 2, seite), x, 1.3, Ht - 7.5, Ht - 4.5)
         # Portale
-        portale = " ".join(o.get("portale", []))
         if "West" in portale:
             oeffnung(bm, ("x", x_w - T, -1), 0.0, 2.6, 0.0, 3.4)
         if "Langhaus" in portale and lh:
-            # zwischen dem 3. und 4. Fenster, außerhalb der Strebepfeiler
-            x_p = (lh[2] + lh[3]) / 2 if len(lh) > 3 else lh[-1]
+            x_p = lh[1] if portal_unter_2 else lh[len(lh) // 2]
             oeffnung(bm, ("y", -B / 2, -1), x_p, 2.4, 0.0, 3.2)
         if "Chor" in portale:
             oeffnung(bm, ("y", -Bc / 2, -1), x_o + Lc / 2, 2.2, 0.0, 3.0)

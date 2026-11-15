@@ -96,10 +96,9 @@ feature:
         Mauerwerk 34 m, Helm 46 m (gesamt 80 m); Dachreiter 14 m.'
       belegstufe: erfunden
       begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle (Regel 6). Gliederung und Proportionen
-        nach Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“, nicht
-        registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend. Turmhöhe als Kompromiss: Q0001
-        legt etwa 3,5–4× Traufhöhe nahe (≈ 50 m), der Hinweis „zuletzt fast hundert Meter“ (Wikipedia,
-        nicht registriert) betrifft einen späteren Zustand. Achse wie die heutige Kirche (Q0002).'
+        grob nach Q0004 (gezeichnet, nicht gemessen). Turmhöhe als Kompromiss: Q0001 legt etwa 3,5–4×
+        Traufhöhe nahe (≈ 50 m), der Hinweis „zuletzt fast hundert Meter“ (Wikipedia, nicht registriert)
+        betrifft einen späteren Zustand. Achse wie die heutige Kirche (Q0002).'
       quellen:
       - id: Q0001
         fundstelle: Ansicht oben rechts, Kirche um x 2470–2670, y 90–430 px
@@ -107,6 +106,10 @@ feature:
       - id: Q0002
         fundstelle: way 26216987
         aussage: Längsachse der heutigen Kirche etwa 75°
+      - id: Q0004
+        fundstelle: gesamte Ansicht
+        aussage: 'Proportionen: niedrige Traufe, sehr hohes Langhausdach, Chorfirst etwa auf Höhe des
+          Langhausfirsts'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
@@ -184,10 +187,15 @@ feature:
       wert: Hallenlanghaus mit basilikalem Chor
       text: Langhaus als Halle unter einem großen Satteldach; höherer Chor mit Obergaden und niedrigeren
         Seitenschiffen.
-      belegstufe: erfunden
-      begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
-        nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
-      quellen: []
+      belegstufe: wahrscheinlich
+      begruendung: Q0004 zeigt den Zustand vor dem Abbruch 1807. Langhaus und Chor (Chor 1510 fertig,
+        laut Wikipedia) bestanden vermutlich schon im Stichjahr; das ist nicht belegt, daher höchstens
+        wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0004
+        fundstelle: Langhaus x 165–1290, Chor x 1290–2020, y 1030–1745 px
+        aussage: Langhaus als Halle unter einem Satteldach; Chor basilikal mit Obergaden und niedrigerem
+          Seitenschiff
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
@@ -203,6 +211,18 @@ feature:
         ersetzt_am: 2026-11-15
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Gliederung nach Hinweis V-016
+      - wert: Hallenlanghaus mit basilikalem Chor
+        text: Langhaus als Halle unter einem großen Satteldach; höherer Chor mit Obergaden und niedrigeren
+          Seitenschiffen.
+        belegstufe: erfunden
+        begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
+          nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hochstufung durch Q0004 (vorher Hinweis aus V-016)
     material:
       wert:
         mauerwerk: Backstein, rot
@@ -241,7 +261,16 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0004
+        fundstelle: Turmhelm x 155–455, y 40–870 px
+        aussage: geschweifter Achteckhelm mit barocker Laterne statt hohem, schlankem Spitzhelm
+        wert:
+          helmform: geschweifter Achteckhelm mit offener Laterne und Zwiebelhauben
+        bewertung: Kein echter Widerspruch, sondern vermutlich ein Umbau zwischen 1651 (Q0001) und 1807
+          (Q0004). Für das Stichjahr bleibt Q0001 maßgeblich, bis eine Quelle das Datum des Umbaus nennt.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
       historie:
       - wert:
           hoehe_m: null
@@ -261,12 +290,14 @@ feature:
       - wert:
           helmform: geschweifter Achteckhelm mit offener Laterne und Zwiebelhauben
         text: 'Zustand vor dem Abbruch: kürzerer, unten geschweifter Helm mit barocker Laterne.'
-        belegstufe: erfunden
-        begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
-          nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend. Wann der Helm diese
-          Form bekam (vor oder nach dem Stichjahr), ist offen; die Turmspitze wurde laut Wikipedia mehrfach
-          nach Sturm und Blitz in neuer Form wiederaufgebaut (Laß 1752, V-017).
-        quellen: []
+        belegstufe: historisch_erfunden
+        begruendung: Q0004 zeigt diesen Helm für die Zeit vor 1807. Ob er im Stichjahr schon so aussah,
+          ist offen; Q0001 (1651) zeigt einen schlanken Spitzhelm. Die Turmspitze wurde laut Wikipedia
+          mehrfach erneuert (Laß 1752, V-017).
+        quellen:
+        - id: Q0004
+          fundstelle: Turmhelm x 155–455, y 40–870 px
+          aussage: geschweifter Achteckhelm mit offener Laterne und zwei Zwiebelhauben
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-11-15
     kirchhof:
@@ -303,14 +334,15 @@ feature:
       text: Dachreiter mit Zwiebelhaube auf dem Kirchendach.
       belegstufe: wahrscheinlich
       begruendung: Q0001 zeigt neben dem Turm einen kleineren Aufsatz mit Zwiebelhaube auf dem Dach. Die
-        Lage am Übergang Langhaus/Chor folgt dem Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle
-        Kirke i Husum (nedrevet 1807.)“, nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle
-        ausstehend. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+        Lage am Übergang Langhaus/Chor zeigt Q0004. Q0001 zeigt den Zustand 1651; Kontinuität bis zum
+        Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
       - id: Q0001
         fundstelle: Ansicht oben rechts, um x 2580–2600, y 200–330 px
         aussage: kleiner Turmaufsatz mit Zwiebelhaube auf dem Kirchendach
+      - id: Q0004
+        fundstelle: x 1270–1360, y 685–1060 px
+        aussage: Dachreiter mit Laterne und Zwiebelhaube auf dem First am Übergang Langhaus/Chor
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
@@ -325,31 +357,75 @@ feature:
         turm_schallarkaden: 2
         portale:
         - Westportal im Turm
-        - Südportal im Langhaus
+        - Südportal im Langhaus unter dem zweiten Fenster
         - Südportal im Chor
       text: 'Spitzbogenfenster: sechs je Langhausseite, drei unten und vier im Obergaden je Chorseite;
-        Portale im Turm sowie an der Südseite von Langhaus und Chor.'
-      belegstufe: erfunden
-      begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
-        nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
-      quellen: []
+        Portale im Turm (nicht sichtbar, angenommen) sowie an der Südseite unter dem zweiten Langhausfenster
+        und im Chor.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0004 zeigt den Zustand vor dem Abbruch 1807. Langhaus und Chor (Chor 1510 fertig,
+        laut Wikipedia) bestanden vermutlich schon im Stichjahr; das ist nicht belegt, daher höchstens
+        wahrscheinlich (Regel 9). Die Nordseite ist nicht abgebildet und wird gleich angenommen; das Westportal
+        ist nicht sichtbar und bleibt eine Annahme (siehe fassade_details).
+      quellen:
+      - id: Q0004
+        fundstelle: Langhaus-Südseite x 240–1290, y 1545–1745; Obergaden x 1370–1840, y 1270–1370; Chorportal
+          x 1520–1600
+        aussage: 'Südseite: sechs Spitzbogenfenster im Langhaus, Portal unter dem zweiten Fenster; drei
+          Fenster im Seitenschiff, vier im Obergaden; kleines Chorportal'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
-      unsicherheit: Anzahl je ±2
+      historie:
+      - wert:
+          fensterform: spitzbogig
+          langhaus_fenster_je_seite: 6
+          chor_fenster_unten_je_seite: 3
+          obergaden_fenster_je_seite: 4
+          turm_schallarkaden: 2
+          portale:
+          - Westportal im Turm
+          - Südportal im Langhaus
+          - Südportal im Chor
+        text: 'Spitzbogenfenster: sechs je Langhausseite, drei unten und vier im Obergaden je Chorseite;
+          Portale im Turm sowie an der Südseite von Langhaus und Chor.'
+        belegstufe: erfunden
+        begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
+          nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hochstufung durch Q0004 (vorher Hinweis aus V-016)
+      unsicherheit: Nordseite und Westportal angenommen
     strebepfeiler:
-      wert:
+      wert: &id001
         chor: true
         langhaus: vereinzelt
       text: Strebepfeiler am Chor, am Langhaus nur vereinzelt.
-      belegstufe: erfunden
-      begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
-        nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
-      quellen: []
+      belegstufe: wahrscheinlich
+      begruendung: Q0004 zeigt den Zustand vor dem Abbruch 1807. Langhaus und Chor (Chor 1510 fertig,
+        laut Wikipedia) bestanden vermutlich schon im Stichjahr; das ist nicht belegt, daher höchstens
+        wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0004
+        fundstelle: Strebepfeiler am Chor x 1290–2020 und am Langhaus beiderseits des Portals x 420–620
+        aussage: Strebepfeiler am Chor; am Langhaus zwei Strebepfeiler beiderseits des Südportals
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
+      historie:
+      - wert: *id001
+        text: Strebepfeiler am Chor, am Langhaus nur vereinzelt.
+        belegstufe: erfunden
+        begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
+          nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hochstufung durch Q0004 (vorher Hinweis aus V-016)

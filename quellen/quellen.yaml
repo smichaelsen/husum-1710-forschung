@@ -81,3 +81,25 @@ quellen:
     exzerpt: quellen/exzerpte/Q0003.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
+
+  - id: Q0004
+    typ: bild
+    titel: "Den gamle Kirke i Husum (nedrevet 1807.) – Stich der alten Marienkirche von Süden"
+    kurztitel: "Stich alte Marienkirche (vor 1807)"
+    urheber: "unbekannt (Stich, 19. Jh., dänische Beschriftung); Foto des ausgestellten Blatts: Wikimedia-Nutzer Klaaschwotzer, 2013"
+    datierung: null
+    bezugszeit: "1750-1807"
+    standort: "Ausgestellt im Theodor-Storm-Haus Husum (laut Commons). Digitalisat (Foto): https://commons.wikimedia.org/wiki/File:Husum_alte_Marienkirche.jpg, CC0"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Zeigt die Kirche vor dem Abbruch 1807. Ob nach Anschauung oder nach älterer Vorlage
+      gezeichnet, ist offen. Die Bezugszeit 1750–1807 ist eine grobe Schätzung
+      (Zustand kurz vor dem Abbruch; die barocke Laterne des Turmhelms spricht für das
+      18. Jh.). Für das Stichjahr höchstens wahrscheinlich (Regel 9). Fotografiert
+      unter Glas mit Spiegelungen; leichte perspektivische Verzerrung.
+      Registriert auf Vorschlag V-016, Freigabe Projektleitung 2026-11-15.
+      SHA-256 der Datei: a0eafbdc07d9b47a69b64cf60102bd4a98c121111a44af96589572632593a296
+    dateien: [quellen/dateien/Q0004_stich_alte_marienkirche_commons.jpg]
+    exzerpt: quellen/exzerpte/Q0004.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
