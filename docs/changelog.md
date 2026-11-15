@@ -32,7 +32,7 @@ Belegstufen (`report.py --vergleich 86a91a7`):
 | `historisch_erfunden` | 16 (2 %) | 19 (3 %) | +3 |
 | `erfunden` | 631 (98 %) | 634 (95 %) | +3 |
 | **gesamt** | 647 | 668 | +21 |
-| gewichtet | 0,01 | 0,02 | +0,01 |
+| gewichtet | 0,01 | 0,02 | +0,02 (gerundet) |
 
 ## 2026-11-15 – Erster Low-Fi-Unity-Build
 
