@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "feature.schema.json",
+  "title": "Feature (Gebäude, Straße, Platz, Gewässer, Brücke, Gelände)",
+  "type": "object",
+  "required": ["feature"],
+  "additionalProperties": false,
+  "properties": {
+    "feature": {
+      "type": "object",
+      "required": ["id", "typ", "name", "schema_version", "beschreibung", "attribute"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(GEB|STR|PLA|WAS|BRU|GEL)-\\d{4}$",
+          "description": "Präfix nach Typ, fortlaufend, nie wiederverwenden.",
+          "x-cidoc-crm": "E42 Identifier (P1 is identified by)"
+        },
+        "typ": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "description": "Funktionale Art, z. B. kirche, schloss, strasse, hafen.",
+          "x-cidoc-crm": "E55 Type (P2 has type)"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Arbeitsname für Menschen. Der historische Name steht im Attribut name_stichjahr."
+        },
+        "schema_version": {"type": "number"},
+        "beschreibung": {"type": "string"},
+        "seed": {
+          "type": "integer",
+          "description": "Seed für die Streuung erfundener Details innerhalb der Haustyp-Grenzen."
+        },
+        "attribute": {"$ref": "attribut.schema.json#/$defs/attributmenge"}
+      },
+      "x-cidoc-crm": "E18 Physical Thing bzw. E22 Human-Made Object / E53 Place"
+    }
+  }
+}

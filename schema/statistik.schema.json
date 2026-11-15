@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "statistik.schema.json",
+  "title": "Statistik (Einwohner, Haushalte, Berufsstände …)",
+  "type": "object",
+  "required": ["statistik"],
+  "additionalProperties": false,
+  "properties": {
+    "statistik": {
+      "type": "object",
+      "required": [
+        "id", "merkmal", "wert", "einheit", "bezugsjahr", "raum",
+        "belegstufe", "begruendung", "quellen", "autor", "pruefstatus", "erfasst_am"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^STA-\\d{4}$"},
+        "merkmal": {"type": "string", "minLength": 1},
+        "berufsgruppe": {"type": "string", "description": "Normierte Berufsgruppe, falls das Merkmal ein Gewerk zählt."},
+        "wert": {"type": ["number", "null"]},
+        "einheit": {"enum": ["personen", "haushalte", "betriebe", "gebaeude", "anteil"]},
+        "bezugsjahr": {
+          "type": ["integer", "null"],
+          "description": "Jahr der Zählung, nicht das Stichjahr."
+        },
+        "raum": {"type": "string"},
+        "hochrechnung_von": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^STA-\\d{4}$"},
+          "description": "Bei einer Hochrechnung auf das Stichjahr: die Ausgangsstatistiken."
+        },
+        "belegstufe": {"type": "string"},
+        "begruendung": {"type": "string", "minLength": 1},
+        "quellen": {"type": "array", "items": {"$ref": "attribut.schema.json#/$defs/quellenreferenz"}},
+        "autor": {"$ref": "attribut.schema.json#/$defs/autor"},
+        "pruefstatus": {"enum": ["ungeprueft", "geprueft"]},
+        "geprueft_von": {"$ref": "attribut.schema.json#/$defs/autor"},
+        "geprueft_am": {"$ref": "attribut.schema.json#/$defs/datum"},
+        "erfasst_am": {"$ref": "attribut.schema.json#/$defs/datum"},
+        "unsicherheit": {},
+        "widersprueche": {"type": "array", "items": {"$ref": "attribut.schema.json#/$defs/widerspruch"}},
+        "historie": {"type": "array", "items": {"$ref": "attribut.schema.json#/$defs/historieneintrag"}}
+      },
+      "x-cidoc-crm": "E16 Measurement / E54 Dimension"
+    }
+  }
+}

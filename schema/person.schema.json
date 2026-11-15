@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "person.schema.json",
+  "title": "Person (belegt oder generiert)",
+  "type": "object",
+  "required": ["person"],
+  "additionalProperties": false,
+  "properties": {
+    "person": {
+      "type": "object",
+      "required": ["id", "art", "attribute"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^PER-\\d{4,}$"},
+        "art": {
+          "enum": ["belegt", "generiert"],
+          "description": "belegt = in Quellen nachgewiesen; generiert = von tools/npc_generator.py aus Statistiken erzeugt."
+        },
+        "generator": {
+          "type": "object",
+          "description": "Nur bei art generiert: womit und mit welchem Seed erzeugt.",
+          "required": ["seed", "statistiken"],
+          "additionalProperties": false,
+          "properties": {
+            "seed": {"type": "integer"},
+            "statistiken": {"type": "array", "items": {"type": "string", "pattern": "^STA-\\d{4}$"}},
+            "version": {"type": "string"}
+          }
+        },
+        "attribute": {
+          "$ref": "attribut.schema.json#/$defs/attributmenge",
+          "description": "Übliche Attribute: name, name_normiert, lebensdaten, beruf, stand, familie, wohnort, anwesend_stichjahr."
+        },
+        "darstellung": {
+          "type": "object",
+          "description": "Nur für die NPC-Darstellung. Immer erfunden (Regel 11).",
+          "required": ["belegstufe", "autor"],
+          "additionalProperties": false,
+          "properties": {
+            "erscheinung": {"type": "string"},
+            "tagesablauf": {"type": "string"},
+            "dialoge": {"type": "array", "items": {"type": "string"}},
+            "belegstufe": {"const": "erfunden"},
+            "autor": {"$ref": "attribut.schema.json#/$defs/autor"},
+            "erfasst_am": {"$ref": "attribut.schema.json#/$defs/datum"}
+          }
+        }
+      },
+      "x-cidoc-crm": "E21 Person"
+    }
+  }
+}

@@ -128,6 +128,7 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
 /CLAUDE.md
 /projekt.yaml                  # zentrale Einstellungen, u. a. stichjahr
 /schema/
+    attribut.schema.json       # gemeinsame Bausteine: Attribut, Quellenreferenz, Autor
     feature.schema.json        # JSON-Schema für Feature-Dateien
     person.schema.json         # JSON-Schema für Personen
     statistik.schema.json      # JSON-Schema für Bevölkerungs- und Berufsstatistik

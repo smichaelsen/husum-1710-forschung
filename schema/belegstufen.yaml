@@ -1,0 +1,67 @@
+# Zentrale Definition der Belegstufen.
+# Code verwendet die Belegstufen ausschließlich über diese Datei.
+# Der geplante Wechsel auf die Skala von Apollonio et al. (Heritage 2024, 7(8), 209)
+# soll dadurch eine Datenmigration werden und kein Umbau des Codes.
+
+skala: vierstufig_v1
+version: 1
+status: vorläufig
+hinweis: >
+  Vorläufige vierstufige Skala aus CLAUDE.md. Voraussichtlich wird sie durch die
+  Unsicherheitsskala von Apollonio et al. (7, 5 oder 3 Stufen) ersetzt. Die
+  Stufentexte dazu überträgt die Projektleitung.
+
+# rang: 1 = am besten belegt. Der Report sortiert danach.
+# gewicht: 0–1, für einen gewichteten Gesamtwert (Platzhalter, nicht abgestimmt).
+# farbe: Einfärbung im Belegstufen-Modus (Platzhalter, nicht abgestimmt).
+# min_quellen: Mindestzahl an Quellenreferenzen, die der Validator verlangt.
+stufen:
+  - id: gesichert
+    rang: 1
+    bezeichnung: "Gesichert"
+    bedeutung: "Durch eine oder mehrere Quellen direkt belegt."
+    min_quellen: 1
+    erfordert_fundstelle: true
+    gewicht: 1.0
+    farbe: "#2e7d32"
+
+  - id: wahrscheinlich
+    rang: 2
+    bezeichnung: "Wahrscheinlich"
+    bedeutung: >
+      Quellen belegen es nicht direkt, machen es aber sehr plausibel
+      (z. B. Vergleichsbauten, regionale Bautypen, Quellen aus benachbarten Jahrzehnten).
+    min_quellen: 0
+    erfordert_fundstelle: false
+    gewicht: 0.66
+    farbe: "#9e9d24"
+
+  - id: historisch_erfunden
+    rang: 3
+    bezeichnung: "Historisch erfunden"
+    bedeutung: "Fiktiv, fügt sich aber stimmig in belegte Fakten ein."
+    min_quellen: 0
+    erfordert_fundstelle: false
+    gewicht: 0.33
+    farbe: "#ef6c00"
+
+  - id: erfunden
+    rang: 4
+    bezeichnung: "Erfunden"
+    bedeutung: "Lückenfüller ohne Beleg."
+    min_quellen: 0
+    erfordert_fundstelle: false
+    gewicht: 0.0
+    farbe: "#c62828"
+
+# Höchste Stufe, die ohne Fundstelle bzw. bei abweichender Bezugszeit erlaubt ist
+# (CLAUDE.md, Regeln 3 und 9).
+obergrenzen:
+  ohne_fundstelle: wahrscheinlich
+  abweichende_bezugszeit_ohne_kontinuitaet: wahrscheinlich
+
+# Stufen, die für eine Erfindung stehen. Bei ihnen ist der Autor der Urheber
+# der Erfindung (Regel 4).
+erfindungsstufen: [historisch_erfunden, erfunden]
+
+pruefstatus: [ungeprueft, geprueft]

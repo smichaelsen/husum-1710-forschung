@@ -1,0 +1,107 @@
+# Haustypen und ihre Parameter.
+# Die Liste selbst ist noch unbelegt und deshalb historisch_erfunden
+# (Urheber: Projektleitung, CLAUDE.md). Neue Haustypen werden hier angelegt
+# und in docs/entscheidungen.md begründet.
+#
+# Parametergrenzen sind bewusst null, solange keine Quelle sie trägt (Regel 6).
+# Für die Darstellung gesetzte Zufallswerte innerhalb der Grenzen sind erfunden;
+# der Seed steht im Feature.
+
+meta:
+  belegstufe: historisch_erfunden
+  begruendung: "Ausgangsliste aus CLAUDE.md, typologisch hergeleitet, noch ohne Quellen."
+  autor: {typ: mensch, name: "Projektleitung"}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-11-15
+
+haustypen:
+  - id: landmarke
+    bezeichnung: "Landmarke (Einzelmodell)"
+    kennzeichen: >
+      Signifikante Gebäude wie Kirche, Schloss, Rathaus, Schule und markante
+      Bürgerhäuser. Kein parametrischer Typ, sondern ein Einzelmodell unter
+      blender/landmarken/.
+    parametrisch: false
+    parameter: {}
+
+  - id: buergerhaus_giebel
+    bezeichnung: "Giebelständiges Bürgerhaus"
+    kennzeichen: "schmal, 2–3 Geschosse, Backstein, Giebel zur Straße, Brandmauern"
+    typische_lage: "Hauptstraßen, Markt"
+    parametrisch: true
+    stellung: giebel
+    parameter:
+      geschosse: {min: 2, max: 3}
+      breite_m: {min: null, max: null}       # ergibt sich in der Innenstadt aus der Parzelle
+      tiefe_m: {min: null, max: null}
+      traufhoehe_m: {min: null, max: null}
+      dachneigung_grad: {min: null, max: null}
+      material: [backstein]
+      giebelformen: []                        # aus Teilebaukasten, durch Quellen zu klären
+
+  - id: kleinhaus_trauf
+    bezeichnung: "Traufständiges Kleinhaus"
+    kennzeichen: "1–1½ Geschosse, Traufe zur Straße"
+    typische_lage: "Handwerker, Nebenstraßen"
+    parametrisch: true
+    stellung: trauf
+    parameter:
+      geschosse: {min: 1, max: 1.5}
+      breite_m: {min: null, max: null}
+      tiefe_m: {min: null, max: null}
+      traufhoehe_m: {min: null, max: null}
+      dachneigung_grad: {min: null, max: null}
+      material: []
+
+  - id: bude
+    bezeichnung: "Bude / Hinterhaus"
+    kennzeichen: "sehr klein, in Gängen und Höfen hinter der Straßenbebauung"
+    typische_lage: "Gänge, Höfe"
+    parametrisch: true
+    stellung: null
+    parameter:
+      geschosse: {min: 1, max: null}
+      breite_m: {min: null, max: null}
+      tiefe_m: {min: null, max: null}
+      material: []
+
+  - id: speicher
+    bezeichnung: "Speicher / Packhaus"
+    kennzeichen: "hoch, wenige Fenster, Ladeluken, Aufzugsbalken"
+    typische_lage: "am Hafen"
+    parametrisch: true
+    stellung: null
+    parameter:
+      geschosse: {min: null, max: null}
+      breite_m: {min: null, max: null}
+      tiefe_m: {min: null, max: null}
+      ladeluken: true
+      aufzugsbalken: true
+      material: []
+
+  - id: laendlich_wohnwirtschaft
+    bezeichnung: "Ländliches Wohn-Wirtschafts-Haus"
+    kennzeichen: >
+      Wohnen und Stall unter einem Reetdach. Regionale Form durch Quellen zu
+      klären (Übergang Geest/Marsch).
+    typische_lage: "Stadtrand"
+    parametrisch: true
+    stellung: null
+    parameter:
+      geschosse: {min: 1, max: null}
+      breite_m: {min: null, max: null}
+      tiefe_m: {min: null, max: null}
+      dachdeckung: [reet]
+      regionalform: null
+
+  - id: nebengebaeude
+    bezeichnung: "Scheune, Stall, Schuppen"
+    kennzeichen: "einfache Wirtschaftsbauten"
+    typische_lage: "Höfe, Stadtrand"
+    parametrisch: true
+    stellung: null
+    parameter:
+      geschosse: {min: 1, max: null}
+      breite_m: {min: null, max: null}
+      tiefe_m: {min: null, max: null}
+      material: []
