@@ -19,4 +19,44 @@
 #     erfasst_von: {typ: mensch, name: "…"}
 #     erfasst_am: YYYY-MM-DD
 
-quellen: []
+quellen:
+  - id: Q0001
+    typ: karte
+    titel: "Grundriß der Stadt Undt des Schloßes Husum (mit Ansicht „HUSUM ao 1651“)"
+    kurztitel: "Mejer, Grundriss Husum 1651"
+    urheber: "Johannes Mejer (Entwurf, laut Commons); Matthias und Nicolaus Peters, Goldschmiede, Husum (Stich, laut Signatur auf dem Blatt)"
+    datierung: "1651"
+    bezugszeit: "1651"
+    standort: "Digitalisat Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Husum1651.jpg; Vorlage laut Commons aus der „Neuen Landesbeschreibung der zwei Herzogtümer Schleswig und Holstein“; besitzende Institution des Exemplars nicht angegeben"
+    zuverlaessigkeit: gering
+    anmerkung: >
+      Internetfund, nicht historisch kuratiert (Vorgabe Projektleitung 2026-11-15).
+      Handkolorierter Druck; Exemplar, Auflage und Farbgebung ungeklärt. Bezugszeit
+      1651 liegt vor dem Stichjahr, Belege daher höchstens `wahrscheinlich` (Regel 9).
+      Soll später durch ein kuratiertes Exemplar ersetzt werden.
+      SHA-256 der Datei: 2993520ca7243b23e6af34bd6571a1bf45a73d740b9e13939dcb923aec476143
+    dateien: [quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg]
+    exzerpt: quellen/exzerpte/Q0001.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
+
+  - id: Q0002
+    typ: karte
+    titel: "OpenStreetMap-Auszug Husum, Umgebung Markt und Marienkirche (Stand 2026-11-15)"
+    kurztitel: "OSM Husum Markt 2026"
+    urheber: "OpenStreetMap-Mitwirkende"
+    datierung: "2026"
+    bezugszeit: "2026"
+    standort: "https://api.openstreetmap.org/api/0.6/map?bbox=9.0493,54.4753,9.0555,54.4789 (abgerufen 2026-11-15)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Heutiger Zustand, kein historischer Beleg. Dient im Low-Fi-Build nur als
+      Lagebasis (Straßenverläufe, Platzhalter-Grundrisse). Für das Stichjahr belegt
+      er nichts ohne zusätzlichen Kontinuitätsbeleg (Regel 9). Lizenz ODbL 1.0:
+      Namensnennung „© OpenStreetMap-Mitwirkende“ erforderlich, auch im Unity-Build.
+      Jüngste Änderung im Auszug: 2026-11-14T11:40:55Z.
+      SHA-256 der Datei: d4e12031c561dd3e8309ac0906f6d05e4fedc47be29c9505accaba9e7382abd7
+    dateien: [quellen/dateien/Q0002_osm_husum_markt_2026-11-15.osm]
+    exzerpt: quellen/exzerpte/Q0002.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-15
