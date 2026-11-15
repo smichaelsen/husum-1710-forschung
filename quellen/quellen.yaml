@@ -1,0 +1,20 @@
+# Quellenregister.
+# Neue Quellen-IDs legt ausschließlich die Projektleitung an (CLAUDE.md, Regel 1).
+# Hinweise auf mögliche Quellen gehören nach docs/quellen_vorschlaege.md.
+#
+# Muster eines Eintrags (siehe schema/quellen.schema.json):
+#
+#   - id: Q0001
+#     kurztitel: "..."
+#     titel: "..."
+#     typ: karte | stadtansicht | text | akte | kirchenbuch | register | literatur | sonstiges
+#     urheber: "..."
+#     entstehung: {von: 1650, bis: 1652}      # Entstehungszeit der Quelle
+#     bezugszeit: {von: 1648, bis: 1650}      # Zeitpunkt, den die Quelle zeigt
+#     standort: "Archiv, Signatur"
+#     dateien: [quellen/dateien/Q0001_....pdf]
+#     zuverlaessigkeit: "..."
+#     angelegt_von: {typ: mensch, name: "..."}
+#     angelegt_am: YYYY-MM-DD
+
+quellen: []

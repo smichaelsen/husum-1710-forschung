@@ -1,0 +1,26 @@
+# Zentrale Projekteinstellungen.
+# Das Stichjahr steht ausschließlich hier. Code und Daten lesen es von hier
+# und programmieren 1700 oder 1710 nirgends fest ein.
+
+projekt:
+  name: "Husum um 1700"
+  schema_version: 0.1
+
+stichjahr: 1700
+stichjahr_status: offen          # offen | entschieden
+stichjahr_kandidaten: [1700, 1710]
+stichjahr_hinweis: >
+  Vorläufig 1700. Die Projektleitung entscheidet zwischen 1700 und 1710, sobald
+  erste Karten und Stadtansichten vorliegen (siehe docs/offene_fragen.md).
+
+belegstufen:
+  skala: vierstufig_v1           # Definition in schema/belegstufen.yaml
+  datei: schema/belegstufen.yaml
+
+koordinaten:
+  epsg: 25832                    # ETRS89 / UTM 32N
+  einheit: meter
+
+ki_autor_standard:               # Modell-ID, die KI-Einträge in dieser Sitzung tragen
+  typ: ki
+  name: claude-opus-5-5

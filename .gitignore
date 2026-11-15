@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Unity
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+
+# Blender
+*.blend1
+blender/export/
+
+# QGIS
+*.qgz~
+gis/*.qgs~
