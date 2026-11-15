@@ -5,7 +5,7 @@ Aufruf:
   QT_QPA_PLATFORM=offscreen /Applications/QGIS-*.app/Contents/MacOS/python gis/projekt_erzeugen.py
 
 Ebenen:
-- Q0001 Mejer 1651, georeferenziert (gis/georef/Q0001_georef.jpg + .jgw)
+- Q0001 Mejer 1651, georeferenziert (gis/georef/Q0001_georef.tif)
 - Q0002 OSM-Auszug (Linien, Flächen)
 - Features (gis/features.geojson), nach Belegstufe eingefärbt
 """
@@ -40,7 +40,7 @@ projekt.setFileName(str(GIS / "husum1700.qgz"))
 def relativ(p):
     return os.path.relpath(p, GIS)
 
-mejer = QgsRasterLayer(str(GIS / "georef" / "Q0001_georef.jpg"), "Q0001 Mejer 1651 (georeferenziert)")
+mejer = QgsRasterLayer(str(GIS / "georef" / "Q0001_georef.tif"), "Q0001 Mejer 1651 (georeferenziert, TPS)")
 mejer.setCrs(QgsCoordinateReferenceSystem("EPSG:25832"))
 mejer.renderer().setOpacity(0.75)
 projekt.addMapLayer(mejer)

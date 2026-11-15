@@ -79,10 +79,12 @@ feature:
         beschreibung: Ausfallstraße von der Altstadt nach Süden
       text: Heutige Straßenachse „Süderstraße“ als Platzhalter für den Verlauf im Stichjahr.
       belegstufe: wahrscheinlich
-      begruendung: Heutige Achse (Q0002) liegt nach der Georeferenzierung gis/georef/Q0001_passpunkte.yaml
+      begruendung: 'Heutige Achse (Q0002) liegt nach der Georeferenzierung gis/georef/Q0001_passpunkte.yaml
         (Ähnlichkeitstransformation, RMS 10,5 m) innerhalb von etwa 15 m am Straßenband in Q0001. Q0001
         zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich
-        (Regel 9).
+        (Regel 9). Nachtrag 2026-11-15 (claude-opus-5-5): Die Georeferenzierung wurde auf eine Thin-Plate-Spline
+        über 6 Passpunkte umgestellt (E-023, Kohſtieg = Kuhsteig); die Übereinstimmung mit Q0001 bleibt
+        bestehen.'
       quellen:
       - &id003
         id: Q0002

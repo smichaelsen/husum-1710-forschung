@@ -9,9 +9,11 @@ feature:
       wert: true
       text: Die Straße westlich der Kirche besteht 1651 und vermutlich auch im Stichjahr.
       belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+      begruendung: 'Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
         höchstens wahrscheinlich (Regel 9). Zuordnung zur heutigen Großstraße über die Georeferenzierung
-        gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS 10,5 m).
+        gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS 10,5 m). Nachtrag 2026-11-15
+        (claude-opus-5-5): Die Georeferenzierung wurde auf eine Thin-Plate-Spline über 6 Passpunkte umgestellt
+        (E-023, Kohſtieg = Kuhsteig); die Übereinstimmung mit Q0001 bleibt bestehen.'
       quellen:
       - &id001
         id: Q0001
@@ -63,10 +65,12 @@ feature:
         beschreibung: zentrale Straße der Altstadt mit Markt, Rathaus und Kirche
       text: Heutige Straßenachse „Großstraße“ als Platzhalter für den Verlauf im Stichjahr.
       belegstufe: wahrscheinlich
-      begruendung: Heutige Achse (Q0002) und Mejers Straßenband (Q0001) liegen nach der Georeferenzierung
+      begruendung: 'Heutige Achse (Q0002) und Mejers Straßenband (Q0001) liegen nach der Georeferenzierung
         gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS 10,5 m) innerhalb von etwa 15
         m. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens
-        wahrscheinlich (Regel 9).
+        wahrscheinlich (Regel 9). Nachtrag 2026-11-15 (claude-opus-5-5): Die Georeferenzierung wurde auf
+        eine Thin-Plate-Spline über 6 Passpunkte umgestellt (E-023, Kohſtieg = Kuhsteig); die Übereinstimmung
+        mit Q0001 bleibt bestehen.'
       quellen:
       - &id002
         id: Q0002

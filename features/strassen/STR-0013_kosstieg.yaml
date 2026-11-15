@@ -1,9 +1,9 @@
 feature:
   id: STR-0013
   typ: strasse
-  name: Koßtieg
+  name: Kohſtieg (heute Kuhsteig)
   schema_version: 0.1
-  beschreibung: Weg von der Norderstraße nach Norden östlich des Schlossbezirks.
+  beschreibung: Weg von der Norderstraße nach Norden zwischen Feldern; entspricht dem heutigen Kuhsteig.
   attribute:
     existenz_stichjahr:
       wert: true
@@ -22,42 +22,82 @@ feature:
       widersprueche: []
       historie: []
     name_stichjahr:
-      wert: Koßtieg
-      text: Name in der Schreibung von Q0001; Lesung unsicher.
+      wert: Kohſtieg
+      text: 'Name in der Schreibung von Q0001 (normiert: Kuhstieg; heute Kuhsteig).'
       belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
-        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      begruendung: Beschriftung in Q0001, Lesung bei Vergrößerung eindeutig. Q0001 zeigt den Zustand 1651;
+        Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
       - id: Q0001
-        fundstelle: Grundriss, Beschriftung bei Pixel (1275–1300, 630–780), senkrecht
-        aussage: Beschriftung „Koßtieg“ (Lesung unsicher)
+        fundstelle: Grundriss, Beschriftung senkrecht bei Pixel (1275–1300, 630–780)
+        aussage: Beschriftung „Kohſtieg“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Koßtieg
+        text: Name in der Schreibung von Q0001; Lesung unsicher.
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel (1275–1300, 630–780), senkrecht
+          aussage: Beschriftung „Koßtieg“ (Lesung unsicher)
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Lesung korrigiert: Kohſtieg statt Koßtieg'
     verlauf:
       wert:
         linien:
-        - - [503527.9, 6036676.8]
-          - [503514.6, 6036757.9]
-          - [503514.1, 6036822.2]
-          - [503495.9, 6036921.0]
-        beschreibung: Weg von der Norderstraße nach Norden östlich des Schlossbezirks
-      text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+        - - [503660.2, 6036849.3]
+          - [503674.7, 6036758.6]
+          - [503674.9, 6036757.0]
+          - [503676.0, 6036750.9]
+        beschreibung: Weg von der Norderstraße nach Norden zwischen Feldern; entspricht dem heutigen Kuhsteig.
+      text: Heutige Achse des Kuhsteigs zwischen Norderstraße und Asmussenstraße.
       belegstufe: wahrscheinlich
-      begruendung: Linie aus Q0001 abgegriffen (Pixel [(1215, 1040), (1222, 893), (1245, 780), (1250,
-        600)]) und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation,
-        RMS 10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+      begruendung: Q0001 zeigt den Weg; Einmündung und Kreuzung sind die Passpunkte K2 und K3 der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, exakt an den Passpunkten,
+        Leave-one-out-RMS 70 m). Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
         belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Wegband bei x ≈ 1215–1250 von Pixel (1215, 1040) bis (1250, 600)
+        aussage: Weg nach Norden, außerhalb der Bebauung zwischen Feldern
+      - id: Q0003
+        fundstelle: way 8026051
+        aussage: heutiger Kuhsteig zwischen Norderstraße/Osterende und Asmussenstraße
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
-      unsicherheit: Lage ±20 m (schematische Karte, Georeferenzierung)
+      historie:
+      - wert:
+          linien:
+          - - [503527.9, 6036676.8]
+            - [503514.6, 6036757.9]
+            - [503514.1, 6036822.2]
+            - [503495.9, 6036921.0]
+          beschreibung: Weg von der Norderstraße nach Norden östlich des Schlossbezirks
+        text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+        belegstufe: wahrscheinlich
+        begruendung: Linie aus Q0001 abgegriffen (Pixel [(1215, 1040), (1222, 893), (1245, 780), (1250,
+          600)]) und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation,
+          RMS 10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+          belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Georeferenzierung korrigiert (Kohſtieg = Kuhsteig statt Schulstraße, TPS); Zuordnung zu
+          heutigen Straßen
+      unsicherheit: Lage ±15 m
     breite:
       wert: 5.0
       text: Darstellungsbreite 5 m.

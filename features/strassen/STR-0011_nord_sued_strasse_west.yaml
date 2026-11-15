@@ -1,10 +1,11 @@
 feature:
   id: STR-0011
   typ: strasse
-  name: Nord-Süd-Straße westlich der Kirche (heute Twiete/Schloßgang)
+  name: Nord-Süd-Straße westlich der Kirche (Südteil heute Twiete)
   schema_version: 0.1
-  beschreibung: Gerade Straße vom Weg südlich des Schlosses nach Süden zur Kleykuhle an der Au; der Südteil
-    entspricht der heutigen Twiete.
+  beschreibung: Gerade Straße vom Weg südlich des Schlosses (heute Asmussenstraße) nach Süden bis zur
+    Kleykuhle an der Au. Der Südteil entspricht der heutigen Twiete; der heutige Schloßgang knickt dagegen
+    zum Markt ab.
   attribute:
     existenz_stichjahr:
       wert: true
@@ -37,26 +38,54 @@ feature:
     verlauf:
       wert:
         linien:
-        - - [503203.4, 6036767.6]
-          - [503221.5, 6036693.3]
-          - [503244.5, 6036590.3]
-          - [503263.4, 6036506.5]
-        beschreibung: gerade Straße vom Weg südlich des Schlosses nach Süden zur Kleykuhle an der Au;
-          der Südteil entspricht der heutigen Twiete
-      text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+        - - [503239.9, 6036806.7]
+          - [503243.7, 6036586.6]
+          - [503254.4, 6036507.4]
+        beschreibung: Gerade Straße vom Weg südlich des Schlosses (heute Asmussenstraße) nach Süden bis
+          zur Kleykuhle an der Au. Der Südteil entspricht der heutigen Twiete; der heutige Schloßgang
+          knickt dagegen zum Markt ab.
+      text: Verlauf nach Q0001, über die Georeferenzierung übertragen (Endpunkte sind Passpunkte).
       belegstufe: wahrscheinlich
-      begruendung: Linie aus Q0001 abgegriffen (Pixel [(680, 760), (684, 897), (686, 1086), (688, 1240)])
-        und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS
-        10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt,
-        daher höchstens wahrscheinlich (Regel 9).
+      begruendung: Linie aus Q0001 abgegriffen und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml
+        (Thin-Plate-Spline über 6 Passpunkte, exakt an den Passpunkten, Leave-one-out-RMS 70 m) umgerechnet;
+        die Endpunkte und die Kreuzung mit der Großstraße sind Passpunkte (K1, P2, P3). Der Südteil deckt
+        sich mit der heutigen Twiete (Q0003 way 673557056, 673557057, 111137435). Q0001 zeigt den Zustand
+        1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Straßenband bei x ≈ 684–688 von Pixel (684, 897) bis (688, 1240)
+        aussage: durchgehende, beidseitig bebaute Nord-Süd-Straße westlich der Kirche
+      - id: Q0003
+        fundstelle: way 673557056, 673557057, 111137435
+        aussage: heutige Twiete
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
-      unsicherheit: Lage ±20 m (schematische Karte, Georeferenzierung)
+      historie:
+      - wert:
+          linien:
+          - - [503203.4, 6036767.6]
+            - [503221.5, 6036693.3]
+            - [503244.5, 6036590.3]
+            - [503263.4, 6036506.5]
+          beschreibung: gerade Straße vom Weg südlich des Schlosses nach Süden zur Kleykuhle an der Au;
+            der Südteil entspricht der heutigen Twiete
+        text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+        belegstufe: wahrscheinlich
+        begruendung: Linie aus Q0001 abgegriffen (Pixel [(680, 760), (684, 897), (686, 1086), (688, 1240)])
+          und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation,
+          RMS 10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+          belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Georeferenzierung korrigiert (Kohſtieg = Kuhsteig statt Schulstraße, TPS); Zuordnung zu
+          heutigen Straßen
+      unsicherheit: Lage ±15 m
     breite:
       wert: 6.0
       text: Darstellungsbreite 6 m.

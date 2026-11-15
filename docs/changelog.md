@@ -3,6 +3,30 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-15 – [Q0003] registriert, Georeferenzierung überarbeitet
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung.
+
+- **[Q0003] registriert** (V-015, Freigabe Projektleitung): OSM-Auszug für ganz Husum.
+- **Georeferenzierung überarbeitet** (E-023, ersetzt E-020): Thin-Plate-Spline über 6
+  Passpunkte, GeoTIFF für QGIS. Korrekturen eigener Fehler:
+  - Die Beschriftung lautet „Kohſtieg“ (= Kuhsteig), nicht „Koßtieg“. K2 war deshalb
+    der Schulstraße falsch zugeordnet.
+  - Der Weg nördlich der Norderstraße besteht heute als Asmussenstraße; „heute nicht
+    mehr vorhanden“ war falsch.
+  - Die abgeleitete Rutenlänge von 3,6 m ist hinfällig.
+- **[Q0001]/[Q0003] Straßen:**
+  - STR-0011: Mejers gerade Linie über die TPS.
+  - STR-0012: jetzt Asmussenstraße.
+  - STR-0013: jetzt Kohſtieg/Kuhsteig; der Name ist neu gelesen, der Verlauf stammt aus Q0003.
+  - Alte Werte stehen in `historie`; bei STR-0001, -0003 und -0004 ist die Begründung
+    um einen Nachtrag ergänzt.
+- **Neue Befunde:** Das Kloster liegt bei Mejer wie heute (49 m Abweichung); beim
+  Schloss gibt es einen Widerspruch von rund 145 m.
+
+Belegstufen (`report.py --vergleich aa320dd`): unverändert in der Summe. Die
+Änderungen betreffen Werte, Quellen und Begründungen, nicht die Stufen.
+
 ## 2026-11-15 – Q0001 georeferenziert, Straßen eingearbeitet, Texturen
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung.

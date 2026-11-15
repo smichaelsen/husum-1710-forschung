@@ -1,10 +1,10 @@
 feature:
   id: STR-0012
   typ: strasse
-  name: Weg nördlich der Norderstraße
+  name: Weg südlich des Schlossbezirks (heute Asmussenstraße)
   schema_version: 0.1
-  beschreibung: Weg parallel nördlich der Norderstraße, an seiner Südseite eine Häuserreihe; heute nicht
-    mehr vorhanden.
+  beschreibung: Weg parallel nördlich der Norderstraße mit einer Häuserreihe an der Südseite, von der
+    Nord-Süd-Straße bis zum Kohſtieg; entspricht der heutigen Asmussenstraße.
   attribute:
     existenz_stichjahr:
       wert: true
@@ -36,26 +36,74 @@ feature:
     verlauf:
       wert:
         linien:
-        - - [503222.5, 6036693.5]
-          - [503339.7, 6036716.7]
-          - [503448.5, 6036741.5]
-          - [503510.5, 6036758.7]
-        beschreibung: Weg parallel nördlich der Norderstraße, an seiner Südseite eine Häuserreihe; heute
-          nicht mehr vorhanden
-      text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+        - - [503239.9, 6036806.7]
+          - [503245.9, 6036806.5]
+          - [503254.1, 6036807.5]
+          - [503258.9, 6036808.1]
+          - [503265.2, 6036809.4]
+          - [503271.1, 6036810.8]
+          - [503318.6, 6036821.6]
+          - [503320.4, 6036821.9]
+          - [503349.7, 6036828.4]
+          - [503380.5, 6036831.6]
+          - [503408.0, 6036831.7]
+          - [503413.0, 6036831.7]
+          - [503418.6, 6036831.7]
+          - [503462.1, 6036832.8]
+          - [503466.7, 6036832.6]
+          - [503478.2, 6036832.0]
+        - - [503478.2, 6036832.0]
+          - [503492.9, 6036832.2]
+        - - [503492.9, 6036832.2]
+          - [503516.3, 6036831.9]
+          - [503554.7, 6036831.3]
+          - [503559.2, 6036831.2]
+          - [503576.1, 6036834.2]
+          - [503660.2, 6036849.3]
+        beschreibung: Weg parallel nördlich der Norderstraße mit einer Häuserreihe an der Südseite, von
+          der Nord-Süd-Straße bis zum Kohſtieg; entspricht der heutigen Asmussenstraße.
+      text: Heutige Achse der Asmussenstraße als Verlauf.
       belegstufe: wahrscheinlich
-      begruendung: Linie aus Q0001 abgegriffen (Pixel [(686, 897), (900, 900), (1100, 897), (1215, 890)])
-        und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS
-        10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt,
-        daher höchstens wahrscheinlich (Regel 9).
+      begruendung: Q0001 zeigt den Weg; seine Endpunkte sind die Passpunkte K1 und K3 der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, exakt an den Passpunkten,
+        Leave-one-out-RMS 70 m). Dazwischen liegt er auf der heutigen Asmussenstraße. Q0001 zeigt den
+        Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel
+        9).
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Wegband bei y ≈ 890–900 von Pixel (686, 897) bis (1215, 890)
+        aussage: Weg mit einer Häuserreihe an der Südseite, nördlich parallel zur Norderstraße
+      - id: Q0003
+        fundstelle: way 8026048, 110260136, 110260135
+        aussage: heutige Asmussenstraße von Schloßgang bis Kuhsteig
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
-      unsicherheit: Lage ±20 m (schematische Karte, Georeferenzierung)
+      historie:
+      - wert:
+          linien:
+          - - [503222.5, 6036693.5]
+            - [503339.7, 6036716.7]
+            - [503448.5, 6036741.5]
+            - [503510.5, 6036758.7]
+          beschreibung: Weg parallel nördlich der Norderstraße, an seiner Südseite eine Häuserreihe; heute
+            nicht mehr vorhanden
+        text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+        belegstufe: wahrscheinlich
+        begruendung: Linie aus Q0001 abgegriffen (Pixel [(686, 897), (900, 900), (1100, 897), (1215, 890)])
+          und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation,
+          RMS 10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+          belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Georeferenzierung korrigiert (Kohſtieg = Kuhsteig statt Schulstraße, TPS); Zuordnung zu
+          heutigen Straßen
+      unsicherheit: Lage ±15 m
     breite:
       wert: 5.0
       text: Darstellungsbreite 5 m.

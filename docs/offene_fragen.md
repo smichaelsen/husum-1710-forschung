@@ -87,11 +87,18 @@ brauchen:
 - [ ] **Befund Au:** Mejers Au verläuft südlich der Stadt dort, wo heute die
       Ludwig-Nissen-Straße liegt. WAS-0001 sollte danach einen Verlauf bekommen. Wann
       wurde die Au verlegt bzw. überbaut?
+- [ ] **Schloss: Widerspruch zwischen Mejer und heute.** Mejers Graben-Quadrat liegt
+      rund 140–150 m östlich des heutigen Schlosses, am heutigen Standort zeigt er
+      Nebengebäude. War die Anlage 1651 anders angeordnet, oder hat Mejer verschoben?
+      Ein Plan oder eine Ansicht des Schlossbezirks aus dem 17./18. Jh. würde helfen.
+- [ ] **Kloster (GEB-0006):** Mejers „Closter“ liegt wie das heutige Kloster St. Jürgen
+      zwischen Norder- und Suderstraße östlich des Kohſtiegs. Kandidat für die
+      nächste Hochstufung.
 - [ ] **Krämerstraße (STR-0002):** Bei Mejer ist eine Verbindung vom Markt zur Au
       erkennbar, der Verlauf weicht aber ab. Bleibt vorerst `erfunden`.
 - [ ] **Später angelegt?** Herzog-Adolf-Straße südlich der Norderstraße und Rote
       Pforte fehlen bei Mejer. Für das Modell werden sie nicht dargestellt.
-- [ ] **Koßtieg:** Lesung der Beschriftung prüfen (Koßtieg, Kohstieg, Kuhstieg?).
+- [x] **Koßtieg:** Lesung geklärt (2026-11-15): „Kohſtieg“, heute Kuhsteig (STR-0013).
 - [ ] **Pflaster:** Quellen zum Straßenbelag um 1700 (Stadtrechnungen,
       Pflasterordnungen, Reiseberichte)?
 - [ ] **Platzhalterhäuser:** Große heutige Gebäude (> 350 m²) und Gebäude außerhalb

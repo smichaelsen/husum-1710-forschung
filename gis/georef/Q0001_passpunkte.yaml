@@ -2,11 +2,11 @@
 # Pixel beziehen sich auf quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg
 # (Ursprung oben links, x nach rechts, y nach unten). Zielsystem EPSG:25832, Ziel aus
 # Q0002 (OSM-Knoten). Jede Zuordnung ist selbst eine Schlussfolgerung mit Belegstufe.
-# Erfasst: claude-opus-5-5, 2026-11-15, ungeprüft.
+# Erfasst: claude-opus-5-5, 2026-11-15, ungeprüft. Ziele aus Q0002 bzw. Q0003 (Schloss).
 
 quelle: Q0001
 ziel_quelle: Q0002
-transformation: aehnlichkeit
+transformation: tps
 passpunkte:
 - id: P1
   beschreibung: Kirchensymbol (Mitte) ↔ Schwerpunkt der heutigen Marienkirche
@@ -52,7 +52,7 @@ passpunkte:
   belegstufe: wahrscheinlich
   begruendung: Die Straße endet bei Mejer am Wasser bei der Kleykuhle, heute an der Schiffbrücke am Binnenhafen.
 - id: K1
-  beschreibung: 'Prüfpunkt (verworfen): Querstraße südlich des Schlosses ↔ Kreuzung Schloßgang/Schloßstraße'
+  beschreibung: Westende des Wegs südlich des Schlosses an der westlichen Nord-Süd-Straße ↔ Kreuzung Schloßgang/Schloßstraße/Asmussenstraße
   pixel:
   - 684
   - 897
@@ -60,25 +60,64 @@ passpunkte:
   - 503239.9
   - 6036806.7
   ziel_fundstelle: Q0002 node 59887439
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: Zunächst verworfen, weil eine globale Transformation den gestauchten Norden der Karte nicht
+    abbildet. Mit dem Schloss als Passpunkt liegt Mejers Weg (y ≈ 897) bei N ≈ 6036808–6036817, also auf
+    der heutigen Schloßstraße/Asmussenstraße; die Kreuzung mit der Nord-Süd-Straße ist dann eindeutig.
+- id: S1
+  beschreibung: 'Prüfpunkt: Schlossgebäude in der Mitte des Graben-Quadrats ↔ Schwerpunkt Schloss vor
+    Husum'
+  pixel:
+  - 900
+  - 818
+  ziel:
+  - 503249.0
+  - 6036906.0
+  ziel_fundstelle: Q0003 way 26216990 (Schwerpunkt)
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: 'Als Passpunkt verworfen: Er erzwingt eine Faltung der Transformation. Mejer zeichnet das
+    Schloss östlich der Nord-Süd-Straße, heute steht es nördlich davon. Widerspruch, offene Frage.'
+- id: K2
+  beschreibung: Einmündung des „Koßtieg“ in die Norderstraße ↔ Kreuzung Kuhsteig/Norderstraße/Osterende
+  pixel:
+  - 1215
+  - 1040
+  ziel:
+  - 503676.0
+  - 6036750.9
+  ziel_fundstelle: Q0003 node 59997149
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Mejers Beschriftung (gelesen „Koßtieg“) entspricht dem Namen nach dem heutigen Kuhsteig,
+    der wie bei Mejer von der Norderstraße nach Norden führt. Frühere Zuordnung zur Schulstraße (2026-11-15)
+    verworfen: Sie verschob das „Closter“ um rund 200 m.'
+- id: K3
+  beschreibung: Kreuzung „Koßtieg“ mit dem Weg nördlich der Norderstraße ↔ Kreuzung Kuhsteig/Asmussenstraße
+  pixel:
+  - 1222
+  - 893
+  ziel:
+  - 503660.2
+  - 6036849.3
+  ziel_fundstelle: Q0003 node 59887467
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Folgt aus K2 und K1: Der Weg bei y ≈ 897 entspricht der Asmussenstraße, der Koßtieg dem
+    Kuhsteig.'
+- id: C1
+  beschreibung: 'Prüfpunkt: Kirchensymbol beim „Closter“ ↔ Klosterkirche Kloster zum Ritter St. Jürgen'
+  pixel:
+  - 1335
+  - 1060
+  ziel:
+  - 503807.0
+  - 6036714.0
+  ziel_fundstelle: Q0003 node 5856748772
   verwenden: false
   belegstufe: erfunden
-  begruendung: 'Zuordnung verworfen: Restfehler rund 100 m bei jeder getesteten Lösung. Die Querstraße
-    bei Mejer liegt näher an der Großstraße.'
-- id: K2
-  beschreibung: Einmündung „Koßtieg“ in die Norderstraße ↔ Kreuzung Norderstraße/Schulstraße
-  pixel:
-  - 1225
-  - 1005
-  ziel:
-  - 503522.4
-  - 6036695.9
-  ziel_fundstelle: Q0002 node 5029557315
-  verwenden: true
-  belegstufe: historisch_erfunden
-  begruendung: 'Hypothese: Mejers „Koßtieg“ (Weg nach Norden östlich des Schlosses) entspricht der heutigen
-    Schulstraße/Herzog-Adolf-Straße. Gestützt nur durch die Passung: Ohne K2 weicht dieser Punkt 40 m
-    ab, mit K2 liegen alle Passpunkte unter 20 m, und die Drehung (−12°) stimmt mit der Drei-Punkt-Lösung
-    (−10°) überein.'
+  begruendung: Prüfpunkt. Liegt bei Mejer wie heute östlich des Kuh-/Koßtiegs zwischen Norder- und Suderstraße.
 massstab_karte:
   fundstelle: 'Q0001, Maßstabsleiste unten links: 0 bei x 101.7, 25 bei x 263.3, 50 bei x 423.3, 75 bei
     x 586.7'
@@ -92,20 +131,32 @@ ergebnis:
   autor:
     typ: ki
     name: claude-opus-5-5
-  koeffizienten:
-  - 0.545809259
-  - 0.116019495
-  - 502744.054112818
-  - 0.116019495
-  - -0.545809259
-  - 6037103.508792146
-  formel: E = a·x + b·y + c ; N = d·x + e·y + f  (x, y in Pixel)
-  massstab_m_je_pixel: 0.558
-  drehung_grad: -12.0
+  transformation: tps
+  lineare_referenz:
+    koeffizienten:
+    - 0.828111682
+    - 0.119659245
+    - 502538.168499587
+    - 0.119659245
+    - -0.828111682
+    - 6037441.956159187
+    formel: E = a·x + b·y + c ; N = d·x + e·y + f  (x, y in Pixel)
+    massstab_m_je_pixel: 0.8367
+    drehung_grad: -8.22
   restfehler_m:
-    P1: 17.2
-    P2: 3.8
-    P3: 9.1
-    K1: 114.9
-    K2: 7.0
-  rms_passpunkte_m: 10.5
+    P1: 0.0
+    P2: 0.0
+    P3: 0.0
+    K1: 0.0
+    S1: 139.2
+    K2: 0.0
+    K3: 0.0
+    C1: 48.8
+  leave_one_out_m:
+    P1: 56.1
+    P2: 49.7
+    P3: 77.4
+    K1: 112.5
+    K2: 53.0
+    K3: 46.1
+  rms_leave_one_out_m: 69.8

@@ -26,9 +26,10 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-017 | 2026-11-15 | Erzeugte Unity-Dateien nicht im Repository | vorgelegt |
 | E-018 | 2026-11-15 | Darstellungsmaße als eigenes Attribut `abmessungen` | vorgelegt |
 | E-019 | 2026-11-15 | CC0-Texturen von ambientCG, Herkunft außerhalb des Quellenregisters | freigegeben (Projektleitung 2026-11-15) |
-| E-020 | 2026-11-15 | Georeferenzierung von Q0001 per Ähnlichkeitstransformation | freigegeben (Projektleitung 2026-11-15) |
+| E-020 | 2026-11-15 | Georeferenzierung von Q0001 per Ähnlichkeitstransformation | freigegeben, ersetzt durch E-023 |
 | E-021 | 2026-11-15 | Belegstufen für Aussagen aus Q0001 | freigegeben (Projektleitung 2026-11-15) |
 | E-022 | 2026-11-15 | Belag-Werte und Vorgabe für die Darstellung | freigegeben (Projektleitung 2026-11-15) |
+| E-023 | 2026-11-15 | Georeferenzierung von Q0001 per Thin-Plate-Spline (ersetzt E-020) | vorgelegt |
 
 ---
 
@@ -282,3 +283,27 @@ Unsicherheit von ±20 m.
 
 **Begründung:** Für Husum gibt es noch keinen Beleg zum Pflaster. Die Vorgabe folgt
 dem typischen Bild norddeutscher Kleinstädte und wird durch Quellen ersetzt.
+
+## E-023 Georeferenzierung von Q0001 per Thin-Plate-Spline (ersetzt E-020)
+
+**Entscheidung:** Q0001 wird mit einer Thin-Plate-Spline (TPS) über sechs Passpunkte
+georeferenziert: P1 Kirche, P2/P3 Twiete, K1 Schloßgang/Asmussenstraße, K2/K3 Kuhsteig.
+Die TPS geht exakt durch die Passpunkte. Als Gütemaß dient der Leave-one-out-Fehler
+(RMS 70 m); er ist bei sechs Punkten pessimistisch. Zwischen den Passpunkten, also
+in der Kernstadt, decken sich Mejers Straßenbänder und die heutigen Achsen auf etwa
+10–15 m. Das entzerrte Bild liegt als GeoTIFF vor (GDAL aus QGIS).
+
+**Warum E-020 nicht reichte:** Mit Q0003 ließen sich weitere Punkte prüfen. Dabei zeigte
+sich:
+- Mejers Karte ist ungleichmäßig verzerrt; der Norden ist gestaucht.
+- Meine Zuordnung K2 (Koßtieg = Schulstraße) war falsch. Die Beschriftung lautet
+  „Kohſtieg“ und entspricht dem heutigen Kuhsteig. Mit der falschen Zuordnung lag
+  das „Closter“ 200 m daneben, jetzt sind es 49 m.
+- Der verworfene Punkt K1 war richtig: Mejers Weg bei y ≈ 897 ist die heutige
+  Asmussenstraße.
+- Die in E-020 genannte Rute von 3,6 m beruhte auf der falschen Zuordnung und ist
+  hinfällig. Aus einer verzerrten Karte lässt sich keine Rutenlänge ableiten.
+
+**Widerspruch:** Das Schloss liegt heute rund 140–150 m westlich von Mejers
+Graben-Quadrat. Als Passpunkt erzwingt es eine Faltung und wird deshalb nur als
+Prüfpunkt geführt (siehe `docs/offene_fragen.md`).
