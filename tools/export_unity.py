@@ -1,0 +1,381 @@
+#!/usr/bin/env python3
+"""Erzeugt die Unity-Importdaten (Low-Fi) aus /features.
+
+Ausgabe ist eine JSON-Datei mit fertigen Dreiecksnetzen. Jedes Teil trägt
+Feature-ID, das zugehörige Attribut und dessen Belegstufe, damit Unity den
+Belegstufen-Modus und die Info-Anzeige ohne weitere Logik umsetzen kann.
+
+Low-Fi-Regeln (siehe docs/entscheidungen.md, E-014 bis E-016):
+- Häuser: umschließendes Rechteck entlang der Firstrichtung, Satteldach.
+- Kirche: Langhaus, Chor, Westturm und achtseitiger Helm aus GEB-0001 abmessungen.
+- Straßen: Bänder entlang der Achsen; Markt: triangulierte Fläche.
+Es wird nichts hinzugefügt, was nicht in den Feature-Dateien steht. Fehlen
+Geometriewerte, wird das Feature übersprungen und gemeldet.
+
+Aufruf:  uv run tools/export_unity.py
+"""
+
+from __future__ import annotations
+
+import json
+import math
+import sys
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import common  # noqa: E402
+import geo  # noqa: E402
+from common import ROOT  # noqa: E402
+
+MAX_DACHHOEHE_M = 14.0
+DACHUEBERSTAND_M = 0.3
+BODEN_HALB_M = 350.0
+
+MAUER_MATERIAL = {
+    "backstein": "mauer_backstein",
+    "backstein_hell": "mauer_backstein_hell",
+    "fachwerk": "mauer_fachwerk",
+    "holz": "mauer_holz",
+}
+DACH_MATERIAL = {"ziegel": "dach_ziegel", "reet": "dach_reet"}
+
+
+# --------------------------------------------------------------------------- Netz
+
+
+def kreuz(a, b):
+    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+
+
+def minus(a, b):
+    return (a[0] - b[0], a[1] - b[1], a[2] - b[2])
+
+
+def punkt(a, b):
+    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+
+
+class Netz:
+    """Dreiecksnetz mit flacher Schattierung (eigene Eckpunkte je Fläche).
+
+    Unity zeigt die Vorderseite, wenn Vector3.Cross(b - a, c - a) zum Betrachter zeigt.
+    """
+
+    def __init__(self):
+        self.v: list[float] = []
+        self.t: list[int] = []
+
+    def dreieck(self, a, b, c, aussen):
+        if punkt(kreuz(minus(b, a), minus(c, a)), aussen) < 0:
+            b, c = c, b
+        i = len(self.v) // 3
+        for p in (a, b, c):
+            self.v.extend(round(x, 3) for x in p)
+        self.t.extend((i, i + 1, i + 2))
+
+    def flaeche(self, punkte, aussen):
+        """Konvexes Polygon als Fächer."""
+        for i in range(1, len(punkte) - 1):
+            self.dreieck(punkte[0], punkte[i], punkte[i + 1], aussen)
+
+    def leer(self):
+        return not self.t
+
+
+# --------------------------------------------------------------------------- Körper
+
+
+def achsen(az_grad):
+    r = math.radians(az_grad)
+    u = (math.sin(r), math.cos(r))   # entlang (Ost, Nord)
+    v = (u[1], -u[0])                # quer
+    return u, v
+
+
+def p3(mitte, u, v, s, t, h):
+    return (mitte[0] + s * u[0] + t * v[0], h, mitte[1] + s * u[1] + t * v[1])
+
+
+def quader(mauern: Netz, mitte, az, laenge, breite, h0, h1):
+    u, v = achsen(az)
+    s, t = laenge / 2, breite / 2
+    ecken = [(-s, -t), (s, -t), (s, t), (-s, t)]
+    for (s1, t1), (s2, t2) in zip(ecken, ecken[1:] + ecken[:1]):
+        a, b = p3(mitte, u, v, s1, t1, h0), p3(mitte, u, v, s2, t2, h0)
+        c, d = p3(mitte, u, v, s2, t2, h1), p3(mitte, u, v, s1, t1, h1)
+        m = ((s1 + s2) / 2, (t1 + t2) / 2)
+        aussen = (m[0] * u[0] + m[1] * v[0], 0, m[0] * u[1] + m[1] * v[1])
+        mauern.flaeche([a, b, c, d], aussen)
+
+
+def satteldach(mauern: Netz, dach: Netz, mitte, az, laenge, breite, traufe, neigung):
+    """First entlang az. Giebeldreiecke gehören zu den Mauern."""
+    u, v = achsen(az)
+    s, t = laenge / 2, breite / 2
+    hub = min(t * math.tan(math.radians(neigung)), MAX_DACHHOEHE_M)
+    first = traufe + hub
+    for vz in (-1, 1):  # Giebel an beiden Enden
+        a = p3(mitte, u, v, vz * s, -t, traufe)
+        b = p3(mitte, u, v, vz * s, t, traufe)
+        c = p3(mitte, u, v, vz * s, 0, first)
+        mauern.dreieck(a, b, c, (vz * u[0], 0, vz * u[1]))
+    ue = DACHUEBERSTAND_M
+    abfall = ue * hub / t if t > 0 else 0
+    for vz in (-1, 1):  # Dachflächen
+        a = p3(mitte, u, v, -s - ue, vz * (t + ue), traufe - abfall)
+        b = p3(mitte, u, v, s + ue, vz * (t + ue), traufe - abfall)
+        c = p3(mitte, u, v, s + ue, 0, first)
+        d = p3(mitte, u, v, -s - ue, 0, first)
+        n_quer = math.sin(math.radians(neigung))
+        aussen = (vz * v[0] * n_quer, math.cos(math.radians(neigung)), vz * v[1] * n_quer)
+        dach.flaeche([a, b, c, d], aussen)
+
+
+def helm(netz: Netz, mitte, radius, h0, hoehe, seiten=8):
+    spitze = (mitte[0], h0 + hoehe, mitte[1])
+    pts = []
+    for i in range(seiten):
+        w = 2 * math.pi * (i + 0.5) / seiten
+        pts.append((mitte[0] + radius * math.cos(w), h0, mitte[1] + radius * math.sin(w)))
+    for a, b in zip(pts, pts[1:] + pts[:1]):
+        m = ((a[0] + b[0]) / 2 - mitte[0], 0.3, (a[2] + b[2]) / 2 - mitte[1])
+        netz.dreieck(a, b, spitze, m)
+
+
+def band(netz: Netz, linie, breite, hoehe):
+    for a, b in zip(linie, linie[1:]):
+        dx, dz = b[0] - a[0], b[1] - a[1]
+        laenge = math.hypot(dx, dz)
+        if laenge < 0.01:
+            continue
+        ux, uz = dx / laenge, dz / laenge
+        vx, vz = uz, -ux
+        h = breite / 2
+        a2 = (a[0] - ux * h, a[1] - uz * h)
+        b2 = (b[0] + ux * h, b[1] + uz * h)
+        ecken = [(a2[0] + vx * h, hoehe, a2[1] + vz * h), (b2[0] + vx * h, hoehe, b2[1] + vz * h),
+                 (b2[0] - vx * h, hoehe, b2[1] - vz * h), (a2[0] - vx * h, hoehe, a2[1] - vz * h)]
+        netz.flaeche(ecken, (0, 1, 0))
+
+
+def flaeche_eben(netz: Netz, poly, hoehe):
+    poly = geo.ohne_doppelte(poly)
+    for i, j, k in geo.ohrenschneiden(poly):
+        netz.dreieck(*((poly[x][0], hoehe, poly[x][1]) for x in (i, j, k)), (0, 1, 0))
+
+
+# --------------------------------------------------------------------------- Export
+
+
+class Export:
+    def __init__(self, ursprung):
+        self.e0, self.n0 = ursprung
+        self.teile: list[dict] = []
+        self.features: list[dict] = []
+        self.hindernisse: list[tuple] = []   # (mitte, az, laenge, breite) für die Startplatzsuche
+        self.meldungen: list[str] = []
+
+    def lokal(self, pt):
+        return (pt[0] - self.e0, pt[1] - self.n0)
+
+    def teil(self, feature, teil, attribut, material, netz: Netz, kollider=True):
+        if netz.leer():
+            return
+        a = feature["attribute"].get(attribut, {})
+        self.teile.append({
+            "feature_id": feature["id"],
+            "teil": teil,
+            "attribut": attribut,
+            "belegstufe": a.get("belegstufe", "unbekannt"),
+            "material": material,
+            "kollider": kollider,
+            "vertices": netz.v,
+            "triangles": netz.t,
+        })
+
+    def feature_info(self, feature):
+        zeilen = []
+        for name, a in feature["attribute"].items():
+            q = ", ".join(r["id"] for r in a.get("quellen") or []) or "keine Quelle"
+            zeilen.append({
+                "name": name,
+                "belegstufe": a.get("belegstufe"),
+                "pruefstatus": a.get("pruefstatus"),
+                "autor": (a.get("autor") or {}).get("name", "?"),
+                "quellen": q,
+                "text": (a.get("text") or "").strip(),
+            })
+        self.features.append({
+            "id": feature["id"], "name": feature["name"], "typ": feature["typ"], "attribute": zeilen,
+        })
+
+    # ------------------------------------------------------------------ Typen
+
+    def kirche(self, f):
+        a = f["attribute"]
+        ref = (a.get("lage", {}).get("wert") or {}).get("referenzpunkt")
+        m = (a.get("abmessungen") or {}).get("wert")
+        if not ref or not m:
+            self.meldungen.append(f"{f['id']}: Referenzpunkt oder Abmessungen fehlen, übersprungen")
+            return
+        az = m["achse_grad"]
+        u, v = achsen(az)
+        c = self.lokal(ref)
+        L, B, H = m["langhaus_laenge_m"], m["langhaus_breite_m"], m["traufhoehe_m"]
+        Lc, Bc = m["chor_laenge_m"], m["chor_breite_m"]
+        T, Ht, Hs = m["turm_breite_m"], m["turm_mauerhoehe_m"], m["helm_hoehe_m"]
+        neigung = m["dachneigung_grad"]
+        mauer = MAUER_MATERIAL["backstein"] if "Backstein" in str(a.get("material", {}).get("wert")) else "mauer_backstein"
+
+        mauern, dach = Netz(), Netz()
+        quader(mauern, c, az, L, B, 0, H)
+        satteldach(mauern, dach, c, az, L, B, H, neigung)
+        chor = (c[0] + (L / 2 + Lc / 2) * u[0], c[1] + (L / 2 + Lc / 2) * u[1])
+        quader(mauern, chor, az, Lc, Bc, 0, H * 0.9)
+        satteldach(mauern, dach, chor, az, Lc, Bc, H * 0.9, neigung)
+        self.teil(f, "Langhaus und Chor", "abmessungen", mauer, mauern)
+        self.teil(f, "Dächer", "material", "dach_ziegel", dach)
+
+        turm = (c[0] - (L / 2 + T / 2) * u[0], c[1] - (L / 2 + T / 2) * u[1])
+        tn, hn = Netz(), Netz()
+        quader(tn, turm, az, T, T, 0, Ht)
+        dachdeckel = [p3(turm, u, v, s, t, Ht) for s, t in ((-T / 2, -T / 2), (T / 2, -T / 2), (T / 2, T / 2), (-T / 2, T / 2))]
+        tn.flaeche(dachdeckel, (0, 1, 0))
+        helm(hn, turm, T / 2 * 0.95, Ht, Hs)
+        self.teil(f, "Westturm", "turm", mauer, tn)
+        self.teil(f, "Turmhelm", "turm", "dach_ziegel", hn)
+
+        for zentrum, laenge, breite in ((c, L, B), (chor, Lc, Bc), (turm, T, T)):
+            self.hindernisse.append((zentrum, az, laenge, breite))
+        self.kirche_lokal = c
+        self.feature_info(f)
+
+    def haus(self, f):
+        a = f["attribute"]
+        poly = (a.get("grundriss", {}).get("wert") or {}).get("polygon")
+        dach = (a.get("dach") or {}).get("wert") or {}
+        traufe = (a.get("traufhoehe_m") or {}).get("wert")
+        if not poly or traufe is None or "firstrichtung_grad" not in dach:
+            self.meldungen.append(f"{f['id']}: Grundriss, Traufhöhe oder Firstrichtung fehlt, übersprungen")
+            return
+        lokal = [self.lokal(p) for p in poly]
+        az = dach["firstrichtung_grad"]
+        mitte, laenge, breite = geo.ausgerichtetes_rechteck(lokal, az)
+        mauern, dn = Netz(), Netz()
+        quader(mauern, mitte, az, laenge, breite, 0, traufe)
+        satteldach(mauern, dn, mitte, az, laenge, breite, traufe, dach.get("neigung_grad", 50))
+        mauer = MAUER_MATERIAL.get((a.get("material", {}).get("wert") or {}).get("mauer"), "mauer_backstein")
+        self.teil(f, "Mauern", "grundriss", mauer, mauern)
+        self.teil(f, "Dach", "dach", DACH_MATERIAL.get(dach.get("deckung"), "dach_ziegel"), dn)
+        self.hindernisse.append((mitte, az, laenge, breite))
+        self.feature_info(f)
+
+    def strasse(self, f):
+        a = f["attribute"]
+        linien = (a.get("verlauf", {}).get("wert") or {}).get("linien")
+        breite = (a.get("breite") or {}).get("wert")
+        if not linien or breite is None:
+            return  # Straße ohne Geometrie: im Low-Fi-Ausschnitt nicht enthalten
+        n = Netz()
+        for linie in linien:
+            band(n, [self.lokal(p) for p in linie], breite, 0.03)
+        self.teil(f, "Straße", "verlauf", "pflaster", n, kollider=False)
+        self.feature_info(f)
+
+    def platz(self, f):
+        lage = (f["attribute"].get("lage", {}).get("wert") or {})
+        if not lage.get("flaeche"):
+            return
+        n = Netz()
+        flaeche_eben(n, [self.lokal(p) for p in lage["flaeche"]], 0.02)
+        for linie in lage.get("linien") or []:
+            band(n, [self.lokal(p) for p in linie], lage.get("linien_breite_m", 8.0), 0.025)
+        self.teil(f, "Platz", "lage", "pflaster", n, kollider=False)
+        self.feature_info(f)
+        self.markt_lokal = geo.schwerpunkt([self.lokal(p) for p in geo.ohne_doppelte(lage["flaeche"])])
+
+    # ------------------------------------------------------------------ Start
+
+    def frei(self, p, abstand=1.5):
+        for mitte, az, laenge, breite in self.hindernisse:
+            u, v = achsen(az)
+            d = (p[0] - mitte[0], p[1] - mitte[1])
+            if abs(d[0] * u[0] + d[1] * u[1]) < laenge / 2 + abstand and abs(d[0] * v[0] + d[1] * v[1]) < breite / 2 + abstand:
+                return False
+        return True
+
+    def startpunkt(self):
+        basis = getattr(self, "markt_lokal", (0.0, 0.0))
+        for r in range(0, 120, 3):
+            for k in range(max(1, r // 2)):
+                w = 2 * math.pi * k / max(1, r // 2)
+                p = (basis[0] + r * math.cos(w), basis[1] + r * math.sin(w))
+                if self.frei(p):
+                    ziel = getattr(self, "kirche_lokal", (0.0, 0.0))
+                    blick = math.degrees(math.atan2(ziel[0] - p[0], ziel[1] - p[1]))
+                    return {"x": round(p[0], 2), "z": round(p[1], 2), "blick_grad": round(blick, 1)}
+        return {"x": 0.0, "z": 0.0, "blick_grad": 0.0}
+
+
+def main() -> int:
+    projekt = common.lade_projekt()
+    stufen = common.lade_belegstufen()
+    ursprung = projekt["unity"]["ursprung_epsg25832"]
+    ziel = ROOT / projekt["unity"]["ausgabe"]
+    ex = Export(ursprung)
+
+    # Boden
+    boden = Netz()
+    h = BODEN_HALB_M
+    boden.flaeche([(-h, 0, -h), (h, 0, -h), (h, 0, h), (-h, 0, h)], (0, 1, 0))
+    ex.teile.append({"feature_id": "", "teil": "Boden (ohne Daten)", "attribut": "", "belegstufe": "keine",
+                     "material": "boden", "kollider": True, "vertices": boden.v, "triangles": boden.t})
+
+    for d in common.lade_entitaeten():
+        if d.art != "feature" or d.fehler:
+            continue
+        f = d.objekt
+        if (f["attribute"].get("existenz_stichjahr") or {}).get("wert") is False:
+            continue
+        praefix = f["id"][:3]
+        if f["id"] == "GEB-0001":
+            ex.kirche(f)
+        elif praefix == "GEB" and f.get("modell") == "parametrisch":
+            ex.haus(f)
+        elif praefix == "STR":
+            ex.strasse(f)
+        elif praefix == "PLA":
+            ex.platz(f)
+
+    daten = {
+        "meta": {
+            "titel": "Husum – Low-Fi-Build",
+            "stichjahr": common.stichjahr(),
+            "stichjahr_status": projekt.get("stichjahr_status"),
+            "erzeugt_am": date.today().isoformat(),
+            "commit": common.git("rev-parse", "--short", "HEAD").stdout.strip(),
+            "ursprung_epsg25832": ursprung,
+            "hinweis": "Low-Fi-Platzhalter: fast alle Werte sind erfunden.",
+            "namensnennung": "Kartengrundlage Platzhalter: © OpenStreetMap-Mitwirkende (ODbL), Q0002. "
+                             "Q0001: Mejer, Grundriss Husum 1651 (gemeinfrei).",
+            "start": ex.startpunkt(),
+        },
+        "belegstufen": [{"id": s["id"], "bezeichnung": s["bezeichnung"], "farbe": s["farbe"]}
+                        for s in sorted(stufen.stufen, key=lambda s: s["rang"])],
+        "features": ex.features,
+        "teile": ex.teile,
+    }
+    ziel.parent.mkdir(parents=True, exist_ok=True)
+    ziel.write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    n_dreiecke = sum(len(t["triangles"]) // 3 for t in ex.teile)
+    print(f"{len(ex.features)} Features, {len(ex.teile)} Teile, {n_dreiecke} Dreiecke → {ziel.relative_to(ROOT)}"
+          f" ({ziel.stat().st_size // 1024} KB)")
+    print(f"Start: {daten['meta']['start']}")
+    for m in ex.meldungen:
+        print("Hinweis:", m)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -18,3 +18,11 @@ blender/export/
 # QGIS
 *.qgz~
 gis/*.qgs~
+
+# Unity: erzeugt aus den Feature-Dateien (tools/build_unity.sh)
+unity/Assets/Husum/Generiert/
+unity/Assets/Husum/Generiert.meta
+unity/*.csproj
+unity/*.sln
+unity/.vs/
+unity/.idea/
