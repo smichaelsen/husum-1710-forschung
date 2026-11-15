@@ -48,7 +48,8 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
     240 Fuß bis zum Gitterwerk; neuer Aufsatz („Verdeck“, 12 Fuß, Kupfer) erst 1731
     (Q0008 S. 15, Q0007 S. 103). Im Stichjahr also **keine hohe Spitze**, sowohl 1700
     als auch 1710. Widerspruch: Q0006 S. 129 nennt schon für 1669 ein „Verdeck“.
-    Q0001 (1651) und Q0004 (nach 1731) zeigen beide nicht den Zustand im Stichjahr.
+    Q0001 (1651) zeigt die Spitze noch; bei Q0004 ist nur der Teil über dem Gitterwerk
+    (Laterne) sicher jünger, der Helm darunter könnte älter sein. Lage des Gitterwerks offen.
   - **Dachreiter** = „Schüler-Glockenthurm“, 1588/1591 errichtet, 1592 mit Kupfer
     gedeckt (Q0006 S. 71).
   - **Schanze und Graben 1700:** Schanze beim Finckenteich (ab 1696), am 11.4.1700
