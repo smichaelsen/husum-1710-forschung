@@ -1,0 +1,111 @@
+# Passpunkte für die Georeferenzierung von Q0001 (Mejer, Grundriss Husum 1651).
+# Pixel beziehen sich auf quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg
+# (Ursprung oben links, x nach rechts, y nach unten). Zielsystem EPSG:25832, Ziel aus
+# Q0002 (OSM-Knoten). Jede Zuordnung ist selbst eine Schlussfolgerung mit Belegstufe.
+# Erfasst: claude-opus-5-5, 2026-11-15, ungeprüft.
+
+quelle: Q0001
+ziel_quelle: Q0002
+transformation: aehnlichkeit
+passpunkte:
+- id: P1
+  beschreibung: Kirchensymbol (Mitte) ↔ Schwerpunkt der heutigen Marienkirche
+  pixel:
+  - 930
+  - 1115
+  ziel:
+  - 503397.7
+  - 6036606.9
+  ziel_fundstelle: Q0002 way 26216987 (Schwerpunkt)
+  verwenden: true
+  belegstufe: historisch_erfunden
+  begruendung: 'Annahme, dass die alte Kirche am Platz der heutigen stand (KI-Weltwissen). Mejer zeigt
+    die Kirche dort, wo Norder- und Suderstraße im Westen zusammenlaufen; das gilt auch für die heutige
+    Kirche.
+
+    '
+- id: P2
+  beschreibung: Kreuzung der westlichen Nord-Süd-Straße mit der Straße zum Markt ↔ Kreuzung Twiete/Großstraße
+  pixel:
+  - 686
+  - 1086
+  ziel:
+  - 503243.7
+  - 6036586.6
+  ziel_fundstelle: Q0002 node 14061407774
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Die bei Mejer durchgehende Nord-Süd-Straße westlich der Kirche entspricht nach Lage und
+    Verlauf der heutigen Linie Schloßgang–Twiete; die Querstraße zum Markt der heutigen Großstraße.
+
+    '
+- id: P3
+  beschreibung: Südende der westlichen Nord-Süd-Straße an Au/Hafen ↔ Einmündung Twiete in Schiffbrücke
+  pixel:
+  - 688
+  - 1240
+  ziel:
+  - 503254.4
+  - 6036507.4
+  ziel_fundstelle: Q0002 node 9684397012
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: Die Straße endet bei Mejer am Wasser bei der Kleykuhle, heute an der Schiffbrücke am Binnenhafen.
+- id: K1
+  beschreibung: 'Prüfpunkt (verworfen): Querstraße südlich des Schlosses ↔ Kreuzung Schloßgang/Schloßstraße'
+  pixel:
+  - 684
+  - 897
+  ziel:
+  - 503239.9
+  - 6036806.7
+  ziel_fundstelle: Q0002 node 59887439
+  verwenden: false
+  belegstufe: erfunden
+  begruendung: 'Zuordnung verworfen: Restfehler rund 100 m bei jeder getesteten Lösung. Die Querstraße
+    bei Mejer liegt näher an der Großstraße.'
+- id: K2
+  beschreibung: Einmündung „Koßtieg“ in die Norderstraße ↔ Kreuzung Norderstraße/Schulstraße
+  pixel:
+  - 1225
+  - 1005
+  ziel:
+  - 503522.4
+  - 6036695.9
+  ziel_fundstelle: Q0002 node 5029557315
+  verwenden: true
+  belegstufe: historisch_erfunden
+  begruendung: 'Hypothese: Mejers „Koßtieg“ (Weg nach Norden östlich des Schlosses) entspricht der heutigen
+    Schulstraße/Herzog-Adolf-Straße. Gestützt nur durch die Passung: Ohne K2 weicht dieser Punkt 40 m
+    ab, mit K2 liegen alle Passpunkte unter 20 m, und die Drehung (−12°) stimmt mit der Drei-Punkt-Lösung
+    (−10°) überein.'
+massstab_karte:
+  fundstelle: 'Q0001, Maßstabsleiste unten links: 0 bei x 101.7, 25 bei x 263.3, 50 bei x 423.3, 75 bei
+    x 586.7'
+  pixel_je_rute: 6.47
+  hinweis: 'Die Länge der Rute ist ungeklärt (Hamburger/Schleswiger Rute etwa 4,6 m, dänische etwa 3,8
+    m; KI-Weltwissen). Nur zur Plausibilitätsprüfung verwendet.
+
+    '
+ergebnis:
+  berechnet_am: '2026-11-15'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  koeffizienten:
+  - 0.545809259
+  - 0.116019495
+  - 502744.054112818
+  - 0.116019495
+  - -0.545809259
+  - 6037103.508792146
+  formel: E = a·x + b·y + c ; N = d·x + e·y + f  (x, y in Pixel)
+  massstab_m_je_pixel: 0.558
+  drehung_grad: -12.0
+  restfehler_m:
+    P1: 17.2
+    P2: 3.8
+    P3: 9.1
+    K1: 114.9
+    K2: 7.0
+  rms_passpunkte_m: 10.5

@@ -26,3 +26,8 @@ unity/*.csproj
 unity/*.sln
 unity/.vs/
 unity/.idea/
+
+# GIS: erzeugt (tools/gis_aktualisieren.sh)
+gis/husum1700.qgz
+gis/features.geojson
+gis/georef/*_georef.*
