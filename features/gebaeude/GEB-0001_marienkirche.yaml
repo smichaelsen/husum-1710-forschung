@@ -28,12 +28,79 @@ feature:
 
     lage:
       wert:
-        referenzpunkt: null        # [E, N] in EPSG:25832, nach Georeferenzierung
+        referenzpunkt: [503397.7, 6036606.9]   # [E, N] in EPSG:25832, Mitte des Langhauses
         beschreibung: "am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche"
-      text: "Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht."
+      text: >
+        Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht.
+        Als Referenzpunkt (Mitte des Langhauses) dient der Schwerpunkt der heutigen Kirche.
       belegstufe: erfunden
-      begruendung: "KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen"
-      quellen: []
+      begruendung: >
+        KI-Weltwissen, Quelle ausstehend: Die alte Kirche stand am Platz der heutigen.
+        Der Referenzpunkt ist der Schwerpunkt der heutigen Kirche aus Q0002. Q0001 zeigt
+        die Kirche dort, wo Norder- und Suderstraße im Westen zusammenlaufen; das passt
+        dazu, ist aber noch nicht eingearbeitet.
+      quellen:
+        - id: Q0002
+          fundstelle: "way 26216987"
+          aussage: "Grundriss der heutigen Marienkirche; Schwerpunkt E 503397.7, N 6036606.9"
+      unsicherheit: "±30 m"
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie:
+        - wert:
+            referenzpunkt: null
+            beschreibung: "am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche"
+          text: "Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht."
+          belegstufe: erfunden
+          begruendung: "KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen"
+          quellen: []
+          autor: {typ: ki, name: claude-opus-5-5}
+          erfasst_am: 2026-11-15
+          ersetzt_am: 2026-11-15
+          ersetzt_von: {typ: ki, name: claude-opus-5-5}
+          grund: "Referenzpunkt für den Low-Fi-Build aus Q0002 gesetzt"
+
+    abmessungen:
+      wert:
+        achse_grad: 75             # Azimut der Längsachse (0 = Nord)
+        langhaus_laenge_m: 42
+        langhaus_breite_m: 20
+        traufhoehe_m: 12
+        dachneigung_grad: 55
+        chor_laenge_m: 12
+        chor_breite_m: 13
+        turm_breite_m: 9
+        turm_mauerhoehe_m: 26
+        helm_hoehe_m: 24
+      text: >
+        Darstellungswerte für den Low-Fi-Build: Langhaus 42 × 20 m, Traufe 12 m,
+        Chor 12 × 13 m im Osten, Westturm 9 m breit, Mauerwerk 26 m, Helm 24 m.
+      belegstufe: erfunden
+      begruendung: >
+        Lückenfüller für die Darstellung, keine Maßquelle (Regel 6). Die Achse folgt der
+        heutigen Kirche (Q0002), also etwa geostet. Die Turmhöhe ist grob an die
+        Proportion in der Ansicht von Q0001 angelehnt: Turm mit Helm etwa 3,5- bis 4-mal
+        so hoch wie die Traufe des Langhauses (Schätzung nach Augenmaß).
+      quellen:
+        - id: Q0001
+          fundstelle: "Ansicht oben rechts, Kirche um x 2470–2670, y 90–430 px"
+          aussage: "Kirche mit sehr hohem, schlankem Turm mit Spitzhelm; Turm etwa 3,5–4× Traufhöhe des Langhauses"
+        - id: Q0002
+          fundstelle: "way 26216987"
+          aussage: "Längsachse der heutigen Kirche etwa 75°"
+      unsicherheit:
+        achse_grad: 15
+        langhaus_laenge_m: 12
+        langhaus_breite_m: 6
+        traufhoehe_m: 4
+        dachneigung_grad: 10
+        chor_laenge_m: 6
+        chor_breite_m: 5
+        turm_breite_m: 3
+        turm_mauerhoehe_m: 10
+        helm_hoehe_m: 12
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15

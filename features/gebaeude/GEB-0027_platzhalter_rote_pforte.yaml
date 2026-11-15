@@ -1,0 +1,122 @@
+feature:
+  id: GEB-0027
+  typ: wohnhaus
+  name: 'Platzhalterhaus, nächste Straße: Rote Pforte (OSM way 257761285)'
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 257761285
+  beschreibung: 'Platzhalter für den Low-Fi-Build an der Stelle eines heutigen Gebäudes (nächste Straße:
+    Rote Pforte). Alle Werte erfunden.'
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Platzhalter: An dieser Stelle steht im Stichjahr ein Haus.'
+      belegstufe: erfunden
+      begruendung: Lückenfüller für den Low-Fi-Build. Die heutige Bebauung (Q0002) dient nur als Anhalt
+        für eine dichte Altstadtbebauung.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503392.3, 6036519.8]
+        - [503385.7, 6036547.3]
+        - [503377.6, 6036545.6]
+        - [503380.0, 6036534.3]
+        - [503383.6, 6036517.8]
+      text: 'Grundriss des heutigen Gebäudes (nächste Straße: Rote Pforte) als Platzhalter.'
+      belegstufe: erfunden
+      begruendung: Heutiger Grundriss aus Q0002. Parzellen- und Baukontinuität seit dem Stichjahr sind
+        nicht belegt.
+      quellen:
+      - id: Q0002
+        fundstelle: way 257761285
+        aussage: heutiger Grundriss (OSM way 257761285)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±3 m; Form im Stichjahr unbekannt
+    haustyp:
+      wert: buergerhaus_giebel
+      text: Haustyp Giebelständiges Bürgerhaus.
+      belegstufe: erfunden
+      begruendung: Zugewiesen nach Grundfläche und Straße (Hauptstraße → Bürgerhaus), sonst per Seed.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: giebel
+      text: Giebelständig.
+      belegstufe: erfunden
+      begruendung: Folgt aus dem zugewiesenen Haustyp.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 2
+      text: 2 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 6.0
+      text: Traufhöhe etwa 6 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 60
+        firstrichtung_grad: 94.4
+        deckung: ziegel
+      text: Satteldach, 60° Neigung, ziegel.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus Stellung und Richtung der nächsten heutigen Straße
+        (Q0002).
+      quellen:
+      - id: Q0002
+        fundstelle: way 257761285; Straßenachse Rote Pforte
+        aussage: Richtung der nächstgelegenen heutigen Straße
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°; Firstrichtung ±20°
+    material:
+      wert:
+        mauer: backstein
+      text: 'Mauerwerk: backstein.'
+      belegstufe: erfunden
+      begruendung: Aus der Darstellungsvorgabe des Haustyps.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

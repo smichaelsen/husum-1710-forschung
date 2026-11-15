@@ -1,0 +1,125 @@
+feature:
+  id: GEB-0037
+  typ: wohnhaus
+  name: 'Platzhalterhaus, nächste Straße: Süderstraße (OSM way 199487013)'
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 199487013
+  beschreibung: 'Platzhalter für den Low-Fi-Build an der Stelle eines heutigen Gebäudes (nächste Straße:
+    Süderstraße). Alle Werte erfunden.'
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Platzhalter: An dieser Stelle steht im Stichjahr ein Haus.'
+      belegstufe: erfunden
+      begruendung: Lückenfüller für den Low-Fi-Build. Die heutige Bebauung (Q0002) dient nur als Anhalt
+        für eine dichte Altstadtbebauung.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503480.8, 6036598.5]
+        - [503477.6, 6036611.4]
+        - [503483.7, 6036617.4]
+        - [503484.7, 6036613.9]
+        - [503483.0, 6036612.4]
+        - [503483.8, 6036609.5]
+        - [503485.4, 6036610.0]
+        - [503487.9, 6036599.6]
+      text: 'Grundriss des heutigen Gebäudes (nächste Straße: Süderstraße) als Platzhalter.'
+      belegstufe: erfunden
+      begruendung: Heutiger Grundriss aus Q0002. Parzellen- und Baukontinuität seit dem Stichjahr sind
+        nicht belegt.
+      quellen:
+      - id: Q0002
+        fundstelle: way 199487013
+        aussage: heutiger Grundriss (OSM way 199487013)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±3 m; Form im Stichjahr unbekannt
+    haustyp:
+      wert: kleinhaus_trauf
+      text: Haustyp Traufständiges Kleinhaus.
+      belegstufe: erfunden
+      begruendung: Zugewiesen nach Grundfläche und Straße (Hauptstraße → Bürgerhaus), sonst per Seed.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: trauf
+      text: Traufständig.
+      belegstufe: erfunden
+      begruendung: Folgt aus dem zugewiesenen Haustyp.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 1
+      text: 1 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 3.1
+      text: Traufhöhe etwa 3.1 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 46
+        firstrichtung_grad: 79.7
+        deckung: ziegel
+      text: Satteldach, 46° Neigung, ziegel.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus Stellung und Richtung der nächsten heutigen Straße
+        (Q0002).
+      quellen:
+      - id: Q0002
+        fundstelle: way 199487013; Straßenachse Süderstraße
+        aussage: Richtung der nächstgelegenen heutigen Straße
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°; Firstrichtung ±20°
+    material:
+      wert:
+        mauer: backstein_hell
+      text: 'Mauerwerk: backstein_hell.'
+      belegstufe: erfunden
+      begruendung: Aus der Darstellungsvorgabe des Haustyps.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

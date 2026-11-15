@@ -30,17 +30,47 @@ feature:
       historie: []
     verlauf:
       wert:
-        linie: null
+        linien:
+        - - [503313.2, 6036606.8]
+          - [503284.4, 6036598.1]
+          - [503276.4, 6036595.7]
+        - - [503276.4, 6036595.7]
+          - [503249.2, 6036588.2]
+          - [503243.7, 6036586.6]
+          - [503219.9, 6036580.0]
+          - [503194.9, 6036574.6]
+          - [503155.2, 6036566.7]
+          - [503140.0, 6036564.2]
+          - [503132.0, 6036565.2]
+          - [503125.8, 6036568.1]
         beschreibung: zentrale Straße der Altstadt mit Markt, Rathaus und Kirche
-      text: Zentrale Straße der Altstadt mit Markt, Rathaus und Kirche.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-      quellen: []
+      text: Heutige Straßenachse „Großstraße“ als Platzhalter für den Verlauf im Stichjahr.
+      belegstufe: historisch_erfunden
+      begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
+        frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
+        nicht eingearbeitet.
+      quellen:
+      - id: Q0002
+        fundstelle: way 26654453, way 253518465
+        aussage: heutige Achse „Großstraße“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          linie: null
+          beschreibung: zentrale Straße der Altstadt mit Markt, Rathaus und Kirche
+        text: Zentrale Straße der Altstadt mit Markt, Rathaus und Kirche.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
+      unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
     belag:
       wert: Feldsteinpflaster
       text: Mit Feldsteinen gepflastert.
@@ -53,3 +83,15 @@ feature:
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
+    breite:
+      wert: 16.0
+      text: Darstellungsbreite 16 m.
+      belegstufe: erfunden
+      begruendung: Lückenfüller für die Darstellung, keine Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±5 m

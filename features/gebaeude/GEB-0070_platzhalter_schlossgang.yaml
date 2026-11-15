@@ -1,0 +1,124 @@
+feature:
+  id: GEB-0070
+  typ: wohnhaus
+  name: 'Platzhalterhaus, nächste Straße: Schloßgang (OSM way 199459296)'
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 199459296
+  beschreibung: 'Platzhalter für den Low-Fi-Build an der Stelle eines heutigen Gebäudes (nächste Straße:
+    Schloßgang). Alle Werte erfunden.'
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Platzhalter: An dieser Stelle steht im Stichjahr ein Haus.'
+      belegstufe: erfunden
+      begruendung: Lückenfüller für den Low-Fi-Build. Die heutige Bebauung (Q0002) dient nur als Anhalt
+        für eine dichte Altstadtbebauung.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503288.0, 6036682.3]
+        - [503298.3, 6036685.8]
+        - [503301.4, 6036686.9]
+        - [503305.6, 6036675.2]
+        - [503302.6, 6036674.2]
+        - [503298.3, 6036672.8]
+        - [503292.3, 6036670.6]
+      text: 'Grundriss des heutigen Gebäudes (nächste Straße: Schloßgang) als Platzhalter.'
+      belegstufe: erfunden
+      begruendung: Heutiger Grundriss aus Q0002. Parzellen- und Baukontinuität seit dem Stichjahr sind
+        nicht belegt.
+      quellen:
+      - id: Q0002
+        fundstelle: way 199459296
+        aussage: heutiger Grundriss (OSM way 199459296)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±3 m; Form im Stichjahr unbekannt
+    haustyp:
+      wert: kleinhaus_trauf
+      text: Haustyp Traufständiges Kleinhaus.
+      belegstufe: erfunden
+      begruendung: Zugewiesen nach Grundfläche und Straße (Hauptstraße → Bürgerhaus), sonst per Seed.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: trauf
+      text: Traufständig.
+      belegstufe: erfunden
+      begruendung: Folgt aus dem zugewiesenen Haustyp.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 1
+      text: 1 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 3.1
+      text: Traufhöhe etwa 3.1 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 51
+        firstrichtung_grad: 161.8
+        deckung: ziegel
+      text: Satteldach, 51° Neigung, ziegel.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus Stellung und Richtung der nächsten heutigen Straße
+        (Q0002).
+      quellen:
+      - id: Q0002
+        fundstelle: way 199459296; Straßenachse Schloßgang
+        aussage: Richtung der nächstgelegenen heutigen Straße
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°; Firstrichtung ±20°
+    material:
+      wert:
+        mauer: backstein_hell
+      text: 'Mauerwerk: backstein_hell.'
+      belegstufe: erfunden
+      begruendung: Aus der Darstellungsvorgabe des Haustyps.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

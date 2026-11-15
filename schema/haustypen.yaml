@@ -14,6 +14,17 @@ meta:
   pruefstatus: ungeprueft
   erfasst_am: 2026-11-15
 
+# Darstellungsgrenzen für den Low-Fi-Build (Abschnitt darstellung_lowfi je Haustyp).
+# Sie sind erfunden: Lückenfüller für die Darstellung, ohne Quelle, Autor KI.
+# Werte einzelner Häuser werden per Seed innerhalb dieser Grenzen gezogen und im
+# Feature als erfunden mit Unsicherheit gespeichert (Regel 6).
+darstellung_lowfi_meta:
+  belegstufe: erfunden
+  begruendung: "Lückenfüller für den Low-Fi-Build; keine Quelle."
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-11-15
+
 # Landmarken (Kirche, Schloss, Rathaus, Schule, markante Bürgerhäuser) haben
 # keinen Haustyp. Sie tragen im Feature `modell: landmarke` und werden als
 # Einzelmodell unter blender/landmarken/ gebaut. Parametrische Gebäude tragen
@@ -33,6 +44,12 @@ haustypen:
       dachneigung_grad: {min: null, max: null}
       material: [backstein]
       giebelformen: []                        # aus Teilebaukasten, durch Quellen zu klären
+    darstellung_lowfi:
+      geschosse: [2, 3]
+      geschosshoehe_m: [3.0, 3.4]
+      dachneigung_grad: [50, 60]
+      mauer: backstein
+      dach: ziegel
 
   - id: kleinhaus_trauf
     bezeichnung: "Traufständiges Kleinhaus"
@@ -46,6 +63,12 @@ haustypen:
       traufhoehe_m: {min: null, max: null}
       dachneigung_grad: {min: null, max: null}
       material: []
+    darstellung_lowfi:
+      geschosse: [1, 1.5]
+      geschosshoehe_m: [2.8, 3.2]
+      dachneigung_grad: [45, 55]
+      mauer: backstein_hell
+      dach: ziegel
 
   - id: bude
     bezeichnung: "Bude / Hinterhaus"
@@ -57,6 +80,12 @@ haustypen:
       breite_m: {min: null, max: null}
       tiefe_m: {min: null, max: null}
       material: []
+    darstellung_lowfi:
+      geschosse: [1, 1]
+      geschosshoehe_m: [2.5, 2.9]
+      dachneigung_grad: [40, 50]
+      mauer: fachwerk
+      dach: ziegel
 
   - id: speicher
     bezeichnung: "Speicher / Packhaus"
@@ -70,6 +99,12 @@ haustypen:
       ladeluken: true
       aufzugsbalken: true
       material: []
+    darstellung_lowfi:
+      geschosse: [3, 4]
+      geschosshoehe_m: [2.8, 3.2]
+      dachneigung_grad: [50, 60]
+      mauer: backstein
+      dach: ziegel
 
   - id: laendlich_wohnwirtschaft
     bezeichnung: "Ländliches Wohn-Wirtschafts-Haus"
@@ -84,6 +119,12 @@ haustypen:
       tiefe_m: {min: null, max: null}
       dachdeckung: [reet]
       regionalform: null
+    darstellung_lowfi:
+      geschosse: [1, 1]
+      geschosshoehe_m: [2.8, 3.2]
+      dachneigung_grad: [45, 50]
+      mauer: backstein_hell
+      dach: reet
 
   - id: nebengebaeude
     bezeichnung: "Scheune, Stall, Schuppen"
@@ -95,3 +136,9 @@ haustypen:
       breite_m: {min: null, max: null}
       tiefe_m: {min: null, max: null}
       material: []
+    darstellung_lowfi:
+      geschosse: [1, 1]
+      geschosshoehe_m: [2.6, 3.2]
+      dachneigung_grad: [40, 50]
+      mauer: holz
+      dach: reet

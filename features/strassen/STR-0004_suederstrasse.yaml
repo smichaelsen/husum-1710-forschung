@@ -30,14 +30,58 @@ feature:
       historie: []
     verlauf:
       wert:
-        linie: null
+        linien:
+        - - [503406.3, 6036579.2]
+          - [503437.0, 6036584.9]
+          - [503465.2, 6036588.7]
+          - [503480.7, 6036591.1]
+          - [503508.4, 6036596.1]
+          - [503523.5, 6036598.8]
+          - [503552.6, 6036603.1]
+        - - [503552.6, 6036603.1]
+          - [503591.0, 6036608.0]
+          - [503628.1, 6036607.8]
+          - [503647.9, 6036607.2]
+          - [503672.1, 6036606.3]
+          - [503684.6, 6036605.0]
+          - [503702.8, 6036603.6]
         beschreibung: Ausfallstraße von der Altstadt nach Süden
-      text: Ausfallstraße von der Altstadt nach Süden.
+      text: Heutige Straßenachse „Süderstraße“ als Platzhalter für den Verlauf im Stichjahr.
+      belegstufe: historisch_erfunden
+      begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
+        frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
+        nicht eingearbeitet.
+      quellen:
+      - id: Q0002
+        fundstelle: way 16235035, way 16306159
+        aussage: heutige Achse „Süderstraße“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie:
+      - wert:
+          linie: null
+          beschreibung: Ausfallstraße von der Altstadt nach Süden
+        text: Ausfallstraße von der Altstadt nach Süden.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
+      unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
+    breite:
+      wert: 9.0
+      text: Darstellungsbreite 9 m.
       belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      begruendung: Lückenfüller für die Darstellung, keine Quelle.
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
+      unsicherheit: ±3 m

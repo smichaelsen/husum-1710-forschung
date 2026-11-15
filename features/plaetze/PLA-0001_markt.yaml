@@ -18,17 +18,72 @@ feature:
       historie: []
     lage:
       wert:
-        flaeche: null
+        flaeche:
+        - [503314.3, 6036603.8]
+        - [503317.6, 6036593.3]
+        - [503319.8, 6036585.8]
+        - [503320.5, 6036583.5]
+        - [503330.9, 6036548.9]
+        - [503334.8, 6036560.5]
+        - [503336.8, 6036566.2]
+        - [503340.8, 6036567.1]
+        - [503349.3, 6036569.0]
+        - [503356.8, 6036570.7]
+        - [503367.0, 6036572.9]
+        - [503373.0, 6036574.2]
+        - [503371.6, 6036585.1]
+        - [503371.6, 6036588.2]
+        - [503374.9, 6036592.6]
+        - [503372.7, 6036600.8]
+        - [503371.0, 6036607.0]
+        - [503365.5, 6036609.6]
+        - [503363.2, 6036616.1]
+        - [503361.9, 6036620.0]
+        linien:
+        - - [503406.3, 6036579.2]
+          - [503373.0, 6036574.2]
+          - [503367.0, 6036572.9]
+          - [503356.8, 6036570.7]
+          - [503349.3, 6036569.0]
+          - [503340.8, 6036567.1]
+          - [503336.8, 6036566.2]
+          - [503334.8, 6036560.5]
+          - [503330.9, 6036548.9]
+          - [503320.5, 6036583.5]
+          - [503319.8, 6036585.8]
+          - [503317.6, 6036593.3]
+          - [503314.3, 6036603.8]
+          - [503313.2, 6036606.8]
+        - - [503360.1, 6036623.3]
+          - [503313.2, 6036606.8]
+        linien_breite_m: 8.0
         beschreibung: im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes
-      text: Im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes.
+      text: Heutiger Marktplatz und die Straße „Markt“ als Platzhalter für den Markt im Stichjahr.
       belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-      quellen: []
+      begruendung: Heutige Platzfläche aus Q0002. Ob der Markt im Stichjahr diese Form hatte, ist offen;
+        nach dem Abbruch der alten Kirche (laut KI-Weltwissen 1807) dürfte sich der Platz verändert haben.
+      quellen:
+      - id: Q0002
+        fundstelle: way 115728817, way 111794088, way 111794090
+        aussage: heutiger Marktplatz (Fußgängerfläche) und Straße „Markt“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          flaeche: null
+          beschreibung: im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes
+        text: Im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Platzhalter-Fläche aus Q0002 für den Low-Fi-Build
+      unsicherheit: Lage ±15 m; Form im Stichjahr unbekannt; Linienbreite 8 m ±3 m erfunden
     nutzung:
       wert: Wochenmarkt
       text: Marktplatz für Wochen- und Jahrmärkte.

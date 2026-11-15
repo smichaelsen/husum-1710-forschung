@@ -1,0 +1,121 @@
+feature:
+  id: GEB-0063
+  typ: wohnhaus
+  name: 'Platzhalterhaus, nächste Straße: Krämerstraße (OSM way 257759988)'
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 257759988
+  beschreibung: 'Platzhalter für den Low-Fi-Build an der Stelle eines heutigen Gebäudes (nächste Straße:
+    Krämerstraße). Alle Werte erfunden.'
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Platzhalter: An dieser Stelle steht im Stichjahr ein Haus.'
+      belegstufe: erfunden
+      begruendung: Lückenfüller für den Low-Fi-Build. Die heutige Bebauung (Q0002) dient nur als Anhalt
+        für eine dichte Altstadtbebauung.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503347.3, 6036518.3]
+        - [503339.4, 6036515.6]
+        - [503344.2, 6036494.9]
+        - [503352.4, 6036497.1]
+      text: 'Grundriss des heutigen Gebäudes (nächste Straße: Krämerstraße) als Platzhalter.'
+      belegstufe: erfunden
+      begruendung: Heutiger Grundriss aus Q0002. Parzellen- und Baukontinuität seit dem Stichjahr sind
+        nicht belegt.
+      quellen:
+      - id: Q0002
+        fundstelle: way 257759988
+        aussage: heutiger Grundriss (OSM way 257759988)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±3 m; Form im Stichjahr unbekannt
+    haustyp:
+      wert: buergerhaus_giebel
+      text: Haustyp Giebelständiges Bürgerhaus.
+      belegstufe: erfunden
+      begruendung: Zugewiesen nach Grundfläche und Straße (Hauptstraße → Bürgerhaus), sonst per Seed.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: giebel
+      text: Giebelständig.
+      belegstufe: erfunden
+      begruendung: Folgt aus dem zugewiesenen Haustyp.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 2
+      text: 2 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 6.0
+      text: Traufhöhe etwa 6 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 51
+        firstrichtung_grad: 148.2
+        deckung: ziegel
+      text: Satteldach, 51° Neigung, ziegel.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus Stellung und Richtung der nächsten heutigen Straße
+        (Q0002).
+      quellen:
+      - id: Q0002
+        fundstelle: way 257759988; Straßenachse Krämerstraße
+        aussage: Richtung der nächstgelegenen heutigen Straße
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°; Firstrichtung ±20°
+    material:
+      wert:
+        mauer: backstein
+      text: 'Mauerwerk: backstein.'
+      belegstufe: erfunden
+      begruendung: Aus der Darstellungsvorgabe des Haustyps.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

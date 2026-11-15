@@ -30,14 +30,62 @@ feature:
       historie: []
     verlauf:
       wert:
-        linie: null
+        linien:
+        - - [503526.1, 6036697.6]
+          - [503522.4, 6036695.9]
+        - - [503676.0, 6036750.9]
+          - [503669.4, 6036746.4]
+          - [503659.8, 6036742.3]
+          - [503652.3, 6036740.0]
+          - [503636.0, 6036735.9]
+          - [503609.4, 6036727.3]
+          - [503598.7, 6036724.3]
+          - [503581.7, 6036719.5]
+          - [503564.6, 6036713.4]
+          - [503526.1, 6036697.6]
+        - - [503522.4, 6036695.9]
+          - [503472.4, 6036671.9]
+          - [503419.2, 6036646.4]
+          - [503413.2, 6036644.3]
+          - [503390.8, 6036635.5]
+          - [503360.1, 6036623.3]
         beschreibung: Ausfallstraße von der Altstadt nach Norden
-      text: Ausfallstraße von der Altstadt nach Norden.
+      text: Heutige Straßenachse „Norderstraße“ als Platzhalter für den Verlauf im Stichjahr.
+      belegstufe: historisch_erfunden
+      begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
+        frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
+        nicht eingearbeitet.
+      quellen:
+      - id: Q0002
+        fundstelle: way 23376780, way 253518471, way 807759459
+        aussage: heutige Achse „Norderstraße“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie:
+      - wert:
+          linie: null
+          beschreibung: Ausfallstraße von der Altstadt nach Norden
+        text: Ausfallstraße von der Altstadt nach Norden.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
+      unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
+    breite:
+      wert: 9.0
+      text: Darstellungsbreite 9 m.
       belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      begruendung: Lückenfüller für die Darstellung, keine Quelle.
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
+      unsicherheit: ±3 m

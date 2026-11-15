@@ -1,0 +1,121 @@
+feature:
+  id: GEB-0065
+  typ: wohnhaus
+  name: 'Platzhalterhaus, nächste Straße: Schloßgang (OSM way 199459293)'
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 199459293
+  beschreibung: 'Platzhalter für den Low-Fi-Build an der Stelle eines heutigen Gebäudes (nächste Straße:
+    Schloßgang). Alle Werte erfunden.'
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Platzhalter: An dieser Stelle steht im Stichjahr ein Haus.'
+      belegstufe: erfunden
+      begruendung: Lückenfüller für den Low-Fi-Build. Die heutige Bebauung (Q0002) dient nur als Anhalt
+        für eine dichte Altstadtbebauung.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503292.3, 6036670.6]
+        - [503298.3, 6036672.8]
+        - [503302.3, 6036661.7]
+        - [503296.4, 6036659.6]
+      text: 'Grundriss des heutigen Gebäudes (nächste Straße: Schloßgang) als Platzhalter.'
+      belegstufe: erfunden
+      begruendung: Heutiger Grundriss aus Q0002. Parzellen- und Baukontinuität seit dem Stichjahr sind
+        nicht belegt.
+      quellen:
+      - id: Q0002
+        fundstelle: way 199459293
+        aussage: heutiger Grundriss (OSM way 199459293)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±3 m; Form im Stichjahr unbekannt
+    haustyp:
+      wert: buergerhaus_giebel
+      text: Haustyp Giebelständiges Bürgerhaus.
+      belegstufe: erfunden
+      begruendung: Zugewiesen nach Grundfläche und Straße (Hauptstraße → Bürgerhaus), sonst per Seed.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: giebel
+      text: Giebelständig.
+      belegstufe: erfunden
+      begruendung: Folgt aus dem zugewiesenen Haustyp.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 3
+      text: 3 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 9.3
+      text: Traufhöhe etwa 9.3 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 55
+        firstrichtung_grad: 71.8
+        deckung: ziegel
+      text: Satteldach, 55° Neigung, ziegel.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus Stellung und Richtung der nächsten heutigen Straße
+        (Q0002).
+      quellen:
+      - id: Q0002
+        fundstelle: way 199459293; Straßenachse Schloßgang
+        aussage: Richtung der nächstgelegenen heutigen Straße
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°; Firstrichtung ±20°
+    material:
+      wert:
+        mauer: backstein
+      text: 'Mauerwerk: backstein.'
+      belegstufe: erfunden
+      begruendung: Aus der Darstellungsvorgabe des Haustyps.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
