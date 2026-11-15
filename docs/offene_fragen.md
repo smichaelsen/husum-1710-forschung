@@ -12,6 +12,16 @@ abgehakt und mit Datum und Ergebnis versehen, nicht gelöscht.
       Papers übertragen werden.
 - [ ] **Vorgelegte Entscheidungen E-001 bis E-013** in `docs/entscheidungen.md`
       bestätigen oder verwerfen. Rückfrage vor allem zu E-004 (Prüfung von KI-Einträgen).
+- [ ] **Engine: Unity oder Unreal Engine 5** (Stand 2026-11-15). Die Projektleitung
+      erwägt den Wechsel zu Unreal 5, um das Realismusziel aus E-028 zu erreichen. Die
+      Entscheidung ist vertagt, bis neue Hardware da ist. Auf dem jetzigen Gerät
+      (M1 Pro, 32 GB) fehlt der Plattenplatz. Bis dahin gilt:
+      - Arbeit an der Darstellung geht vorrangig in die engine-neutralen Teile:
+        Blender-Baukasten, Texturen, Darstellungsregeln, Exportformat (FBX und JSON).
+      - In Unity wird nur so viel investiert, wie für Vorschau und Selbsttest nötig ist.
+        Kein Umstieg auf URP.
+      - Vor der Entscheidung baut ein Probestück (Markt vor der Kirche) dieselben Daten
+        in beiden Engines.
 
 ## 2. Quellenbedarf, nach Wirkung geordnet
 
