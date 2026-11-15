@@ -43,6 +43,7 @@ DACH_MATERIAL = {"ziegel": "dach_ziegel", "reet": "dach_reet"}
 BELAG_MATERIAL = {"feldsteinpflaster": ("belag_feldstein", 0.04), "unbefestigt": ("belag_erde", 0.03)}
 BELAG_STANDARD = ("pflaster", 0.035)
 TEXTUR_HERKUNFT = ROOT / "unity/Assets/Husum/Texturen/herkunft.yaml"
+LANDMARKEN_FBX = "Assets/Husum/Generiert/Landmarken"   # von blender/build.py erzeugt
 
 
 def belag_material(attribute):
@@ -183,6 +184,9 @@ class Export:
         self.teile: list[dict] = []
         self.features: list[dict] = []
         self.hindernisse: list[tuple] = []   # (mitte, az, laenge, breite) für die Startplatzsuche
+        self.landmarken: list[dict] = []     # Einzelmodelle aus Blender
+        self.haus_index: set[int] = set()    # Indizes der Häuser in self.hindernisse
+        self.strassen_segmente: list[tuple] = []
         self.meldungen: list[str] = []
 
     def lokal(self, pt):
@@ -234,6 +238,18 @@ class Export:
         L, B, H = m["langhaus_laenge_m"], m["langhaus_breite_m"], m["traufhoehe_m"]
         Lc, Bc = m["chor_laenge_m"], m["chor_breite_m"]
         T, Ht, Hs = m["turm_breite_m"], m["turm_mauerhoehe_m"], m["helm_hoehe_m"]
+        chor = (c[0] + (L / 2 + Lc / 2) * u[0], c[1] + (L / 2 + Lc / 2) * u[1])
+        turm = (c[0] - (L / 2 + T / 2) * u[0], c[1] - (L / 2 + T / 2) * u[1])
+        fbx = ROOT / "unity" / LANDMARKEN_FBX / f"{f['id']}.fbx"
+        if fbx.exists():
+            # Einzelmodell aus Blender: Unity setzt es an den Referenzpunkt (Mitte des Langhauses)
+            self.landmarken.append({"feature_id": f["id"], "fbx": f"{LANDMARKEN_FBX}/{f['id']}.fbx",
+                                    "x": round(c[0], 3), "z": round(c[1], 3), "achse_grad": az})
+            for zentrum, laenge, breite in ((c, L, B), (chor, Lc, Bc), (turm, T, T)):
+                self.hindernisse.append((zentrum, az, laenge, breite))
+            self.kirche_lokal = c
+            self.feature_info(f)
+            return
         neigung = m["dachneigung_grad"]
         mauer = MAUER_MATERIAL["backstein"] if "Backstein" in str(a.get("material", {}).get("wert")) else "mauer_backstein"
 
@@ -277,6 +293,7 @@ class Export:
         mauer = MAUER_MATERIAL.get((a.get("material", {}).get("wert") or {}).get("mauer"), "mauer_backstein")
         self.teil(f, "Mauern", "grundriss", mauer, mauern)
         self.teil(f, "Dach", "dach", DACH_MATERIAL.get(dach.get("deckung"), "dach_ziegel"), dn)
+        self.haus_index.add(len(self.hindernisse))
         self.hindernisse.append((mitte, az, laenge, breite))
         self.feature_info(f)
 
@@ -289,7 +306,9 @@ class Export:
         material, hoehe = belag_material(a)
         n = Netz()
         for linie in linien:
-            band(n, [self.lokal(p) for p in linie], breite, hoehe)
+            lok = [self.lokal(p) for p in linie]
+            band(n, lok, breite, hoehe)
+            self.strassen_segmente += list(zip(lok, lok[1:]))
         self.teil(f, "Straße", "verlauf", material, n, kollider=False)
         self.feature_info(f)
 
@@ -308,8 +327,10 @@ class Export:
 
     # ------------------------------------------------------------------ Start
 
-    def frei(self, p, abstand=1.5):
-        for mitte, az, laenge, breite in self.hindernisse:
+    def frei(self, p, abstand=1.5, nur=None):
+        for i, (mitte, az, laenge, breite) in enumerate(self.hindernisse):
+            if nur is not None and i not in nur:
+                continue
             u, v = achsen(az)
             d = (p[0] - mitte[0], p[1] - mitte[1])
             if abs(d[0] * u[0] + d[1] * u[1]) < laenge / 2 + abstand and abs(d[0] * v[0] + d[1] * v[1]) < breite / 2 + abstand:
@@ -317,16 +338,26 @@ class Export:
         return True
 
     def startpunkt(self):
-        basis = getattr(self, "markt_lokal", (0.0, 0.0))
-        for r in range(0, 120, 3):
-            for k in range(max(1, r // 2)):
-                w = 2 * math.pi * k / max(1, r // 2)
-                p = (basis[0] + r * math.cos(w), basis[1] + r * math.sin(w))
-                if self.frei(p):
-                    ziel = getattr(self, "kirche_lokal", (0.0, 0.0))
-                    blick = math.degrees(math.atan2(ziel[0] - p[0], ziel[1] - p[1]))
-                    return {"x": round(p[0], 2), "z": round(p[1], 2), "blick_grad": round(blick, 1)}
-        return {"x": 0.0, "z": 0.0, "blick_grad": 0.0}
+        """Startpunkt auf einer Straße, 50–90 m von der Kirche, mit freier Sicht auf sie."""
+        ziel = getattr(self, "kirche_lokal", (0.0, 0.0))
+        def sicht(p):
+            for i in range(1, 20):
+                q = (p[0] + (ziel[0] - p[0]) * i / 20, p[1] + (ziel[1] - p[1]) * i / 20)
+                if not self.frei(q, abstand=0.0, nur=self.haus_index):
+                    return False
+            return True
+        kandidaten = []
+        for a, b in self.strassen_segmente:
+            for i in range(11):
+                p = (a[0] + (b[0] - a[0]) * i / 10, a[1] + (b[1] - a[1]) * i / 10)
+                d = math.dist(p, ziel)
+                if 50 <= d <= 90 and self.frei(p, abstand=3.0) and sicht(p):
+                    kandidaten.append((abs(d - 70), p))
+        if not kandidaten:
+            return {"x": 0.0, "z": 0.0, "blick_grad": 0.0}
+        p = min(kandidaten)[1]
+        blick = math.degrees(math.atan2(ziel[0] - p[0], ziel[1] - p[1]))
+        return {"x": round(p[0], 2), "z": round(p[1], 2), "blick_grad": round(blick, 1)}
 
 
 def main() -> int:
@@ -377,6 +408,7 @@ def main() -> int:
         "texturen": [{"material": t["verwendung"], "id": t["id"], "kachel_m": t["kachel_m"]}
                      for t in common.lade_yaml(TEXTUR_HERKUNFT)["texturen"]],
         "features": ex.features,
+        "landmarken": ex.landmarken,
         "teile": ex.teile,
     }
     ziel.parent.mkdir(parents=True, exist_ok=True)
