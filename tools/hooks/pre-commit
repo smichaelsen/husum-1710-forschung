@@ -1,0 +1,4 @@
+#!/bin/sh
+# Vor jedem Commit muss tools/validate.py fehlerfrei laufen (CLAUDE.md, Commits).
+# Aktivieren mit: git config core.hooksPath tools/hooks
+exec uv run --quiet tools/validate.py
