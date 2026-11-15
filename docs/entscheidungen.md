@@ -1,0 +1,170 @@
+# Entscheidungen
+
+Projektentscheidungen mit Datum und Begründung. Einträge mit Status **vorgelegt** hat
+die KI getroffen, um weiterarbeiten zu können. Die Projektleitung bestätigt oder
+verwirft sie. Einträge werden nicht gelöscht; verworfene Entscheidungen bekommen
+den Status **verworfen** und einen Verweis auf die neue Entscheidung.
+
+| Nr. | Datum | Thema | Status |
+|---|---|---|---|
+| E-001 | 2026-11-15 | Gemeinsames Attributschema | vorgelegt |
+| E-002 | 2026-11-15 | Landmarken über `modell`, nicht über `typ` oder Haustyp | vorgelegt |
+| E-003 | 2026-11-15 | Widersprüche mit Fundstelle und Autor | vorgelegt |
+| E-004 | 2026-11-15 | Prüfung von KI-Einträgen über `geprueft_von` | vorgelegt |
+| E-005 | 2026-11-15 | Angabe der Unsicherheit bei Zahlen ohne Quelle | vorgelegt |
+| E-006 | 2026-11-15 | KI-Einträge ohne Quelle nur mit Erfindungsstufe | vorgelegt |
+| E-007 | 2026-11-15 | Features und Attribute werden nicht gelöscht | vorgelegt |
+| E-008 | 2026-11-15 | Alternative Hypothesen im Feld `alternativen` | vorgelegt |
+| E-009 | 2026-11-15 | Format des Quellenregisters | vorgelegt |
+| E-010 | 2026-11-15 | Python-Werkzeuge mit uv, Pre-Commit-Hook | vorgelegt |
+| E-011 | 2026-11-15 | Gewichte und Farben der Belegstufen sind Platzhalter | vorgelegt |
+| E-012 | 2026-11-15 | Anpassungen beim Übernehmen von GEB-0001 | vorgelegt |
+| E-013 | 2026-11-15 | Haustyp-Parameter ohne Zahlen | vorgelegt |
+
+---
+
+## E-001 Gemeinsames Attributschema
+
+**Entscheidung:** Attribut, Quellenreferenz, Autor, Widerspruch, Historien-Eintrag und
+Alternative stehen einmal in `schema/attribut.schema.json`. Feature-, Personen- und
+Statistik-Schema verweisen darauf. Die Datei ist in der Repository-Struktur in
+`CLAUDE.md` ergänzt.
+
+**Begründung:** Features und Personen nutzen laut CLAUDE.md dasselbe Attributformat.
+Wenn es nur einmal definiert ist, können die beiden nicht auseinanderlaufen.
+
+## E-002 Landmarken über `modell`, nicht über `typ` oder Haustyp
+
+**Entscheidung:** Gebäude tragen das Feld `modell: landmarke | parametrisch`.
+`typ` bleibt die funktionale Art (`kirche`, `schloss` …), wie im Beispiel. Nur
+parametrische Gebäude haben das Attribut `haustyp` mit einer ID aus
+`schema/haustypen.yaml`. `modell` hat keine Belegstufe.
+
+**Begründung:** CLAUDE.md nennt `typ: landmarke`, das Beispiel `typ: kirche`.
+Beides in `typ` geht nicht. Ob ein Gebäude als Einzelmodell gebaut wird, ist eine
+Modellierungsentscheidung und keine historische Aussage, deshalb hat sie keine
+Belegstufe. Typ und Stellung eines Gebäudes bleiben dagegen historische Aussagen mit
+Belegstufe.
+
+## E-003 Widersprüche mit Fundstelle und Autor
+
+**Entscheidung:** Ein Eintrag unter `widersprueche` hat `quelle`, `fundstelle`,
+`aussage`, `bewertung` und `autor` (Pflicht) sowie optional `wert` und `erfasst_am`.
+
+**Abweichung vom Beispiel:** Dort fehlen `fundstelle` und `autor`.
+
+**Begründung:** Nach Regel 3 braucht jede Quellenreferenz eine Fundstelle, auch eine
+widersprechende. Die Bewertung ist eine Schlussfolgerung (Paradaten), also muss ihr
+Urheber erkennbar sein.
+
+## E-004 Prüfung von KI-Einträgen über `geprueft_von`
+
+**Entscheidung:** Für `pruefstatus: geprueft` gilt:
+- Ist der Autor ein Mensch, gilt er selbst als Prüfer (so wie im Beispiel `beispiel_nach_update`).
+- Ist der Autor eine KI, braucht das Attribut `geprueft_von: {typ: mensch, name: …}`,
+  optional mit `geprueft_am`.
+
+**Begründung:** Laut CLAUDE.md prüft `validate.py`: „KI-Autoren haben keinen
+`pruefstatus: geprueft`.“ Wörtlich genommen ließe sich ein KI-Eintrag dann nie
+prüfen, ohne den Autor zu überschreiben. Das widerspräche Regel 4 (Autor = Urheber
+der Erfindung). Mit `geprueft_von` bleibt der Autor erhalten, und die Prüfung ist
+trotzdem einem Menschen zugeordnet.
+
+**Frage an die Projektleitung:** Ist das so gemeint, oder soll ein KI-Eintrag bei der
+Prüfung neu von einem Menschen erfasst werden?
+
+## E-005 Angabe der Unsicherheit bei Zahlen ohne Quelle
+
+**Entscheidung:** Enthält ein Wert ohne Quelle eine Zahl, verlangt der Validator
+- eine Erfindungsstufe (`historisch_erfunden` oder `erfunden`) und
+- eine Unsicherheit, entweder als Attributfeld `unsicherheit` oder als Schlüssel
+  mit `unsicherheit` im Namen innerhalb des Werts (wie `hoehe_unsicherheit_m` im Beispiel).
+
+**Begründung:** Regel 6.
+
+## E-006 KI-Einträge ohne Quelle nur mit Erfindungsstufe
+
+**Entscheidung:** Ein Attribut mit KI-Autor und ohne Quellenreferenz darf nur
+`historisch_erfunden` oder `erfunden` sein. Der Validator meldet sonst einen Fehler.
+
+**Begründung:** Regel 2. Ohne Quelle stammt der Inhalt aus dem Weltwissen. Will die
+KI `wahrscheinlich` vergeben (z. B. wegen eines Vergleichsbaus), muss sie die
+stützende Quelle referenzieren.
+
+## E-007 Features und Attribute werden nicht gelöscht
+
+**Entscheidung:** Der Validator vergleicht mit dem letzten Commit (`HEAD`). Fehler sind:
+- ein verschwundenes Feature, eine verschwundene Person oder Statistik,
+- ein entferntes Attribut,
+- ein gelöschter oder veränderter Historien-Eintrag,
+- ein geänderter `wert`, ohne dass die Historie gewachsen ist.
+
+Ändert sich nur die Belegstufe ohne Historien-Eintrag, gibt es eine Warnung.
+Was im Stichjahr nicht existiert, wird über `existenz_stichjahr: false`
+ausgeschlossen und nicht gelöscht. Außerdem meldet der Validator jede Änderung an
+bereits committeten Dateien unter `quellen/dateien/` (Regel 10).
+
+**Begründung:** Regel 7 („Nichts geht verloren“) und die Vorgabe, IDs nie
+wiederzuverwenden.
+
+## E-008 Alternative Hypothesen im Feld `alternativen`
+
+**Entscheidung:** Ein Attribut kann optional `alternativen` haben: konkurrierende
+Werte mit eigener Belegstufe, Begründung, eigenen Quellen und eigenem Autor.
+
+**Begründung:** Die Extended Matrix verlangt, alternative Hypothesen nebeneinander
+darzustellen. `widersprueche` hält Quellenkonflikte fest, `alternativen` dagegen
+gleichrangige Deutungen, etwa zwei mögliche Turmformen.
+
+## E-009 Format des Quellenregisters
+
+**Entscheidung:** Das Format folgt dem Beispiel (`typ`, `titel`, `urheber`,
+`datierung`, `bezugszeit`, `standort`, `zuverlaessigkeit`, `anmerkung`,
+`erfasst_von`). Ergänzt sind optional `kurztitel`, `dateien`, `exzerpt` und
+`erfasst_am`. `erfasst_von.typ` muss `mensch` sein.
+
+`bezugszeit` sollte maschinenlesbar sein (`"1651"` oder `"1648-1652"`), damit der
+Validator Regel 9 prüfen kann. Freie Angaben wie „um 1650“ sind erlaubt, erzeugen
+aber eine Warnung.
+
+**Begründung:** Regel 1 (nur Menschen legen Quellen an) und Regel 9.
+
+## E-010 Python-Werkzeuge mit uv, Pre-Commit-Hook
+
+**Entscheidung:** Die Abhängigkeiten (`pyyaml`, `jsonschema`) stehen in
+`pyproject.toml`, aufgerufen wird mit `uv run tools/validate.py`. Der Hook
+`tools/hooks/pre-commit` startet den Validator vor jedem Commit. Er muss pro Klon
+einmal aktiviert werden: `git config core.hooksPath tools/hooks`.
+
+**Begründung:** Damit sind die Umgebungen reproduzierbar, und die Commit-Regel
+(„Vor jedem Commit muss `tools/validate.py` fehlerfrei laufen“) wird erzwungen.
+
+## E-011 Gewichte und Farben der Belegstufen sind Platzhalter
+
+**Entscheidung:** `schema/belegstufen.yaml` enthält je Stufe ein `gewicht` (1,0 /
+0,66 / 0,33 / 0) für den gewichteten Gesamtwert im Report und eine `farbe` für den
+Belegstufen-Modus.
+
+**Begründung:** Die Skala von Apollonio et al. sieht einen gewichteten Gesamtwert
+vor. Die Werte sind nicht abgestimmt und werden mit dem Wechsel der Skala ersetzt.
+
+## E-012 Anpassungen beim Übernehmen von GEB-0001
+
+**Entscheidung:** Beim Übernehmen aus `husum1700_schema_beispiel.yaml` wurde
+- `existenz_1700` in `existenz_stichjahr` umbenannt (laut CLAUDE.md),
+- `text` dieses Attributs von „steht um 1700“ zu „steht im Stichjahr“ geändert,
+- `modell: landmarke` ergänzt (E-002).
+
+Die Beispieldatei liegt unverändert, nur mit einem Kopfkommentar versehen, unter
+`docs/husum1700_schema_beispiel.yaml`.
+
+**Begründung:** Feldnamen und Texte sollen jahresneutral sein.
+
+## E-013 Haustyp-Parameter ohne Zahlen
+
+**Entscheidung:** In `schema/haustypen.yaml` sind alle Maß-Grenzen `null`. Belegt sind
+nur die Geschosszahlen aus der Tabelle in CLAUDE.md. Die Liste trägt als Ganzes
+`historisch_erfunden`, Autor ist die Projektleitung.
+
+**Begründung:** Regel 6. Die Grenzen werden mit Quellen (Ansichten, Kataster,
+Vergleichsbauten) gefüllt.

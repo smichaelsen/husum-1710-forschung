@@ -376,6 +376,18 @@ Für jede neu gelieferte Quelle:
 
 ---
 
+## Werkzeuge
+
+```sh
+uv run tools/validate.py              # Schema und harte Regeln, vergleicht mit HEAD
+uv run tools/validate.py --streng     # Warnungen zählen als Fehler
+uv run tools/report.py                # Belegstufen-Statistik und Lücken (Markdown)
+uv run tools/report.py --vergleich REF  # Vorher/Nachher für docs/changelog.md
+git config core.hooksPath tools/hooks # einmal pro Klon: validate.py vor jedem Commit
+```
+
+---
+
 ## Commits
 
 - Ein Commit pro logischer Änderung (eine Quelle eingearbeitet, ein Feature angelegt …).

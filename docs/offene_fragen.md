@@ -1,0 +1,81 @@
+# Offene Fragen
+
+Fragen an die Projektleitung, Lücken und Quellenbedarf. Erledigte Fragen werden
+abgehakt und mit Datum und Ergebnis versehen, nicht gelöscht.
+
+## 1. Grundsatzentscheidungen
+
+- [ ] **Stichjahr 1700 oder 1710.** Vorläufig 1700 (`projekt.yaml`). Die Entscheidung
+      soll fallen, sobald erste Karten und Stadtansichten vorliegen.
+- [ ] **Belegstufen-Skala:** Wechsel auf Apollonio et al., in welcher Feinheit
+      (7, 5 oder 3)? Die Stufentexte und das Flussdiagramm müssen aus den Grafiken des
+      Papers übertragen werden.
+- [ ] **Vorgelegte Entscheidungen E-001 bis E-013** in `docs/entscheidungen.md`
+      bestätigen oder verwerfen. Rückfrage vor allem zu E-004 (Prüfung von KI-Einträgen).
+
+## 2. Quellenbedarf, nach Wirkung geordnet
+
+Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
+`docs/quellen_vorschlaege.md`.
+
+| # | Quelle | Schließt Lücken bei | Betroffen |
+|---|---|---|---|
+| 1 | **Stadtplan** um 1650–1750, georeferenzierbar | Straßenverlauf, Lage aller Features, Hafen, Au, Schloss und Gräben, Bebauungsgrenzen | alle `lage`- und `verlauf`-Attribute (derzeit 28 mit Lücken) |
+| 2 | **Stadtansicht** (Vogelschau oder Profil von See) | Silhouette, Turm und Helm der Marienkirche, Schlosstürme, Haustypen und Stellung der Häuser | GEB-0001 `turm`, `bautyp`; GEB-0002 `bautyp`; künftige `haustyp` und `stellung` |
+| 3 | **Älteste Katasterkarte** (auch 19. Jh.) | Parzellen der Innenstadt, damit Hausbreiten; kann Parzellen als `wahrscheinlich` belegen | alle künftigen `parzelle`-Attribute |
+| 4 | **Krafft, Kirchen- und Schulhistorie (1723)** | Marienkirche (Bau, Ausstattung), Lateinschule (Gebäude, Lage), Geistliche und Lehrer als belegte Personen | GEB-0001, GEB-0005, Personen |
+| 5 | **Einwohnerzahl, Haushalte, Berufe** nahe am Stichjahr (Steuerlisten, Bürgerbuch, Zählungen) | Grundlage für `npc_generator.py` | `/statistik/` (noch leer) |
+| 6 | **Kirchenbücher St. Marien** | belegte Personen, Familien, Berufe, Namen der Region für generierte NPCs | `/personen/` (noch leer) |
+| 7 | **Baugeschichte des Schlosses** | Gestalt um 1700/1710 im Unterschied zum heutigen Zustand, Torhaus, Garten, Gräben | GEB-0002, GEB-0003, GEL-0001, WAS-0006 |
+| 8 | **Deich- und Sielakten / Deichkarten** | Verlauf des Seedeichs, Existenz und Lage eines Siels, Hafenzufahrt | WAS-0003, WAS-0004, WAS-0005 |
+
+## 3. Zu prüfende KI-Annahmen
+
+Alles in der Featureliste stammt aus dem KI-Weltwissen. Diese Annahmen wiegen am
+schwersten oder sind am unsichersten:
+
+- [ ] Marienkirche: Abbruch erst 1807 (also im Stichjahr vorhanden), gotische
+      Hallenkirche, Westturm mit Spitzhelm als Seezeichen, Lage im Bereich des heutigen
+      Marktes bzw. der heutigen Marienkirche.
+- [ ] Schloss: Bauzeit im späten 16. Jahrhundert; Nutzung im Stichjahr (Amtssitz?
+      Witwensitz?); wie stark sich das Bild um 1700 vom heutigen unterscheidet.
+- [ ] Torhaus des Schlosses: steht es im Stichjahr? Wo genau liegt es?
+- [ ] Rathaus: Lage an der Großstraße, Bau aus dem frühen 17. Jahrhundert.
+- [ ] Lateinschule: hat sie ein eigenes Gebäude, und wo steht es?
+- [ ] Kloster zum Ritter St. Jürgen: Bestehen, Lage und Gebäude im Stichjahr; der
+      genaue Name ist ungeprüft.
+- [ ] Straßennamen: Gelten die heutigen Namen (Großstraße, Krämerstraße, Norderstraße,
+      Süderstraße, Hohle Gasse, Wasserreihe, Schiffbrücke, Neustadt, Osterende, Zingel)
+      schon im Stichjahr? Gibt es die Straßenzüge überhaupt schon?
+- [ ] Neustadt: Wann wurde dieser Teil angelegt, und gehört er im Stichjahr zum
+      bebauten Stadtgebiet?
+- [ ] Hafen: Lage und Ausdehnung, Kaianlagen, Packhäuser.
+- [ ] Siel oder Schleuse an der Mündung der Au: Gab es eines? Diese Annahme ist nur
+      funktional erschlossen.
+- [ ] Brücken über die Au: wie viele, wo, aus welchem Material?
+- [ ] **Befestigung:** Meines Wissens hatte Husum keine Stadtmauer. Deshalb gibt es
+      kein Feature dafür. Bitte bestätigen. Gab es Tore, Schlagbäume oder Gräben an den
+      Ausfallstraßen?
+- [ ] Fehlende Features: Wassermühle, Armenhaus, Pastorat, Zollhaus, Werften,
+      Fischerhäuser am Hafen, Hospital, Gasthäuser, Galgenplatz? Jedes davon erst
+      anlegen, wenn eine Quelle oder ein konkreter Hinweis vorliegt.
+
+## 4. Unterschiede zwischen 1700 und 1710
+
+Hierher gehören Attribute, die sich zwischen den beiden Kandidaten nachweislich
+unterscheiden. Bisher ist keines belegt. Hinweise aus CLAUDE.md, die noch eine Quelle
+brauchen:
+
+- [ ] Johann Melchior Krafft als Archidiakon in Husum (1710; und 1700?).
+- [ ] Henning Friedrich von Bassewitz als Amtmann im Schloss (1710; wer ist es 1700?).
+- [ ] Bauliche Veränderungen zwischen 1700 und 1710 (Brände, Neubauten, Deichbrüche,
+      Sturmfluten)?
+
+## 5. Schema und Werkzeuge
+
+- [ ] `tools/export_unity.py` und `tools/npc_generator.py` sind erst für Phase 3 bzw.
+      sobald Statistiken vorliegen geplant und noch nicht geschrieben.
+- [ ] Personen: Für Krafft und Bassewitz noch keine Einträge anlegen, solange keine
+      Quelle im Register steht? (Vorschlag: ja, warten.)
+- [ ] Koordinaten: Alle Geometrien sind `null`, bis eine georeferenzierte Karte in
+      QGIS vorliegt. `gis/husum1700.qgz` ist noch nicht angelegt.
