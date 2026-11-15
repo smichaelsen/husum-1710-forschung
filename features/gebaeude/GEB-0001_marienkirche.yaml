@@ -1,191 +1,352 @@
 feature:
   id: GEB-0001
   typ: kirche
-  name: "Marienkirche (alte Kirche St. Marien)"
+  name: Marienkirche (alte Kirche St. Marien)
   modell: landmarke
   schema_version: 0.1
-
-  # Zusammenfassender Text für Menschen. Wird aus den Attribut-Texten
-  # erzeugt oder von Hand geschrieben. Die Belegstufen gelten pro Attribut.
-  beschreibung: >
-    Gotische Backsteinkirche am Markt, Hauptkirche der Stadt. Ein hoher
-    Westturm dient den Seeleuten als Landmarke. Das Kirchhofgelände ist
-    ummauert.
-
+  beschreibung: 'Gotische Backsteinkirche am Markt, Hauptkirche der Stadt: Hallenlanghaus mit hohem Westturm
+    und Spitzhelm, basilikaler Chor, Dachreiter mit Zwiebelhaube. 1807–09 abgebrochen (unbelegt).'
   attribute:
-
     existenz_stichjahr:
       wert: true
-      text: "Die Kirche steht im Stichjahr; abgerissen wird sie erst 1807."
+      text: Die Kirche steht im Stichjahr; abgerissen wird sie erst 1807.
       belegstufe: erfunden
-      begruendung: "KI-Weltwissen, Quelle ausstehend"
+      begruendung: KI-Weltwissen, Quelle ausstehend
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
-
     lage:
       wert:
-        referenzpunkt: [503397.7, 6036606.9]   # [E, N] in EPSG:25832, Mitte des Langhauses
-        beschreibung: "am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche"
-      text: >
-        Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht.
-        Als Referenzpunkt (Mitte des Langhauses) dient der Schwerpunkt der heutigen Kirche.
+        referenzpunkt: [503376.9, 6036601.5]
+        beschreibung: am Markt; Westturm etwa am heutigen Tinebrunnen, Chor im Bereich der heutigen Kirche
+      text: Die Kirche steht am Markt. Der Westturm steht etwa dort, wo heute der Tinebrunnen steht; Langhaus
+        und Chor reichen nach Osten über den Platz der heutigen Kirche. Referenzpunkt ist die Mitte des
+        Langhauses.
       belegstufe: erfunden
-      begruendung: >
-        KI-Weltwissen, Quelle ausstehend: Die alte Kirche stand am Platz der heutigen.
-        Der Referenzpunkt ist der Schwerpunkt der heutigen Kirche aus Q0002. Q0001 zeigt
-        die Kirche dort, wo Norder- und Suderstraße im Westen zusammenlaufen; das passt
-        dazu, ist aber noch nicht eingearbeitet.
+      begruendung: 'KI-Weltwissen und unregistrierte Hinweise, Quelle ausstehend: Laut Gemeindeseite stand
+        der alte Turm am Platz des Tinebrunnens; laut Wikipedia ist die heutige Kirche etwa halb so groß
+        wie die alte, der Marktplatz entstand vor ihrer Westfassade, und Teile des alten Fundaments wurden
+        wiederverwendet (Georadar 2006, nach Iben). Position des Brunnens aus Q0003.'
       quellen:
-        - id: Q0002
-          fundstelle: "way 26216987"
-          aussage: "Grundriss der heutigen Marienkirche; Schwerpunkt E 503397.7, N 6036606.9"
-      unsicherheit: "±30 m"
+      - id: Q0003
+        fundstelle: node 253257724
+        aussage: Lage des Tinebrunnens (Asmussen-Woldsen-Denkmal) E 503348.4, N 6036593.9
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
       historie:
-        - wert:
-            referenzpunkt: null
-            beschreibung: "am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche"
-          text: "Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht."
-          belegstufe: erfunden
-          begruendung: "KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen"
-          quellen: []
-          autor: {typ: ki, name: claude-opus-5-5}
-          erfasst_am: 2026-11-15
-          ersetzt_am: 2026-11-15
-          ersetzt_von: {typ: ki, name: claude-opus-5-5}
-          grund: "Referenzpunkt für den Low-Fi-Build aus Q0002 gesetzt"
+      - wert:
+          referenzpunkt: null
+          beschreibung: am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche
+        text: Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Referenzpunkt für den Low-Fi-Build aus Q0002 gesetzt
+      - wert:
+          referenzpunkt: [503397.7, 6036606.9]
+          beschreibung: am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche
+        text: 'Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht. Als Referenzpunkt
+          (Mitte des Langhauses) dient der Schwerpunkt der heutigen Kirche.
 
+          '
+        belegstufe: erfunden
+        begruendung: 'KI-Weltwissen, Quelle ausstehend: Die alte Kirche stand am Platz der heutigen. Der
+          Referenzpunkt ist der Schwerpunkt der heutigen Kirche aus Q0002. Q0001 zeigt die Kirche dort,
+          wo Norder- und Suderstraße im Westen zusammenlaufen; das passt dazu, ist aber noch nicht eingearbeitet.
+
+          '
+        quellen:
+        - id: Q0002
+          fundstelle: way 26216987
+          aussage: Grundriss der heutigen Marienkirche; Schwerpunkt E 503397.7, N 6036606.9
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Westturm an den Tinebrunnen gelegt (Hinweise auf die Größe der alten Kirche)
+      unsicherheit: ±25 m
     abmessungen:
       wert:
-        achse_grad: 75             # Azimut der Längsachse (0 = Nord)
-        langhaus_laenge_m: 42
-        langhaus_breite_m: 20
-        traufhoehe_m: 12
+        achse_grad: 75
+        langhaus_laenge_m: 48
+        langhaus_breite_m: 30
+        traufhoehe_m: 13
         dachneigung_grad: 55
-        chor_laenge_m: 12
-        chor_breite_m: 13
-        turm_breite_m: 9
-        turm_mauerhoehe_m: 26
-        helm_hoehe_m: 24
-      text: >
-        Darstellungswerte für den Low-Fi-Build: Langhaus 42 × 20 m, Traufe 12 m,
-        Chor 12 × 13 m im Osten, Westturm 9 m breit, Mauerwerk 26 m, Helm 24 m.
+        chor_laenge_m: 30
+        chor_breite_m: 26
+        chor_mittelschiff_breite_m: 16
+        chor_obergaden_traufhoehe_m: 21
+        chor_seitenschiff_traufhoehe_m: 11
+        chor_dachneigung_grad: 60
+        turm_breite_m: 11
+        turm_mauerhoehe_m: 34
+        helm_hoehe_m: 46
+        dachreiter_hoehe_m: 14
+      text: 'Darstellungswerte für das Blender-Modell: Hallenlanghaus 48 × 30 m, Traufe 13 m; basilikaler
+        Chor 30 × 26 m mit Obergaden (Traufe 21 m) und Seitenschiffen (Traufe 11 m); Westturm 11 m breit,
+        Mauerwerk 34 m, Helm 46 m (gesamt 80 m); Dachreiter 14 m.'
       belegstufe: erfunden
-      begruendung: >
-        Lückenfüller für die Darstellung, keine Maßquelle (Regel 6). Die Achse folgt der
-        heutigen Kirche (Q0002), also etwa geostet. Die Turmhöhe ist grob an die
-        Proportion in der Ansicht von Q0001 angelehnt: Turm mit Helm etwa 3,5- bis 4-mal
-        so hoch wie die Traufe des Langhauses (Schätzung nach Augenmaß).
+      begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle (Regel 6). Gliederung und Proportionen
+        nach Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“, nicht
+        registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend. Turmhöhe als Kompromiss: Q0001
+        legt etwa 3,5–4× Traufhöhe nahe (≈ 50 m), der Hinweis „zuletzt fast hundert Meter“ (Wikipedia,
+        nicht registriert) betrifft einen späteren Zustand. Achse wie die heutige Kirche (Q0002).'
       quellen:
+      - id: Q0001
+        fundstelle: Ansicht oben rechts, Kirche um x 2470–2670, y 90–430 px
+        aussage: Kirche mit sehr hohem, schlankem Turm mit Spitzhelm; Turm etwa 3,5–4× Traufhöhe des Langhauses
+      - id: Q0002
+        fundstelle: way 26216987
+        aussage: Längsachse der heutigen Kirche etwa 75°
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie:
+      - wert:
+          achse_grad: 75
+          langhaus_laenge_m: 42
+          langhaus_breite_m: 20
+          traufhoehe_m: 12
+          dachneigung_grad: 55
+          chor_laenge_m: 12
+          chor_breite_m: 13
+          turm_breite_m: 9
+          turm_mauerhoehe_m: 26
+          helm_hoehe_m: 24
+        text: 'Darstellungswerte für den Low-Fi-Build: Langhaus 42 × 20 m, Traufe 12 m, Chor 12 × 13 m
+          im Osten, Westturm 9 m breit, Mauerwerk 26 m, Helm 24 m.
+
+          '
+        belegstufe: erfunden
+        begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle (Regel 6). Die Achse folgt der
+          heutigen Kirche (Q0002), also etwa geostet. Die Turmhöhe ist grob an die Proportion in der Ansicht
+          von Q0001 angelehnt: Turm mit Helm etwa 3,5- bis 4-mal so hoch wie die Traufe des Langhauses
+          (Schätzung nach Augenmaß).
+
+          '
+        quellen:
         - id: Q0001
-          fundstelle: "Ansicht oben rechts, Kirche um x 2470–2670, y 90–430 px"
-          aussage: "Kirche mit sehr hohem, schlankem Turm mit Spitzhelm; Turm etwa 3,5–4× Traufhöhe des Langhauses"
+          fundstelle: Ansicht oben rechts, Kirche um x 2470–2670, y 90–430 px
+          aussage: Kirche mit sehr hohem, schlankem Turm mit Spitzhelm; Turm etwa 3,5–4× Traufhöhe des
+            Langhauses
         - id: Q0002
-          fundstelle: "way 26216987"
-          aussage: "Längsachse der heutigen Kirche etwa 75°"
+          fundstelle: way 26216987
+          aussage: Längsachse der heutigen Kirche etwa 75°
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Gliederung und Maße für das Blender-Einzelmodell überarbeitet
       unsicherheit:
         achse_grad: 15
-        langhaus_laenge_m: 12
-        langhaus_breite_m: 6
+        langhaus_laenge_m: 15
+        langhaus_breite_m: 8
         traufhoehe_m: 4
         dachneigung_grad: 10
-        chor_laenge_m: 6
-        chor_breite_m: 5
+        chor_laenge_m: 10
+        chor_breite_m: 8
+        chor_mittelschiff_breite_m: 4
+        chor_obergaden_traufhoehe_m: 5
+        chor_seitenschiff_traufhoehe_m: 3
+        chor_dachneigung_grad: 10
         turm_breite_m: 3
         turm_mauerhoehe_m: 10
-        helm_hoehe_m: 12
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-
+        helm_hoehe_m: 20
+        dachreiter_hoehe_m: 6
     grundriss:
       wert:
-        polygon: null              # Liste von [E, N]
-        ausrichtung: "geostet"
-        gliederung: "Langhaus mit Chor, Westturm"
-      text: "Geostetes Langhaus mit Chor im Osten und Turm im Westen."
+        polygon: null
+        ausrichtung: geostet
+        gliederung: Langhaus mit Chor, Westturm
+      text: Geostetes Langhaus mit Chor im Osten und Turm im Westen.
       belegstufe: historisch_erfunden
-      begruendung: >
-        Die Ostung und der Westturm sind bei gotischen Stadtkirchen der Region
-        die Regel. Grundriss und Maße dieser Kirche sind nicht belegt.
+      begruendung: 'Die Ostung und der Westturm sind bei gotischen Stadtkirchen der Region die Regel.
+        Grundriss und Maße dieser Kirche sind nicht belegt.
+
+        '
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
-
     bautyp:
-      wert: "gotische Hallenkirche"
-      text: "Gotische Kirche, vermutlich als Hallenkirche angelegt."
+      wert: Hallenlanghaus mit basilikalem Chor
+      text: Langhaus als Halle unter einem großen Satteldach; höherer Chor mit Obergaden und niedrigeren
+        Seitenschiffen.
       belegstufe: erfunden
-      begruendung: "KI-Weltwissen, Quelle ausstehend"
+      begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
+        nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
-
+      historie:
+      - wert: gotische Hallenkirche
+        text: Gotische Kirche, vermutlich als Hallenkirche angelegt.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Gliederung nach Hinweis V-016
     material:
       wert:
-        mauerwerk: "Backstein, rot"
-        dach: "Ziegel"             # Alternative: Kupfer oder Blei am Turm
-      text: "Rotes Backsteinmauerwerk, Ziegeldach."
+        mauerwerk: Backstein, rot
+        dach: Ziegel
+      text: Rotes Backsteinmauerwerk, Ziegeldach.
       belegstufe: historisch_erfunden
-      begruendung: "Backsteingotik ist im Nordseeraum üblich; das Dachmaterial ist unbelegt."
+      begruendung: Backsteingotik ist im Nordseeraum üblich; das Dachmaterial ist unbelegt.
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0001
+        fundstelle: Ansicht oben rechts, Kirchendach um x 2480–2670, y 270–380 px
+        aussage: Das Kirchendach ist blau koloriert (Schiefer oder Blei?), nicht ziegelrot.
+        wert:
+          dach: blau (Schiefer oder Blei?)
+        bewertung: Die Kolorierung des Digitalisats ist nicht sicher zeitgenössisch (Q0001 ist ein Internetfund).
+          Der Wert „Ziegel“ bleibt vorerst stehen; eine Quelle zur Dachdeckung wird gebraucht.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
       historie: []
-
     turm:
       wert:
-        hoehe_m: null              # bewusst leer: keine Zahl ohne Quelle
-        helmform: "spitzer Helm"
+        hoehe_m: null
+        helmform: hoher, schlanker Spitzhelm
         funktion_landmarke: true
-      text: "Hoher Westturm mit spitzem Helm, von See aus sichtbar."
-      belegstufe: erfunden
-      begruendung: "KI-Weltwissen, Quelle ausstehend; die Höhe muss aus einer Stadtansicht abgeleitet werden"
-      quellen: []
+      text: Westturm mit hohem, schlankem Spitzhelm, das höchste Bauwerk der Stadt. Die Höhe ist unbelegt.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt Turm und Spitzhelm deutlich über der Stadt. Q0001 zeigt den Zustand 1651;
+        Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Ansicht oben rechts, Turm um x 2470–2500, y 90–430 px
+        aussage: sehr hoher, schlanker Turm mit Spitzhelm
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
-
+      historie:
+      - wert:
+          hoehe_m: null
+          helmform: spitzer Helm
+          funktion_landmarke: true
+        text: Hoher Westturm mit spitzem Helm, von See aus sichtbar.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; die Höhe muss aus einer Stadtansicht abgeleitet
+          werden
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hochstufung durch Q0001; Helmform präzisiert
+      alternativen:
+      - wert:
+          helmform: geschweifter Achteckhelm mit offener Laterne und Zwiebelhauben
+        text: 'Zustand vor dem Abbruch: kürzerer, unten geschweifter Helm mit barocker Laterne.'
+        belegstufe: erfunden
+        begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
+          nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend. Wann der Helm diese
+          Form bekam (vor oder nach dem Stichjahr), ist offen; die Turmspitze wurde laut Wikipedia mehrfach
+          nach Sturm und Blitz in neuer Form wiederaufgebaut (Laß 1752, V-017).
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
     kirchhof:
       wert:
-        einfriedung: "Backsteinmauer"
-        nutzung: "Begräbnisplatz"
-      text: "Ummauerter Kirchhof, der als Friedhof genutzt wird."
+        einfriedung: Backsteinmauer
+        nutzung: Begräbnisplatz
+      text: Ummauerter Kirchhof, der als Friedhof genutzt wird.
       belegstufe: historisch_erfunden
-      begruendung: "Innerstädtische Kirchhöfe als Begräbnisplätze waren um 1700 üblich."
+      begruendung: Innerstädtische Kirchhöfe als Begräbnisplätze waren um 1700 üblich.
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
-
     fassade_details:
       wert:
-        fenster: "Spitzbogenfenster, Bleiverglasung"
-        portal: "Westportal im Turm"
-      text: "Spitzbogige, bleiverglaste Fenster; der Haupteingang liegt im Turm."
+        fenster: Spitzbogenfenster, Bleiverglasung
+        portal: Westportal im Turm
+      text: Spitzbogige, bleiverglaste Fenster; der Haupteingang liegt im Turm.
       belegstufe: erfunden
-      begruendung: "Gattungstypischer Lückenfüller für die Darstellung."
+      begruendung: Gattungstypischer Lückenfüller für die Darstellung.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    dachreiter:
+      wert:
+        vorhanden: true
+        form: offene Laterne mit Zwiebelhaube
+        lage: auf dem First am Übergang von Langhaus zu Chor
+      text: Dachreiter mit Zwiebelhaube auf dem Kirchendach.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt neben dem Turm einen kleineren Aufsatz mit Zwiebelhaube auf dem Dach. Die
+        Lage am Übergang Langhaus/Chor folgt dem Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle
+        Kirke i Husum (nedrevet 1807.)“, nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle
+        ausstehend. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Ansicht oben rechts, um x 2580–2600, y 200–330 px
+        aussage: kleiner Turmaufsatz mit Zwiebelhaube auf dem Kirchendach
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    oeffnungen:
+      wert:
+        fensterform: spitzbogig
+        langhaus_fenster_je_seite: 6
+        chor_fenster_unten_je_seite: 3
+        obergaden_fenster_je_seite: 4
+        turm_schallarkaden: 2
+        portale:
+        - Westportal im Turm
+        - Südportal im Langhaus
+        - Südportal im Chor
+      text: 'Spitzbogenfenster: sechs je Langhausseite, drei unten und vier im Obergaden je Chorseite;
+        Portale im Turm sowie an der Südseite von Langhaus und Chor.'
+      belegstufe: erfunden
+      begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
+        nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Anzahl je ±2
+    strebepfeiler:
+      wert:
+        chor: true
+        langhaus: vereinzelt
+      text: Strebepfeiler am Chor, am Langhaus nur vereinzelt.
+      belegstufe: erfunden
+      begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
+        nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
