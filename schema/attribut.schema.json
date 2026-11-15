@@ -10,10 +10,18 @@
     },
     "autor": {
       "type": "object",
-      "required": ["typ", "name"],
+      "required": [
+        "typ",
+        "name"
+      ],
       "additionalProperties": false,
       "properties": {
-        "typ": {"enum": ["mensch", "ki"]},
+        "typ": {
+          "enum": [
+            "mensch",
+            "ki"
+          ]
+        },
         "name": {
           "type": "string",
           "minLength": 1,
@@ -24,10 +32,17 @@
     },
     "quellenreferenz": {
       "type": "object",
-      "required": ["id", "fundstelle", "aussage"],
+      "required": [
+        "id",
+        "fundstelle",
+        "aussage"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": {"type": "string", "pattern": "^Q\\d{4}$"},
+        "id": {
+          "type": "string",
+          "pattern": "^Q\\d{4}$"
+        },
         "fundstelle": {
           "type": "string",
           "minLength": 1,
@@ -43,47 +58,129 @@
     },
     "widerspruch": {
       "type": "object",
-      "required": ["beschreibung", "bewertung", "autor", "erfasst_am"],
+      "required": [
+        "quelle",
+        "fundstelle",
+        "aussage",
+        "bewertung",
+        "autor"
+      ],
       "additionalProperties": false,
       "properties": {
-        "beschreibung": {"type": "string", "minLength": 1},
-        "quellen": {"type": "array", "items": {"$ref": "#/$defs/quellenreferenz"}},
-        "werte": {"type": "array", "description": "Die konkurrierenden Werte."},
-        "bewertung": {"type": "string", "minLength": 1},
-        "autor": {"$ref": "#/$defs/autor"},
-        "erfasst_am": {"$ref": "#/$defs/datum"}
+        "quelle": {
+          "type": "string",
+          "pattern": "^Q\\d{4}$",
+          "description": "Quelle, die dem gewählten Wert widerspricht."
+        },
+        "fundstelle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aussage": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Was die Quelle abweichend zeigt oder sagt."
+        },
+        "wert": {
+          "description": "Optional: der abweichende Wert in strukturierter Form."
+        },
+        "bewertung": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Bewertung des Widerspruchs und warum der gewählte Wert trotzdem gilt."
+        },
+        "autor": {
+          "$ref": "#/$defs/autor",
+          "description": "Wer den Widerspruch erfasst und bewertet hat."
+        },
+        "erfasst_am": {
+          "$ref": "#/$defs/datum"
+        }
       },
-      "x-cidoc-crm": "I1 Argumentation mit konkurrierenden I2 Belief"
+      "x-cidoc-crm": "I1 Argumentation mit konkurrierendem I2 Belief"
     },
     "historieneintrag": {
       "type": "object",
-      "required": ["datum", "wert", "belegstufe", "autor", "grund"],
+      "required": [
+        "wert",
+        "belegstufe",
+        "autor",
+        "ersetzt_am",
+        "grund"
+      ],
       "additionalProperties": false,
       "properties": {
-        "datum": {"$ref": "#/$defs/datum"},
         "wert": {},
-        "text": {"type": "string"},
-        "belegstufe": {"type": "string"},
-        "begruendung": {"type": "string"},
-        "quellen": {"type": "array", "items": {"$ref": "#/$defs/quellenreferenz"}},
-        "autor": {"$ref": "#/$defs/autor", "description": "Autor des ersetzten Werts."},
-        "grund": {"type": "string", "minLength": 1, "description": "Warum der Wert ersetzt wurde."},
-        "ersetzt_von": {"$ref": "#/$defs/autor"}
+        "text": {
+          "type": "string"
+        },
+        "belegstufe": {
+          "type": "string"
+        },
+        "begruendung": {
+          "type": "string"
+        },
+        "quellen": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quellenreferenz"
+          }
+        },
+        "autor": {
+          "$ref": "#/$defs/autor",
+          "description": "Autor des ersetzten Werts."
+        },
+        "erfasst_am": {
+          "$ref": "#/$defs/datum",
+          "description": "Wann der ersetzte Wert erfasst worden war."
+        },
+        "ersetzt_am": {
+          "$ref": "#/$defs/datum"
+        },
+        "ersetzt_von": {
+          "$ref": "#/$defs/autor"
+        },
+        "grund": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Warum der Wert ersetzt wurde."
+        }
       },
       "x-cidoc-crm": "frühere E13 Attribute Assignment bzw. I7 Belief Adoption"
     },
     "alternative": {
       "type": "object",
-      "required": ["wert", "belegstufe", "begruendung", "autor"],
+      "required": [
+        "wert",
+        "belegstufe",
+        "begruendung",
+        "autor"
+      ],
       "additionalProperties": false,
       "properties": {
         "wert": {},
-        "text": {"type": "string"},
-        "belegstufe": {"type": "string"},
-        "begruendung": {"type": "string", "minLength": 1},
-        "quellen": {"type": "array", "items": {"$ref": "#/$defs/quellenreferenz"}},
-        "autor": {"$ref": "#/$defs/autor"},
-        "erfasst_am": {"$ref": "#/$defs/datum"}
+        "text": {
+          "type": "string"
+        },
+        "belegstufe": {
+          "type": "string"
+        },
+        "begruendung": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quellen": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quellenreferenz"
+          }
+        },
+        "autor": {
+          "$ref": "#/$defs/autor"
+        },
+        "erfasst_am": {
+          "$ref": "#/$defs/datum"
+        }
       },
       "description": "Alternative Hypothese, die neben dem gewählten Wert steht (Extended Matrix).",
       "x-cidoc-crm": "weiteres I2 Belief zur selben Proposition"
@@ -91,13 +188,26 @@
     "attribut": {
       "type": "object",
       "required": [
-        "wert", "text", "belegstufe", "begruendung", "quellen",
-        "autor", "pruefstatus", "erfasst_am", "widersprueche", "historie"
+        "wert",
+        "text",
+        "belegstufe",
+        "begruendung",
+        "quellen",
+        "autor",
+        "pruefstatus",
+        "erfasst_am",
+        "widersprueche",
+        "historie"
       ],
       "additionalProperties": false,
       "properties": {
-        "wert": {"description": "Strukturierter Wert oder null."},
-        "text": {"type": "string", "description": "Beschreibung des Attributs in Prosa."},
+        "wert": {
+          "description": "Strukturierter Wert oder null."
+        },
+        "text": {
+          "type": "string",
+          "description": "Beschreibung des Attributs in Prosa."
+        },
         "belegstufe": {
           "type": "string",
           "description": "Eine Stufe aus schema/belegstufen.yaml.",
@@ -109,32 +219,67 @@
           "description": "Paradaten: warum dieser Wert und diese Stufe.",
           "x-cidoc-crm": "I5 Inference Making / I3 Inference Logic"
         },
-        "quellen": {"type": "array", "items": {"$ref": "#/$defs/quellenreferenz"}},
-        "autor": {"$ref": "#/$defs/autor"},
-        "pruefstatus": {"enum": ["ungeprueft", "geprueft"]},
+        "quellen": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quellenreferenz"
+          }
+        },
+        "autor": {
+          "$ref": "#/$defs/autor"
+        },
+        "pruefstatus": {
+          "enum": [
+            "ungeprueft",
+            "geprueft"
+          ]
+        },
         "geprueft_von": {
           "$ref": "#/$defs/autor",
-          "description": "Pflicht bei pruefstatus geprueft; muss ein Mensch sein."
+          "description": "Pflicht bei pruefstatus geprueft, wenn der Autor kein Mensch ist; muss ein Mensch sein."
         },
-        "geprueft_am": {"$ref": "#/$defs/datum"},
-        "erfasst_am": {"$ref": "#/$defs/datum"},
+        "geprueft_am": {
+          "$ref": "#/$defs/datum"
+        },
+        "erfasst_am": {
+          "$ref": "#/$defs/datum"
+        },
         "unsicherheit": {
-          "description": "Pflicht bei Zahlenwerten ohne Quelle (Regel 6), z. B. '±2 m' oder {min: .., max: ..}."
+          "description": "Pflicht bei Zahlenwerten ohne Quelle (Regel 6), z. B. '±2 m' oder {min: .., max: ..}. Alternativ ein Schlüssel *_unsicherheit* im Wert."
         },
         "seed": {
           "type": "integer",
           "description": "Zufallsseed, wenn der Wert innerhalb von Typgrenzen gestreut wurde."
         },
-        "widersprueche": {"type": "array", "items": {"$ref": "#/$defs/widerspruch"}},
-        "alternativen": {"type": "array", "items": {"$ref": "#/$defs/alternative"}},
-        "historie": {"type": "array", "items": {"$ref": "#/$defs/historieneintrag"}}
+        "widersprueche": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/widerspruch"
+          }
+        },
+        "alternativen": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/alternative"
+          }
+        },
+        "historie": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/historieneintrag"
+          }
+        }
       },
       "x-cidoc-crm": "E13 Attribute Assignment bzw. I2 Belief über eine I4 Proposition Set"
     },
     "attributmenge": {
       "type": "object",
-      "propertyNames": {"pattern": "^[a-z][a-z0-9_]*$"},
-      "additionalProperties": {"$ref": "#/$defs/attribut"}
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/attribut"
+      }
     }
   }
 }

@@ -14,21 +14,16 @@ meta:
   pruefstatus: ungeprueft
   erfasst_am: 2026-11-15
 
-haustypen:
-  - id: landmarke
-    bezeichnung: "Landmarke (Einzelmodell)"
-    kennzeichen: >
-      Signifikante Gebäude wie Kirche, Schloss, Rathaus, Schule und markante
-      Bürgerhäuser. Kein parametrischer Typ, sondern ein Einzelmodell unter
-      blender/landmarken/.
-    parametrisch: false
-    parameter: {}
+# Landmarken (Kirche, Schloss, Rathaus, Schule, markante Bürgerhäuser) haben
+# keinen Haustyp. Sie tragen im Feature `modell: landmarke` und werden als
+# Einzelmodell unter blender/landmarken/ gebaut. Parametrische Gebäude tragen
+# `modell: parametrisch` und das Attribut `haustyp` mit einer ID von hier.
 
+haustypen:
   - id: buergerhaus_giebel
     bezeichnung: "Giebelständiges Bürgerhaus"
     kennzeichen: "schmal, 2–3 Geschosse, Backstein, Giebel zur Straße, Brandmauern"
     typische_lage: "Hauptstraßen, Markt"
-    parametrisch: true
     stellung: giebel
     parameter:
       geschosse: {min: 2, max: 3}
@@ -43,7 +38,6 @@ haustypen:
     bezeichnung: "Traufständiges Kleinhaus"
     kennzeichen: "1–1½ Geschosse, Traufe zur Straße"
     typische_lage: "Handwerker, Nebenstraßen"
-    parametrisch: true
     stellung: trauf
     parameter:
       geschosse: {min: 1, max: 1.5}
@@ -57,7 +51,6 @@ haustypen:
     bezeichnung: "Bude / Hinterhaus"
     kennzeichen: "sehr klein, in Gängen und Höfen hinter der Straßenbebauung"
     typische_lage: "Gänge, Höfe"
-    parametrisch: true
     stellung: null
     parameter:
       geschosse: {min: 1, max: null}
@@ -69,7 +62,6 @@ haustypen:
     bezeichnung: "Speicher / Packhaus"
     kennzeichen: "hoch, wenige Fenster, Ladeluken, Aufzugsbalken"
     typische_lage: "am Hafen"
-    parametrisch: true
     stellung: null
     parameter:
       geschosse: {min: null, max: null}
@@ -85,7 +77,6 @@ haustypen:
       Wohnen und Stall unter einem Reetdach. Regionale Form durch Quellen zu
       klären (Übergang Geest/Marsch).
     typische_lage: "Stadtrand"
-    parametrisch: true
     stellung: null
     parameter:
       geschosse: {min: 1, max: null}
@@ -98,7 +89,6 @@ haustypen:
     bezeichnung: "Scheune, Stall, Schuppen"
     kennzeichen: "einfache Wirtschaftsbauten"
     typische_lage: "Höfe, Stadtrand"
-    parametrisch: true
     stellung: null
     parameter:
       geschosse: {min: 1, max: null}

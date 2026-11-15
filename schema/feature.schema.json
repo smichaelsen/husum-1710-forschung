@@ -3,12 +3,21 @@
   "$id": "feature.schema.json",
   "title": "Feature (Gebäude, Straße, Platz, Gewässer, Brücke, Gelände)",
   "type": "object",
-  "required": ["feature"],
+  "required": [
+    "feature"
+  ],
   "additionalProperties": false,
   "properties": {
     "feature": {
       "type": "object",
-      "required": ["id", "typ", "name", "schema_version", "beschreibung", "attribute"],
+      "required": [
+        "id",
+        "typ",
+        "name",
+        "schema_version",
+        "beschreibung",
+        "attribute"
+      ],
       "additionalProperties": false,
       "properties": {
         "id": {
@@ -28,13 +37,26 @@
           "minLength": 1,
           "description": "Arbeitsname für Menschen. Der historische Name steht im Attribut name_stichjahr."
         },
-        "schema_version": {"type": "number"},
-        "beschreibung": {"type": "string"},
+        "modell": {
+          "enum": [
+            "landmarke",
+            "parametrisch"
+          ],
+          "description": "Nur Gebäude: Einzelmodell (blender/landmarken/) oder parametrischer Haustyp (Attribut haustyp). Modellierungsentscheidung, keine historische Aussage, daher ohne Belegstufe."
+        },
+        "schema_version": {
+          "type": "number"
+        },
+        "beschreibung": {
+          "type": "string"
+        },
         "seed": {
           "type": "integer",
           "description": "Seed für die Streuung erfundener Details innerhalb der Haustyp-Grenzen."
         },
-        "attribute": {"$ref": "attribut.schema.json#/$defs/attributmenge"}
+        "attribute": {
+          "$ref": "attribut.schema.json#/$defs/attributmenge"
+        }
       },
       "x-cidoc-crm": "E18 Physical Thing bzw. E22 Human-Made Object / E53 Place"
     }
