@@ -1,0 +1,32 @@
+feature:
+  id: GEB-0005
+  typ: schule
+  name: Lateinschule (Gelehrtenschule)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Gelehrtenschule der Stadt, in der Reformationszeit gegründet.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Gelehrtenschule besteht im Stichjahr. Ob sie in einem eigenen Gebäude untergebracht ist,
+        ist offen.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert: null
+      text: Lage unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle. Kraffts Kirchen- und Schulhistorie (1723) dürfte Auskunft
+        geben.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

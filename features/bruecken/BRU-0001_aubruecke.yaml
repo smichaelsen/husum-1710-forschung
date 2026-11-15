@@ -1,0 +1,41 @@
+feature:
+  id: BRU-0001
+  typ: bruecke
+  name: Brücke über die Au
+  schema_version: 0.1
+  beschreibung: Mindestens eine Brücke führt im Stadtgebiet über die Au. Lage und Bauweise offen.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Im Stichjahr führt mindestens eine Brücke über die Au.
+      belegstufe: historisch_erfunden
+      begruendung: 'Gefolgert: Die Au teilt das Stadtgebiet, also muss es eine Querung geben. Lage und
+        Zahl unbelegt.'
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert: null
+      text: Lage unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    material:
+      wert: Holz
+      text: Holzbrücke.
+      belegstufe: erfunden
+      begruendung: Lückenfüller für die Darstellung.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

@@ -1,0 +1,43 @@
+feature:
+  id: STR-0008
+  typ: strasse
+  name: Neustadt
+  schema_version: 0.1
+  beschreibung: Straßenzug; der Name deutet auf eine Stadterweiterung.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Der Straßenzug „Neustadt“ besteht im Stichjahr.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Neustadt
+      text: Heutiger Name „Neustadt“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+        zu klären
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: Straßenzug; der Name deutet auf eine Stadterweiterung
+      text: Straßenzug; der Name deutet auf eine Stadterweiterung.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

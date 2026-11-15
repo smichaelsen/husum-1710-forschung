@@ -1,0 +1,43 @@
+feature:
+  id: STR-0007
+  typ: strasse
+  name: Schiffbrücke
+  schema_version: 0.1
+  beschreibung: Kai und Straße am Binnenhafen.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Der Straßenzug „Schiffbrücke“ besteht im Stichjahr.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Schiffbrücke
+      text: Heutiger Name „Schiffbrücke“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+        zu klären
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: Kai und Straße am Binnenhafen
+      text: Kai und Straße am Binnenhafen.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

@@ -1,0 +1,43 @@
+feature:
+  id: STR-0010
+  typ: strasse
+  name: Zingel
+  schema_version: 0.1
+  beschreibung: Straßenzug am Rand der Altstadt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Der Straßenzug „Zingel“ besteht im Stichjahr.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Zingel
+      text: Heutiger Name „Zingel“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+        zu klären
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: Straßenzug am Rand der Altstadt
+      text: Straßenzug am Rand der Altstadt.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

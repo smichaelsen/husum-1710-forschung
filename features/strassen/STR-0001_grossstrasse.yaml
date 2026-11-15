@@ -1,0 +1,55 @@
+feature:
+  id: STR-0001
+  typ: strasse
+  name: Großstraße
+  schema_version: 0.1
+  beschreibung: Zentrale Straße der Altstadt mit Markt, Rathaus und Kirche.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Großstraße besteht im Stichjahr.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Großstraße
+      text: Heutiger Name „Großstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+        zu klären
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: zentrale Straße der Altstadt mit Markt, Rathaus und Kirche
+      text: Zentrale Straße der Altstadt mit Markt, Rathaus und Kirche.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    belag:
+      wert: Feldsteinpflaster
+      text: Mit Feldsteinen gepflastert.
+      belegstufe: historisch_erfunden
+      begruendung: Hauptstraßen norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
+        für Husum unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

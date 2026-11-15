@@ -1,0 +1,41 @@
+feature:
+  id: GEB-0006
+  typ: stift
+  name: Kloster zum Ritter St. Jürgen
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Armen- und Altenstift („Kloster“) der Stadt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Das Stift besteht im Stichjahr. Ob die heute erhaltenen Gebäude schon stehen, ist offen.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert: null
+      text: Lage unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Armen- und Altenstift
+      text: Wohnstift für bedürftige und alte Einwohner.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

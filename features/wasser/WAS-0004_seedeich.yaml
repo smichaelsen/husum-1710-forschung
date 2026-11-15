@@ -1,0 +1,43 @@
+feature:
+  id: WAS-0004
+  typ: deich
+  name: Seedeich
+  schema_version: 0.1
+  beschreibung: Deich zwischen Stadt und Nordsee bzw. Vorland.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Im Stichjahr schützt ein Seedeich die Stadt.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: westlich und südwestlich der Stadt; genauer Verlauf offen
+      text: Westlich und südwestlich der Stadt; genauer Verlauf offen.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    bauweise:
+      wert: Erddeich mit Grassoden
+      text: Erddeich aus Klei, mit Grassoden abgedeckt.
+      belegstufe: historisch_erfunden
+      begruendung: Deiche an der Westküste Schleswigs waren um 1700 in der Regel Kleideiche mit Grasnarbe;
+        für Husum unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

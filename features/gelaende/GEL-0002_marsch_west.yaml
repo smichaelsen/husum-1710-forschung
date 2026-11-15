@@ -1,0 +1,29 @@
+feature:
+  id: GEL-0002
+  typ: marsch
+  name: Marsch westlich der Stadt
+  schema_version: 0.1
+  beschreibung: Eingedeichtes Marschland zwischen Stadt und Seedeich.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Westlich der Stadt liegt im Stichjahr Marschland.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Weideland
+      text: Überwiegend als Viehweide genutzt.
+      belegstufe: historisch_erfunden
+      begruendung: Marschen der Westküste dienten um 1700 vor allem der Viehweide; für Husum unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

@@ -1,0 +1,46 @@
+feature:
+  id: GEB-0004
+  typ: rathaus
+  name: Rathaus
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Rathaus der Stadt an der Großstraße.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Ein Rathaus steht im Stichjahr an der Großstraße; der Bau geht auf das frühe 17. Jahrhundert
+        zurück.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: an der Großstraße, nahe dem Markt
+      text: An der Großstraße, nahe dem Markt.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    material:
+      wert:
+        mauerwerk: Backstein
+      text: Backsteinbau.
+      belegstufe: historisch_erfunden
+      begruendung: Öffentliche Bauten der Region um 1600 sind in der Regel aus Backstein; für dieses Gebäude
+        unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

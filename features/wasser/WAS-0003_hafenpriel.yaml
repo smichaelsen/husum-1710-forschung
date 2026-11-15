@@ -1,0 +1,31 @@
+feature:
+  id: WAS-0003
+  typ: priel
+  name: Hafenzufahrt zur Hever
+  schema_version: 0.1
+  beschreibung: Fahrrinne vom Hafen durch das Watt zum Heverstrom.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Im Stichjahr verbindet eine Fahrrinne den Hafen mit der Hever.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: vom Binnenhafen nach Westen durch das Vorland und Watt zur Hever
+      text: Vom Binnenhafen nach Westen durch das Vorland und Watt zur Hever.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

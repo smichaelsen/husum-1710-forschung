@@ -1,0 +1,42 @@
+feature:
+  id: WAS-0002
+  typ: hafen
+  name: Binnenhafen
+  schema_version: 0.1
+  beschreibung: Hafen am Westrand der Altstadt, über einen Priel mit der Hever und der Nordsee verbunden.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Der Hafen besteht im Stichjahr.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: am Westrand der Altstadt, im Bereich des heutigen Binnenhafens
+      text: Am Westrand der Altstadt, im Bereich des heutigen Binnenhafens.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Handels- und Fischereihafen
+      text: Umschlagplatz für Handel und Fischerei; tideabhängig.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

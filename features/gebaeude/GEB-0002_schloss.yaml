@@ -1,0 +1,57 @@
+feature:
+  id: GEB-0002
+  typ: schloss
+  name: Schloss vor Husum
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Renaissanceschloss der Gottorfer Herzöge nördlich der Altstadt, von Gräben umgeben. Im
+    Stichjahr Sitz des herzoglichen Amtmanns.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Das Schloss steht im Stichjahr. Erbaut im späten 16. Jahrhundert unter den Gottorfer Herzögen.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: nördlich der Altstadt, im Bereich des heutigen Schlosses vor Husum
+      text: Nördlich der Altstadt, im Bereich des heutigen Schlosses vor Husum.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Amtssitz des Gottorfer Amtmanns
+      text: Sitz des herzoglich-gottorfischen Amtmanns; zeitweise auch fürstlicher Witwensitz.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; deckt sich mit der Angabe in CLAUDE.md zu Henning
+        Friedrich von Bassewitz (1710)
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: mehrflügelige Renaissanceanlage aus Backstein mit Türmen
+      text: Backsteinbau der Renaissance mit mehreren Flügeln und Türmen. Gestalt im Stichjahr unklar,
+        da spätere Umbauten das heutige Bild prägen.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

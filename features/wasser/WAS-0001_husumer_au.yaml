@@ -1,0 +1,31 @@
+feature:
+  id: WAS-0001
+  typ: fluss
+  name: Husumer Au
+  schema_version: 0.1
+  beschreibung: Kleiner Fluss, der aus der Geest kommt und durch die Stadt in den Hafen mündet.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Au fließt im Stichjahr durch die Stadt.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: von Osten aus der Geest durch die Stadt in den Binnenhafen
+      text: Von Osten aus der Geest durch die Stadt in den Binnenhafen.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

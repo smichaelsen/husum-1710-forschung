@@ -1,0 +1,32 @@
+feature:
+  id: GEB-0003
+  typ: torhaus
+  name: Torhaus des Schlosses
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Torhaus als Zugang zum Schlossbezirk.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Das Torhaus steht im Stichjahr. Errichtet im frühen 17. Jahrhundert.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: südlich vor dem Schloss, am Zugang vom Stadtgebiet
+      text: Südlich vor dem Schloss, am Zugang vom Stadtgebiet.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

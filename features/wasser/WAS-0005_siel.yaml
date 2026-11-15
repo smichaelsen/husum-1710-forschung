@@ -1,0 +1,30 @@
+feature:
+  id: WAS-0005
+  typ: siel
+  name: Siel am Hafen
+  schema_version: 0.1
+  beschreibung: Siel- bzw. Schleusenbauwerk, das die Au durch den Deich entwässert. Existenz offen.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Ob und wo im Stichjahr ein Siel oder eine Schleuse bestand, ist offen.
+      belegstufe: erfunden
+      begruendung: 'KI-Weltwissen, Quelle ausstehend; nur funktional gefolgert: Eine Au, die durch einen
+        Deich ins Meer läuft, braucht ein Siel.'
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert: null
+      text: Lage unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

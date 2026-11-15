@@ -1,0 +1,43 @@
+feature:
+  id: PLA-0001
+  typ: markt
+  name: Markt
+  schema_version: 0.1
+  beschreibung: Marktplatz im Zentrum der Altstadt, an dem die Marienkirche steht.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Der Markt besteht im Stichjahr.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes
+      text: Im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Wochenmarkt
+      text: Marktplatz für Wochen- und Jahrmärkte.
+      belegstufe: historisch_erfunden
+      begruendung: Ein Stadtmarkt mit Wochen- und Jahrmärkten ist für eine Hafen- und Handelsstadt dieser
+        Zeit typisch.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

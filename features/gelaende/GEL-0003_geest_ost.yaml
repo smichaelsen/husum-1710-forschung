@@ -1,0 +1,30 @@
+feature:
+  id: GEL-0003
+  typ: geest
+  name: Geest östlich der Stadt
+  schema_version: 0.1
+  beschreibung: Höher gelegene, sandige Geest östlich der Stadt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Östlich der Stadt beginnt die Geest.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Ackerland und Heide
+      text: Äcker, dazu Heideflächen.
+      belegstufe: historisch_erfunden
+      begruendung: Geestflächen in Schleswig dienten um 1700 dem Ackerbau, daneben gab es Heide; für Husum
+        unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

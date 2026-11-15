@@ -1,0 +1,42 @@
+feature:
+  id: GEL-0001
+  typ: garten
+  name: Schlossgarten
+  schema_version: 0.1
+  beschreibung: Garten beim Schloss.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Im Stichjahr gehört ein Garten zum Schloss.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: beim Schloss, im Bereich des heutigen Schlossparks
+      text: Beim Schloss, im Bereich des heutigen Schlossparks.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    gestaltung:
+      wert: null
+      text: Gestaltung unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle; ob formaler Barockgarten oder Nutzgarten, ist offen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

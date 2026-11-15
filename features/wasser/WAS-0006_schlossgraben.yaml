@@ -1,0 +1,31 @@
+feature:
+  id: WAS-0006
+  typ: graben
+  name: Schlossgraben
+  schema_version: 0.1
+  beschreibung: Wassergraben um das Schloss.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Im Stichjahr umgeben Gräben das Schloss.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linie: null
+        beschreibung: um die Schlossinsel
+      text: Um die Schlossinsel.
+      belegstufe: erfunden
+      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
