@@ -1,0 +1,81 @@
+feature:
+  id: STR-0012
+  typ: strasse
+  name: Weg nördlich der Norderstraße
+  schema_version: 0.1
+  beschreibung: Weg parallel nördlich der Norderstraße, an seiner Südseite eine Häuserreihe; heute nicht
+    mehr vorhanden.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Weg nördlich der Norderstraße: besteht 1651 und vermutlich auch im Stichjahr.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - &id001
+        id: Q0001
+        fundstelle: Grundriss, Wegband bei y ≈ 890–900 von Pixel (686, 897) bis (1215, 890)
+        aussage: Weg mit einer Häuserreihe an der Südseite, nördlich parallel zur Norderstraße
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: null
+      text: Name unbekannt; in Q0001 nicht beschriftet.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien:
+        - - [503222.5, 6036693.5]
+          - [503339.7, 6036716.7]
+          - [503448.5, 6036741.5]
+          - [503510.5, 6036758.7]
+        beschreibung: Weg parallel nördlich der Norderstraße, an seiner Südseite eine Häuserreihe; heute
+          nicht mehr vorhanden
+      text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+      belegstufe: wahrscheinlich
+      begruendung: Linie aus Q0001 abgegriffen (Pixel [(686, 897), (900, 900), (1100, 897), (1215, 890)])
+        und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS
+        10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt,
+        daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±20 m (schematische Karte, Georeferenzierung)
+    breite:
+      wert: 5.0
+      text: Darstellungsbreite 5 m.
+      belegstufe: erfunden
+      begruendung: Lückenfüller für die Darstellung, keine Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    belag:
+      wert: unbefestigt
+      text: Unbefestigt (Erde, Sand, Kies).
+      belegstufe: erfunden
+      begruendung: Nebenwege waren um 1700 meist unbefestigt; Lückenfüller ohne Beleg.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

@@ -1,0 +1,84 @@
+feature:
+  id: STR-0013
+  typ: strasse
+  name: Koßtieg
+  schema_version: 0.1
+  beschreibung: Weg von der Norderstraße nach Norden östlich des Schlossbezirks.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Koßtieg: besteht 1651 und vermutlich auch im Stichjahr.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - &id001
+        id: Q0001
+        fundstelle: Grundriss, Wegband bei x ≈ 1215–1250 von Pixel (1215, 1040) bis (1250, 600)
+        aussage: Weg nach Norden, außerhalb der Bebauung zwischen Feldern
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Koßtieg
+      text: Name in der Schreibung von Q0001; Lesung unsicher.
+      belegstufe: wahrscheinlich
+      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel (1275–1300, 630–780), senkrecht
+        aussage: Beschriftung „Koßtieg“ (Lesung unsicher)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien:
+        - - [503527.9, 6036676.8]
+          - [503514.6, 6036757.9]
+          - [503514.1, 6036822.2]
+          - [503495.9, 6036921.0]
+        beschreibung: Weg von der Norderstraße nach Norden östlich des Schlossbezirks
+      text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
+      belegstufe: wahrscheinlich
+      begruendung: Linie aus Q0001 abgegriffen (Pixel [(1215, 1040), (1222, 893), (1245, 780), (1250,
+        600)]) und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation,
+        RMS 10,5 m) umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±20 m (schematische Karte, Georeferenzierung)
+    breite:
+      wert: 5.0
+      text: Darstellungsbreite 5 m.
+      belegstufe: erfunden
+      begruendung: Lückenfüller für die Darstellung, keine Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    belag:
+      wert: unbefestigt
+      text: Unbefestigt (Erde, Sand, Kies).
+      belegstufe: historisch_erfunden
+      begruendung: Q0001 zeigt den Weg zwischen Feldern außerhalb der Bebauung; Feldwege waren um 1700
+        unbefestigt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

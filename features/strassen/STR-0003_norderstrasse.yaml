@@ -7,27 +7,58 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Norderstraße besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
+      text: Die Norderstraße besteht 1651 und vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - &id001
+        id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel (1270–1490, 950–985)
+        aussage: Beschriftung „Norderſtraße“
+      - &id002
+        id: Q0001
+        fundstelle: Grundriss, Straßenband von Pixel (920, 1080) über (1215, 1040) bis (1880, 1000)
+        aussage: beidseitig bebaute Straße von der Kirche nach Ostnordost
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Norderstraße besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hochstufung durch Q0001
     name_stichjahr:
-      wert: Norderstraße
-      text: Heutiger Name „Norderstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
+      wert: Norderſtraße
+      text: 'Name in der Schreibung von Q0001 (normiert: Norderstraße).'
+      belegstufe: wahrscheinlich
+      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - *id001
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Norderstraße
+        text: Heutiger Name „Norderstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Name aus Q0001 statt heutigem Namen
     verlauf:
       wert:
         linien:
@@ -51,14 +82,17 @@ feature:
           - [503360.1, 6036623.3]
         beschreibung: Ausfallstraße von der Altstadt nach Norden
       text: Heutige Straßenachse „Norderstraße“ als Platzhalter für den Verlauf im Stichjahr.
-      belegstufe: historisch_erfunden
-      begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
-        frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
-        nicht eingearbeitet.
+      belegstufe: wahrscheinlich
+      begruendung: Heutige Achse (Q0002) liegt nach der Georeferenzierung gis/georef/Q0001_passpunkte.yaml
+        (Ähnlichkeitstransformation, RMS 10,5 m) innerhalb von etwa 20 m am Straßenband in Q0001. Q0001
+        zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich
+        (Regel 9).
       quellen:
-      - id: Q0002
+      - &id003
+        id: Q0002
         fundstelle: way 23376780, way 253518471, way 807759459
         aussage: heutige Achse „Norderstraße“
+      - *id002
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
@@ -76,6 +110,39 @@ feature:
         ersetzt_am: 2026-11-15
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
+      - wert:
+          linien:
+          - - [503526.1, 6036697.6]
+            - [503522.4, 6036695.9]
+          - - [503676.0, 6036750.9]
+            - [503669.4, 6036746.4]
+            - [503659.8, 6036742.3]
+            - [503652.3, 6036740.0]
+            - [503636.0, 6036735.9]
+            - [503609.4, 6036727.3]
+            - [503598.7, 6036724.3]
+            - [503581.7, 6036719.5]
+            - [503564.6, 6036713.4]
+            - [503526.1, 6036697.6]
+          - - [503522.4, 6036695.9]
+            - [503472.4, 6036671.9]
+            - [503419.2, 6036646.4]
+            - [503413.2, 6036644.3]
+            - [503390.8, 6036635.5]
+            - [503360.1, 6036623.3]
+          beschreibung: Ausfallstraße von der Altstadt nach Norden
+        text: Heutige Straßenachse „Norderstraße“ als Platzhalter für den Verlauf im Stichjahr.
+        belegstufe: historisch_erfunden
+        begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
+          frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
+          nicht eingearbeitet.
+        quellen:
+        - *id003
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-15
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hochstufung durch Q0001
       unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
     breite:
       wert: 9.0
@@ -89,3 +156,15 @@ feature:
       widersprueche: []
       historie: []
       unsicherheit: ±3 m
+    belag:
+      wert: feldsteinpflaster
+      text: Mit Feldsteinen gepflastert.
+      belegstufe: historisch_erfunden
+      begruendung: Hauptstraßen norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
+        für Husum unbelegt. Quelle ausstehend (z. B. Stadtrechnungen, Pflastergeld).
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

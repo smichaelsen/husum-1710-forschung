@@ -80,3 +80,14 @@ feature:
       widersprueche: []
       historie: []
       unsicherheit: ±4 m
+    belag:
+      wert: feldsteinpflaster
+      text: Mit Feldsteinen gepflastert.
+      belegstufe: historisch_erfunden
+      begruendung: Kai- und Hafenstraßen waren häufig gepflastert; für Husum unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

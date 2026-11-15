@@ -77,3 +77,14 @@ feature:
       widersprueche: []
       historie: []
       unsicherheit: ±3 m
+    belag:
+      wert: unbefestigt
+      text: Unbefestigt (Erde, Sand, Kies).
+      belegstufe: erfunden
+      begruendung: Nebenwege waren um 1700 meist unbefestigt; Lückenfüller ohne Beleg.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []

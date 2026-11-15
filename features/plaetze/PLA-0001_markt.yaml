@@ -96,3 +96,15 @@ feature:
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
+    belag:
+      wert: feldsteinpflaster
+      text: Mit Feldsteinen gepflastert.
+      belegstufe: historisch_erfunden
+      begruendung: Marktplätze norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
+        für Husum unbelegt. Quelle ausstehend (z. B. Stadtrechnungen, Pflastergeld).
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
