@@ -1,0 +1,127 @@
+feature:
+  id: GEB-0001
+  typ: kirche
+  name: "Marienkirche (alte Kirche St. Marien)"
+  modell: landmarke
+  schema_version: 0.1
+
+  # Zusammenfassender Text für Menschen. Wird aus den Attribut-Texten
+  # erzeugt oder von Hand geschrieben. Die Belegstufen gelten pro Attribut.
+  beschreibung: >
+    Gotische Backsteinkirche am Markt, Hauptkirche der Stadt. Ein hoher
+    Westturm dient den Seeleuten als Landmarke. Das Kirchhofgelände ist
+    ummauert.
+
+  attribute:
+
+    existenz_stichjahr:
+      wert: true
+      text: "Die Kirche steht im Stichjahr; abgerissen wird sie erst 1807."
+      belegstufe: erfunden
+      begruendung: "KI-Weltwissen, Quelle ausstehend"
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+
+    lage:
+      wert:
+        referenzpunkt: null        # [E, N] in EPSG:25832, nach Georeferenzierung
+        beschreibung: "am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche"
+      text: "Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht."
+      belegstufe: erfunden
+      begruendung: "KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen"
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+
+    grundriss:
+      wert:
+        polygon: null              # Liste von [E, N]
+        ausrichtung: "geostet"
+        gliederung: "Langhaus mit Chor, Westturm"
+      text: "Geostetes Langhaus mit Chor im Osten und Turm im Westen."
+      belegstufe: historisch_erfunden
+      begruendung: >
+        Die Ostung und der Westturm sind bei gotischen Stadtkirchen der Region
+        die Regel. Grundriss und Maße dieser Kirche sind nicht belegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+
+    bautyp:
+      wert: "gotische Hallenkirche"
+      text: "Gotische Kirche, vermutlich als Hallenkirche angelegt."
+      belegstufe: erfunden
+      begruendung: "KI-Weltwissen, Quelle ausstehend"
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+
+    material:
+      wert:
+        mauerwerk: "Backstein, rot"
+        dach: "Ziegel"             # Alternative: Kupfer oder Blei am Turm
+      text: "Rotes Backsteinmauerwerk, Ziegeldach."
+      belegstufe: historisch_erfunden
+      begruendung: "Backsteingotik ist im Nordseeraum üblich; das Dachmaterial ist unbelegt."
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+
+    turm:
+      wert:
+        hoehe_m: null              # bewusst leer: keine Zahl ohne Quelle
+        helmform: "spitzer Helm"
+        funktion_landmarke: true
+      text: "Hoher Westturm mit spitzem Helm, von See aus sichtbar."
+      belegstufe: erfunden
+      begruendung: "KI-Weltwissen, Quelle ausstehend; die Höhe muss aus einer Stadtansicht abgeleitet werden"
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+
+    kirchhof:
+      wert:
+        einfriedung: "Backsteinmauer"
+        nutzung: "Begräbnisplatz"
+      text: "Ummauerter Kirchhof, der als Friedhof genutzt wird."
+      belegstufe: historisch_erfunden
+      begruendung: "Innerstädtische Kirchhöfe als Begräbnisplätze waren um 1700 üblich."
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+
+    fassade_details:
+      wert:
+        fenster: "Spitzbogenfenster, Bleiverglasung"
+        portal: "Westportal im Turm"
+      text: "Spitzbogige, bleiverglaste Fenster; der Haupteingang liegt im Turm."
+      belegstufe: erfunden
+      begruendung: "Gattungstypischer Lückenfüller für die Darstellung."
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
