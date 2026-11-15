@@ -18,6 +18,15 @@ meta:
 # Sie sind erfunden: Lückenfüller für die Darstellung, ohne Quelle, Autor KI.
 # Werte einzelner Häuser werden per Seed innerhalb dieser Grenzen gezogen und im
 # Feature als erfunden mit Unsicherheit gespeichert (Regel 6).
+# Feste Regeln des parametrischen Hauses in Blender (E-027), erfunden:
+darstellung_regeln:
+  fensterachse_m: 2.3
+  fenster_m: {breite: 0.95, hoehe: 1.35, bruestung: 0.85}
+  tuer_m: {breite: 1.15, hoehe: 2.15, lage: "mittig in der Front zur Straße"}
+  dachueberstand_m: 0.35
+  giebel: "Luken im Giebeldreieck; Traufseiten geschlossen (Brandwände)"
+  trauf: "Fenster in der Traufseite zur Straße; Luke im Giebel"
+
 darstellung_lowfi_meta:
   belegstufe: erfunden
   begruendung: "Lückenfüller für den Low-Fi-Build; keine Quelle."

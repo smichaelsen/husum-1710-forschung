@@ -91,7 +91,21 @@ brauchen:
       rund 140–150 m östlich des heutigen Schlosses, am heutigen Standort zeigt er
       Nebengebäude. War die Anlage 1651 anders angeordnet, oder hat Mejer verschoben?
       Ein Plan oder eine Ansicht des Schlossbezirks aus dem 17./18. Jh. würde helfen.
-- [ ] **Marienkirche, Registrierung empfohlen:** V-016 (Stich vor 1807) als Quelle
+- [ ] **Häuserreihen prüfen** (`gis/mejer_haeuserreihen.yaml`): Abschnitte und Seiten
+      sind von mir auf dem entzerrten Plan abgegriffen. Bitte stichprobenweise
+      gegen Q0001 prüfen.
+- [ ] **Fehlende Gassen bei Mejer:**
+  - eine Gasse mit Häuserreihe zwischen Kirche und Suderſtraße,
+  - Gassen westlich der Nord-Süd-Straße zur Kleykuhle hin,
+  - der Innenhof-Block zwischen Nord-Süd-Straße und Markt.
+
+  Sie sind noch keine Features; ihre Häuser fehlen deshalb.
+- [ ] **Parzellen:** Hausbreiten sind erfunden. Eine Katasterkarte (V-008) würde sie
+      als `wahrscheinlich` stützen.
+- [ ] **Fassaden:** Treppengiebel, Fachwerk, Utluchten? Eine Stadtansicht aus der Nähe
+      oder Bauaufnahmen erhaltener Häuser würde die Darstellungsregeln (E-027) ersetzen.
+- [x] **Marienkirche, Registrierung:** V-016 ist als Q0004 registriert (2026-11-15).
+- [ ] **Marienkirche, Literatur beschaffen:** V-016 (Stich vor 1807) als Quelle
       aufnehmen. Danach lassen sich Bautyp, Gliederung, Fenster und Dachreiter
       hochstufen. Die Literatur V-017 bis V-021 beschaffen, besonders Laß 1752
       (zeitlich nah am Stichjahr) und Brauer 1939 (Kunstdenkmäler, vermutlich mit

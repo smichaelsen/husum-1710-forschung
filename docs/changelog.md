@@ -3,6 +3,36 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-15 – [Q0004] registriert, Häuser nach Mejer, parametrische Häuser
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung.
+
+- **[Q0004] registriert** (Stich der alten Kirche, V-016, Freigabe Projektleitung).
+  GEB-0001: `bautyp`, `oeffnungen` und `strebepfeiler` erfunden → wahrscheinlich.
+  Die Turmhelm-Alternative ist mit Q0004 belegt und als Widerspruch zu Q0001
+  dokumentiert.
+- **[Q0001] Häuser:** 13 Häuserreihen abgegriffen, 216 Häuser (GEB-0077 bis
+  GEB-0292) entlang der Reihen. Die 70 OSM-Platzhalter sind ausgeschlossen (E-026).
+- **Blender:** Teilebaukasten (`blender/bauteile/bausteine.py`) und parametrisches
+  Haus (`blender/haustypen/haeuser.py`, E-027).
+- **Texturen:** Backstein und Ziegel (CC0), Kirche und Häuser texturiert.
+- Selbsttest bestanden; Ansichten in `unity/Build/selbsttest/`.
+
+Belegstufen (`report.py --vergleich d7842a0`; zählt auch ausgeschlossene Platzhalter):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 0 (0 %) | 0 (0 %) | +0 |
+| `wahrscheinlich` | 20 (3 %) | 20 (1 %) | +0 |
+| `historisch_erfunden` | 19 (3 %) | 725 (28 %) | +706 |
+| `erfunden` | 632 (94 %) | 1870 (72 %) | +1238 |
+| **gesamt** | 671 | 2615 | +1944 |
+| gewichtet | 0,03 | 0,10 | +0,07 |
+
+Ohne die Q0004-Hochstufung wären es 17 `wahrscheinlich`; die drei hochgestuften
+Attribute stammen aus dem Commit d7842a0 selbst und sind deshalb in „vorher“
+schon enthalten.
+
 ## 2026-11-15 – Marienkirche als Blender-Einzelmodell
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung.

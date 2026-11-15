@@ -32,6 +32,8 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-023 | 2026-11-15 | Georeferenzierung von Q0001 per Thin-Plate-Spline (ersetzt E-020) | vorgelegt |
 | E-024 | 2026-11-15 | Landmarken als Blender-Einzelmodelle, Übergabe per FBX | vorgelegt |
 | E-025 | 2026-11-15 | Hinweise aus unregistrierten Quellen nur als `erfunden` mit Verweis | vorgelegt |
+| E-026 | 2026-11-15 | Häuser entlang Mejers Häuserreihen statt OSM-Platzhaltern | vorgelegt |
+| E-027 | 2026-11-15 | Darstellungsregeln des parametrischen Hauses | vorgelegt |
 
 ---
 
@@ -346,3 +348,49 @@ nach dem Stich V-016. Nach der Registrierung wird hochgestuft.
 **Begründung:** Regel 1 verbietet Referenzen auf nicht registrierte Quellen. Den
 Hinweis zu verschweigen, wäre aber intransparent, und ihn nicht zu nutzen, ergäbe
 ein schlechteres Modell als nötig. So bleibt erkennbar, woher der Wert kommt.
+
+## E-026 Häuser entlang Mejers Häuserreihen statt OSM-Platzhaltern
+
+**Entscheidung:**
+- **Reihen:** Auf dem entzerrten Q0001 sind 13 Häuserreihen abgegriffen, jeweils mit
+  Straße, Seite, Abschnitt und Fundstelle (`gis/mejer_haeuserreihen.yaml`).
+- **Häuser:** `tools/haeuser_nach_mejer.py` setzt entlang jeder Reihe Häuser an die
+  Kante der modellierten Straße, dicht an dicht mit gelegentlichen Gängen (216 Häuser,
+  GEB-0077 bis GEB-0292). Häuser, die Kirche samt Kirchhofrand, Markt oder anderen
+  Straßen zu nahe kommen, entfallen.
+- **Belegstufen:** Existenz, Front und Stellung an Hauptstraßen sind
+  `historisch_erfunden` (Q0001 zeigt die Reihe 1651, das einzelne Haus ist erfunden).
+  Grundriss, Haustyp an Nebenstraßen, Geschosse, Höhen und Dach sind `erfunden`
+  (Seed). Neues Attribut `front` (Straße, Reihe, Azimut der Straßenseite).
+- **Platzhalter:** Die 70 OSM-Platzhalter sind über `existenz_stichjahr: false`
+  ausgeschlossen (E-007).
+
+**Begründung:** Die OSM-Grundrisse sind heutig, ihre Kontinuität ist nicht belegt.
+Mejer zeigt dagegen, an welchen Straßenseiten 1651 Häuser standen und wo Gärten
+lagen. Die Reihen werden an die modellierten Straßen gesetzt und nicht an die
+entzerrten Linien, weil die Entzerrung örtlich bis zu 30 m abweicht. Parzellenbreiten
+kommen später aus einer Katasterkarte.
+
+**Hinweis zur Statistik:** Der Report zählt auch die Attribute ausgeschlossener
+Features. Der Anstieg auf 2615 Attribute kommt von den neuen Häusern.
+
+## E-027 Darstellungsregeln des parametrischen Hauses
+
+**Entscheidung** (`blender/haustypen/haeuser.py`, alles Darstellung und `erfunden`):
+- **Grundkörper:** Rechteck entlang der Firstrichtung, Satteldach aus zwei Platten
+  mit 0,35 m Überstand, Giebeldreiecke aus Mauerwerk.
+- **Öffnungen:** Fensterachsen alle 2,3 m an Front und Rückseite, je Geschoss.
+  Tür mittig in der Front zur Straße.
+- **Giebelständige Häuser:** Luken im Giebeldreieck, Traufseiten als geschlossene
+  Brandwände.
+- **Traufständige Häuser:** Fenster in der Traufseite, Luke im Giebel.
+- **Texturen:** Backstein `Bricks094` mit rötlicher Tönung (`#d99a84`), heller
+  Backstein mit `#f0c8b0`, Dach `RoofingTiles014B`. UVs in Metern, die Kachelgröße
+  steckt in der Materialskalierung.
+- **Achsen:** Unity bestimmt sie über zwei Kalibriermarker in der FBX
+  (Drehung/Spiegelung in 90°-Schritten, Restfehler wird geloggt).
+
+**Begründung:** Sichtbare Detailtreue ohne historische Behauptung; jedes Detail folgt
+aus Attributen (Breite, Geschosse, Stellung, Front) und festen, dokumentierten Regeln.
+Quellen zu Fassaden (Ansichten, Bauaufnahmen) können die Regeln später ersetzen,
+etwa mit Treppengiebeln oder Fachwerk.
