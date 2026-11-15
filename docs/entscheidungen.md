@@ -34,6 +34,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-025 | 2026-11-15 | Hinweise aus unregistrierten Quellen nur als `erfunden` mit Verweis | vorgelegt |
 | E-026 | 2026-11-15 | Häuser entlang Mejers Häuserreihen statt OSM-Platzhaltern | vorgelegt |
 | E-027 | 2026-11-15 | Darstellungsregeln des parametrischen Hauses | vorgelegt |
+| E-028 | 2026-11-15 | Zwei Darstellungsmodi: immersiv und lehrreich (Abweichung von der London Charter) | freigegeben (Projektleitung 2026-11-15); Ausgestaltung vorgelegt |
 
 ---
 
@@ -394,3 +395,40 @@ Features. Der Anstieg auf 2615 Attribute kommt von den neuen Häusern.
 aus Attributen (Breite, Geschosse, Stellung, Front) und festen, dokumentierten Regeln.
 Quellen zu Fassaden (Ansichten, Bauaufnahmen) können die Regeln später ersetzen,
 etwa mit Treppengiebeln oder Fachwerk.
+
+## E-028 Zwei Darstellungsmodi: immersiv und lehrreich (Abweichung von der London Charter)
+
+**Entscheidung (Projektleitung, 2026-11-15):** Die App bekommt zwei umschaltbare Modi:
+- **Immersiv:** möglichst realistische Darstellung. Sie zeigt, wie es sich im
+  Stichjahr angefühlt haben *könnte*, durch Husum zu gehen. Unsicherheit wird im Bild
+  nicht markiert.
+- **Lehrreich:** klare Abgrenzung zwischen belegten Fakten und Erfindung
+  (Belegstufen, Quellen, Autoren).
+
+Das Realismusziel ist so hoch, wie es mit den Mitteln des Projekts erreichbar ist.
+Künstlerische Überhöhung ist nicht gewünscht. Wirkt die Stadt monoton und
+unspektakulär, ist das richtig, wenn sie nach bestem Wissen so aussah.
+
+**Abweichung von der London Charter:** Im immersiven Modus ist nicht erkennbar, welche
+Teile Hypothese sind. Ausgleich:
+- Die Daten ändern sich nicht. Jedes Attribut behält Belegstufe, Quellen und Autor.
+- Der lehrreiche Modus ist jederzeit erreichbar.
+- Der immersive Modus zeigt nichts, was nicht aus den Daten oder aus dokumentierten
+  Darstellungsregeln folgt.
+
+**Ausgestaltung (vorgelegt, claude-opus-5-5):**
+1. **Gleiche Szene:** Beide Modi zeigen dieselbe Szene. Sie unterscheiden sich nur in
+   Materialien, Einfärbung und Einblendungen, nicht in Geometrie oder Inhalt.
+2. **Das Typische statt des Malerischen:** Darstellungsregeln füllen Lücken mit der
+   häufigsten plausiblen Ausprägung, solange keine Quelle anderes zeigt. Ein Beispiel
+   ist ein schlichter Giebel statt eines Prunkgiebels. Sie wählen nicht die
+   eindrucksvollste.
+3. **Atmosphäre ist keine Aussage:** Licht, Tageszeit, Wetter, Verschmutzung und
+   Abnutzung sind Darstellung und keine Aussage über das Stichjahr. Ihre Regeln stehen
+   wie bei E-027 dokumentiert und gelten als `erfunden`.
+4. **Ausstattung mit Belegstufe:** Stände, Fässer, Karren, Pflanzen und Figuren werden
+   nach Regeln aus den Daten platziert. Jedes Teil trägt eine Belegstufe, damit es im
+   lehrreichen Modus erkennbar ist. Wie das im Schema abgebildet wird, ist noch offen.
+5. **Bausteine:** Hochwertige Bausteine (Fenster, Türen, Pflaster, Requisiten) dürfen
+   aufwendig modelliert oder als CC0 übernommen sein. Lage, Maße und Auswahl kommen
+   immer aus den Daten oder aus Darstellungsregeln.
