@@ -1,0 +1,148 @@
+person:
+  id: PER-0035
+  art: belegt
+  attribute:
+    name:
+      wert: Martinus Nicolay
+      text: 'Laß'' Ratsliste: „Martinus Nicolay“; Laß 1701–1750: „Martin Nicolai“; Krafft: „Martinus Nicolai“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 15 (Scan 23)
+        aussage: '1707: Martin Nicolai Ratsherr (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Nicolai, Martin
+      text: 'Normierte Namensform: Nicolai, Martin.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung der Nennungen in Q0007 und Q0006 (beide nur OCR): gleicher Name, gleiches
+        Amt.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 15 (Scan 23)
+        aussage: '1707: Martin Nicolai Ratsherr (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: '1707'
+        bis: null
+        weitere:
+        - original: Kämmerer (Cammerey Rechnung)
+          von: '1707'
+          bis: '1708'
+        - original: Mit-Inspektor der Kirche
+          von: '1723'
+      text: Ratsherr seit 1707; führte die Kämmereirechnung Martini 1707 bis 1708; 1723 Mit-Inspektor
+        der Kirche (am Bild geprüft).
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 15 (Scan 23)
+        aussage: '1707: Martin Nicolai Ratsherr (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: Zitiert wird „Martin. Nicolay Cammerey Rechnung de Martini 1707. biß dahin 1708“ (nur
+          OCR).
+      - id: Q0005
+        fundstelle: S. 318 (Scan 354)
+        aussage: '1723: Friedrich Jensen älterer Bürgermeister und Martinus Nicolai als Mit-Inspektor
+          der Kirche.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 15 (Scan 23)
+        aussage: '1707: Martin Nicolai Ratsherr (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; erst ab 1707 im Rat belegt. 1710: ja, Ratsverwandter.'
+      belegstufe: erfunden
+      begruendung: 'Alle Belege nur OCR; 1710 liegt zwischen Ratseintritt und späteren Nennungen. Wert
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
+        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
+        wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 15 (Scan 23)
+        aussage: '1707: Martin Nicolai Ratsherr (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: Zitiert wird „Martin. Nicolay Cammerey Rechnung de Martini 1707. biß dahin 1708“ (nur
+          OCR).
+      - id: Q0005
+        fundstelle: S. 318 (Scan 354)
+        aussage: '1723: Friedrich Jensen älterer Bürgermeister und Martinus Nicolai als Mit-Inspektor
+          der Kirche.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

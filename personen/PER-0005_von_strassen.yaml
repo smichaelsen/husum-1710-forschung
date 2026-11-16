@@ -1,0 +1,159 @@
+person:
+  id: PER-0005
+  art: belegt
+  attribute:
+    name:
+      wert: Johannes von Strassen
+      text: 'Krafft: „Johannes von Strassen“; Laß: „Joh. von Strassen“, „Johann von Strassen“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 292 (Scan 328)
+        aussage: „XVI. Johannes von Strassen“, „Von Gebuhrt ein Hamburger“; 1705 Diakon in Heide, „1706.
+          zu dem Diaconat dieser Stadt beruffen, und im Junio introduciret“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Joh. von Strassen“ 1706 – 1739.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Strassen, Johannes von
+      text: 'Normierte Namensform: Strassen, Johannes von.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005, Q0006 und Q0007: gleiches Amt, Antritt 1706.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 292 (Scan 328)
+        aussage: „XVI. Johannes von Strassen“, „Von Gebuhrt ein Hamburger“; 1705 Diakon in Heide, „1706.
+          zu dem Diaconat dieser Stadt beruffen, und im Junio introduciret“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Joh. von Strassen“ 1706 – 1739.'
+      - id: Q0007
+        fundstelle: S. 14 (Scan 22)
+        aussage: „Johann von Strassen“ am 13. April 1706 auf dem Rathaus zum Diakon gewählt (248 Stimmen),
+          eingeführt 11. Juni in Gegenwart des Hauptpastors S. Rachelius (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt. Krafft nennt nur die Herkunft („Von Gebuhrt ein Hamburger“);
+        Laß' Liste endet 1739 ohne Sterbekreuz.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Diaconus
+        berufsgruppe: Geistlichkeit
+        von: 1706-06
+        bis: '1739'
+      text: Diakon an der Stadtkirche, 1706 berufen und im Juni eingeführt (nach Laß gewählt am 13. April,
+        eingeführt am 11. Juni 1706); nach Laß' Liste bis 1739. Vorher 1705 Diakon in Heide.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Wahltag, Stimmenzahl und Tag der Einführung stammen aus Laß und sind nur OCR.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 292 (Scan 328)
+        aussage: „XVI. Johannes von Strassen“, „Von Gebuhrt ein Hamburger“; 1705 Diakon in Heide, „1706.
+          zu dem Diaconat dieser Stadt beruffen, und im Junio introduciret“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Joh. von Strassen“ 1706 – 1739.'
+      - id: Q0007
+        fundstelle: S. 14 (Scan 22)
+        aussage: „Johann von Strassen“ am 13. April 1706 auf dem Rathaus zum Diakon gewählt (248 Stimmen),
+          eingeführt 11. Juni in Gegenwart des Hauptpastors S. Rachelius (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Geistlicher
+      text: 'Stand: Geistlicher.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 292 (Scan 328)
+        aussage: „XVI. Johannes von Strassen“, „Von Gebuhrt ein Hamburger“; 1705 Diakon in Heide, „1706.
+          zu dem Diaconat dieser Stadt beruffen, und im Junio introduciret“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: Diakonatshaus
+        von: '1706'
+        bis: null
+      text: Vermutlich das Diakonatshaus („nebst Regenbach“), das 1709 repariert wurde. Lage nicht genannt;
+        kein eigenes Feature.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Dass der Diakon im Diakonatshaus
+        wohnte, ist aus der Bezeichnung des Hauses gefolgert.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 20–21 (Scan 28–29)
+        aussage: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude; das Diakonatshaus
+          wird 1709 repariert.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: false
+      text: '1700: nein; gebürtiger Hamburger, 1705 Diakon in Heide, erst 1706 nach Husum berufen. 1710:
+        ja, Diakon (seit Juni 1706).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Für 1700 nennt Krafft keinen Aufenthalt; die Abwesenheit ist aus dem Lebenslauf (Hamburg,
+        Wittenberg, Leipzig, Heide) gefolgert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
+        (bei Erfassung 1700). Kandidat 1700: false, Belegstufe wahrscheinlich. Kandidat 1710: true, Belegstufe
+        gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 292 (Scan 328)
+        aussage: „XVI. Johannes von Strassen“, „Von Gebuhrt ein Hamburger“; 1705 Diakon in Heide, „1706.
+          zu dem Diaconat dieser Stadt beruffen, und im Junio introduciret“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Joh. von Strassen“ 1706 – 1739.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

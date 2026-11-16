@@ -1,0 +1,219 @@
+person:
+  id: PER-0010
+  art: belegt
+  attribute:
+    name:
+      wert: Adamus Kistener
+      text: 'Krafft: „Adamus Kistener“, im Ablativ „Kistnero“; Laß: „Adamus Kistner“. Die MDZ-OCR liest
+        fälschlich „Ristener“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XVIII. Adamus Kistener“, „Ein Preuß; ward gebohren 1632“; „kam 1669. den 27. April anhero“;
+          „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
+          Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
+          starb, „seines Alters 81. Jahr“.
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: Laurentius Brodersen war (vor 1697) Schüler der Husumer Schule unter Prætorius, „Kistnero“
+          und Ebio.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 14 (Scan 16)
+        aussage: Schreibung „Adamus Kistner“.
+        wert: Kistner
+        bewertung: Schreibvariante (Kistner/Kistener); Krafft verwendet selbst beide Formen.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    name_normiert:
+      wert: Kistener, Adamus
+      text: 'Normierte Namensform: Kistener, Adamus.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von „Kistener“/„Kistnero“ (Q0005) und „Kistner“ (Q0006): gleicher
+        Vorname, gleiches Amt. Die Jahreszahlen der beiden Quellen widersprechen sich (siehe beruf).'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XVIII. Adamus Kistener“, „Ein Preuß; ward gebohren 1632“; „kam 1669. den 27. April anhero“;
+          „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
+          Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
+          starb, „seines Alters 81. Jahr“.
+      - id: Q0006
+        fundstelle: S. 14 (Scan 16)
+        aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
+          1706 † 1723.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1632'
+        gestorben: '1713'
+      text: Geboren 1632 in Preußen; gestorben 1713 in der Fastenzeit, im 81. Lebensjahr.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Geburtsjahr, Sterbejahr und Alter stimmen bei Krafft überein.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XVIII. Adamus Kistener“, „Ein Preuß; ward gebohren 1632“; „kam 1669. den 27. April anhero“;
+          „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
+          Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
+          starb, „seines Alters 81. Jahr“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 14 (Scan 16)
+        aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
+          1706 † 1723.'
+        wert:
+          gestorben: '1723'
+        bewertung: 'Nicht aufgelöst. Beide Stellen sind am Bild geprüft. Krafft (Zeitgenosse, ab 1709
+          in Husum, mit ausführlichen Lebensläufen) gibt Kistener 1669–1705, gestorben 1713, und Bendel
+          1706, gestorben 1723. Laß'' Liste gibt dieselben Jahreszahlen, aber um einen Namen versetzt:
+          1669–1705 bei Dassovius, 1706 † 1723 bei Kistner; Bendel fehlt in der geprüften Zeile. Das spricht
+          für eine verschobene Zeile in Laß'' Druck, ist aber eine Vermutung des Bearbeiters. Laß selbst
+          verweist für Schulbediente auf Krafft (Q0006, S. 146).'
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    beruf:
+      wert:
+        original: Con-Rector
+        berufsgruppe: Schulbediente
+        von: '1669-04-27'
+        bis: '1705'
+      text: Konrektor der Stadtschule vom 27. April 1669 bis zur Entlassung aus Altersgründen 1705; danach
+        Emeritus mit freiem Haus und jährlichem Geld bis zum Tod 1713. Zwischen seinem Abschied 1705 und
+        Bendels Berufung 1706 nennt Krafft niemanden.
+      belegstufe: wahrscheinlich
+      begruendung: Krafft belegt die Amtszeit direkt und am Bild geprüft. Wegen des ungeklärten Widerspruchs
+        zu Laß' ebenfalls am Bild geprüfter Liste ist die Stufe auf wahrscheinlich herabgesetzt, bis ein
+        Mensch beide Stellen verglichen hat.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XVIII. Adamus Kistener“, „Ein Preuß; ward gebohren 1632“; „kam 1669. den 27. April anhero“;
+          „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
+          Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
+          starb, „seines Alters 81. Jahr“.
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: Laurentius Brodersen war (vor 1697) Schüler der Husumer Schule unter Prætorius, „Kistnero“
+          und Ebio.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 14 (Scan 16)
+        aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
+          1706 † 1723.'
+        wert:
+          von: '1706'
+          bis: '1723'
+        bewertung: 'Nicht aufgelöst. Beide Stellen sind am Bild geprüft. Krafft (Zeitgenosse, ab 1709
+          in Husum, mit ausführlichen Lebensläufen) gibt Kistener 1669–1705, gestorben 1713, und Bendel
+          1706, gestorben 1723. Laß'' Liste gibt dieselben Jahreszahlen, aber um einen Namen versetzt:
+          1669–1705 bei Dassovius, 1706 † 1723 bei Kistner; Bendel fehlt in der geprüften Zeile. Das spricht
+          für eine verschobene Zeile in Laß'' Druck, ist aber eine Vermutung des Bearbeiters. Laß selbst
+          verweist für Schulbediente auf Krafft (Q0006, S. 146).'
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Schulbedienter
+      text: 'Stand: Schulbedienter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; Laß spricht von „Schulbedienten“ (Q0006, S. 146).
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XVIII. Adamus Kistener“, „Ein Preuß; ward gebohren 1632“; „kam 1669. den 27. April anhero“;
+          „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
+          Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
+          starb, „seines Alters 81. Jahr“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: freies Haus
+        von: '1705'
+        bis: '1713'
+      text: Erhält ab 1705 „ein freyes Haus“ als Ruhestandsversorgung. Lage nicht genannt; kein eigenes
+        Feature. Für die Zeit davor ist nur der Zustand von 1750 bekannt (Konrektor hat ein freies Haus,
+        Q0006 S. 96).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XVIII. Adamus Kistener“, „Ein Preuß; ward gebohren 1632“; „kam 1669. den 27. April anhero“;
+          „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
+          Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
+          starb, „seines Alters 81. Jahr“.
+      - id: Q0006
+        fundstelle: S. 96 (Scan 98)
+        aussage: 'Zustand 1750: „Die Herren Rector & Conrector haben freye Häuser. Die Herren Subrector
+          & Cantor nicht“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Konrektor (nach Krafft 1669–1705). 1710: ja, als Emeritus mit freiem Haus (gestorben
+        1713); nicht mehr im Amt.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Nach Krafft eindeutig; wegen des Widerspruchs zu Laß'' Liste (dort Kistner erst ab
+        1706) nur wahrscheinlich. Dass das freie Haus in Husum lag, ist nicht ausdrücklich gesagt. Wert
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        true, Belegstufe wahrscheinlich. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XVIII. Adamus Kistener“, „Ein Preuß; ward gebohren 1632“; „kam 1669. den 27. April anhero“;
+          „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
+          Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
+          starb, „seines Alters 81. Jahr“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

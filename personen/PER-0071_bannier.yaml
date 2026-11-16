@@ -1,0 +1,127 @@
+person:
+  id: PER-0071
+  art: belegt
+  attribute:
+    name:
+      wert: Bannier
+      text: 'Laß: „Der [G]eneral-Major Bannier“; ein Vorname ist nicht genannt.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Bannier (Generalmajor)
+      text: 'Normierte Namensform: Bannier (Generalmajor).'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Amtmann (General-Major)
+        berufsgruppe: Amtsverwaltung (Amtmann)
+        von: '1711'
+        bis: '1711'
+      text: Amtmann des Amts Husum 1711, „jedoch nur ein halb Jahr“. Die Jahreszahl ist am Bild 1711 (die
+        OCR liest 1741).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: landesherrlicher Beamter (Offizier)
+      text: 'Stand: landesherrlicher Beamter (Offizier).'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem landesherrlichen Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; nicht im Amt, Aufenthalt nicht genannt. 1710: offen; Amtmann erst 1711, Aufenthalt
+        1710 nicht genannt.'
+      belegstufe: erfunden
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
+        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
+        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
+        für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

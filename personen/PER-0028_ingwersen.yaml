@@ -1,0 +1,130 @@
+person:
+  id: PER-0028
+  art: belegt
+  attribute:
+    name:
+      wert: Broder Ingwersen
+      text: 'Schreibung der Quelle: „Broder Ingwersen“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Broder Ingwersen, Rat 1692; Sterbejahr fehlt.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Ingwersen, Broder
+      text: 'Normierte Namensform: Ingwersen, Broder.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0006 (Rat 1692) mit dem Inspector Broder Ingwersen von 1701 in
+        Q0007 (nur OCR): gleicher Name, Kircheninspektoren sind Ratspersonen. Vom Diakon Broder Ingwersen
+        (1755, Q0008) getrennt.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Broder Ingwersen, Rat 1692; Sterbejahr fehlt.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: '1692'
+        bis: null
+        weitere:
+        - original: Inspector (der Kirche)
+          von: '1701'
+      text: Ratsverwandter seit 1692; 1701 als Inspector der Kirche Mitunterzeichner der Küsterbestallung
+        (nur OCR). Sterbejahr fehlt in der Liste.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Broder Ingwersen, Rat 1692; Sterbejahr fehlt.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Broder Ingwersen, Rat 1692; Sterbejahr fehlt.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja; Rat seit 1692 und im Nov. 1701 Inspector. 1710: offen; Sterbejahr fehlt.'
+      belegstufe: wahrscheinlich
+      begruendung: '1700 liegt zwischen zwei Nennungen, von denen die zweite nur OCR ist. Wert und Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+        wahrscheinlich. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs
+        sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
+        dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch
+        nichts behauptet.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Broder Ingwersen, Rat 1692; Sterbejahr fehlt.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

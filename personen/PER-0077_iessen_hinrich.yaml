@@ -1,0 +1,157 @@
+person:
+  id: PER-0077
+  art: belegt
+  attribute:
+    name:
+      wert: Hinrich Iessen
+      text: 'Laß'' Fortsetzung: „Hinrich Iessen“; Laß 1701–1750: „Amtsschreiber Jessen“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Jessen, Hinrich
+      text: 'Normierte Namensform: Jessen, Hinrich.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von „Hinrich Iessen † 1713“ (Q0008) mit dem 1713 gestorbenen „Amtsschreiber
+        Jessen“ (Q0007, nur OCR): gleiches Amt, gleiches Sterbejahr.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1713-12-12'
+      text: Geburtsjahr nicht genannt; gestorben 1713, nach Laß 1701–1750 am 12. Dez.
+      belegstufe: wahrscheinlich
+      begruendung: Das Sterbejahr 1713 ist am Bild geprüft und für sich gesichert; der Tag ist nur OCR.
+        Die Stufe richtet sich nach dem schwächeren Teil.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Amtsschreiber
+        berufsgruppe: Amtsverwaltung (Amtsschreiber)
+        von: null
+        bis: '1713-12-12'
+      text: Amtsschreiber des Amts Husum bis zum Tod 1713; Amtsbeginn nicht genannt (nach Georg Loseck,
+        also frühestens 1708). Nachfolger Ioh. Fried. Iessen 1713–1737.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: landesherrlicher Beamter
+      text: 'Stand: landesherrlicher Beamter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem landesherrlichen Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: GEB-0002
+        von: null
+        bis: '1713-12-12'
+      text: Stirbt 1713 „auf dem Fürstlichen Schlosse“; ob er dort wohnte, ist daraus gefolgert.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; Amtsbeginn nicht genannt. 1710: offen; Amtsbeginn nicht genannt (nach 1708).
+        Möglicher Amtsschreiber des Jahres.'
+      belegstufe: erfunden
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
+        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
+        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
+        für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

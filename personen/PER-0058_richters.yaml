@@ -1,0 +1,116 @@
+person:
+  id: PER-0058
+  art: belegt
+  attribute:
+    name:
+      wert: Raetie Richters
+      text: 'Schreibung der Quelle: „Raetie Richters“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
+          Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Richters, Raetie
+      text: 'Normierte Namensform: Richters, Raetie.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
+          Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Kirchenvorsteher
+        berufsgruppe: Kirchenvorsteher
+        von: '1708'
+        bis: null
+      text: 1708 Mitunterzeichner des Vertrags über den Bücherschrank unter dem Turm der Kirche.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
+          Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Ehrenamt in der Kirchenverwaltung abgeleitet; die Quelle nennt den Stand nicht
+        eigens.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
+          Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; nur 1708 genannt. 1710: offen; zwei Jahre zuvor genannt, für 1710 kein Beleg.'
+      belegstufe: erfunden
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
+        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
+        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
+        für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
+          Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

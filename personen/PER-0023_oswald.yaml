@@ -1,0 +1,127 @@
+person:
+  id: PER-0023
+  art: belegt
+  attribute:
+    name:
+      wert: Friedrich Oswald
+      text: 'Schreibung der Quelle: „Friedrich Oswald“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 250 (Scan 286)
+        aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
+          im Amt (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Oswald, Friedrich
+      text: 'Normierte Namensform: Oswald, Friedrich.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 250 (Scan 286)
+        aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
+          im Amt (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1705'
+      text: Geburtsjahr nicht genannt; gestorben 1705 im Amt.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 250 (Scan 286)
+        aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
+          im Amt (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Burgemeister
+        berufsgruppe: Rat (Bürgermeister)
+        von: null
+        bis: '1705'
+      text: Bürgermeister, gestorben 1705 im Amt. Seit wann er Bürgermeister war, steht an der Stelle
+        nicht; in den am Bild geprüften Zeilen von Laß' Ratsliste (Q0006, S. 9) ist er im Exzerpt nicht
+        aufgeführt. 1708 werden „Osewaldische Gestülte“ (Kirchengestühl aus vier Stellen) genannt.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 250 (Scan 286)
+        aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
+          im Amt (nur OCR).
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: '1708: „Osewaldische Gestülte“ aus 4 Stellen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 250 (Scan 286)
+        aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
+          im Amt (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; 1705 als Bürgermeister im Amt gestorben, Amtsbeginn nicht genannt. Möglicher
+        Bürgermeister des Jahres. 1710: nein, gestorben 1705.'
+      belegstufe: erfunden
+      begruendung: 'Das Sterbejahr ist nur OCR. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
+        (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: false,
+        Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses
+        Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden:
+        es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 250 (Scan 286)
+        aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
+          im Amt (nur OCR).
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: '1708: „Osewaldische Gestülte“ aus 4 Stellen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

@@ -1,0 +1,134 @@
+person:
+  id: PER-0053
+  art: belegt
+  attribute:
+    name:
+      wert: Pet. Nickelsen Perlsticker
+      text: 'Laß: „Pet. Nickelsen Perlsticker“ (1701) und „des Perlstickers Peter Nickelsen“ (1692).'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Nickelsen, Peter (Perlsticker)
+      text: 'Normierte Namensform: Nickelsen, Peter (Perlsticker).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung des Kirchgeschworenen von 1701 mit dem Perlsticker Peter Nickelsen,
+        über dessen Begräbnis 1692 der Windfang gesetzt wurde (beide Q0006, am Bild geprüft): gleicher
+        Name und Beruf. Sollte das Begräbnis 1692 schon belegt gewesen sein, wären es zwei Personen; die
+        Quelle sagt das nicht.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0006
+        fundstelle: S. 141 (Scan 143)
+        aussage: '1692: Baumeister Friedrich Jensen setzt „ein neuer Windfang inwendig bey der Norder
+          Kirch-Thür“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Perlsticker
+        berufsgruppe: Perlsticker (Handwerk)
+        von: null
+        bis: null
+        weitere:
+        - original: Kirchgeschworener (Glockengeld)
+          von: '1701'
+      text: Perlsticker; 1701 der Kirchgeschworene, der das Glockengeld verzeichnet. 1692 wird der Windfang
+        an der Norder-Kirchtür „über dem Begräbnis des Perlstickers Peter Nickelsen“ gesetzt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0006
+        fundstelle: S. 141 (Scan 143)
+        aussage: '1692: neuer Windfang bei der Norder Kirch-Thür, über dem Begräbnis des Perlstickers
+          Peter Nickelsen.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus Handwerk und kirchlichem Ehrenamt abgeleitet; die Quelle nennt den Stand nicht
+        eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja; 1701 Kirchgeschworener, als Perlsticker schon 1692 genannt. 1710: offen.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Für 1700 selbst keine Nennung; das Jahr liegt zwischen 1692 und 1701. Wert und Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+        wahrscheinlich. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs
+        sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
+        dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch
+        nichts behauptet.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0006
+        fundstelle: S. 141 (Scan 143)
+        aussage: '1692: neuer Windfang bei der Norder Kirch-Thür, über dem Begräbnis des Perlstickers
+          Peter Nickelsen.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

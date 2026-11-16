@@ -1,0 +1,176 @@
+person:
+  id: PER-0013
+  art: belegt
+  attribute:
+    name:
+      wert: Dethlevus Ebio
+      text: 'Krafft: „Dethlevus Ebio“; Laß: „Detlevus Ebio, Husum.“'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
+          zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
+          jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Ebio, Detlev
+      text: 'Normierte Namensform: Ebio, Detlev.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005 und Q0006: gleiches Amt, Ende 1704.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
+          zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
+          jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: 1644-08
+        gestorben: '1705-05-02'
+      text: Geboren in Husum im August 1644; gestorben am 2. Mai 1705, 60 Jahre 9 Monate alt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
+          zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
+          jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Sub-Rector
+        berufsgruppe: Schulbediente
+        von: '1674'
+        bis: '1704'
+      text: Subrektor der Stadtschule, 1674 gewählt; 1704 erkrankt und mit 50 Reichstalern jährlich von
+        der Schularbeit dispensiert.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Gewählt ist Kraffts Wahljahr 1674.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
+          zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
+          jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste: Ebio Subrektor 1676 – 1704.'
+        wert:
+          von: '1676'
+        bewertung: Nicht aufgelöst. Krafft nennt 1674 als Jahr der Wahl, Laß 1676 als Beginn; beide am
+          Bild geprüft. Möglich ist ein späterer Amtsantritt nach der Wahl. Für die Stichjahr-Kandidaten
+          ohne Folge.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Schulbedienter
+      text: 'Stand: Schulbedienter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
+          zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
+          jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: vater
+        person: null
+        name: Matthias Ebio, Kantor
+      - rolle: ehefrau
+        person: null
+        name: Catharina, Tochter des „Broderi Tatzen“
+      - rolle: kind
+        person: null
+        name: eine Tochter
+      text: Vater Matthias Ebio, Kantor. Nach 13 Jahren (im Amt) Ehe mit Catharina, Tochter des „Broderi
+        Tatzen“ (Lesung des Namens unsicher). Hinterließ die Witwe und eine Tochter.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Der Name des Schwiegervaters ist am Bild unsicher gelesen.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
+          zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
+          jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Subrektor (bis 1704). 1710: nein, gestorben 2. Mai 1705.'
+      belegstufe: gesichert
+      begruendung: 'Beide Quellen schließen 1700 ein (Beginn 1674 bzw. 1676, Ende 1704). Wert und Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+        gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur
+        wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
+          zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
+          jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

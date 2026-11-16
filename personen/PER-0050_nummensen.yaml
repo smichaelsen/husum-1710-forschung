@@ -1,0 +1,166 @@
+person:
+  id: PER-0050
+  art: belegt
+  attribute:
+    name:
+      wert: Nummen Nummensen
+      text: 'Schreibung der Quelle: „Nummen Nummensen“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Nummensen, Nummen
+      text: 'Normierte Namensform: Nummensen, Nummen.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung des Kirchgeschworenen von 1700 (Q0006), des Kirchenvorstehers von
+        1701 (Q0007, nur OCR) und des bei Krafft genannten Schwiegervaters des Subrektors Brodersen: gleicher,
+        seltener Name.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: Brodersens Ehefrau Elsabe ist die älteste Tochter des verstorbenen Nummen Nummensen (Stand
+          1723).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr nicht genannt; 1723 nennt Krafft ihn „verstorben“.
+      belegstufe: erfunden
+      begruendung: Kein Jahr belegt; die Werte bleiben null (Regel 6). Der Hinweis „verstorben“ (Stand
+        1723) steht nur im Text.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: Elsabe, älteste Tochter des verstorbenen Nummen Nummensen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Kirchgeschworener (Glockengeld)
+        berufsgruppe: Kirchenvorsteher
+        von: '1700'
+        bis: null
+        weitere:
+        - original: Kirchenvorsteher
+          von: '1701'
+      text: 1700 der Kirchgeschworene, der das Glockengeld verzeichnet; am 2. Nov. 1701 als Kirchenvorsteher
+        Mitunterzeichner der Küsterbestallung (nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Ehrenamt in der Kirchenverwaltung abgeleitet; die Quelle nennt den Stand nicht
+        eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: tochter
+        person: null
+        name: Elsabe (älteste Tochter)
+      - rolle: schwiegersohn
+        person: PER-0014
+        name: Laurentius Brodersen, Subrektor
+      text: Älteste Tochter Elsabe, verheiratet mit dem Subrektor Laurentius Brodersen.
+      belegstufe: wahrscheinlich
+      begruendung: Die Stelle ist am Bild geprüft; dass der dort genannte Nummen Nummensen der Kirchgeschworene
+        ist, ist eine Zusammenführung des Bearbeiters.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: Brodersens Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Kirchgeschworener des Jahres 1700. 1710: offen; vor 1723 gestorben, Jahr unbekannt.'
+      belegstufe: gesichert
+      begruendung: 'Die Nennung gilt dem Jahr 1700 selbst und ist am Bild geprüft. Wert und Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+        gesichert. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs
+        sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
+        dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch
+        nichts behauptet.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

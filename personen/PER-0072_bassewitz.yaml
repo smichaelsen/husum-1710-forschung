@@ -1,0 +1,242 @@
+person:
+  id: PER-0072
+  art: belegt
+  attribute:
+    name:
+      wert: Henning Friedrich von Bassewiz
+      text: 'Im Schreiben von 1712: „Henning Friedrich von Bassewiz auf Dalwitz“; sonst bei Laß und Krafft
+        „von Bassewitz“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: Schreiben des Bischofs Christian August vom 4. April 1712 an den „Amtmann zu Husum …
+          Henning Friedrich von Bassewiz auf Dalwitz“ wegen des Plankwerks am herrschaftlichen Garten.
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 35 (Scan 43)
+        aussage: Schreibung „von Bassewitz“; ebenso Q0005 S. 206, 223.
+        wert: Bassewitz
+        bewertung: Schreibvariante z/tz.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    name_normiert:
+      wert: Bassewitz, Henning Friedrich von
+      text: 'Normierte Namensform: Bassewitz, Henning Friedrich von.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung des Adressaten von 1712 (Q0008) mit „von Bassewitz“ in der Amtmannsliste
+        (Q0008), bei Laß 1701–1750 (Q0007) und bei Krafft (Q0005): gleiches Amt in denselben Jahren.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: Schreiben des Bischofs Christian August vom 4. April 1712 an den „Amtmann zu Husum …
+          Henning Friedrich von Bassewiz auf Dalwitz“ wegen des Plankwerks am herrschaftlichen Garten.
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      - id: Q0007
+        fundstelle: S. 35 (Scan 43)
+        aussage: '21. Juli 1712: Amtmann von Bassewitz erhält den „Characteur als Praesident in Husum“
+          mit Votum und Session „auf dem Rath-Hause“.'
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: '1712: „damahligen Herrn Amtmann und Stadt-Præsidenten, nunmehrigen Hn. geheimten Raht
+          von Bassewitz“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Amtmann; Stadt-Præsident
+        berufsgruppe: Amtsverwaltung (Amtmann)
+        von: '1711'
+        bis: '1713'
+        weitere:
+        - original: Praesident in Husum
+          von: '1712-07-21'
+      text: Nach Laß' Amtmannsliste Amtmann des Amts Husum „von 1711 bis 1713“; im April 1712 urkundlich
+        als Amtmann belegt, am 21. Juli 1712 dazu Präsident der Stadt. Die Annahme in CLAUDE.md, er residiere
+        schon 1710 als Amtmann im Schloss, ist durch Q0005–Q0008 nicht gedeckt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: Schreiben des Bischofs Christian August vom 4. April 1712 an den „Amtmann zu Husum …
+          Henning Friedrich von Bassewiz auf Dalwitz“ wegen des Plankwerks am herrschaftlichen Garten.
+      - id: Q0007
+        fundstelle: S. 35 (Scan 43)
+        aussage: '21. Juli 1712: Amtmann von Bassewitz erhält den „Characteur als Praesident in Husum“
+          mit Votum und Session „auf dem Rath-Hause“.'
+      - id: Q0005
+        fundstelle: S. 206, 223 (Scan 242, 259)
+        aussage: '1712: „Herrn Amtmann und Stadt-Præsidenten … von Bassewitz“; Hauptpastorat auf Vorstellung
+          „des Hn. Amtmanns und Stadt-Präsidenten … des Hn. H. von Bassewitz“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 64–65 (Scan 72–73)
+        aussage: '1717: „Den 1 Octobr. hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“'
+        wert:
+          bis: '1717-10-01'
+        bewertung: Nicht aufgelöst. Laß' Liste (Q0008) lässt Bassewitz 1713 enden und Sehestedt 1713–1722
+          folgen; derselbe Laß nennt ihn 1717 noch „Amt-Mann“ und lässt ihn erst dann das Schloss räumen.
+          Möglich ist ein fortgeführter Titel oder ein Fehler der Liste. Beide Stellen am Bild geprüft.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Adel, landesherrlicher Beamter
+      text: 'Stand: Adel, landesherrlicher Beamter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus Namensform („von … auf Dalwitz“) und Amt abgeleitet.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: Schreiben des Bischofs Christian August vom 4. April 1712 an den „Amtmann zu Husum …
+          Henning Friedrich von Bassewiz auf Dalwitz“ wegen des Plankwerks am herrschaftlichen Garten.
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: tochter
+        person: null
+        name: null
+      text: 1712 Taufe „bey des Amt-Manns von Bassewitzen kleinem Fräulein“ in der Schlosskirche; Paten
+        sind der Administrator, seine Gemahlin und die Prinzessin Schwester. Name des Kindes nicht genannt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: Taufe „bey des Amt-Manns von Bassewitzen kleinem Fräulein“ „in der Schloß Kirche“;
+          Bürgerwache mit 24 Mann und 1 Lieutenant.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: GEB-0002
+        von: null
+        bis: '1717-10-01'
+      text: Räumt am 1. Okt. 1717 das Schloss; 1712 Taufe seiner Tochter in der Schlosskirche. Seit wann
+        er im Schloss wohnte, ist nicht genannt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Gesichert ist das Ende 1717; der Beginn bleibt null.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 64–65 (Scan 72–73)
+        aussage: '1717: „Den 1 Octobr. hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“'
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: Taufe in der Schlosskirche.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; vor 1711 nicht belegt. 1710: offen; nach Laß'' Liste Amtmann erst ab 1711, nach
+        einem halben Jahr Bannier.'
+      belegstufe: erfunden
+      begruendung: 'Kein Beleg für eine Anwesenheit vor 1711. Die Annahme aus CLAUDE.md (1710 Amtmann
+        im Schloss) ist keine Quelle und wird nicht als Wert übernommen. Wert und Belegstufe gelten für
+        das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe erfunden.
+        Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind nur wert
+        und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der
+        Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
+          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
+          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
+          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: Schreiben des Bischofs Christian August vom 4. April 1712 an den „Amtmann zu Husum …
+          Henning Friedrich von Bassewiz auf Dalwitz“ wegen des Plankwerks am herrschaftlichen Garten.
+      - id: Q0007
+        fundstelle: S. 35 (Scan 43)
+        aussage: '21. Juli 1712: Amtmann von Bassewitz erhält den „Characteur als Praesident in Husum“
+          mit Votum und Session „auf dem Rath-Hause“.'
+      - id: Q0005
+        fundstelle: S. 206, 223 (Scan 242, 259)
+        aussage: '1712: „Herrn Amtmann und Stadt-Præsidenten … von Bassewitz“; Hauptpastorat auf Vorstellung
+          „des Hn. Amtmanns und Stadt-Präsidenten … des Hn. H. von Bassewitz“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

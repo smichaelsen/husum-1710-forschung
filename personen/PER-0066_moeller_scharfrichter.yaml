@@ -1,0 +1,121 @@
+person:
+  id: PER-0066
+  art: belegt
+  attribute:
+    name:
+      wert: Jochim Hinrich Möller
+      text: 'Schreibung der Quelle: „Jochim Hinrich Möller“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Möller, Jochim Hinrich
+      text: 'Normierte Namensform: Möller, Jochim Hinrich.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1715-02-06'
+      text: Geburtsjahr nicht genannt; gestorben am 6. Febr. 1715.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Scharfrichter
+        berufsgruppe: Scharfrichter
+        von: null
+        bis: '1715-02-06'
+      text: Scharfrichter, gestorben am 6. Febr. 1715, begraben auf dem Kloster-Kirchhof. Seit wann er
+        das Amt hatte, ist nicht genannt. 1706 zahlte der (ungenannte) Scharfrichter 400 Rthlr. wegen
+        der Abdeckerei, 1711 erhielt er wöchentlich 4 Mk. für einen Gefangenen (beides nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Einwohner
+      text: 'Stand: Einwohner.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; die Quelle nennt den Stand nicht.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; Amtsbeginn nicht genannt. 1710: offen; Amtsbeginn nicht genannt, gestorben 1715
+        im Amt.'
+      belegstufe: erfunden
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
+        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
+        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
+        für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

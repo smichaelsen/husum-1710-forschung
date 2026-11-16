@@ -1,0 +1,124 @@
+person:
+  id: PER-0074
+  art: belegt
+  attribute:
+    name:
+      wert: Iuarus Geritz
+      text: 'Schreibung der Quelle: „Iuarus Geritz“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Geritz, Ivarus
+      text: 'Normierte Namensform: Geritz, Ivarus.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1701'
+      text: Geburtsjahr nicht genannt; gestorben 1701.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Amtsschreiber
+        berufsgruppe: Amtsverwaltung (Amtsschreiber)
+        von: '1690'
+        bis: '1701'
+      text: Amtsschreiber (bzw. Amtsverwalter) des Amts Husum 1690 bis zum Tod 1701.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: landesherrlicher Beamter
+      text: 'Stand: landesherrlicher Beamter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem landesherrlichen Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Amtsschreiber (1690–1701). 1710: nein, gestorben 1701.'
+      belegstufe: gesichert
+      begruendung: 'Amtszeit am Bild geprüft. Dass der Amtsschreiber in Husum saß, folgt aus dem Amtssitz
+        (1713 stirbt der Amtsschreiber „auf dem Fürstlichen Schlosse“), ist für Geritz aber nicht eigens
+        gesagt. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat
+        1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
+          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
+          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

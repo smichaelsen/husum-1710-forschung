@@ -1,0 +1,129 @@
+person:
+  id: PER-0046
+  art: belegt
+  attribute:
+    name:
+      wert: Christian Moriz
+      text: 'Schreibung der Quelle: „Christian Moriz“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 22–23 (Scan 30–31)
+        aussage: 'Urteil des Obergerichts, Gottorf 11. März 1710: Kläger Johann Feddersen „für sich und
+          nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
+          Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
+          Beklagte Bürgermeister und Rat.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Moriz, Christian
+      text: 'Normierte Namensform: Moriz, Christian.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 22–23 (Scan 30–31)
+        aussage: 'Urteil des Obergerichts, Gottorf 11. März 1710: Kläger Johann Feddersen „für sich und
+          nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
+          Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
+          Beklagte Bürgermeister und Rat.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: respective Deputirten und Bürgere
+        berufsgruppe: Bürgerschaft (Deputierter oder Bürger)
+        von: null
+        bis: null
+      text: Einer der Kläger im Streit um die Predigerpräsentation gegen Bürgermeister und Rat (Urteil
+        vom 11. März 1710). Die Quelle bezeichnet die Kläger zusammen als „respective Deputirten und Bürgere“;
+        wer von ihnen Deputierter und wer nur Bürger war, sagt sie nicht.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 22–23 (Scan 30–31)
+        aussage: 'Urteil des Obergerichts, Gottorf 11. März 1710: Kläger Johann Feddersen „für sich und
+          nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
+          Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
+          Beklagte Bürgermeister und Rat.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Alle Kläger sind als „Deputirten und Bürgere“ bezeichnet; Deputierte der Bürgerschaft sind ebenfalls
+        Bürger.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 22–23 (Scan 30–31)
+        aussage: 'Urteil des Obergerichts, Gottorf 11. März 1710: Kläger Johann Feddersen „für sich und
+          nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
+          Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
+          Beklagte Bürgermeister und Rat.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; nur 1710 genannt. 1710: ja; Kläger im Urteil vom 11. März 1710.'
+      belegstufe: erfunden
+      begruendung: 'Die Nennung fällt in das Jahr 1710 selbst und ist am Bild geprüft. Wert und Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe
+        erfunden. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur
+        wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild
+        der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 22–23 (Scan 30–31)
+        aussage: 'Urteil des Obergerichts, Gottorf 11. März 1710: Kläger Johann Feddersen „für sich und
+          nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
+          Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
+          Beklagte Bürgermeister und Rat.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

@@ -1,0 +1,149 @@
+person:
+  id: PER-0026
+  art: belegt
+  attribute:
+    name:
+      wert: D. Bernhard Casp. Kirchmann
+      text: 'Schreibung der Quelle: „D. Bernhard Casp. Kirchmann“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
+          im Druck unvollständig).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Kirchmann, Bernhard Caspar
+      text: 'Normierte Namensform: Kirchmann, Bernhard Caspar.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0006 mit „Stadtsekretär D. Kirchmann“ (1705) und „Dr. Kirchmann“
+        (1716) in Q0007 (beide nur OCR): gleiches Amt bzw. gleicher Titel und Name.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
+          im Druck unvollständig).'
+      - id: Q0007
+        fundstelle: S. 12 (Scan 20)
+        aussage: '1705: Stadtsekretär D. Kirchmann; der Stadtsekretär führt „die Kirchen- Armen- und Gasthauses
+          Register“ (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Secretarius
+        berufsgruppe: Stadtsekretär
+        von: '1692-02-20'
+        bis: null
+      text: Stadtsekretär seit dem 20. Febr. 1692; das Endjahr ist bei Laß unvollständig gedruckt („biß
+        17“). 1705 als Stadtsekretär genannt. Als Stadtsekretär gehörte er zur Inspektion der Schule (Krafft
+        S. 321–322).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
+          im Druck unvollständig).'
+      - id: Q0007
+        fundstelle: S. 12 (Scan 20)
+        aussage: '1705: Stadtsekretär D. Kirchmann (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Gelehrter (Doctor) im Stadtdienst
+      text: 'Stand: Gelehrter (Doctor) im Stadtdienst.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus Titel „D.“ und Amt abgeleitet.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
+          im Druck unvollständig).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: Haus des Dr. Kirchmann
+        von: null
+        bis: '1716'
+      text: 1716 geht das Haus des Dr. Kirchmann für 5100 Mk. an die Stadt. Lage nicht genannt.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 60 (Scan 68)
+        aussage: '1716: Haus des Dr. Kirchmann für 5100 Mk. an die Stadt (Kämmerer von Langenberg) (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Stadtsekretär (seit 1692). 1710: offen; 1705 noch im Amt (nur OCR), Endjahr unvollständig
+        gedruckt.'
+      belegstufe: gesichert
+      begruendung: 'Der Amtsantritt 1692 und ein Ende nach 1700 („biß 17..“) sind am Bild geprüft. Wert
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        true, Belegstufe gesichert. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
+        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
+        wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
+          im Druck unvollständig).'
+      - id: Q0007
+        fundstelle: S. 12 (Scan 20)
+        aussage: '1705: Stadtsekretär D. Kirchmann (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

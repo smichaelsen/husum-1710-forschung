@@ -1,0 +1,214 @@
+person:
+  id: PER-0025
+  art: belegt
+  attribute:
+    name:
+      wert: Joachim Jouers
+      text: 'Laß'' Ratsliste: „Joachim Jouers“; Krafft und Laß 1701–1750: „Joachim Jovers“; 1692 „Jochim
+        Jouers“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: Schreibung „Joachim Jovers“ (nur OCR); ebenso Q0007 S. 3–4 (Scan 11–12).
+        wert: Jovers
+        bewertung: Schreibvariante u/v, kein sachlicher Widerspruch.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    name_normiert:
+      wert: Jovers, Joachim
+      text: 'Normierte Namensform: Jovers, Joachim.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von „Joachim Jouers“ (Q0006) mit „Joachim Jovers“ (Q0005, Q0007):
+        Ratsverwandter, gestorben 1708 in Q0006 und Q0005.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1634'
+        gestorben: 1708-04
+      text: Geboren 1634 in Geversdorf; gestorben im April 1708.
+      belegstufe: wahrscheinlich
+      begruendung: Das Sterbejahr 1708 ist in Laß' Liste am Bild geprüft; Geburtsjahr, Geburtsort und
+        Sterbemonat stammen aus Krafft und sind nur OCR. Die Stufe richtet sich nach dem schwächeren Teil.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: '1682'
+        bis: '1708'
+        weitere:
+        - original: Kaufmann
+          berufsgruppe: Kaufleute
+        - original: Inspector (der Kirche)
+          von: '1701'
+      text: Ratsverwandter bis zum Tod 1708; nach Krafft Kaufmann. 1701 als Inspector der Kirche Mitunterzeichner
+        der Küsterbestallung; 1692 gab er mit Herman Hagge die Zusage zum Windfang an der Norder-Kirchtür
+        (nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: Jovers kam „1681“ in den Rat (nur OCR).
+        wert:
+          von: '1681'
+        bewertung: Laß' Liste (am Bild geprüft) nennt 1682; Kraffts Angabe ist nur OCR. Nicht aufgelöst,
+          für die Stichjahr-Kandidaten ohne Folge.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: ehefrau
+        person: null
+        name: Hedewig Christians
+        von: '1665-07-05'
+      - rolle: sohn
+        person: PER-0034
+        name: Michael Jovers
+      - rolle: sohn
+        person: PER-0067
+        name: Friedrich Jovers
+      - rolle: schwiegersohn
+        person: null
+        name: Peter Dircksen, gewesener Postmeister
+      text: Hochzeit am 5. Juli 1665 mit Hedewig Christians. Söhne Michael Jovers (1723 Bürgermeister)
+        und Friedrich Jovers (Postmeister); Schwiegersohn Peter Dircksen.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Die Verweise auf die Personendateien
+        der Söhne setzen voraus, dass der Ratsverwandte Michael Jouers und der Quartiergeber Friedrich
+        Jouers die bei Krafft genannten Söhne sind.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Ratsverwandter (1682–1708); betete nach Krafft 1700 während der Belagerung von
+        Tönning (nur OCR). 1710: nein, gestorben 1708.'
+      belegstufe: gesichert
+      begruendung: 'Ratseintritt und Sterbejahr in Laß'' Liste am Bild geprüft. Wert und Belegstufe gelten
+        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und
+        belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

@@ -1,0 +1,273 @@
+person:
+  id: PER-0001
+  art: belegt
+  attribute:
+    name:
+      wert: Simon Rechelius
+      text: Krafft schreibt „Simon Rechelius oder Rekelius“, Laß im ersten Band „Simon Rechelius, Husum.“;
+        Laß 1701–1750 und die Zweite Fortsetzung schreiben „Rachelius“.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Gewählt ist die Schreibung des Zeitgenossen Krafft, die Laß' Liste teilt.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 203 (Scan 239)
+        aussage: 'Pastor „IX. Simon Rechelius oder Rekelius“: „Hieselbst gebohren 1628. im August“.'
+      - id: Q0006
+        fundstelle: S. 10 (Scan 12)
+        aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 20 (Scan 28)
+        aussage: „der alte Haupt-Pastor Rachelius“ (1709); ebenso S. 14 (Scan 22) „S. Rachelius“ und S.
+          38–39 (Scan 46–47) „Simon Rachelius“.
+        wert: Rachelius
+        bewertung: Reine Schreibvariante (Rachelius statt Rechelius), kein sachlicher Widerspruch. Scan
+          28 am Bild geprüft.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      - quelle: Q0008
+        fundstelle: S. 11 (Scan 21)
+        aussage: „der damahlige Pastor“ Rachelius (1688), am Bild geprüft.
+        wert: Rachelius
+        bewertung: Schreibvariante; Laß verwendet durchgehend die a-Form.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      - quelle: Q0005
+        fundstelle: S. 203 (Scan 239)
+        aussage: Krafft nennt selbst die zweite Form „Rekelius“.
+        wert: Rekelius
+        bewertung: Von der Quelle selbst als gleichwertig angegeben.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    name_normiert:
+      wert: Rechelius, Simon
+      text: 'Normierte Namensform: Rechelius, Simon.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Rechelius/Rekelius (Q0005), Rechelius (Q0006) und Rachelius (Q0007,
+        Q0008): gleiches Amt (Hauptpastor in Husum), gleiche Amtsdauer (5, 20 und 27 Jahre in Q0005 und
+        Q0008), gleiches Sterbejahr 1713 (Q0005, Q0006, Q0007). Die Gleichsetzung ist eine Schlussfolgerung
+        des Bearbeiters.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat 5.
+          Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der Kanzel
+          „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im 85sten Jahre“.
+      - id: Q0006
+        fundstelle: S. 10 (Scan 12)
+        aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+      - id: Q0008
+        fundstelle: S. 11, Fußnote p (Scan 21)
+        aussage: 'Pastor Rachelius: „5 Jahre als Diaconus, 20 Jahre als Archidia[co]nus, 27 Jahre als
+          Haupt-Pastor mithin überhaupt 52 Jahre“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: 1628-08
+        gestorben: '1713'
+      text: Geboren in Husum im August 1628; gestorben 1713 in der Karwoche („Marter-Wochen“), im 85.
+        Lebensjahr.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 203 (Scan 239)
+        aussage: 'Pastor „IX. Simon Rechelius oder Rekelius“: „Hieselbst gebohren 1628. im August“.'
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat 5.
+          Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der Kanzel
+          „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im 85sten Jahre“.
+      - id: Q0006
+        fundstelle: S. 10 (Scan 12)
+        aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 38–39 (Scan 46–47)
+        aussage: Hauptpastor Simon Rachelius stirbt 1713 mit 83 Jahren, war 52 Jahre Prediger (älteres
+          Exzerpt, Altersangabe nicht eigens am Bild geprüft).
+        wert:
+          alter_beim_tod: 83
+        bewertung: Krafft nennt Geburtsmonat und -jahr und „im 85sten Jahre“, beides am Bild geprüft und
+          in sich stimmig; die Altersangabe 83 bei Laß ist ungeprüft. Sterbejahr 1713 stimmt überein.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    beruf:
+      wert:
+        original: Pastor (Haupt-Pastor)
+        berufsgruppe: Geistlichkeit
+        von: '1685'
+        bis: '1712'
+        weitere:
+        - original: Diaconus
+          von: '1660'
+          bis: '1665'
+        - original: Archi-Diaconus
+          von: '1665'
+          bis: '1685'
+      text: Hauptpastor an der Stadtkirche 1685 bis zum Abschied von der Kanzel im Herbst 1712; behielt
+        Pastorat-Haus und Salarium bis zum Tod 1713. Vorher Diakon (gewählt 30. Dez. 1659, im Amt 1660–1665)
+        und Archidiakon 1665–1685. Nach Krafft konnte er „die letzten 7. Jahre die Cantzel nicht mehr
+        betreten“ und ließ die Predigten durch andere halten; 1709 hielt er bei Kraffts Einführung noch
+        eine kurze Rede.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Das Ende 1712 folgt aus 1685 plus 27 Jahren und dem Abschied „1712. gegen den Herbst“; Laß' Liste
+        führt ihn bis zum Tod 1713.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat 5.
+          Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der Kanzel
+          „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im 85sten Jahre“.
+      - id: Q0006
+        fundstelle: S. 10 (Scan 12)
+        aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+      - id: Q0005
+        fundstelle: S. 223 (Scan 259)
+        aussage: '1709 bei Kraffts Einführung: „vom Haupt-Pastore Herrn Rechelio durch eine kurtze Rede,
+          wie es sein hohes fast 80-jähriges Alter zuließ“.'
+      - id: Q0007
+        fundstelle: S. 39 (Scan 47), Fußnote
+        aussage: Rachelius nahm 1712 Abschied „im Pastorat-Hause gegen den Hrn. AmtMann von Bassewitz
+          und den Hrn. Bürger Meister Friedrich Jensen“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Geistlicher
+      text: 'Stand: Geistlicher.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat 5.
+          Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der Kanzel
+          „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im 85sten Jahre“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: ehefrau
+        person: null
+        name: Anna Danckwerths
+      - rolle: kinder
+        person: null
+        name: neun erwachsene Kinder (5 Söhne, 4 Töchter)
+      text: 'Ehefrau „Anna Danckwerths, des hiesigen Hn. Burgemeisters D. Caspar Danckwerths Tochter“;
+        neun erwachsene Kinder. Namen nach Krafft (nur teilweise am Bild geprüft): Söhne Caspar (Prediger
+        in Cotzenbüll), Hans Henrich (Jurist, starb in Husum beim Vater), Everhard, Marquard, Simon; Töchter
+        Elsabe, Helena, Anna Catharina, Brigitta. Vater Henrich (geb. 24. Juli 1601), Mutter Elsabe Symons,
+        Bruder Jacob (geb. 23. Aug. 1643, lebt 1723 in Husum): diese drei nur nach OCR.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Gesichert sind Ehefrau und Kinderzahl (Scan 242); die Einzelnamen der Kinder und die Angaben zu
+        Eltern und Bruder (Scan 240, 243–244) sind nur OCR und stehen deshalb nur im Text.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: Ehefrau „Anna Danckwerths, des hiesigen Hn. Burgemeisters D. Caspar Danckwerths Tochter“;
+          neun erwachsene Kinder, 5 Söhne und 4 Töchter.
+      - id: Q0005
+        fundstelle: S. 204, 206–208 (Scan 240, 242–244)
+        aussage: Namen der Kinder, der Eltern und des Bruders Jacob (Scan 242 am Bild, sonst nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: Pastorat-Haus
+        von: null
+        bis: '1713'
+      text: Wohnt 1712 im „Pastorat-Hause“ und behält es auf Lebenszeit. Das Pastorat ist kein eigenes
+        Feature; seine Lage nennt Krafft nicht. Laß (nur OCR) setzt die „Wedeme“ an die Süderstraße.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Belegt ist der Wohnort für 1712/1713; dass er als Hauptpastor schon vorher dort wohnte, ist naheliegend,
+        aber nicht ausdrücklich gesagt.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: Regelung, „daß er nemlich Lebenslang im Pastorat-Hause solte wohnen bleiben, auch das
+          stehende Salarium des Pastorats behalten“; Erklärung „im Pastorat-Hause“.
+      - id: Q0007
+        fundstelle: S. 39 (Scan 47), Fußnote
+        aussage: Abschied 1712 „im Pastorat-Hause“.
+      - id: Q0006
+        fundstelle: S. 26–27 (Scan 28–29)
+        aussage: 'Urkunde 1477: Haus „in der Süder Straten bi der Wedeme“; Pastorat „eben an dem Ort,
+          da selbiges noch belegen“ (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Hauptpastor (seit 1685). 1710: ja, Hauptpastor; predigt nach Krafft nicht mehr
+        selbst, wohnt im Pastorat-Haus.'
+      belegstufe: gesichert
+      begruendung: 'Amtszeit 1685–1712 und Tod 1713 schließen beide Jahre ein, am Bild geprüft. Wert und
+        Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true,
+        Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs
+        sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat 5.
+          Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der Kanzel
+          „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im 85sten Jahre“.
+      - id: Q0006
+        fundstelle: S. 10 (Scan 12)
+        aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

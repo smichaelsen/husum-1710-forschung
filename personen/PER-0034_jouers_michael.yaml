@@ -1,0 +1,172 @@
+person:
+  id: PER-0034
+  art: belegt
+  attribute:
+    name:
+      wert: Michael Jouers
+      text: 'Laß: „Michael Jouers“; Krafft: „Michael Jovers“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Jovers, Michael
+      text: 'Normierte Namensform: Jovers, Michael.'
+      belegstufe: wahrscheinlich
+      begruendung: Zusammenführung von „Michael Jouers“ (Q0007, Q0006) mit „Michael Jovers“, 1723 Bürgermeister
+        und Sohn des Joachim Jovers (Q0005, nur OCR).
+      quellen:
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: '1704'
+        bis: null
+        weitere:
+        - original: Bürgermeister
+          von: '1723'
+          hinweis: Stand 1723, Wahljahr nicht genannt
+      text: Ratsverwandter um 1704; 1723 Bürgermeister (nur OCR). 1716/17 Quartiergeber (nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Michael Jouers unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      - id: Q0007
+        fundstelle: S. 63–64 (Scan 71–72)
+        aussage: '1716–17: Quartiere bei Friederich Jensen, Michael Jouers, Friedrich Jouers, Bockelmann
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: vater
+        person: PER-0025
+        name: Joachim Jovers
+      - rolle: bruder
+        person: PER-0067
+        name: Friedrich Jovers
+      text: Sohn des Ratsverwandten Joachim Jovers; Bruder des Postmeisters Friedrich Jovers.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; Sohn eines Husumer Ratsverwandten, selbst erst um 1704 im Rat. 1710: ja, Ratsverwandter
+        (um 1704, noch 1716/17 und 1723 genannt).'
+      belegstufe: erfunden
+      begruendung: 'Für 1710 selbst gibt es keine Nennung; das Jahr liegt zwischen den Belegen von 1704
+        und 1716/1723 (letztere nur OCR). Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
+        (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe
+        wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs
+        umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es
+        gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Michael Jouers unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      - id: Q0005
+        fundstelle: S. 286–291 (Scan 322–327)
+        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
+          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
+          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
+          (bis auf Scan 327 nur OCR).'
+      - id: Q0007
+        fundstelle: S. 63–64 (Scan 71–72)
+        aussage: '1716–17: Quartiere bei Friederich Jensen, Michael Jouers, Friedrich Jouers, Bockelmann
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

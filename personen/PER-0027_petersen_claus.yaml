@@ -1,0 +1,116 @@
+person:
+  id: PER-0027
+  art: belegt
+  attribute:
+    name:
+      wert: Claus Petersen
+      text: 'Laß: Claus Petersen mit dem Zusatz „Goldschmid“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Petersen, Claus (Goldschmid)
+      text: 'Normierte Namensform: Petersen, Claus (Goldschmid).'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1705'
+      text: Geburtsjahr nicht genannt; gestorben 1705.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Senator
+        berufsgruppe: Rat
+        von: '1692'
+        bis: '1705'
+        weitere:
+        - original: Goldschmid
+          berufsgruppe: Goldschmiede
+          hinweis: Beruf oder Beiname, nicht entschieden
+      text: Ratsverwandter („Senator“) 1692 bis zum Tod 1705. Der Zusatz „Goldschmid“ kann Beruf oder
+        Beiname sein; beim späteren Ratsverwandten Andr. Petersen verwendet Laß „Goldschmid“ wie einen
+        Namen („Andr. Goldschmid“).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Ratsverwandter (1692–1705). 1710: nein, gestorben 1705.'
+      belegstufe: gesichert
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+        Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem
+        Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

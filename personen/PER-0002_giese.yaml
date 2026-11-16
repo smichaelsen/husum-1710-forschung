@@ -1,0 +1,206 @@
+person:
+  id: PER-0002
+  art: belegt
+  attribute:
+    name:
+      wert: Joachimus Giese
+      text: 'Krafft: „Joachimus Giese“; Laß: „Joach. Giese, Husum.“ bzw. „Giese“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
+          auf eigenes Ansuchen „endlich 1709. im Junio“; eigenhändiger Kirchenbucheintrag „post 18. annorum
+          operam“; gestorben „Anno 1712. den 25. Julii“, „Seines Alters im 64.“
+      - id: Q0006
+        fundstelle: S. 11 (Scan 13)
+        aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Giese, Joachim
+      text: 'Normierte Namensform: Giese, Joachim.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von „Joachimus Giese“ (Q0005), „Joach. Giese“ (Q0006) und „Giese“
+        (Q0007): gleiches Amt, Amtsantritt 1691 und Tod 1712 in allen drei Quellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
+          auf eigenes Ansuchen „endlich 1709. im Junio“; eigenhändiger Kirchenbucheintrag „post 18. annorum
+          operam“; gestorben „Anno 1712. den 25. Julii“, „Seines Alters im 64.“
+      - id: Q0006
+        fundstelle: S. 11 (Scan 13)
+        aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
+      - id: Q0007
+        fundstelle: S. 18 (Scan 26), Fußnote z
+        aussage: „Dieser wurde 1691. alhier Archidiaconus, starb aber erst 1712.“ (nur OCR)
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1648-10-12'
+        gestorben: '1712-07-25'
+      text: Geboren in Husum am 12. Okt. 1648; gestorben am 25. Juli 1712 im 64. Lebensjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Das Sterbedatum ist am Bild geprüft und für sich gesichert. Das Geburtsdatum steht
+        im Exzerpt ohne Bildvermerk (nur OCR, am Bild zu prüfen); die Stufe richtet sich nach dem schwächeren
+        Teil. „Im 64.“ passt zu 1648.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 256 (Scan 292)
+        aussage: 'Lebenslauf Joachim Giese: geboren Husum 12. Okt. 1648 (ohne Bildvermerk).'
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
+          auf eigenes Ansuchen „endlich 1709. im Junio“; eigenhändiger Kirchenbucheintrag „post 18. annorum
+          operam“; gestorben „Anno 1712. den 25. Julii“, „Seines Alters im 64.“
+      - id: Q0006
+        fundstelle: S. 11 (Scan 13)
+        aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Archi-Diaconus
+        berufsgruppe: Geistlichkeit
+        von: '1691'
+        bis: 1709-06
+        weitere:
+        - original: Hofprediger der Herzogin Maria Elisabeth „auf dem hiesigen Schloß“
+          von: '1681'
+          bis: '1684'
+      text: Archidiakon an der Stadtkirche von Ostern 1691 bis zur Entlassung auf eigenes Ansuchen im
+        Juni 1709. Vorher u. a. Hofprediger der Herzogin Maria Elisabeth auf dem Husumer Schloss (1681–1684)
+        und der Herzogin Friderica Amalia. Hielt 1706 die Leichpredigt für den Diakon Richardi.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Das Amtsende Juni 1709 stützt sich auf Krafft, der Gieses eigenhändigen Kirchenbucheintrag abdruckt
+        und selbst am 24. Juni 1709 nachfolgte.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
+          auf eigenes Ansuchen „endlich 1709. im Junio“; eigenhändiger Kirchenbucheintrag „post 18. annorum
+          operam“; gestorben „Anno 1712. den 25. Julii“, „Seines Alters im 64.“
+      - id: Q0006
+        fundstelle: S. 11 (Scan 13)
+        aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
+      - id: Q0005
+        fundstelle: S. 291 (Scan 327)
+        aussage: Giese hielt 1706 die Leichpredigt für Richardi.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 18 (Scan 26)
+        aussage: 'Unter dem Jahr 1708: Archidiakon Giese legt sein Amt nieder (nur OCR).'
+        wert:
+          bis: '1708'
+        bewertung: Nicht aufgelöst. Laß setzt die Niederlegung unter 1708, Krafft die Entlassung in den
+          Juni 1709. Denkbar ist, dass das Gesuch 1708 gestellt und 1709 vollzogen wurde; das sagt keine
+          der Quellen. Gewählt ist Krafft, weil am Bild geprüft und aus dem Kirchenbuch zitiert.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      - quelle: Q0006
+        fundstelle: S. 10–11 (Scan 12–13)
+        aussage: 'Liste: Giese „1691 † 1712“, daneben Krafft als Archidiakon „709 – 712“; die Überschneidung
+          steht so in der Liste.'
+        bewertung: Laß' Liste nennt bei Giese das Sterbejahr statt des Amtsendes; das widerspricht dem
+          Amtsende 1709 nicht zwingend.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Geistlicher
+      text: 'Stand: Geistlicher.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
+          auf eigenes Ansuchen „endlich 1709. im Junio“; eigenhändiger Kirchenbucheintrag „post 18. annorum
+          operam“; gestorben „Anno 1712. den 25. Julii“, „Seines Alters im 64.“
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: vater
+        person: null
+        name: Augustus Giese, Stadtsekretär
+      - rolle: ehefrau
+        person: null
+        name: null
+      text: Vater Augustus Giese, Stadtsekretär, geboren 1620. Die Ehe währte „nicht lange“, die Frau
+        starb „im ersten Kind-Bette“; ihr Name ist nicht genannt.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 256 (Scan 292)
+        aussage: Vater Augustus Giese, Stadtsekretär, geboren 1620.
+      - id: Q0005
+        fundstelle: S. 271 (Scan 307)
+        aussage: Ehe „nicht lange gewähret“, die Frau starb „im ersten Kind-Bette“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Archidiakon (1691–1709). 1710: ja, als Emeritus (Entlassung Juni 1709, gestorben
+        25. Juli 1712); nicht mehr im Amt.'
+      belegstufe: gesichert
+      begruendung: '1700 liegt eindeutig in der am Bild geprüften Amtszeit. Für 1710 ist nur belegt, dass
+        er lebte; dass er in Husum blieb, sagt Krafft nicht ausdrücklich. Wert und Belegstufe gelten für
+        das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert
+        und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
+          auf eigenes Ansuchen „endlich 1709. im Junio“; eigenhändiger Kirchenbucheintrag „post 18. annorum
+          operam“; gestorben „Anno 1712. den 25. Julii“, „Seines Alters im 64.“
+      - id: Q0006
+        fundstelle: S. 11 (Scan 13)
+        aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

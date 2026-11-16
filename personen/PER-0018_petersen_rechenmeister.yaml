@@ -1,0 +1,156 @@
+person:
+  id: PER-0018
+  art: belegt
+  attribute:
+    name:
+      wert: Simon Petersen
+      text: Krafft und Laß übereinstimmend „Simon Petersen“, mit dem Zusatz „von Oster-Husum“. Nicht zu
+        verwechseln mit dem gleichnamigen Bürgermeister (gestorben 1712).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
+          Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
+      - id: Q0006
+        fundstelle: S. 16 (Scan 18)
+        aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Petersen, Simon (Schreib- und Rechenmeister)
+      text: 'Normierte Namensform: Petersen, Simon (Schreib- und Rechenmeister).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005 und Q0006: gleiches Amt, 1697 bis 1722, gleiche Herkunft.
+        Vom Bürgermeister Simon Petersen (Rat 1682, Consul 1706, gestorben 1712) getrennt gehalten: anderes
+        Amt, anderes Sterbejahr.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
+          Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
+      - id: Q0006
+        fundstelle: S. 16 (Scan 18)
+        aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1722'
+      text: Geburtsjahr nicht genannt; gestorben 1722 um Ostern.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
+          Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
+      - id: Q0006
+        fundstelle: S. 16 (Scan 18)
+        aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Schreib- und Rechenmeister
+        berufsgruppe: Schulbediente
+        von: '1697'
+        bis: '1722'
+        weitere:
+        - original: Bürger und Brauer
+          berufsgruppe: Brauer
+          von: null
+          bis: '1697'
+      text: Schreib- und Rechenmeister der Stadtschule von 1697 bis zum Tod 1722; zuvor Bürger und Brauer
+        in Husum.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
+          Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
+      - id: Q0006
+        fundstelle: S. 16 (Scan 18)
+        aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Krafft: „Anfangs ein Bürger und Brauer in dieser Stadt“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
+          Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert: []
+      text: Starb ohne überlebende Angehörige.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
+          Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Schreib- und Rechenmeister (1697–1722). 1710: ja, Schreib- und Rechenmeister.'
+      belegstufe: gesichert
+      begruendung: 'Amtszeit in zwei am Bild geprüften Quellen übereinstimmend. Wert und Belegstufe gelten
+        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und
+        belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
+          Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
+      - id: Q0006
+        fundstelle: S. 16 (Scan 18)
+        aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

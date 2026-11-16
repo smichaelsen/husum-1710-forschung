@@ -1,0 +1,250 @@
+person:
+  id: PER-0003
+  art: belegt
+  attribute:
+    name:
+      wert: M. Joh. Melchior Krafft
+      text: 'Krafft über sich selbst: „M. Joh. Melchior Krafft“, auf dem Titel „M. Johanne Melchiore Krafften“;
+        Laß: „M. J. M. Krafft“, „Krafft“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: Titel (Scan 3); S. 209 (Scan 245)
+        aussage: 'Titel: „Von M. Johanne Melchiore Krafften, Past. Prim. wie auch Kirchen- und Schulen-Inspectore“;
+          Abschnitt „X. M. Joh. Melchior Krafft“.'
+      - id: Q0006
+        fundstelle: S. 10–11 (Scan 12–13)
+        aussage: 'Listen: „M. J. M. Krafft“, Archidiakon „709 – 712“, Hauptpastor ab 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Krafft, Johann Melchior
+      text: 'Normierte Namensform: Krafft, Johann Melchior.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung der Nennungen in Q0005 (Selbstdarstellung), Q0006 (Liste), Q0007 (Annalen)
+        und Q0008 (Bildnisinschrift): gleiche Ämter und Jahre (Archidiakon 1709, Hauptpastor 1712).'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: „Den 24. Junii 1709. war der St. Johannis-Tag, ward introduciret“ als Archidiakon, „vom
+          ältesten Hn. Burgermeister Hn. Peter Ipsen“.
+      - id: Q0008
+        fundstelle: S. 100 (Scan 110)
+        aussage: 'Inschrift am Bildnis: „gebohren Anno 1673. d. 11 Juny. Compastor in Süderstapel 1698.
+          Pastor zu Sadersneben 1706. Archidiaconus in Husum 1709. Haupt-Pastor und Inspector 1712. …
+          Gestorben 1751. den 22 Julii. Alt 78 Jahr 1 Monat 11 Tage.“'
+      - id: Q0007
+        fundstelle: S. 20 (Scan 28)
+        aussage: Krafft, Pastor in Sandesneben, am 24. Juni 1709 als Archidiakon eingeführt.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1673-06-11'
+        gestorben: '1751-07-22'
+      text: Geboren am 11. Juni 1673 in Wetzlar; gestorben am 22. Juli 1751, beigesetzt am 30. Juli 1751
+        vor dem Altar der Husumer Kirche (Beisetzung nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Geburtstag nach der Bildnisinschrift bei Laß; Geburtsort nach Krafft.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 100 (Scan 110)
+        aussage: 'Inschrift am Bildnis: „gebohren Anno 1673. d. 11 Juny. Compastor in Süderstapel 1698.
+          Pastor zu Sadersneben 1706. Archidiaconus in Husum 1709. Haupt-Pastor und Inspector 1712. …
+          Gestorben 1751. den 22 Julii. Alt 78 Jahr 1 Monat 11 Tage.“'
+      - id: Q0005
+        fundstelle: S. 209 (Scan 245)
+        aussage: Geboren 1673 in Wetzlar; Vater Johann Jacob Krafft, Schöffe und Ratsverwandter; Mutter
+          Anna Barbara, geb. Verdriess.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0005
+        fundstelle: S. 209 (Scan 245)
+        aussage: Geburtstag „den 10 Junii“ nach OCR; am Bild schlecht lesbar (10. oder 11.), unsichere
+          Lesung.
+        wert:
+          geboren: '1673-06-10'
+        bewertung: Die Bildnisinschrift bei Laß (am Bild geprüft) nennt den 11. Juni und passt zur Altersangabe
+          „78 Jahr 1 Monat 11 Tage“ bis 22. Juli 1751. Kraffts eigene Angabe ist am vorliegenden Bild
+          nicht sicher lesbar; an einem besseren Exemplar zu klären.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    beruf:
+      wert:
+        original: Archi-Diaconus
+        berufsgruppe: Geistlichkeit
+        von: '1709-06-24'
+        bis: 1712-10
+        weitere:
+        - original: Past. Prim., Kirchen- und Schulen-Inspector
+          von: 1712-10
+          bis: null
+      text: Archidiakon an der Stadtkirche, eingeführt am 24. Juni 1709; 1712 Schulinspektor, im Oktober
+        1712 Hauptpastor (Abschiedspredigt als Archidiakon am 16. Okt., Antritt „des Sonntages als d.
+        27. ej.“; das Tagesdatum ist nach dem Exzerpt noch zu klären). Vorher Compastor in Süderstapel
+        (1698) und Pastor zu Sandesneben (1706, drei Jahre). Verfasser von Q0005.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: „Den 24. Junii 1709. war der St. Johannis-Tag, ward introduciret“ als Archidiakon, „vom
+          ältesten Hn. Burgermeister Hn. Peter Ipsen“.
+      - id: Q0008
+        fundstelle: S. 100 (Scan 110)
+        aussage: 'Inschrift am Bildnis: „gebohren Anno 1673. d. 11 Juny. Compastor in Süderstapel 1698.
+          Pastor zu Sadersneben 1706. Archidiaconus in Husum 1709. Haupt-Pastor und Inspector 1712. …
+          Gestorben 1751. den 22 Julii. Alt 78 Jahr 1 Monat 11 Tage.“'
+      - id: Q0005
+        fundstelle: S. 223 (Scan 259)
+        aussage: „Anno 1712. erhielte eine besondere Vocation als Inspector Scholæ“, bald darauf das Hauptpastorat;
+          Resolution Gottorf 24. Dez. 1712.
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: Abschiedspredigt als Archidiakon „d. 16 Oct.“, Antritt des Hauptpastorats „des
+          Sonntages als d. 27. ej.“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0008
+        fundstelle: S. 100 (Scan 110)
+        aussage: 'Bildnisinschrift: „Pastor zu Sadersneben 1706“ (so am Bild).'
+        bewertung: Schreibvariante des Ortsnamens; Krafft selbst und Laß 1701–1750 schreiben Sandesneben.
+          Kein sachlicher Widerspruch.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Geistlicher
+      text: 'Stand: Geistlicher.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: „Den 24. Junii 1709. war der St. Johannis-Tag, ward introduciret“ als Archidiakon, „vom
+          ältesten Hn. Burgermeister Hn. Peter Ipsen“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: ehefrau
+        person: null
+        name: Abelia Fresen
+        von: '1699-02-17'
+        bis: '1708-01-05'
+      - rolle: ehefrau
+        person: null
+        name: Catharina Margaretha Starcken
+        von: '1708-10-17'
+        bis: null
+      - rolle: kind
+        person: null
+        name: Friedrich Henrich
+      - rolle: kind
+        person: null
+        name: Margaretha Cornelia
+      - rolle: kind
+        person: null
+        name: Dorothea Margaretha Barbara
+      text: Erste Ehe am 17. Febr. 1699 mit Abelia Fresen aus Eckernförde, gestorben 5. Jan. 1708; drei
+        Kinder. Zweite Ehe am 17. Okt. 1708 mit Catharina Margaretha Starcken aus Lübeck, sechs Kinder
+        bis 1723.
+      belegstufe: wahrscheinlich
+      begruendung: Die erste Ehe und die drei Kinder sind am Bild geprüft; die zweite Ehe ist nur OCR,
+        am Bild zu prüfen. Die Stufe richtet sich nach dem schwächeren Teil.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 223 (Scan 259)
+        aussage: Erste Ehe 17. Febr. 1699 mit Abelia Fresen aus Eckernförde, gestorben 5. Jan. 1708; Kinder
+          Friedrich Henrich, Margaretha Cornelia, Dorothea Margaretha Barbara.
+      - id: Q0005
+        fundstelle: S. 224 (Scan 260)
+        aussage: Zweite Ehe 17. Okt. 1708 mit Catharina Margaretha Starcken aus Lübeck, sechs Kinder bis
+          1723 (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: Archidiakonatshaus
+        von: '1709'
+        bis: '1712'
+      text: Vermutlich das „von Alters her zu dem Archidiaconat gehörige Hauß“, das laut Mandat vom 18.
+        Juni 1709 binnen vier Wochen zu räumen war. Lage nicht genannt; kein eigenes Feature.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Dass Krafft das Haus bezog,
+        ist aus dem Räumungsmandat kurz vor seiner Einführung gefolgert, nicht ausdrücklich gesagt.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 21 (Scan 29)
+        aussage: 'Mandat Gottorf 18. Juni 1709: das „von Alters her zu dem Archidiaconat gehöriges Hauß“
+          ist binnen 4 Wochen zu räumen.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: false
+      text: '1700: nein; 1698 Compastor in Süderstapel, 1706 Pastor zu Sandesneben, erst 1709 nach Husum.
+        1710: ja, Archidiakon (seit 24. Juni 1709).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Für 1700 ergibt sich die Abwesenheit aus den Stationen der Bildnisinschrift (Schluss
+        aus den Antrittsjahren, daher nur wahrscheinlich). Wert und Belegstufe gelten für das Stichjahr
+        aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe wahrscheinlich. Kandidat
+        1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
+        dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: „Den 24. Junii 1709. war der St. Johannis-Tag, ward introduciret“ als Archidiakon, „vom
+          ältesten Hn. Burgermeister Hn. Peter Ipsen“.
+      - id: Q0008
+        fundstelle: S. 100 (Scan 110)
+        aussage: 'Inschrift am Bildnis: „gebohren Anno 1673. d. 11 Juny. Compastor in Süderstapel 1698.
+          Pastor zu Sadersneben 1706. Archidiaconus in Husum 1709. Haupt-Pastor und Inspector 1712. …
+          Gestorben 1751. den 22 Julii. Alt 78 Jahr 1 Monat 11 Tage.“'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

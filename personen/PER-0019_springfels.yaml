@@ -1,0 +1,132 @@
+person:
+  id: PER-0019
+  art: belegt
+  attribute:
+    name:
+      wert: Wentzel Springfels
+      text: 'Krafft: „Wentzel Springfels“; Laß (nur OCR): „Wenzel Springfels“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
+          eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Springfels, Wenzel
+      text: 'Normierte Namensform: Springfels, Wenzel.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005 mit „Wenzel Springfels“, Schreib- und Rechenmeister 1722,
+        in Q0007 (nur OCR): gleiches Amt und Jahr.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
+          eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
+      - id: Q0007
+        fundstelle: S. 84 (Scan 92)
+        aussage: '1722: Wenzel Springfels Schreib- und Rechenmeister (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1676'
+        gestorben: null
+      text: Geboren 1676 in Kiel; Sterbejahr nicht genannt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
+          eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: hielt eine Privat-Schule im rechnen und schreiben
+        berufsgruppe: Privatschulhalter
+        von: '1703'
+        bis: '1722'
+        weitere:
+        - original: Schreib- und Rechenmeister
+          berufsgruppe: Schulbediente
+          von: '1722-03-27'
+          bis: null
+      text: Kam 1703 nach Husum und hielt eine Privatschule im Rechnen und Schreiben; am 27. März 1722
+        Schreib- und Rechenmeister der Stadtschule. Der Ort der Privatschule ist nicht genannt. Im September
+        1710 verbot der Rat die „Klip-Schulen“ zum Schutz der Stadtschule; ob Springfels' Schule davon
+        betroffen war, sagen die Quellen nicht.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
+          eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
+      - id: Q0007
+        fundstelle: S. 23–24 (Scan 31–32)
+        aussage: Verbot der „Klip-Schulen“, Befehl des Rats vom 5. Sept. 1710, verkündet 7. Sept.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Einwohner
+      text: 'Stand: Einwohner.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus Zuzug und Gewerbe gefolgert; ob er das Bürgerrecht erwarb, sagt die Quelle nicht.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
+          eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: false
+      text: '1700: nein; kam erst 1703 nach Husum. 1710: ja, hält seit 1703 eine Privatschule (durchgehender
+        Aufenthalt bis 1722 nicht ausdrücklich gesagt; Klippschulverbot Sept. 1710).'
+      belegstufe: gesichert
+      begruendung: '1700 ist durch „Anno 1703. kam er anhero“ ausgeschlossen. Für 1710 ist die Kontinuität
+        zwischen 1703 und 1722 gefolgert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
+        (bei Erfassung 1700). Kandidat 1700: false, Belegstufe gesichert. Kandidat 1710: true, Belegstufe
+        wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs
+        umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 365 (Scan 401)
+        aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
+          eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

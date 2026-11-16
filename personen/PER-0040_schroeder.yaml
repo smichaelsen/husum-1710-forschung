@@ -1,0 +1,137 @@
+person:
+  id: PER-0040
+  art: belegt
+  attribute:
+    name:
+      wert: Johann Hinrich Schröder
+      text: 'Schreibung der Quelle: „Johann Hinrich Schröder“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 83 (Scan 91)
+        aussage: '1721: Ratspersonen Johannes Feddersen, Johann Hinrich Schröder (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johann Hinrich Schröder unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Schröder, Johann Hinrich
+      text: 'Normierte Namensform: Schröder, Johann Hinrich.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung der Nennungen in Q0007 und Q0006 (beide nur OCR): gleicher Name, gleiches
+        Amt.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 83 (Scan 91)
+        aussage: '1721: Ratspersonen Johannes Feddersen, Johann Hinrich Schröder (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johann Hinrich Schröder unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: null
+        bis: null
+      text: In Laß' Ratsliste unter den Ratsverwandten von 1704, 1707, 1708 (Jahr nicht sicher zuzuordnen);
+        1721 Ratsperson; 1722 „Ratsverwandter Schröder“ (am Bild geprüft).
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 83 (Scan 91)
+        aussage: '1721: Ratspersonen Johannes Feddersen, Johann Hinrich Schröder (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johann Hinrich Schröder unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 83 (Scan 91)
+        aussage: '1721: Ratspersonen Johannes Feddersen, Johann Hinrich Schröder (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johann Hinrich Schröder unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; erst ab 1704/1708 im Rat belegt. 1710: ja, Ratsverwandter.'
+      belegstufe: erfunden
+      begruendung: 'Alle Belege nur OCR; 1710 liegt zwischen Ratseintritt und späteren Nennungen. Wert
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
+        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
+        wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 83 (Scan 91)
+        aussage: '1721: Ratspersonen Johannes Feddersen, Johann Hinrich Schröder (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johann Hinrich Schröder unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

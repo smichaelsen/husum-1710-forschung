@@ -1,0 +1,182 @@
+person:
+  id: PER-0014
+  art: belegt
+  attribute:
+    name:
+      wert: Laurentius Brodersen
+      text: 'Krafft: „Laurentius Brodersen“; Laß: „Laurent. Brodersen aus Ulvesb.“, „L. Brodersen“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
+          Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
+          vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Laurent. Brodersen aus Ulvesb.“ 1704 † 1732.'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Sub-Rector L. Brodersen aus Ulvesbüll.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Brodersen, Laurentius
+      text: 'Normierte Namensform: Brodersen, Laurentius.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005, Q0006 und Q0007: gleiches Amt, Herkunft Ulvesbüll, Antritt
+        1704.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
+          Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
+          vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Laurent. Brodersen aus Ulvesb.“ 1704 † 1732.'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Sub-Rector L. Brodersen aus Ulvesbüll.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: 1674-09
+        gestorben: '1732'
+      text: Geboren im September 1674 zu Ulvesbüll (Eiderstedt); gestorben 1732.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Geburt nach Krafft, Sterbejahr nach Laß' Liste.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
+          Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
+          vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Laurent. Brodersen aus Ulvesb.“ 1704 † 1732.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Sub-Rector
+        berufsgruppe: Schulbediente
+        von: '1704'
+        bis: '1732'
+      text: Subrektor der Stadtschule seit 1704, nach Laß bis zum Tod 1732; 1723 unterrichtet er Kraffts
+        Kinder, 1730 ist er noch Subrektor (beides nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
+          Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
+          vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Laurent. Brodersen aus Ulvesb.“ 1704 † 1732.'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Sub-Rector L. Brodersen aus Ulvesbüll.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Schulbedienter
+      text: 'Stand: Schulbedienter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
+          Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
+          vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: vater
+        person: null
+        name: Broder Hansen
+      - rolle: mutter
+        person: null
+        name: Cathrina
+      - rolle: ehefrau
+        person: null
+        name: Elsabe, älteste Tochter des Nummen Nummensen
+      - rolle: schwiegervater
+        person: PER-0050
+        name: Nummen Nummensen
+      text: Eltern Broder Hansen und Cathrina. Ehe mit Elsabe, ältester Tochter des (1723) verstorbenen
+        Nummen Nummensen. Dass dieser mit dem Kirchgeschworenen Nummen Nummensen von 1700/1701 identisch
+        ist, ist eine Schlussfolgerung aus dem seltenen Namen.
+      belegstufe: wahrscheinlich
+      begruendung: Die Familienangaben selbst sind am Bild geprüft; der Verweis auf die Personendatei
+        des Kirchgeschworenen ist eine Zusammenführung des Bearbeiters und setzt die Stufe herab.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
+          Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
+          vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: false
+      text: '1700: nein; 1697 zum Studium nach Kiel, erst 1704 „anhero“ berufen. Aufenthalt 1700 nicht
+        genannt. 1710: ja, Subrektor (seit 1704).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Für 1700 aus „anhero vociret“ gefolgert. Wert und Belegstufe gelten für das Stichjahr
+        aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe wahrscheinlich. Kandidat
+        1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
+        dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 357 (Scan 393)
+        aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
+          Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
+          vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Subrektoren: „Laurent. Brodersen aus Ulvesb.“ 1704 † 1732.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

@@ -1,0 +1,175 @@
+person:
+  id: PER-0030
+  art: belegt
+  attribute:
+    name:
+      wert: Peter Ipsen
+      text: 'Laß und Krafft: „Peter Ipsen“; Krafft auch „Petrus Ipsen“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Peter Ipsen, Rat 1692, „Consul 1704“, † 1713 Sept.'
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: '24. Juni 1709: Einführung Kraffts „vom ältesten Hn. Burgermeister Hn. Peter Ipsen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Ipsen, Peter
+      text: 'Normierte Namensform: Ipsen, Peter.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0006, Q0005 und Q0007: gleiches Amt (Bürgermeister), gleiche
+        Jahre.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Peter Ipsen, Rat 1692, „Consul 1704“, † 1713 Sept.'
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: '24. Juni 1709: Einführung Kraffts „vom ältesten Hn. Burgermeister Hn. Peter Ipsen“.'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: 1713-09
+      text: Geburtsjahr nicht genannt; gestorben im September 1713.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Peter Ipsen, Rat 1692, „Consul 1704“, † 1713 Sept.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Consul / ältester Burgermeister
+        berufsgruppe: Rat (Bürgermeister)
+        von: '1704'
+        bis: 1713-09
+        weitere:
+        - original: Rat
+          von: '1692'
+          bis: '1704'
+      text: Ratsverwandter seit 1692, Bürgermeister seit 1704, 1709 ältester Bürgermeister; gestorben
+        im September 1713 (nach Laß 1701–1750 am 7. Sept., nur OCR), begraben in der Kirche.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Peter Ipsen, Rat 1692, „Consul 1704“, † 1713 Sept.'
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: '24. Juni 1709: Einführung Kraffts „vom ältesten Hn. Burgermeister Hn. Peter Ipsen“.'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      - id: Q0007
+        fundstelle: S. 20 (Scan 28)
+        aussage: '1709: Bürgermeister Ipsen überreicht bei Kraffts Einführung die Arrha.'
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: Bürgermeister Peter Ipsen † 7. Sept. 1713, begraben in der Kirche (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Peter Ipsen, Rat 1692, „Consul 1704“, † 1713 Sept.'
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: '24. Juni 1709: Einführung Kraffts „vom ältesten Hn. Burgermeister Hn. Peter Ipsen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: tochter
+        person: null
+        name: Catharina Maria (jüngste Tochter)
+      - rolle: schwiegersohn
+        person: PER-0020
+        name: Joh. Nicolaus Rudlof, Rektor
+      text: Jüngste Tochter Catharina Maria heiratet am 8. Okt. 1714 den Rektor Rudlof.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339–340 (Scan 375–376)
+        aussage: Rudlof heiratet am 8. Okt. 1714 Catharina Maria, jüngste Tochter des verstorbenen Bürgermeisters
+          Petrus Ipsen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Ratsverwandter (Rat seit 1692, Consul 1704). 1710: ja, Bürgermeister (1704–1713),
+        ältester Bürgermeister.'
+      belegstufe: gesichert
+      begruendung: 'Ratseintritt 1692, Wahl 1704 und Tod 1713 am Bild geprüft; 1709 zusätzlich durch Krafft
+        und Laß belegt. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+        Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem
+        Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Peter Ipsen, Rat 1692, „Consul 1704“, † 1713 Sept.'
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: '24. Juni 1709: Einführung Kraffts „vom ältesten Hn. Burgermeister Hn. Peter Ipsen“.'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
+      - id: Q0007
+        fundstelle: S. 20 (Scan 28)
+        aussage: '1709: Bürgermeister Ipsen überreicht bei Kraffts Einführung die Arrha.'
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: Bürgermeister Peter Ipsen † 7. Sept. 1713, begraben in der Kirche (nur OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

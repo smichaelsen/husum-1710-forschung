@@ -1,0 +1,174 @@
+person:
+  id: PER-0004
+  art: belegt
+  attribute:
+    name:
+      wert: Petrus Richardi
+      text: 'Krafft: „Petrus Richardi“; Laß: „Pet. Richardi“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 283 (Scan 319)
+        aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
+          worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Richardi, Petrus
+      text: 'Normierte Namensform: Richardi, Petrus.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005, Q0006 und Q0007: gleiches Amt, gleiche Jahre 1687 und 1706.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 283 (Scan 319)
+        aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
+          worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
+      - id: Q0005
+        fundstelle: S. 291 (Scan 327)
+        aussage: Gestorben „1706. den 10. Martii“; im Predigtamt zu Oland 9, in Husum 19 Jahre; „sein
+          Leben auf 48. gebracht“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1658-07-08'
+        gestorben: '1706-03-10'
+      text: Geboren auf Oland am 8. Juli 1658; gestorben am 10. März 1706, 48 Jahre alt.
+      belegstufe: wahrscheinlich
+      begruendung: Sterbedatum am Bild geprüft und für sich gesichert; das Geburtsdatum ist nur OCR, am
+        Bild zu prüfen (Scan 318). Die Stufe richtet sich nach dem schwächeren Teil.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 282 (Scan 318)
+        aussage: Geboren auf Oland 8. Juli 1658; Vater Petrus Richardi, Pastor zu Oland 1653–1679; Mutter
+          Christina Paisens (nur OCR).
+      - id: Q0005
+        fundstelle: S. 291 (Scan 327)
+        aussage: Gestorben „1706. den 10. Martii“; im Predigtamt zu Oland 9, in Husum 19 Jahre; „sein
+          Leben auf 48. gebracht“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Diaconus
+        berufsgruppe: Geistlichkeit
+        von: '1687'
+        bis: '1706-03-10'
+      text: 'Diakon an der Stadtkirche, 1686 gewählt, 1687 eingeführt, bis zum Tod am 10. März 1706. Vorher
+        neun Jahre Pastor auf Oland. Schriften: Leichpredigten 1699 und 1701, Handschrift „Antiquitates
+        Nordstrandicas“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 283 (Scan 319)
+        aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
+          worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
+      - id: Q0005
+        fundstelle: S. 291 (Scan 327)
+        aussage: Gestorben „1706. den 10. Martii“; im Predigtamt zu Oland 9, in Husum 19 Jahre; „sein
+          Leben auf 48. gebracht“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Geistlicher
+      text: 'Stand: Geistlicher.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 283 (Scan 319)
+        aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
+          worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: ehefrau
+        person: null
+        name: Clara Nicolain
+      - rolle: kinder
+        person: null
+        name: 12 Kinder (7 Töchter, 5 Söhne)
+      text: '1684 Ehe mit Clara Nicolain, Tochter des Diakons Petrus Nicolai (seines Vorgängers). 12 Kinder;
+        1723 leben drei Söhne: Nicolai, Christian („dieser Stadt wohl bekandter Bürger“) und Martinus
+        (stud. theol.); der älteste Sohn Petrus ist verstorben.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 283 (Scan 319)
+        aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
+          worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Diakon (1687–1706). 1710: nein, gestorben 10. März 1706.'
+      belegstufe: gesichert
+      begruendung: 'Amtszeit und Sterbedatum am Bild geprüft. Wert und Belegstufe gelten für das Stichjahr
+        aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710:
+        false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses
+        Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 283 (Scan 319)
+        aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
+          worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
+      - id: Q0005
+        fundstelle: S. 291 (Scan 327)
+        aussage: Gestorben „1706. den 10. Martii“; im Predigtamt zu Oland 9, in Husum 19 Jahre; „sein
+          Leben auf 48. gebracht“.
+      - id: Q0006
+        fundstelle: S. 12 (Scan 14)
+        aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

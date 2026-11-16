@@ -1,0 +1,116 @@
+person:
+  id: PER-0068
+  art: belegt
+  attribute:
+    name:
+      wert: Samuel Levi
+      text: 'Laß: „Samuel Levi“, nach der Taufe am 10. Juni 1710 „Peter Christian“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 23 (Scan 31)
+        aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
+          alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Levi, Samuel (Taufname Peter Christian)
+      text: 'Normierte Namensform: Levi, Samuel (Taufname Peter Christian).'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 23 (Scan 31)
+        aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
+          alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: seines Handwerckes ein Schneider
+        berufsgruppe: Schneider
+        von: null
+        bis: null
+      text: Schneider, aus Prag gebürtig; nach Laß „soll“ er am 10. Juni 1710 in Husum getauft worden
+        sein und den Namen Peter Christian erhalten haben. Ob er in Husum wohnte oder nur zur Taufe dort
+        war, sagt die Stelle nicht.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 23 (Scan 31)
+        aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
+          alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: null
+      text: Stand nicht belegt.
+      belegstufe: erfunden
+      begruendung: 'Nicht belegt; die Quelle nennt Herkunft und Handwerk, keinen Rechtsstand. Ob Einwohner
+        oder Durchreisender, ist offen (Regel 2: nichts ergänzt).'
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; keine Nennung. 1710: ja, am 10. Juni 1710 in Husum; Laß berichtet es mit „soll“,
+        die Dauer des Aufenthalts ist offen.'
+      belegstufe: erfunden
+      begruendung: 'Am Bild geprüft, aber von Laß selbst als Hörensagen („soll … seyn“) gekennzeichnet.
+        Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
+        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
+        wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 23 (Scan 31)
+        aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
+          alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

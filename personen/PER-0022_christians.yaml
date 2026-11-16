@@ -1,0 +1,118 @@
+person:
+  id: PER-0022
+  art: belegt
+  attribute:
+    name:
+      wert: Johann Christians
+      text: 'Schreibung der Quelle: „Johann Christians“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 8 (Scan 10)
+        aussage: 'Ratsliste: Johann Christians, Rat 1672, „Consul 1691“ (nur OCR; Sterbejahr nicht geprüft).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Christians, Johann
+      text: 'Normierte Namensform: Christians, Johann.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 8 (Scan 10)
+        aussage: 'Ratsliste: Johann Christians, Rat 1672, „Consul 1691“ (nur OCR; Sterbejahr nicht geprüft).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Consul
+        berufsgruppe: Rat (Bürgermeister)
+        von: '1691'
+        bis: null
+        weitere:
+        - original: Rat
+          von: '1672'
+          bis: '1691'
+      text: Ratsverwandter seit 1672, Bürgermeister („Consul“) seit 1691. Amtsende und Sterbejahr sind
+        in der OCR nicht sicher zuzuordnen. Die Ehefrau des Ratsverwandten Joachim Jovers hieß Hedewig
+        Christians (Q0005, nur OCR); eine Verwandtschaft ist nicht belegt.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 8 (Scan 10)
+        aussage: 'Ratsliste: Johann Christians, Rat 1672, „Consul 1691“ (nur OCR; Sterbejahr nicht geprüft).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 8 (Scan 10)
+        aussage: 'Ratsliste: Johann Christians, Rat 1672, „Consul 1691“ (nur OCR; Sterbejahr nicht geprüft).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; Consul seit 1691, Sterbejahr ungeprüft. Möglicher Bürgermeister des Jahres.
+        1710: offen; 1704 und 1706 treten neue Consules an (Ipsen, Petersen).'
+      belegstufe: erfunden
+      begruendung: 'Ohne geprüftes Sterbejahr ist nicht zu sagen, ob das Amt 1700 noch bestand. Wert und
+        Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: null
+        (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
+        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
+        wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 8 (Scan 10)
+        aussage: 'Ratsliste: Johann Christians, Rat 1672, „Consul 1691“ (nur OCR; Sterbejahr nicht geprüft).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

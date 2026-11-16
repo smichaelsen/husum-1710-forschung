@@ -1,0 +1,144 @@
+person:
+  id: PER-0051
+  art: belegt
+  attribute:
+    name:
+      wert: Friedr. Galenbeck
+      text: 'Laß'' erster Band: „Friedr. Galenbeck“; Laß 1701–1750: „Friederich Gahlenbeck“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: Schreibung „Friederich Gahlenbeck“ (nur OCR).
+        wert: Gahlenbeck
+        bewertung: Schreibvariante, kein sachlicher Widerspruch.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    name_normiert:
+      wert: Galenbeck, Friedrich
+      text: 'Normierte Namensform: Galenbeck, Friedrich.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung des Kirchgeschworenen von 1698 (Q0006) mit dem Kirchenvorsteher von
+        1701 (Q0007, nur OCR): gleicher Name, gleiche Aufgabe.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Kirchgeschworener (Glockengeld)
+        berufsgruppe: Kirchenvorsteher
+        von: '1698'
+        bis: null
+        weitere:
+        - original: Kirchenvorsteher
+          von: '1701'
+      text: 1698 Kirchgeschworener (Glockengeld); am 2. Nov. 1701 Kirchenvorsteher und Mitunterzeichner
+        der Küsterbestallung (nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Ehrenamt in der Kirchenverwaltung abgeleitet; die Quelle nennt den Stand nicht
+        eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja; 1698 und 1701 in der Kirchenverwaltung genannt. 1710: offen.'
+      belegstufe: wahrscheinlich
+      begruendung: '1700 liegt zwischen zwei Nennungen, von denen die zweite nur OCR ist. Wert und Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+        wahrscheinlich. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs
+        sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
+        dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch
+        nichts behauptet.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
+          Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
+          Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
+          (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

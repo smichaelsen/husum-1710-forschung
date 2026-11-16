@@ -1,0 +1,193 @@
+person:
+  id: PER-0032
+  art: belegt
+  attribute:
+    name:
+      wert: Friedr. Jensen
+      text: 'Laß'' Liste: „Friedr. Jensen“; sonst „Friedrich Jensen“ (Krafft, Laß 1701–1750).'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Jensen, Friedrich
+      text: 'Normierte Namensform: Jensen, Friedrich.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung des Ratsverwandten und Bürgermeisters (Q0006, Q0005, Q0007) mit dem
+        „Bau-Meister“ der Kirche von 1692 (Q0006 S. 141): gleicher Name; ob der Kirchenbaumeister von
+        1692 dieselbe Person ist, ist nicht belegt.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
+      - id: Q0006
+        fundstelle: S. 141 (Scan 143)
+        aussage: '1692: Baumeister Friedrich Jensen setzt „ein neuer Windfang inwendig bey der Norder
+          Kirch-Thür“.'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1724'
+      text: Geburtsjahr nicht genannt; gestorben 1724.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat; Consul
+        berufsgruppe: Rat (Bürgermeister)
+        von: '1701'
+        bis: '1724'
+        weitere:
+        - original: Bau-Meister (der Kirche)
+          von: '1692'
+        - original: Consul
+          von: '1713'
+          bis: '1724'
+      text: Ratsverwandter seit 1701, Bürgermeister („Consul“) 1713, gestorben 1724. 1692 ist ein Friedrich
+        Jensen „Bau-Meister“ der Kirche. 1713 Quartiergeber Menschikows; 1722 empfängt er als Bürgermeister
+        den Präsidenten am Rathaus.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
+      - id: Q0006
+        fundstelle: S. 141 (Scan 143)
+        aussage: '1692: Baumeister Friedrich Jensen setzt „ein neuer Windfang inwendig bey der Norder
+          Kirch-Thür“.'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten
+          „unter dem Rathhause bey dem Schwiebogen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 39 (Scan 47), Fußnote
+        aussage: Rachelius nahm 1712 Abschied gegenüber dem „Hrn. Bürger Meister Friedrich Jensen“.
+        wert:
+          consul_ab: '1712'
+        bewertung: 'Laß'' Liste nennt 1713 als Jahr des Konsulats. Die Fußnote (wie Krafft S. 206: „den
+          jetzigen Burgemeister“) bezeichnet ihn vermutlich mit dem späteren Titel. Nicht aufgelöst; für
+          die Stichjahr-Kandidaten ohne Folge.'
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: Haus des Friedrich Jensen
+        von: null
+        bis: null
+      text: 1713 logiert Menschikow „bey Friedrich Jensen“. Lage des Hauses nicht genannt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, sofern der Kirchenbaumeister von 1692 dieselbe Person ist; Ratsverwandter erst
+        ab 1701. 1710: ja, Ratsverwandter (1701–1724).'
+      belegstufe: wahrscheinlich
+      begruendung: '1700 hängt an der nicht belegten Gleichsetzung mit dem Baumeister von 1692. Wert und
+        Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true,
+        Belegstufe wahrscheinlich. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs
+        sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
+      - id: Q0006
+        fundstelle: S. 141 (Scan 143)
+        aussage: '1692: Baumeister Friedrich Jensen setzt „ein neuer Windfang inwendig bey der Norder
+          Kirch-Thür“.'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten
+          „unter dem Rathhause bey dem Schwiebogen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

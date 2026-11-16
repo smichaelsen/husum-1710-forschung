@@ -1,0 +1,156 @@
+person:
+  id: PER-0038
+  art: belegt
+  attribute:
+    name:
+      wert: Johannes Feddersen
+      text: 'Schreibung der Quelle: „Johannes Feddersen“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johannes Feddersen unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Feddersen, Johannes (Ratsverwandter)
+      text: 'Normierte Namensform: Feddersen, Johannes (Ratsverwandter).'
+      belegstufe: wahrscheinlich
+      begruendung: Zusammenführung der Nennungen als Ratsverwandter 1708, 1721, 1723 und Bürgermeister
+        1728 (Q0007, Q0006, Q0005; alle nur OCR). Nicht zusammengeführt mit dem Kläger „Johann Feddersen“
+        von 1710 (siehe dessen Datei); das Exzerpt Q0007 lässt die Identität ausdrücklich offen.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johannes Feddersen unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: '1708'
+        bis: null
+        weitere:
+        - original: Bürgermeister
+          von: '1728-02-24'
+      text: Ratsverwandter seit Januar 1708, 1721 und 1723 als Ratsperson genannt, 1728 Bürgermeister.
+        Im Urteil vom 11. März 1710 klagt ein „Johann Feddersen“ für Deputierte und Bürger gegen Bürgermeister
+        und Rat; ob das dieselbe Person ist, ist offen. Der Kläger hat deshalb eine eigene Datei.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johannes Feddersen unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      - id: Q0007
+        fundstelle: S. 83 (Scan 91)
+        aussage: '1721: Ratspersonen Johannes Feddersen, Johann Hinrich Schröder (nur OCR).'
+      - id: Q0005
+        fundstelle: S. 287 (Scan 323)
+        aussage: '1723: Johannes Feddersen Ratsverwandter (nur OCR).'
+      - id: Q0007
+        fundstelle: S. 97–98 (Scan 105–106)
+        aussage: '24. Febr. 1728: Johannes Feddersen Bürgermeister als Nachfolger des Johan Jansen (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johannes Feddersen unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; erst ab 1708 im Rat belegt. 1710: ja, Ratsverwandter.'
+      belegstufe: erfunden
+      begruendung: 'Alle Belege nur OCR; 1710 liegt zwischen Ratseintritt und späteren Nennungen. Wert
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
+        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
+        wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Johannes Feddersen unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
+      - id: Q0007
+        fundstelle: S. 83 (Scan 91)
+        aussage: '1721: Ratspersonen Johannes Feddersen, Johann Hinrich Schröder (nur OCR).'
+      - id: Q0005
+        fundstelle: S. 287 (Scan 323)
+        aussage: '1723: Johannes Feddersen Ratsverwandter (nur OCR).'
+      - id: Q0007
+        fundstelle: S. 97–98 (Scan 105–106)
+        aussage: '24. Febr. 1728: Johannes Feddersen Bürgermeister als Nachfolger des Johan Jansen (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

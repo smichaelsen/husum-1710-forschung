@@ -1,0 +1,185 @@
+person:
+  id: PER-0009
+  art: belegt
+  attribute:
+    name:
+      wert: Christianus Prætorius
+      text: 'Krafft: „Christianus Prætorius“; Laß: „Christ. Prætorius“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
+          hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
+          Er hinterließ eine Witwe ohne Kinder“.
+      - id: Q0006
+        fundstelle: S. 13 (Scan 15)
+        aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Praetorius, Christianus
+      text: 'Normierte Namensform: Praetorius, Christianus.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005 und Q0006: gleiches Amt, 1688 bis 1712.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
+          hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
+          Er hinterließ eine Witwe ohne Kinder“.
+      - id: Q0006
+        fundstelle: S. 13 (Scan 15)
+        aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1712'
+      text: Geburtsjahr nicht genannt (gebürtig aus Lügum im Amt Tondern); gestorben 1712.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
+          hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
+          Er hinterließ eine Witwe ohne Kinder“.
+      - id: Q0006
+        fundstelle: S. 13 (Scan 15)
+        aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rector
+        berufsgruppe: Schulbediente
+        von: '1688'
+        bis: '1712'
+      text: Rektor der Stadtschule (Lateinschule) von 1688 bis zum Tod 1712. Vorher Kollege an der Schule
+        am Kneiphof in Königsberg.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
+          hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
+          Er hinterließ eine Witwe ohne Kinder“.
+      - id: Q0006
+        fundstelle: S. 13 (Scan 15)
+        aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Schulbedienter
+      text: 'Stand: Schulbedienter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet; Laß spricht von „Schulbedienten“ (Q0006, S. 146).
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
+          hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
+          Er hinterließ eine Witwe ohne Kinder“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: ehefrau
+        person: null
+        name: null
+      text: Hinterließ „eine Witwe ohne Kinder“; Name nicht genannt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
+          hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
+          Er hinterließ eine Witwe ohne Kinder“.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: freies Haus des Rektors
+        von: null
+        bis: null
+      text: Laß nennt für 1750 ein freies Haus des Rektors; eine Urkundenglosse (nur OCR) deutet eine
+        Hofstelle neben der „Wedeme“ als „des Herrn Rectoris hoff“. Kein eigenes Feature.
+      belegstufe: wahrscheinlich
+      begruendung: Zustand 1750, auf das Stichjahr nur übertragen (Regel 9); dass Prætorius dort wohnte,
+        ist gefolgert.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 96 (Scan 98)
+        aussage: 'Zustand 1750: „Die Herren Rector & Conrector haben freye Häuser. Die Herren Subrector
+          & Cantor nicht“.'
+      - id: Q0006
+        fundstelle: S. 28 (Scan 30)
+        aussage: 'Einschub zur Urkunde von 1477: die Hofstelle „zwische de Wedeme und des verschreven
+          Kalandes Huse“ „muß des Herrn Rectoris hoff seyn“ (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Rektor (1688–1712). 1710: ja, Rektor (bis zum Tod 1712).'
+      belegstufe: gesichert
+      begruendung: 'Amtszeit in zwei am Bild geprüften Quellen übereinstimmend. Wert und Belegstufe gelten
+        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und
+        belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
+          hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
+          Er hinterließ eine Witwe ohne Kinder“.
+      - id: Q0006
+        fundstelle: S. 13 (Scan 15)
+        aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

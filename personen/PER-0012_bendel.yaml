@@ -1,0 +1,202 @@
+person:
+  id: PER-0012
+  art: belegt
+  attribute:
+    name:
+      wert: Thomas Bendel
+      text: Krafft und Laß 1701–1750 übereinstimmend „Thomas Bendel“.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XIX. Thomas Bendel“, „Ein Böhme“, geboren 17. Okt. 1644 in Windisch-Kemnitz; Vater Thomas
+          Bendel, Landmann.
+      - id: Q0007
+        fundstelle: S. 13 (Scan 21)
+        aussage: '1706: Thomas Bendel Con-Rector (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Bendel, Thomas
+      text: 'Normierte Namensform: Bendel, Thomas.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005 und Q0007: gleiches Amt, Antritt 1706.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XIX. Thomas Bendel“, „Ein Böhme“, geboren 17. Okt. 1644 in Windisch-Kemnitz; Vater Thomas
+          Bendel, Landmann.
+      - id: Q0005
+        fundstelle: S. 353–354 (Scan 389–390)
+        aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
+          Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
+      - id: Q0007
+        fundstelle: S. 13 (Scan 21)
+        aussage: '1706: Thomas Bendel Con-Rector (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1644-10-17'
+        gestorben: '1723-04-27'
+      text: Geboren am 17. Okt. 1644 in Windisch-Kemnitz (Böhmen); gestorben am 27. April 1723 im 79.
+        Lebensjahr.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XIX. Thomas Bendel“, „Ein Böhme“, geboren 17. Okt. 1644 in Windisch-Kemnitz; Vater Thomas
+          Bendel, Landmann.
+      - id: Q0005
+        fundstelle: S. 353–354 (Scan 389–390)
+        aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
+          Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Con-Rector
+        berufsgruppe: Schulbediente
+        von: '1706'
+        bis: '1723-04-27'
+      text: Konrektor der Stadtschule, 1706 aus Hadersleben berufen, bis zum Tod 1723.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Krafft wird durch Laß 1701–1750 gestützt (dort nur OCR); der Widerspruch zu Laß' Liste im ersten
+        Band ist dokumentiert.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 353–354 (Scan 389–390)
+        aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
+          Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
+      - id: Q0007
+        fundstelle: S. 13 (Scan 21)
+        aussage: '1706: Thomas Bendel Con-Rector (nur OCR).'
+      - id: Q0007
+        fundstelle: S. 106 (Scan 114)
+        aussage: Conrector Bendel und Subrektor Brodersen als Lehrer des 1709 geborenen Broder Timm (nur
+          OCR).
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 14 (Scan 16)
+        aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
+          1706 † 1723.'
+        wert:
+          konrektor_ab_1706: Adamus Kistner
+        bewertung: 'Nicht aufgelöst. Beide Stellen sind am Bild geprüft. Krafft (Zeitgenosse, ab 1709
+          in Husum, mit ausführlichen Lebensläufen) gibt Kistener 1669–1705, gestorben 1713, und Bendel
+          1706, gestorben 1723. Laß'' Liste gibt dieselben Jahreszahlen, aber um einen Namen versetzt:
+          1669–1705 bei Dassovius, 1706 † 1723 bei Kistner; Bendel fehlt in der geprüften Zeile. Das spricht
+          für eine verschobene Zeile in Laß'' Druck, ist aber eine Vermutung des Bearbeiters. Laß selbst
+          verweist für Schulbediente auf Krafft (Q0006, S. 146).'
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Schulbedienter
+      text: 'Stand: Schulbedienter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 353–354 (Scan 389–390)
+        aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
+          Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: vater
+        person: null
+        name: Thomas Bendel, Landmann
+      text: Vater Thomas Bendel, Landmann. Bendel blieb unverheiratet.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: „XIX. Thomas Bendel“, „Ein Böhme“, geboren 17. Okt. 1644 in Windisch-Kemnitz; Vater Thomas
+          Bendel, Landmann.
+      - id: Q0005
+        fundstelle: S. 353–354 (Scan 389–390)
+        aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
+          Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: freies Haus des Konrektors
+        von: null
+        bis: null
+      text: Laß nennt für 1750 ein freies Haus des Konrektors. Ob Bendel es bewohnte, ist offen, zumal
+        sein Vorgänger Kistener ab 1705 selbst „ein freyes Haus“ als Ruhegehalt erhielt. Kein eigenes
+        Feature.
+      belegstufe: wahrscheinlich
+      begruendung: Zustand 1750, auf die Zeit ab 1706 nur übertragen (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 96 (Scan 98)
+        aussage: 'Zustand 1750: „Die Herren Rector & Conrector haben freye Häuser. Die Herren Subrector
+          & Cantor nicht“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: false
+      text: '1700: nein; seit 1698 Konrektor in Hadersleben. 1710: ja, Konrektor (seit 1706).'
+      belegstufe: gesichert
+      begruendung: 'Krafft nennt Hadersleben 1698 und acht Jahre dort; am Bild geprüft. Wert und Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe
+        gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur
+        wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 353–354 (Scan 389–390)
+        aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
+          Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

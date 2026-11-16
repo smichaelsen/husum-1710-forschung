@@ -1,0 +1,110 @@
+person:
+  id: PER-0063
+  art: belegt
+  attribute:
+    name:
+      wert: Doctor Schmid
+      text: Die Quelle nennt nur Titel und Familiennamen; ein Vorname ist nicht überliefert.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 2 (Scan 10)
+        aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Schmid (Doctor)
+      text: 'Normierte Namensform: Schmid (Doctor).'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle nennt die Person; die normierte Form folgt der Quellenschreibung, eine
+        Zusammenführung über Quellen hinweg findet nicht statt. Die Normierung selbst ist eine Setzung
+        des Bearbeiters.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 2 (Scan 10)
+        aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Stadtphysicus
+        berufsgruppe: Ärzte
+        von: 1700-05
+        bis: null
+      text: Im Mai 1700 als Stadtphysicus angenommen. Später nicht erneut genannt.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 2 (Scan 10)
+        aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Gelehrter (Doctor) im Stadtdienst
+      text: 'Stand: Gelehrter (Doctor) im Stadtdienst.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus Titel und Amt abgeleitet.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 2 (Scan 10)
+        aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, ab Mai 1700 Stadtphysicus. 1710: offen; nach 1700 nicht mehr genannt.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Die Nennung gilt dem Jahr 1700 selbst, ist aber nur OCR. Wert und Belegstufe gelten
+        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe wahrscheinlich.
+        Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind nur wert
+        und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der
+        Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 2 (Scan 10)
+        aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

@@ -1,0 +1,116 @@
+person:
+  id: PER-0031
+  art: belegt
+  attribute:
+    name:
+      wert: Friedr. Feddersen
+      text: 'Schreibung der Quelle: „Friedr. Feddersen“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Feddersen“, Rat 1698, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Feddersen, Friedrich
+      text: 'Normierte Namensform: Feddersen, Friedrich.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0006 S. 9 (Rat 1698) mit dem Kirchenvorsteher Friedr. Feddersen
+        von 1694 (Q0006 S. 142, nur OCR): gleicher Name, vier Jahre Abstand.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Feddersen“, Rat 1698, † 1705.'
+      - id: Q0006
+        fundstelle: S. 142 (Scan 144)
+        aussage: '1694: Kirchenvorsteher Thomas Zimmermann Junior, Esaias Topf, Pauel Ebiesen, Friedr.
+          Feddersen (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: '1705'
+      text: Geburtsjahr nicht genannt; gestorben 1705.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Feddersen“, Rat 1698, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: '1698'
+        bis: '1705'
+        weitere:
+        - original: Kirchenvorsteher
+          von: '1694'
+      text: Ratsverwandter 1698 bis zum Tod 1705; 1694 Kirchenvorsteher (nur OCR).
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Feddersen“, Rat 1698, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Feddersen“, Rat 1698, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Ratsverwandter (1698–1705). 1710: nein, gestorben 1705.'
+      belegstufe: gesichert
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+        Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem
+        Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: „Friedr. Feddersen“, Rat 1698, † 1705.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

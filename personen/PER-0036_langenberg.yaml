@@ -1,0 +1,175 @@
+person:
+  id: PER-0036
+  art: belegt
+  attribute:
+    name:
+      wert: Robertus von Langenberg
+      text: 'Schreibung der Quelle: „Robertus von Langenberg“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Langenberg, Robertus von
+      text: 'Normierte Namensform: Langenberg, Robertus von.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung der Nennungen in Q0007 und Q0006 (beide nur OCR): gleicher Name, gleiches
+        Amt.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rat (Ratsverwandter)
+        berufsgruppe: Rat
+        von: '1708'
+        bis: null
+        weitere:
+        - original: Kämmerer
+          von: '1716'
+      text: Ratsverwandter seit Januar 1708; 1713 logiert Feldmarschall Flemming „bey Langenberg“ (am
+        Bild geprüft); 1716 Kämmerer.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      - id: Q0007
+        fundstelle: S. 60 (Scan 68)
+        aussage: '1716: Kämmerer von Langenberg (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus der Ratsmitgliedschaft abgeleitet; die Quelle nennt den Stand nicht eigens.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: Haus Langenberg
+        von: null
+        bis: null
+      text: 1713 logiert Feldmarschall Flemming „bey Langenberg“. Lage nicht genannt; die Gleichsetzung
+        mit dem Ratsverwandten ist gefolgert.
+      belegstufe: wahrscheinlich
+      begruendung: Die Stelle ist am Bild geprüft, nennt aber nur den Familiennamen.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1700: offen; erst ab 1708 im Rat belegt. 1710: ja, Ratsverwandter.'
+      belegstufe: erfunden
+      begruendung: 'Alle Belege nur OCR; 1710 liegt zwischen Ratseintritt und späteren Nennungen. Wert
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
+        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
+        wird aber auch nichts behauptet.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: 'Januar 1708: Robertus von Langenberg, Johannes Feddersen, Theodorus Bockelmann Ratsverwandte
+          (nur OCR).'
+      - id: Q0006
+        fundstelle: S. 9 (Scan 11)
+        aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
+          OCR).'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
+          Menschikow „bey Friedrich Jensen“.'
+      - id: Q0007
+        fundstelle: S. 60 (Scan 68)
+        aussage: '1716: Kämmerer von Langenberg (nur OCR).'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

@@ -1,0 +1,191 @@
+person:
+  id: PER-0015
+  art: belegt
+  attribute:
+    name:
+      wert: Petrus Steinbrecher
+      text: 'Krafft: „Petrus Steinbrecher“; Laß: „Petr. Steinbrecher“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 361 (Scan 397)
+        aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
+          vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Steinbrecher, Petrus
+      text: 'Normierte Namensform: Steinbrecher, Petrus.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005 und Q0006: gleiches Amt, 1687 bis 1702.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 361 (Scan 397)
+        aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
+          vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: '1659-02-21'
+        gestorben: 1702-09
+      text: Geboren in Neustadt in Holstein am 21. Febr. 1659; gestorben im September 1702, 43 Jahre 7
+        Monate alt.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 361 (Scan 397)
+        aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
+          vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 69, 75 (Scan 77, 83)
+        aussage: 'In der Reihe der Kantoren 1718–1720 nennt das Exzerpt: „Steinbrecher † 6. Dez. 1719“.'
+        wert:
+          gestorben: '1719-12-06'
+        bewertung: Nicht aufgelöst. Krafft und Laß' Liste (beide am Bild geprüft) setzen den Tod des Kantors
+          Petrus Steinbrecher übereinstimmend auf 1702, und Krafft führt 1702–1719 vier weitere Kantoren.
+          Der 1719 Verstorbene ist vermutlich eine andere Person gleichen Familiennamens oder der Exzerpteintrag
+          ist verkürzt; am Bild zu prüfen.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    beruf:
+      wert:
+        original: Cantor
+        berufsgruppe: Schulbediente
+        von: '1687'
+        bis: 1702-09
+      text: Kantor der Stadtschule von 1687 bis zum Tod im September 1702.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 361 (Scan 397)
+        aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
+          vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Schulbedienter
+      text: 'Stand: Schulbedienter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 361 (Scan 397)
+        aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
+          vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: ehefrau
+        person: null
+        name: Agneta Catharina Fabricien
+        von: '1692'
+      text: 1692 Ehe mit Agneta Catharina Fabricien.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 361 (Scan 397)
+        aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
+          vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: GEB-0005
+        von: null
+        bis: null
+      text: Die Kantoren wohnten nach Laß früher „auf der Schule“; für 1717 und 1718 ist die Wohnstube
+        bzw. Kammer des Kantors auf der Schule belegt.
+      belegstufe: wahrscheinlich
+      begruendung: Für Steinbrecher selbst nicht belegt; aus der allgemeinen Angabe (nur OCR) und den
+        Belegen von 1717/1718 (am Bild geprüft) auf seine Amtszeit übertragen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 96 (Scan 98), Fußnote r
+        aussage: 'Die früheren Kantoren haben „auf der Schule gewohnet: so nicht mehr geschicht“ (nur
+          OCR).'
+      - id: Q0007
+        fundstelle: S. 65–66, 69 (Scan 73–74, 77)
+        aussage: '1717: dem Cantor 10 Rthlr. „zur Reparation seiner Wohn-Stube auf der Schulen“; 1718:
+          Cantor Heinsius stirbt „auf seiner Cammer auf der Schule“.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1700: ja, Kantor (1687–1702). 1710: nein, gestorben September 1702.'
+      belegstufe: gesichert
+      begruendung: 'Zwei am Bild geprüfte Quellen stimmen überein; die abweichende Notiz zu 1719 ist unter
+        lebensdaten dokumentiert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung
+        1700). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert.
+        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 361 (Scan 397)
+        aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
+          vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
+      - id: Q0006
+        fundstelle: S. 15 (Scan 17)
+        aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []

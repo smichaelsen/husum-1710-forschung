@@ -1,0 +1,164 @@
+person:
+  id: PER-0020
+  art: belegt
+  attribute:
+    name:
+      wert: Joh. Nicolaus Rudlof
+      text: 'Krafft: „Joh. Nicolaus Rudlof“; Laß: Rector „Rudloff“ „aus Halle“.'
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339–340 (Scan 375–376)
+        aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
+          anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
+          des verstorbenen Bürgermeisters Petrus Ipsen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 39 (Scan 47)
+        aussage: Schreibung „Rudloff“.
+        wert: Rudloff
+        bewertung: Schreibvariante.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    name_normiert:
+      wert: Rudlof, Johann Nicolaus
+      text: 'Normierte Namensform: Rudlof, Johann Nicolaus.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zusammenführung von Q0005 und Q0007: gleiches Amt, Antritt 1712.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339–340 (Scan 375–376)
+        aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
+          anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
+          des verstorbenen Bürgermeisters Petrus Ipsen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt. Krafft nennt nur die Herkunft aus Eisenach.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
+        (Regeln 2 und 6).
+      quellen: []
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rector
+        berufsgruppe: Schulbediente
+        von: '1712'
+        bis: null
+      text: Rektor der Stadtschule als Nachfolger des Prætorius, 1712 berufen.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339–340 (Scan 375–376)
+        aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
+          anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
+          des verstorbenen Bürgermeisters Petrus Ipsen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 39 (Scan 47)
+        aussage: '1712: „18. Okt.“ Rector Rudloff „aus Halle“ eingesetzt.'
+        wert:
+          von: '1712-10-18'
+        bewertung: Nicht aufgelöst. Krafft nennt den 11. Nov. 1712 als Tag der Einführung, Laß den 18.
+          Okt. 1712; beide am Bild geprüft. Möglicherweise Berufung und Einführung; für die Stichjahr-Kandidaten
+          ohne Folge.
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+      historie: []
+    stand:
+      wert: Schulbedienter
+      text: 'Stand: Schulbedienter.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339–340 (Scan 375–376)
+        aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
+          anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
+          des verstorbenen Bürgermeisters Petrus Ipsen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    familie:
+      wert:
+      - rolle: ehefrau
+        person: null
+        name: Catharina Maria Ipsen
+        von: '1714-10-08'
+      - rolle: schwiegervater
+        person: PER-0030
+        name: Petrus Ipsen, Bürgermeister
+      text: Ehe am 8. Okt. 1714 mit Catharina Maria, jüngster Tochter des verstorbenen Bürgermeisters
+        Petrus Ipsen.
+      belegstufe: gesichert
+      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339–340 (Scan 375–376)
+        aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
+          anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
+          des verstorbenen Bürgermeisters Petrus Ipsen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: false
+      text: '1700: nein; 1697 in Jena, 1703 in Halle. 1710: nein; erst 1712 „anhero beruffen“.'
+      belegstufe: wahrscheinlich
+      begruendung: '1700 liegt zwischen den Stationen Jena (1697) und Halle (1703); das ist ein Schluss.
+        Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        false, Belegstufe wahrscheinlich. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 339–340 (Scan 375–376)
+        aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
+          anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
+          des verstorbenen Bürgermeisters Petrus Ipsen.
+      autor:
+        typ: ki
+        name: claude-fable-5-2
+      pruefstatus: ungeprueft
+      erfasst_am: '2026-11-16'
+      widersprueche: []
+      historie: []
