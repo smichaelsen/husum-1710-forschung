@@ -79,11 +79,11 @@ Registriert als Q0001 am 2026-11-15. Der Vorschlag bleibt zur Nachvollziehbarkei
     erfasst_am: 2026-11-15
 ```
 
-## Vorschlag Registereinträge zu V-001, V-017, V-023, V-024 (2026-11-15)
+## Vorschlag Registereinträge zu V-001, V-017, V-023, V-024 (erledigt)
 
-Wartet auf die Freigabe durch die Projektleitung. Die IDs sind Vorschläge. Nach der
-Freigabe werden die PDFs unverändert vom MDZ geladen, unter `quellen/dateien/`
-abgelegt (SHA-256 in `anmerkung`) und Exzerpte mit Fundstellen angelegt.
+Registriert als Q0005 bis Q0008 am 2026-11-15. Die tatsächlichen Einträge in
+`quellen/quellen.yaml` weichen ab: Statt vollständiger PDFs liegen nur Auszüge ab
+(Entscheidung 2026-11-16). Der Vorschlag bleibt zur Nachvollziehbarkeit stehen.
 
 Alle vier Digitalisate stammen vom Münchener Digitalisierungszentrum (MDZ) und stehen
 unter [NoC-NC](https://rightsstatements.org/vocab/NoC-NC/1.0/): Die Texte sind gemeinfrei,
@@ -163,3 +163,63 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
 ```
+
+## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
+
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-045**.
+
+### Nächste Schritte, nach Nutzen geordnet
+
+1. **Krafft (Q0005) für das Stichjahr auswerten.** Bisher sind nur Gliederung und
+   Stichproben erfasst (siehe Exzerpt, Abschnitt „Offen“). Zu tun: Archidiakone
+   (S. 228 ff.; Giese bis 1708, Krafft ab 1709), Diakone (S. 276 ff.; von Strassen ab
+   1706), Schloss- und Hofprediger (S. 293 ff.), Küster und Organisten (S. 315 ff.),
+   Rektoren, Konrektoren, Subrektoren um 1700/1710 (S. 324–363). Hinweise auf ein
+   Schulgebäude, Pastorat oder Diakonatshaus. Lage der Beilagen bestimmen. Ergebnis ins
+   Exzerpt, neu zitierte Seiten als Auszug nachladen (siehe unten).
+2. **Laß 1701–1750 (Q0007) weiter auswerten:** Scans 30–42 (1710–1712) sind noch nicht
+   gelesen; ebenso der Rest des Hauptbands Q0006 (z. B. Rathaus, Schule, Straßen,
+   Hafen) und die Beschreibung der Stadt in Q0008 (S. 1–14, 16–70).
+3. **Danckwerth 1652 (V-002):** Prüfen, ob die ULB Halle oder ein anderes Portal den
+   Text digitalisiert hat (Text zu Q0001). Faksimile der Karten in der Stadtbibliothek
+   (MAGAZIN SH 274 M).
+4. **Bibliotheksbesuch der Projektleitung auswerten:** Merkliste „Husum um 1700 –
+   Quellenrecherche“ (Liste Nr. 830 im Konto der Projektleitung,
+   https://sb-husum.lmscloud.net/cgi-bin/koha/opac-shelves.pl?op=view&shelfnumber=830),
+   23 Titel, siehe V-018, V-020, V-021, V-025 bis V-040. Wichtigste: Kunstdenkmäler 1939
+   (V-018, nur Inhaltsverzeichnis online), Geschichte Husums 2003 (V-025), Beiträge Heft 16
+   (Torhaus, Kupferstecher von Q0001) und Heft 17 (V-028), Schloss vor Husum 1990 (V-029).
+   Giese 1998 und Iben 2013 sind seit 15.10.2024 ausgeliehen (vermutlich verschollen).
+   Für gelieferte Scans/Fotos: Registereintrag vorschlagen, nach Freigabe Exzerpt.
+   Bei urheberrechtlich geschützter Literatur nur Exzerpte und Fakten mit Fundstelle;
+   Scans nur ablegen, solange das Repo privat bleibt (Rückfrage offen).
+5. **Nicht gefunden, weiter suchen:** Iben, *Häuser und Plätze in Husum* (V-019, Georadar
+   2006), Hielmcrone-Aufsätze zum Rathaus und Amtshaus (V-041, V-042), DKV-Kunstführer
+   (V-043). Verbundkatalog (GBV/K10plus) und Fernleihe prüfen.
+6. **Weitere Digitalisate suchen** (MDZ, SLUB, SUB Hamburg, UB Kiel, KB Kopenhagen):
+   Peter Sax (V-009), Heimreich *Nordfresische Chronik* (von Laß zitiert), Holmer
+   (von Laß zitiert), die Flugschrift zur Weihnachtsflut 1717 (Hamburg 1718, Q0007 S. 66),
+   Thura (V-013). Funde als neue V-Nummer eintragen, nie selbst registrieren.
+
+### Arbeitstechnik (nicht offensichtlich)
+
+- **Katalog Stadtbibliothek Husum** (Koha): Suche ohne Login per RSS,
+  `https://sb-husum.lmscloud.net/cgi-bin/koha/opac-search.pl?q=<Suche>&count=50&format=rss`;
+  Exemplare, Signatur und Status auf `opac-detail.pl?biblionumber=<Nr>`. Merkliste nur
+  mit Login der Projektleitung im Orca-Browser; Titel hinzufügen per POST an
+  `opac-addbybiblionumber.pl` (`shelfnumber=830`, `biblionumber`, `modifyshelfcontents=1`).
+- **MDZ (BSB):** Suche nur im Browser (Seite per JavaScript). Per API ohne Browser:
+  IIIF-Manifest `https://api.digitale-sammlungen.de/iiif/presentation/v2/<bsbID>/manifest`
+  (Metadaten, Seitenlabels), Volltextsuche
+  `https://api.digitale-sammlungen.de/iiif/services/search/v1/<bsbID>?q=<Wort>`,
+  OCR einer Seite `https://api.digitale-sammlungen.de/ocr/<bsbID>/<Scan>` (hOCR),
+  Bild `https://api.digitale-sammlungen.de/iiif/image/v2/<bsbID>_<Scan, 5-stellig>/full/1400,/0/default.jpg`.
+  Zahlen und Namen aus der OCR immer am Bild prüfen (Fraktur, z. B. „1713“ statt 1723).
+- **MDZ-PDF-Auszug:** GET
+  `https://download.digitale-sammlungen.de/BOOKS/download.pl?id=<Nummer ohne bsb>&ersteseite=<a>&letzteseite=<b>&vers=d&nr=1&abschicken=ja&captcha_zeit=<Nummer>&xdfz=2&submitbutton=WEITER`
+  (xdfz=2 = Rechtehinweis NoC-NC bestätigt). Die Antwort ist HTML mit einem Link
+  `/pdf/<…>.pdf`, nach etwa einer Minute. **Nur nacheinander anfragen:** Parallele
+  Anfragen bekommen vertauschte Dateien. Jedes PDF hat ein Deckblatt, also b−a+2 Seiten.
+  Ablage als `quellen/dateien/<Q>_<kurz>_mdz_scanAAAA-BBBB.pdf`, SHA-256 in die
+  `anmerkung`, Inhalt per Bildvergleich mit dem IIIF-Bild prüfen.
+- Heidelberg (digi.ub.uni-heidelberg.de) und DDB haben Bot-Schutz; im Orca-Browser öffnen.
