@@ -253,3 +253,167 @@ quellen:
     exzerpt: quellen/exzerpte/Q0008.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
+
+  - id: Q0009
+    typ: text
+    titel: "Newe Landesbeschreibung Der Zwey Hertzogthümer Schleswich und Holstein (mit 40 Karten von Johannes Mejer, darunter „Grundriß der Stadt Und des Schloßes Husum“ und „Landtcarte Von Nordgoesherde, Ambt Husum, Lundenberg Undt dem Nortstrande“)"
+    kurztitel: "Danckwerth/Mejer, Landesbeschreibung 1652"
+    urheber: "Caspar Danckwerth (Text); Johannes Mejer (Karten); Stich der Husumer Tafel Matthias und Nicolaus Peters"
+    datierung: "1652"
+    bezugszeit: "1649-1652"
+    standort: "Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle, AB 175734. Digitalisat https://opendata2.uni-halle.de/handle/1516514412012/12025, urn:nbn:de:gbv:3:1-366220, DOI 10.25673/opendata2-12022; VD17 23:000620K"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Husum: Petersen / [Schleswig: Holwein] 1652; [5] Bl., 301 S., 40 Karten (Angaben des
+      Katalogs). Scan = Bildnummer im Digitalisat. Text „Von dem Ampte Husum“ S. 137–146
+      = Scan 213–222, darin „Die Stadt Husum“ S. 138–142 (Scan 214–218). Scan 113:
+      Tafel mit Grundriss und Ansicht von Husum (neben Ripen, Hadersleben, Tondern,
+      Tönningen), unkoloriert; dasselbe Blatt wie Q0001, hier mit besitzender Institution
+      und Signatur. Scan 211: Karte des Amtes Husum, datiert 1649. Bezugszeit liegt rund
+      50 Jahre vor dem Stichjahr, Belege daher höchstens `wahrscheinlich` (Regel 9).
+      Zuverlässigkeit vorläufig; Text bisher nur in der OCR gelesen. Lizenz laut METS:
+      Public Domain Mark 1.0. Abgelegt: Scan 5 (Titelkupfer), 113 und 211 in voller
+      Auflösung über die IIIF-Schnittstelle der ULB (…/full/full/0/default.jpg); Scan
+      213–222 von derselben Schnittstelle in 2400 px Breite (…/full/2400,/0/default.jpg),
+      um das Repository klein zu halten. Abgerufen 2026-11-16. Registriert auf Vorschlag
+      V-002, Freigabe Projektleitung 2026-11-16.
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0005_titel.jpg: 69d663f4ff5804d60cbd12807bd3e063c2dce8da6a1ed051d5c1f4b73ab9574a
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0113_grundriss_husum.jpg: 0da3fb488371a9197d05168281c16ddba0c6a3d9fb5d54f9aff78d9b6506974d
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0211_karte_amt_husum.jpg: e293247c0fdd182addcdeccdf8de3495fd43a831ff5d7b40070674d35531f86e
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0213_2400px.jpg: 61b865f2e3c1ba69cfed5ba67e0f36b407be943f57cd7e92d1e9fbc82ec0c9c7
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0214_2400px.jpg: 72a34837493d92efbb0e206c43d08d4eeee3bbbedd096c0949a26d13220a5418
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0215_2400px.jpg: 77b1779d7612cd866870b9e9da770ff7fb17bd4381ebdc19e6963607138767b8
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0216_2400px.jpg: b9b4a15cc3c4cd83ebcaa336005f6e8394c420761f992ee75af087b1d3b44ff4
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0217_2400px.jpg: 7cb534998de9f18f04d15fa36fd6d64140e622c27cee1e0944c89b536a3a4c26
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0218_2400px.jpg: 1f1b3e43fa47dfe7fc47ae7aa68ef2769599a0a3bb6d37b9278e8b7d60d0b905
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0219_2400px.jpg: bcd31687efb4e65b56a2a89e7885d36be98ac3914a70832fb461e10611cd81b0
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0220_2400px.jpg: b3e852dbcaa3c645eb582e44856098655ae2da73eaee60053dd0123c37a06329
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0221_2400px.jpg: 505ff2ddc86e66c59e43400eb7ac2f4854560df2813546950246d62f975f343d
+      SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0222_2400px.jpg: 64433fe1681eb94b6df436e080223ae2c8e82056c174eeaeaaab365ed2fd9bd9
+    dateien:
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0005_titel.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0113_grundriss_husum.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0211_karte_amt_husum.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0213_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0214_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0215_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0216_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0217_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0218_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0219_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0220_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0221_2400px.jpg
+      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0222_2400px.jpg
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-16
+
+  - id: Q0010
+    typ: bild
+    titel: "Den Danske Vitruvius … II. Deel / Le Vitruve Danois … II. Partie / Der Dänische Vitruvius … II. Theil (darin: Das Königl. Schloß zu Husum, Tab. CLI–CLIII)"
+    kurztitel: "Thurah, Den danske Vitruvius II (1749), Schloss Husum"
+    urheber: "Laurids de Thurah (1706–1759); Stecher laut Katalog u. a. Johan Jacob Bruun, Michael Keyl, Carl Ludvig Wüst"
+    datierung: "1749"
+    bezugszeit: "1740-1749"
+    standort: "Getty Research Institute; Digitalisat https://archive.org/details/gri_33125011256613"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kiøbenhavn: Ernst Henrich Berling, 1749 (Titelblatt, Bild n6; der Katalog von
+      archive.org nennt 1746). n = Bildnummer der Adresse
+      https://archive.org/download/gri_33125011256613/page/n<Nr>.jpg. Text zum Schloss
+      S. 253–254 (n260–n261, dänisch, französisch, deutsch); Tab. CLI Grundriss des
+      untersten Stockwerks mit Garten und umlaufendem Graben (n580); Tab. CLII Grundriss
+      des zweiten Stockwerks (n582); Tab. CLIII zwei Fassaden (n584). Tab. CLI trägt eine
+      Maßstabsleiste; Einheit und Nordrichtung sind noch zu bestimmen. Zustand vor dem
+      Umbau von 1753 (Q0008), aber rund 40 Jahre nach dem Stichjahr und nach der
+      Reparatur ab 1721 (Q0007): für das Stichjahr höchstens `wahrscheinlich` (Regel 9).
+      Die genaue Bezugszeit der Aufnahme ist nicht belegt; „1740-1749“ ist eine Annahme.
+      Zuverlässigkeit vorläufig: Thurahs Tafeln gelten nicht als geprüft, ob sie Bestand
+      oder Idealzustand zeigen. Rechtestatus laut archive.org: NOT_IN_COPYRIGHT.
+      Abgelegt in der von archive.org gelieferten Auflösung (rund 1900 × 3000 px),
+      abgerufen 2026-11-16. Registriert auf Vorschlag V-013, Freigabe Projektleitung
+      2026-11-16.
+      SHA-256 Q0010_thurah_vitruvius2_1749_archive_n006_titel.jpg: 0b0004b8987f511ec11a439e675e235b9cbb48d2a82cd0509923e718f6d6263d
+      SHA-256 Q0010_thurah_vitruvius2_1749_archive_n260.jpg: e388d7db9286a3501f98a821b094d6f8c261193f5f1b5beaa94c9c0e925aaa96
+      SHA-256 Q0010_thurah_vitruvius2_1749_archive_n261.jpg: 88180e425490a40a91e5fad3300bcc92ab4e2062cd2a353e08f32684c2069c68
+      SHA-256 Q0010_thurah_vitruvius2_1749_archive_n580.jpg: a562f29b9be409eb6ff6805874d544bd2217456626e5e18a1a03f66695bfd27f
+      SHA-256 Q0010_thurah_vitruvius2_1749_archive_n582.jpg: 6893a0fa578d9983cf992e83799a35044727125fa267448a2cfcd87892cc719f
+      SHA-256 Q0010_thurah_vitruvius2_1749_archive_n584.jpg: 5c9f80e14247eb969787d9da4b47f89c08eb531cb0a3720c6a8b89f845bd4f19
+    dateien:
+      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n006_titel.jpg
+      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n260.jpg
+      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n261.jpg
+      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n580.jpg
+      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n582.jpg
+      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n584.jpg
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-16
+
+  - id: Q0011
+    typ: sekundaerliteratur
+    titel: "Die Bau- und Kunstdenkmäler der Provinz Schleswig-Holstein mit Ausnahme des Kreises Herzogtum Lauenburg, I. Band"
+    kurztitel: "Haupt, Bau- und Kunstdenkmäler I (1887)"
+    urheber: "Richard Haupt (1846–1940)"
+    datierung: "1887"
+    bezugszeit: "1887"
+    standort: "Harvard University (Google-Scan); Digitalisat https://archive.org/details/bub_gb_4wIVAAAAYAAJ"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kiel: Ernst Homann 1887 (Titelblatt, Bild n3). n = Bildnummer der Adresse
+      https://archive.org/download/bub_gb_4wIVAAAAYAAJ/page/n<Nr>.jpg. Stadt Husum
+      S. 453–471 = n484–n504 (dazwischen ungezählte Tafeln): Stadt S. 453–454,
+      Marienkirche S. 454–458 (abgebrochener Bau als „*“ gekennzeichnet), Kloster und
+      Gasthaus S. 458–463, Schloss S. 463–467, Häuser S. 467–471. Kopfzeilen am Bild
+      geprüft, Text noch nicht ausgewertet. Inventar des Zustands von 1887 mit
+      Rückblicken auf Untergegangenes; die Quellen Haupts sind je Stelle zu prüfen. Für
+      das Stichjahr höchstens `wahrscheinlich` (Regel 9). Urheber 1940 gestorben, Werk
+      gemeinfrei; Lizenzangabe bei archive.org: Public Domain Mark 1.0. Abgelegt in der
+      von archive.org gelieferten Auflösung (rund 685 × 980 px, für Abbildungen grob),
+      abgerufen 2026-11-16. Nachträge in Bd. 3 sind nicht abgelegt. Registriert auf
+      Vorschlag V-045, Freigabe Projektleitung 2026-11-16.
+      SHA-256 Q0011_haupt_1887_bd1_archive_n003_titel.jpg: 983c1901151b8e3b2c4ef284328b5d566c3af8722e09c8b1a3fbbbd5a1e63353
+      SHA-256 Q0011_haupt_1887_bd1_archive_n484.jpg: b60321a0863d48e42e9c23e4c5ad76c0fafde3807c257d41616c4a9f662abc54
+      SHA-256 Q0011_haupt_1887_bd1_archive_n485.jpg: 409c249317e97787be836001eaf977e4d92bbe2cdb0328e9a91ff7172d710c0b
+      SHA-256 Q0011_haupt_1887_bd1_archive_n486.jpg: e3620e1ae3c48e4d68b0cfcaee37563d9df40a08bff6a8f6a01b452e2ddf6b77
+      SHA-256 Q0011_haupt_1887_bd1_archive_n487.jpg: 77ef3fba01af1bc12586fc242963480f65fe23dbd6a8652d0966ce00eae99b07
+      SHA-256 Q0011_haupt_1887_bd1_archive_n488.jpg: de7221426ea62af08e289be3131b078d578f03a784c2fa08ca3b8dd59c0f2cbb
+      SHA-256 Q0011_haupt_1887_bd1_archive_n489.jpg: c67b65531ec568079ba906d988ee0a2c93418b91e7cc761b5021d2ec20aa5c22
+      SHA-256 Q0011_haupt_1887_bd1_archive_n490.jpg: 199f09c35b1ef3f2529be2801211e2f50cdd082ca9d7b0c77a9780a4d53d1196
+      SHA-256 Q0011_haupt_1887_bd1_archive_n491.jpg: be0c329b11ba7f6faf4a1a833626712851ef44c6faabc9bc894aeb746e2ffbb2
+      SHA-256 Q0011_haupt_1887_bd1_archive_n492.jpg: 746287af763e3b87538bbed9d0fcdb299ac4a5a4ab63736079f3b0f9ea9fc741
+      SHA-256 Q0011_haupt_1887_bd1_archive_n493.jpg: e94b18093429c08210188d4e1f147538675ad2fb32c3f0c6c8808ceada12cb9f
+      SHA-256 Q0011_haupt_1887_bd1_archive_n494.jpg: de278e2676412975ab7da1330031ad5c8c41d2b3a07713861ddf7c87e7098bdf
+      SHA-256 Q0011_haupt_1887_bd1_archive_n495.jpg: 4771506cd16eb1860a83e40cec2a9c6a9ea86a69a89f913a75f5f5d1f33f83b1
+      SHA-256 Q0011_haupt_1887_bd1_archive_n496.jpg: 7b21f1ea4a908e4e371c81675af84a1f56c1d191d190523fdc0dabb6cb99a566
+      SHA-256 Q0011_haupt_1887_bd1_archive_n497.jpg: ef37f66cf28b8841f3b0fda3d156fa7298940a08b6aa1b0de8f0e22b2a818c79
+      SHA-256 Q0011_haupt_1887_bd1_archive_n498.jpg: 7cfd5b59c2258606340f12d8745cc06fe59fe8f0521bf937fa762dc7b1e9b683
+      SHA-256 Q0011_haupt_1887_bd1_archive_n499.jpg: ecd392d915724568d86132fb4fb2d957ef387f9f50210ee5bb153fc8da433ff8
+      SHA-256 Q0011_haupt_1887_bd1_archive_n500.jpg: 27169f04345acb06651a60e34a45e00384ea884031407298aceadbf240e58c79
+      SHA-256 Q0011_haupt_1887_bd1_archive_n501.jpg: dbb95c57d0fa5a9de375e18a825be991de8522def6b59f4c7192fd9e6fa00a9f
+      SHA-256 Q0011_haupt_1887_bd1_archive_n502.jpg: 07ca88ee3ac4fd6b017e35700cda485970cca51e36b1a52537feff2115c149c1
+      SHA-256 Q0011_haupt_1887_bd1_archive_n503.jpg: a91911cdcc019a23efc0d633517f7550960b0907429bc2265f7c3fd361aac661
+      SHA-256 Q0011_haupt_1887_bd1_archive_n504.jpg: 4d546b4b7f9a2808e2949767e8625b320fadd30818e5199f15028e6bd60cd901
+    dateien:
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n003_titel.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n484.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n485.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n486.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n487.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n488.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n489.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n490.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n491.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n492.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n493.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n494.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n495.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n496.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n497.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n498.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n499.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n500.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n501.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n502.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n503.jpg
+      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n504.jpg
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-11-16

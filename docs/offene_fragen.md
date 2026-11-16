@@ -278,6 +278,9 @@ Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerp
       (Mandat 14.11.1710, Haustaxierung) und Scan 9–10 (Preistafel 1699/1700).
 - [ ] **Nicht gelesen:** Q0005 S. 105–202 und Beilagen; Q0007 Register und Flut-Anhang;
       Q0008 Urkunden-Anlagen.
-- [ ] **Registrierung** empfohlen: V-002 (Danckwerth, ULB Halle), V-013 (Thurah),
-      V-045 (Haupt 1887). Siehe `docs/quellen_vorschlaege.md`.
+- [x] **Registrierung** (Freigabe 2026-11-16): Q0009 Danckwerth/Mejer 1652 (V-002),
+      Q0010 Thurah 1749 (V-013), Q0011 Haupt 1887 (V-045).
+- [ ] **Q0009 bis Q0011 auswerten:** Exzerpte fehlen noch. Q0009 Scan 113 ist dasselbe
+      Blatt wie Q0001, unkoloriert und mit Signatur: Soll es Q0001 als Grundlage der
+      Georeferenzierung ablösen? Q0010 Tab. CLI gegen Mejers Schlosslage prüfen.
 
