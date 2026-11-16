@@ -1,0 +1,117 @@
+feature:
+  id: PLA-0004
+  typ: kirchhof
+  name: Neuer Kirchhof hinter der Neustadt
+  schema_version: 0.1
+  beschreibung: Begräbnisplatz „hinter der Neuen-Stadt“, 1572/73 als Ersatz für den Kirchhof des abgebrochenen
+    Grauen Klosters angelegt und 1573 geweiht (Q0006, S. 65; Q0005, S. 293). Lage und Größe sind nicht
+    aus einer Karte belegt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Der Neue Kirchhof besteht im Stichjahr: 1573 geweiht, 1637 als Begräbnisplatz genannt, 1720
+        belegt.'
+      belegstufe: gesichert
+      begruendung: Anlage und Weihe 1572/73 sind in Q0006 und Q0005 am Bild geprüft, eine Bestattung 1720
+        in Q0007. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist
+        die Kontinuität über das Stichjahr belegt (Regel 9). Die Nennung von 1637 ist nur OCR, am Bild
+        zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 65 (Scan 67)
+        aussage: „neuer Kirchhof hinter der Neuen-Stadt“, geweiht 1573 am 16. Sonntag nach Trinitatis,
+          Ersatz für den Klosterkirchhof
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: 1572 werden die Gebeine vom Klosterkirchhof „an einen andern Ort auf der Neustadt“ gebracht,
+          daraus ein „neuer Kirchhof“, 1573 von Pastor Bokelmann eingeweiht; die Grube „fast vor an bey
+          dem Stegel nach Süden“
+      - id: Q0006
+        fundstelle: S. 104–106 (Scan 106–108)
+        aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+          „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: „d. 2 January [1720] wurde der Pförtner aufm Neuen Kirchhof begraben.“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Neuer Kirchhof
+      text: „neuer Kirchhof“ (1573), „aufm Neuen Kirchhof“ (1720).
+      belegstufe: gesichert
+      begruendung: Anlage und Weihe 1572/73 sind in Q0006 und Q0005 am Bild geprüft, eine Bestattung 1720
+        in Q0007. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist
+        die Kontinuität über das Stichjahr belegt (Regel 9). Die Nennung von 1637 ist nur OCR, am Bild
+        zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 65 (Scan 67)
+        aussage: „neuer Kirchhof hinter der Neuen-Stadt“, geweiht 1573 am 16. Sonntag nach Trinitatis,
+          Ersatz für den Klosterkirchhof
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: 1572 werden die Gebeine vom Klosterkirchhof „an einen andern Ort auf der Neustadt“ gebracht,
+          daraus ein „neuer Kirchhof“, 1573 von Pastor Bokelmann eingeweiht; die Grube „fast vor an bey
+          dem Stegel nach Süden“
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: „d. 2 January [1720] wurde der Pförtner aufm Neuen Kirchhof begraben.“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: hinter der Neustadt (STR-0008); Stegel an der Südseite
+      text: Keine Geometrie. Nach Laß „hinter der Neuen-Stadt“, nach Krafft „auf der Neustadt“; die Grube
+        mit den umgebetteten Gebeinen lag vorn beim Stegel „nach Süden“. Größenangaben in Q0006 (Fußnote
+        b) sind in der OCR ohne die Bruchzahlen und deshalb nicht übernommen.
+      belegstufe: wahrscheinlich
+      begruendung: Lagebeschreibung aus Q0006 und Q0005 (am Bild geprüft), aber ohne Karte nicht genauer
+        zu bestimmen; keine Koordinaten und keine Maße ohne Grundlage (Regel 6). Ob Q0001 den Kirchhof
+        zeigt, ist nicht geprüft.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 65 (Scan 67)
+        aussage: „neuer Kirchhof hinter der Neuen-Stadt“, geweiht 1573 am 16. Sonntag nach Trinitatis,
+          Ersatz für den Klosterkirchhof
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: 1572 werden die Gebeine vom Klosterkirchhof „an einen andern Ort auf der Neustadt“ gebracht,
+          daraus ein „neuer Kirchhof“, 1573 von Pastor Bokelmann eingeweiht; die Grube „fast vor an bey
+          dem Stegel nach Süden“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Begräbnisplatz
+      text: Begräbnisplatz seit 1573; 1720 wird hier der Pförtner begraben.
+      belegstufe: gesichert
+      begruendung: Anlage und Weihe 1572/73 sind in Q0006 und Q0005 am Bild geprüft, eine Bestattung 1720
+        in Q0007. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist
+        die Kontinuität über das Stichjahr belegt (Regel 9). Die Nennung von 1637 ist nur OCR, am Bild
+        zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 65 (Scan 67)
+        aussage: „neuer Kirchhof hinter der Neuen-Stadt“, geweiht 1573 am 16. Sonntag nach Trinitatis,
+          Ersatz für den Klosterkirchhof
+      - id: Q0006
+        fundstelle: S. 104–106 (Scan 106–108)
+        aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+          „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: „d. 2 January [1720] wurde der Pförtner aufm Neuen Kirchhof begraben.“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

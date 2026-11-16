@@ -3,31 +3,83 @@ feature:
   typ: strasse
   name: Osterende
   schema_version: 0.1
-  beschreibung: Ausfallstraße nach Osten zur Geest.
+  beschreibung: Östliches Ende der Stadt mit dem Norder Thor. 1696 brannten hier 9 Häuser und 13 Ställe
+    ab, am 4. Okt. 1725 erneut 4 Häuser und 2 Wohnungen (Q0007, S. 91). Lage nicht aus einer Karte belegt.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Straßenzug „Osterende“ besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Ein Stadtteil bzw. Straßenzug „Oster-Ende“ ist 1609, 1697 und 1725 genannt; dort lag das Norder
+        Thor.
+      belegstufe: wahrscheinlich
+      begruendung: Vor dem Stichjahr ist „Oster-Ende“ nur nach OCR belegt (1609, 1697; nur OCR, am Bild
+        zu prüfen), danach 1725 am Bild geprüft. Daher wahrscheinlich. In den Quellen bezeichnet „Oster-Ende“
+        das östliche Ende bzw. den östlichen Teil der Stadt („in der Oster-Ende“), in dem das Norder Thor
+        lag; dass es zugleich der Name eines Straßenzugs war, ist nicht gesagt. Die Gleichsetzung mit
+        der heutigen Straße Osterende beruht auf dem Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 83 (Scan 85)
+        aussage: 'Grenzbeschreibung 1609: „nach dem Stecken-Hause und Oster-Ende der Stadt“ (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 379–386 (Scan 433–440)
+        aussage: Tischler-Amtsrolle, bestätigt 11. März 1697, Art. 26 nennt das „Oster Ende“ der Stadt
+          (nur OCR)
+      - id: Q0007
+        fundstelle: S. 91 (Scan 99)
+        aussage: '4. Okt. 1725: Brand in der Oster-Ende, er „fing … bey dem Norder Thor (1696 brannten
+          9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Straßenzug „Osterende“ besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
-      wert: Osterende
-      text: Heutiger Name „Osterende“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: Oster-Ende
+      text: „Oster-Ende“ (1609, 1725), „Oster Ende“ (1697).
+      belegstufe: wahrscheinlich
+      begruendung: Vor dem Stichjahr ist „Oster-Ende“ nur nach OCR belegt (1609, 1697; nur OCR, am Bild
+        zu prüfen), danach 1725 am Bild geprüft. Daher wahrscheinlich. In den Quellen bezeichnet „Oster-Ende“
+        das östliche Ende bzw. den östlichen Teil der Stadt („in der Oster-Ende“), in dem das Norder Thor
+        lag; dass es zugleich der Name eines Straßenzugs war, ist nicht gesagt. Die Gleichsetzung mit
+        der heutigen Straße Osterende beruht auf dem Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 83 (Scan 85)
+        aussage: 'Grenzbeschreibung 1609: „nach dem Stecken-Hause und Oster-Ende der Stadt“ (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 379–386 (Scan 433–440)
+        aussage: Tischler-Amtsrolle, bestätigt 11. März 1697, Art. 26 nennt das „Oster Ende“ der Stadt
+          (nur OCR)
+      - id: Q0007
+        fundstelle: S. 91 (Scan 99)
+        aussage: '4. Okt. 1725: Brand in der Oster-Ende, er „fing … bey dem Norder Thor (1696 brannten
+          9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Osterende
+        text: Heutiger Name „Osterende“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linie: null
@@ -40,4 +92,41 @@ feature:
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
       widersprueche: []
+      historie: []
+    ereignisse:
+      wert:
+      - jahr: 1696
+        art: brand
+        beschreibung: 9 Häuser und 13 Ställe abgebrannt
+        ort_laut_quelle: in der Gegend „bey dem Norder Thor“ in der Oster-Ende (Q0007); „in der Norderstrasse“
+          (Q0006)
+      text: 1696 brannten in der Gegend beim Norder Thor 9 Häuser und 13 Ställe ab. Ob die Brandstellen
+        im Stichjahr wieder bebaut waren, sagt keine Quelle; im früheren Kandidatenjahr liegt der Brand
+        vier, im späteren vierzehn Jahre zurück. (Der Brand vom 4. Okt. 1725 an derselben Stelle liegt
+        nach beiden Kandidatenjahren.)
+      belegstufe: gesichert
+      begruendung: Brand, Zahlen und Gegend („bey dem Norder Thor“, in der Oster-Ende) sind in Q0007 am
+        Bild geprüft; Q0006 nennt denselben Brand zum Jahr 1696 (nur OCR, am Bild zu prüfen). Das Attribut
+        hält ein datiertes Ereignis vor dem Stichjahr fest, keinen Zustand im Stichjahr; die Stufe bezieht
+        sich auf das Ereignis.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 91 (Scan 99)
+        aussage: '4. Okt. 1725: Brand in der Oster-Ende, er „fing … bey dem Norder Thor (1696 brannten
+          9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“'
+      - id: Q0006
+        fundstelle: S. 143 (Scan 145)
+        aussage: '1696: „starcke Feuers-Brunst in der Norderstrasse“, 9 Häuser und 13 Ställe abgebrannt
+          (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 143 (Scan 145)
+        aussage: Laß verortet den Brand von 1696 „in der Norderstrasse“ (nur OCR)
+        bewertung: Kein harter Widerspruch, wenn das Norder Thor am östlichen Ende der Norderstraße lag;
+          das ist nicht belegt. Gewählt ist die am Bild geprüfte Angabe aus Q0007. Siehe STR-0003.
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []

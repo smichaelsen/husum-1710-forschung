@@ -3,31 +3,105 @@ feature:
   typ: strasse
   name: Schiffbrücke
   schema_version: 0.1
-  beschreibung: Kai und Straße am Binnenhafen.
+  beschreibung: Anlegestelle der Schiffe am Hafen mit den Häusern und der Gasse „bey der Brücken“. 1643
+    legten hier Schiffe von 100 bis 130 Lasten an (Q0006, S. 110); bei den Fluten 1717 und 1756 liefen
+    Gassen, Keller und Häuser an der Brücke voll (Q0007, S. 67; Q0008, S. 310).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Straßenzug „Schiffbrücke“ besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Eine Anlegestelle „Schiffbrücke“ ist 1610, 1731 und 1754 genannt; an der „Brücke“ legen 1643
+        Seeschiffe an, 1671 wird Brückengeld erhoben, 1717 und 1756 stehen die Häuser und die Gasse „bey
+        der Brücken“ unter Wasser.
+      belegstufe: wahrscheinlich
+      begruendung: Der Name „Schiffbrücke“ ist vor dem Stichjahr nur 1610 belegt, und diese Stelle ist
+        nur OCR, am Bild zu prüfen; am Bild geprüft ist erst der Beleg von 1754. Daher wahrscheinlich.
+        In den Quellen ist die Schiffbrücke die Anlegestelle der Schiffe, nicht ausdrücklich ein Straßenname.
+        Dass die oft genannte „Brücke“, an der Schiffe anlegen und für die Brückengeld gezahlt wird (1643,
+        1671, 1717, am Bild geprüft), dieselbe Anlage ist, ist eine Schlussfolgerung des Bearbeiters.
+        Die Gleichsetzung mit dem heutigen Straßenzug Schiffbrücke beruht auf dem Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: die „an der Schiffbrücke liegende Schiffe“ gehen zu Segel (dieser Schluss
+          der Stelle nur OCR)'
+      - id: Q0006
+        fundstelle: S. 110 (Scan 112)
+        aussage: '1643: Schiffe von 100, 120, 130 Lasten konnten „vollkommen bey der Brücke anlegen“'
+      - id: Q0006
+        fundstelle: S. 130 (Scan 132)
+        aussage: '1671: Schiffer erlegen „das Krahn Pfahl- und Brücken-Geld“'
+      - id: Q0007
+        fundstelle: S. 67 (Scan 75)
+        aussage: '25. Dez. 1717: „Die Gassen und Kellern auch einige Häuser bey der Brücken liefen voll
+          Wasser“'
+      - id: Q0007
+        fundstelle: S. 103 (Scan 111)
+        aussage: 'Fuhrrolle 1731: Waren, „so in denen bey hiesiger Schiffbrücke ankommenden Schiffen hergebracht“
+          (nur OCR)'
+      - id: Q0008
+        fundstelle: S. „263“ (Scan 301)
+        aussage: '20. Juni 1754: „die bey der Schiffbrücke geflanzete Canonen“'
+      - id: Q0008
+        fundstelle: S. 310 (Scan 352)
+        aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+          völlig unter Wasser gesetzet“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Straßenzug „Schiffbrücke“ besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Schiffbrücke
-      text: Heutiger Name „Schiffbrücke“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: „Schiffbrücke“ (1610, 1731, 1754); häufiger nur „die Brücke“. 1756 „die Gasse bey der Brücken“.
+      belegstufe: wahrscheinlich
+      begruendung: Der Name „Schiffbrücke“ ist vor dem Stichjahr nur 1610 belegt, und diese Stelle ist
+        nur OCR, am Bild zu prüfen; am Bild geprüft ist erst der Beleg von 1754. Daher wahrscheinlich.
+        In den Quellen ist die Schiffbrücke die Anlegestelle der Schiffe, nicht ausdrücklich ein Straßenname.
+        Dass die oft genannte „Brücke“, an der Schiffe anlegen und für die Brückengeld gezahlt wird (1643,
+        1671, 1717, am Bild geprüft), dieselbe Anlage ist, ist eine Schlussfolgerung des Bearbeiters.
+        Die Gleichsetzung mit dem heutigen Straßenzug Schiffbrücke beruht auf dem Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: die „an der Schiffbrücke liegende Schiffe“ gehen zu Segel (dieser Schluss
+          der Stelle nur OCR)'
+      - id: Q0007
+        fundstelle: S. 103 (Scan 111)
+        aussage: 'Fuhrrolle 1731: Waren, „so in denen bey hiesiger Schiffbrücke ankommenden Schiffen hergebracht“
+          (nur OCR)'
+      - id: Q0008
+        fundstelle: S. „263“ (Scan 301)
+        aussage: '20. Juni 1754: „die bey der Schiffbrücke geflanzete Canonen“'
+      - id: Q0008
+        fundstelle: S. 310 (Scan 352)
+        aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+          völlig unter Wasser gesetzet“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Schiffbrücke
+        text: Heutiger Name „Schiffbrücke“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:

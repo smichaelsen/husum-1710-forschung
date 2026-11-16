@@ -3,26 +3,35 @@ feature:
   typ: strasse
   name: Großstraße
   schema_version: 0.1
-  beschreibung: Zentrale Straße der Altstadt mit Markt, Rathaus und Kirche.
+  beschreibung: Hauptstraße von der Stadtmitte nach Westen. 1549 brannte ihre Südseite „biß an die Kley-Kuhle“
+    ab (Q0006, S. 52 f.). Markt, Rathaus und Kirche liegen an ihrem Ostende (Lage nach Q0001/Q0002).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Straße westlich der Kirche besteht 1651 und vermutlich auch im Stichjahr.
+      text: Die Straße westlich der Kirche besteht 1651 (Q0001). Eine „grosse Strasse“ nennt Laß für 1549
+        und 1642; aus der Zeit nach 1700 gibt es in Q0006–Q0008 keinen Beleg mit diesem Namen.
       belegstufe: wahrscheinlich
-      begruendung: 'Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9). Zuordnung zur heutigen Großstraße über die Georeferenzierung
-        gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS 10,5 m). Nachtrag 2026-11-15
-        (claude-opus-5-5): Die Georeferenzierung wurde auf eine Thin-Plate-Spline über 6 Passpunkte umgestellt
-        (E-023, Kohſtieg = Kuhsteig); die Übereinstimmung mit Q0001 bleibt bestehen.'
+      begruendung: 'Q0001 zeigt den Zustand 1651. Q0006 nennt die „grosse Strasse“ zu 1549 (am Bild geprüft)
+        und 1642 (nur OCR, am Bild zu prüfen). Ein Beleg nach dem Stichjahr fehlt, die Kontinuität ist
+        also nicht belegt: höchstens wahrscheinlich (Regel 9). Dass die „grosse Strasse“ dieses Feature
+        ist, ist eine Schlussfolgerung: Sie stützt sich auf den heutigen Namen Großstraße und darauf,
+        dass der Brand 1549 an ihrer Südseite „biß an die Kley-Kuhle“ lief, die Straße also von der Stadtmitte
+        nach Westen zum Hafen hin führte.'
       quellen:
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Straßenband von Pixel (300, 1090) über die Kreuzung (686, 1086) bis zum
           Kirchplatz (900, 1090)
         aussage: beidseitig bebaute, unbeschriftete Straße westlich der Kirche
-      autor: {typ: ki, name: claude-opus-5-5}
+      - id: Q0006
+        fundstelle: S. 52 f. (Scan 54/55)
+        aussage: 'Brand 1549 (Sonntag Jubilate): beide Seiten der Krämerstraße und die Südseite der „grossen
+          Strasse“ „biß an die Kley-Kuhle“ brennen ab'
+      - id: Q0006
+        fundstelle: S. 110 (Scan 112)
+        aussage: '1642: Danckwarths Haus „in der grossen Straße“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie:
       - wert: true
@@ -35,18 +44,56 @@ feature:
         ersetzt_am: 2026-11-15
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Hochstufung durch Q0001
+      - wert: true
+        text: Die Straße westlich der Kirche besteht 1651 und vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: 'Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9). Zuordnung zur heutigen Großstraße über die Georeferenzierung
+          gis/georef/Q0001_passpunkte.yaml (Ähnlichkeitstransformation, RMS 10,5 m). Nachtrag 2026-11-15
+          (claude-opus-5-5): Die Georeferenzierung wurde auf eine Thin-Plate-Spline über 6 Passpunkte
+          umgestellt (E-023, Kohſtieg = Kuhsteig); die Übereinstimmung mit Q0001 bleibt bestehen.'
+        quellen:
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Straßenband von Pixel (300, 1090) über die Kreuzung (686, 1086) bis zum
+            Kirchplatz (900, 1090)
+          aussage: beidseitig bebaute, unbeschriftete Straße westlich der Kirche
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
-      wert: Großstraße
-      text: Heutiger Name „Großstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: grosse Strasse
+      text: „grosse Strasse“ (Laß zu 1549), „in der grossen Straße“ (1642). Heute Großstraße.
+      belegstufe: wahrscheinlich
+      begruendung: 'Namensbelege nur vor dem Stichjahr: 1549 in Laß'' Erzählung von 1750 (am Bild geprüft),
+        1642 nur OCR, am Bild zu prüfen. In Q0007 (1701–1734) wurde der Name nicht gefunden. Ohne Beleg
+        nach dem Stichjahr und bei Identifikation über den heutigen Namen höchstens wahrscheinlich.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 52 f. (Scan 54/55)
+        aussage: 'Brand 1549 (Sonntag Jubilate): beide Seiten der Krämerstraße und die Südseite der „grossen
+          Strasse“ „biß an die Kley-Kuhle“ brennen ab'
+      - id: Q0006
+        fundstelle: S. 110 (Scan 112)
+        aussage: '1642: Danckwarths Haus „in der grossen Straße“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Großstraße
+        text: Heutiger Name „Großstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:

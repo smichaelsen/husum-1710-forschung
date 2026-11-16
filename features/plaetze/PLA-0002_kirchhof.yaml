@@ -3,24 +3,61 @@ feature:
   typ: kirchhof
   name: Kirchhof der Marienkirche
   schema_version: 0.1
-  beschreibung: Eingefriedeter Bezirk um die Kirche, nach Q0001 (1651). Ob er als Friedhof diente, zeigt
-    die Quelle nicht.
+  beschreibung: Eingefriedeter Bezirk um die Kirche (Q0001, 1651), als „grosser Kirchhof“ Begräbnisplatz
+    (Q0006, S. 104–106, nur OCR). Zugänge über Steigel an Nord- und Südseite; am nördlichen steht eine
+    große Linde, „die Mutter“ (Q0005, S. 104).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 1651 umgibt eine Einfriedung die Kirche, vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Der Kirchhof um die Marienkirche besteht im Stichjahr: 1651 eingefriedet gezeichnet (Q0001),
+        1637 als „grosser Kirchhof“ genannt, 1701 und 1714 erwähnt, 1723 mit Steigeln und Linde beschrieben.'
+      belegstufe: gesichert
+      begruendung: Q0001 zeigt die Einfriedung 1651. Krafft (Q0005, am Bild geprüft) beschreibt 1723 den
+        Kirchhof mit Steigeln an Nord- und Südseite und einer „noch jetzt“ stehenden Linde, der „Mutter“
+        der um 1673 umgefallenen „Tochter“ (also älter als diese; das ist aus der Benennung gefolgert);
+        Q0007 nennt 1714 den „Stegel“ (am Bild geprüft). Damit liegen geprüfte Belege vor und nach beiden
+        Kandidatenjahren vor (Regel 9). Die Stellen von 1637, 1670 und 1701 sind nur OCR, am Bild zu prüfen.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
         aussage: Einfriedung (Linie) um das Kirchensymbol
+      - id: Q0006
+        fundstelle: S. 104–106 (Scan 106–108)
+        aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+          „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 130 (Scan 132)
+        aussage: '1670: Der Kuhlengräber hält „Kirchhof und Kirche sauber“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 3–4 (Scan 11–12)
+        aussage: 'Bestallung des Küsters vom 2. Nov. 1701: Er hält den Kirchhof sauber (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 50 (Scan 58)
+        aussage: '1714: Anna Steffens bleibt auf Lebenszeit „in der Kirchen-Wohnung beym Stegel“'
+      - id: Q0005
+        fundstelle: S. 104 (Scan 140)
+        aussage: Linde „an dem Steigel der Süder Seiten“, „etwa vor 50. Jahren umgefallen“, genannt „die
+          Tochter“; „die an der Norder-Seite am Steigel noch jetzt stehende“ heißt „die Mutter“ (Stand
+          1723)
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: 1651 umgibt eine Einfriedung die Kirche, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
+          aussage: Einfriedung (Linie) um das Kirchensymbol
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         flaeche:
@@ -47,3 +84,61 @@ feature:
       widersprueche: []
       historie: []
       unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
+    nutzung:
+      wert: Begräbnisplatz
+      text: Der Kirchhof dient als Begräbnisplatz („grosser Kirchhof“, 1637), neben dem Neuen Kirchhof
+        (PLA-0004) und dem Kloster-Kirchhof (PLA-0005).
+      belegstufe: wahrscheinlich
+      begruendung: Die Belege für Begräbnisse auf dem Kirchhof (1637; Kuhlengräber 1670) sind nur OCR,
+        am Bild zu prüfen; ein Beleg nach dem Stichjahr fehlt. Daher wahrscheinlich.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 104–106 (Scan 106–108)
+        aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+          „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 130 (Scan 132)
+        aussage: '1670: Der Kuhlengräber hält „Kirchhof und Kirche sauber“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    ausstattung:
+      wert:
+        stegel:
+        - Nordseite
+        - Südseite
+        linde_nordseite: true
+        linde_suedseite: false
+        einfriedung: true
+      text: Zugänge über Steigel (Stegel, Überstiege) an der Nord- und an der Südseite. Am nördlichen
+        Steigel steht eine große Linde, „die Mutter“. Die Linde am südlichen Steigel, „die Tochter“, ist
+        um 1673 umgefallen und steht im Stichjahr nicht mehr. An einem Stegel liegt eine Kirchenwohnung
+        (1714). Einfriedung nach Q0001; ihre Bauart (Mauer, Planken) ist nicht belegt.
+      belegstufe: gesichert
+      begruendung: 'Krafft schreibt 1723 (Q0005, am Bild geprüft): Die nördliche Linde steht „noch jetzt“,
+        die südliche fiel „etwa vor 50. Jahren“. Die nördliche Linde und beide Steigel sind damit vor
+        und nach beiden Kandidatenjahren belegt (Regel 9); der „Stegel“ ist 1714 in Q0007 am Bild geprüft.
+        Kraffts „etwa vor 50 Jahren“ ist eine ungefähre Angabe aus der Überlieferung; für beide Kandidatenjahre
+        ist das unerheblich.'
+      quellen:
+      - id: Q0005
+        fundstelle: S. 104 (Scan 140)
+        aussage: Linde „an dem Steigel der Süder Seiten“, „etwa vor 50. Jahren umgefallen“, genannt „die
+          Tochter“; „die an der Norder-Seite am Steigel noch jetzt stehende“ heißt „die Mutter“ (Stand
+          1723)
+      - id: Q0007
+        fundstelle: S. 50 (Scan 58)
+        aussage: '1714: Anna Steffens bleibt auf Lebenszeit „in der Kirchen-Wohnung beym Stegel“'
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
+        aussage: Einfriedung (Linie) um das Kirchensymbol
+      - id: Q0008
+        fundstelle: S. 23 (Scan 33)
+        aussage: '1752: „Eingang zum Kirchhofe“ und „Kirchthüre“ mit Becken für Armengeld (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

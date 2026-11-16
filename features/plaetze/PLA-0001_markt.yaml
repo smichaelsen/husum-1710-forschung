@@ -3,19 +3,61 @@ feature:
   typ: markt
   name: Markt
   schema_version: 0.1
-  beschreibung: Marktplatz im Zentrum der Altstadt, an dem die Marienkirche steht.
+  beschreibung: 'Marktplatz bei Kirche und Rathaus, verordneter Kauf- und Marktplatz der Stadt. Er liegt
+    höher als Hafen, Krämerstraße und Wasserreihe: Bei der Weihnachtsflut 1717 stand das Wasser auf dem
+    Markt bis an die Stadtwaage, im November 1720 bis an das Haus des Bäckers am Markt (Q0007, S. 67,
+    77); 1756 trieb das Wasser eine Seetonne und Balken von der Brücke zum Marktplatz (Q0008, S. 310).'
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Markt besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 'Der Markt besteht im Stichjahr: genannt 1588, 1593 (Bauplatz des Rathauses „am Marckt“),
+        1658, 1661, 1710 (Wochen- und Jahrmärkte), 1713 und 1717.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1588, 1593, 1658 und 1661 (Q0006) sowie 1710, 1713
+        und 1717 (Q0007). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit
+        ist die Kontinuität über das Stichjahr belegt (Regel 9). Die Lage bei Kirche und Rathaus ergibt
+        sich aus den Quellen selbst (1588 Seil vom Kirchturm über den Markt; 1593 Rathausplatz am Markt);
+        die Fläche (Attribut lage) bleibt davon unberührt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 70 (Scan 72)
+        aussage: '1588: Ein Seiltänzer fährt vom „Tralligwerck des Kirchthurms“ über den Markt „nach der
+          Twite“'
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '29. Juli 1593: „die zu dem Ende erkaufte Stelle am Marckt“ für den Bau des Rathauses'
+      - id: Q0006
+        fundstelle: S. 120 (Scan 122)
+        aussage: '1658: Getreidewagen sind „nach dem Marckte als verordneten Kauf- und Marck-Plaz“ durchzulassen'
+      - id: Q0006
+        fundstelle: S. 123 (Scan 125)
+        aussage: 'Huldigung 1661: Magistrat „auf dem Rathhause“, Bürgerschaft „auf dem Markte“'
+      - id: Q0007
+        fundstelle: S. 23 (Scan 31)
+        aussage: 'Ordre Gottorf 14. Okt. 1710: Die Pellwormer dürfen nicht nur in den 2 Jahrmärkten, sondern
+          auch an den Wochenmarktstagen Torf und Brennholz in Husum kaufen; den Husumern bleibt bis 10
+          Uhr der Vorkauf'
+      - id: Q0007
+        fundstelle: S. 46 (Scan 54)
+        aussage: 'Mai 1713: Dänische Kavallerie wird „auf dem Marckte bey der Haupt-Wache“ salutiert'
+      - id: Q0007
+        fundstelle: S. 67 (Scan 75)
+        aussage: '25. Dez. 1717: „Das Wasser stunde des Morgends um 6 Uhr aufm Marckte biß an die Stadts-Wage.“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Markt besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         flaeche:
@@ -85,17 +127,45 @@ feature:
         grund: Platzhalter-Fläche aus Q0002 für den Low-Fi-Build
       unsicherheit: Lage ±15 m; Form im Stichjahr unbekannt; Linienbreite 8 m ±3 m erfunden
     nutzung:
-      wert: Wochenmarkt
-      text: Marktplatz für Wochen- und Jahrmärkte.
-      belegstufe: historisch_erfunden
-      begruendung: Ein Stadtmarkt mit Wochen- und Jahrmärkten ist für eine Hafen- und Handelsstadt dieser
-        Zeit typisch.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: Kauf- und Marktplatz (Wochenmarkt, Jahrmärkte)
+      text: Der Markt ist der verordnete Kauf- und Marktplatz der Stadt (1658); 1710 sind Wochenmarktstage
+        und zwei Jahrmärkte genannt. Außerdem Versammlungsplatz der Bürgerschaft (Huldigung 1661).
+      belegstufe: gesichert
+      begruendung: 'Am Bild geprüft: 1658 „verordneter Kauf- und Marck-Plaz“ (Q0006) und die Ordre vom
+        14. Okt. 1710 mit Wochenmarktstagen und Jahrmärkten (Q0007); 1752 nennt Laß drei Markttage (Q0008).
+        Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität
+        über das Stichjahr belegt (Regel 9). Tage und Termine stehen im Attribut markttage.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 120 (Scan 122)
+        aussage: '1658: Getreidewagen sind „nach dem Marckte als verordneten Kauf- und Marck-Plaz“ durchzulassen'
+      - id: Q0006
+        fundstelle: S. 123 (Scan 125)
+        aussage: 'Huldigung 1661: Magistrat „auf dem Rathhause“, Bürgerschaft „auf dem Markte“'
+      - id: Q0007
+        fundstelle: S. 23 (Scan 31)
+        aussage: 'Ordre Gottorf 14. Okt. 1710: Die Pellwormer dürfen nicht nur in den 2 Jahrmärkten, sondern
+          auch an den Wochenmarktstagen Torf und Brennholz in Husum kaufen; den Husumern bleibt bis 10
+          Uhr der Vorkauf'
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6)
+        aussage: '1752: Markttage Dienstag, Donnerstag und Sonnabend „auf dem Marckte und bey denen Thüren“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Wochenmarkt
+        text: Marktplatz für Wochen- und Jahrmärkte.
+        belegstufe: historisch_erfunden
+        begruendung: Ein Stadtmarkt mit Wochen- und Jahrmärkten ist für eine Hafen- und Handelsstadt dieser
+          Zeit typisch.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     belag:
       wert: feldsteinpflaster
       text: Mit Feldsteinen gepflastert.
@@ -106,5 +176,133 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Marckt
+      text: „Marckt“ (1588, 1593, 1658, 1713, 1717), „Markt“ (1661). Laß nennt 1752 außerdem den Namen
+        „Stephans Ort“ für den Marktplatz.
+      belegstufe: gesichert
+      begruendung: Der Name ist vor dem Stichjahr (1588, 1593, 1658) und danach (1713, 1717) am Bild geprüft
+        belegt. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die
+        Kontinuität über das Stichjahr belegt (Regel 9). „Stephans Ort“ steht nur 1752 und ist nur OCR,
+        am Bild zu prüfen; für das Stichjahr nicht angesetzt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 70 (Scan 72)
+        aussage: '1588: Ein Seiltänzer fährt vom „Tralligwerck des Kirchthurms“ über den Markt „nach der
+          Twite“'
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '29. Juli 1593: „die zu dem Ende erkaufte Stelle am Marckt“ für den Bau des Rathauses'
+      - id: Q0006
+        fundstelle: S. 120 (Scan 122)
+        aussage: '1658: Getreidewagen sind „nach dem Marckte als verordneten Kauf- und Marck-Plaz“ durchzulassen'
+      - id: Q0007
+        fundstelle: S. 46 (Scan 54)
+        aussage: 'Mai 1713: Dänische Kavallerie wird „auf dem Marckte bey der Haupt-Wache“ salutiert'
+      - id: Q0007
+        fundstelle: S. 67 (Scan 75)
+        aussage: '25. Dez. 1717: „Das Wasser stunde des Morgends um 6 Uhr aufm Marckte biß an die Stadts-Wage.“'
+      - id: Q0008
+        fundstelle: S. 5 (Scan 7)
+        aussage: '1752: „der Marckt Platz alhier Stephans Ort heise“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    markttage:
+      wert:
+        wochenmarkt_tage: null
+        jahrmaerkte: 2
+        jahrmarkt_termine: acht Tage nach Pfingsten und acht Tage vor Michaelis, je acht Tage
+      text: 'Zwei Jahrmärkte (1582, 1708, 1710), nach der Ordnung von 1582 um Pfingsten und Michaelis.
+        Die Wochentage des Wochenmarkts im Stichjahr sind nicht belegt: 1611 Donnerstag, 1752 Dienstag,
+        Donnerstag und Sonnabend; 1710 ist nur von „Wochenmarktstagen“ (Mehrzahl) die Rede. Vorkauf der
+        Einwohner bis 10 Uhr (1710).'
+      belegstufe: wahrscheinlich
+      begruendung: Die Zahl von zwei Jahrmärkten ist für 1710 am Bild geprüft; für die Zeit vor 1700 stehen
+        Zahl und Termine nur in OCR-Stellen (1582; 1708; nur OCR, am Bild zu prüfen). Für das frühere
+        Kandidatenjahr ist die Angabe daher nur wahrscheinlich; für das spätere wäre die Zahl direkt belegt.
+        Die Wochentage bleiben null, weil die Belege von 1611 (OCR) und 1752 voneinander abweichen und
+        keiner das Stichjahr trifft.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 66 f. (Scan 68/69)
+        aussage: '1582: zwei Jahrmärkte von je acht Tagen, acht Tage nach Pfingsten und acht Tage vor
+          Michaelis (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 85 (Scan 87)
+        aussage: '1611: Wochenmarkt donnerstags, Fremde 8 bis 12 Uhr (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 18 (Scan 26)
+        aussage: '28. Sept. 1708: „in Husum gar keine Juden ausser den 2 Jahr Marckten“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 23 (Scan 31)
+        aussage: 'Ordre Gottorf 14. Okt. 1710: Die Pellwormer dürfen nicht nur in den 2 Jahrmärkten, sondern
+          auch an den Wochenmarktstagen Torf und Brennholz in Husum kaufen; den Husumern bleibt bis 10
+          Uhr der Vorkauf'
+      - id: Q0007
+        fundstelle: S. 28–33 (Scan 36–41)
+        aussage: 'Reglement des Wachtmeisters 1711: Wagen sollen „zu dem ordentlichen Marckte fahren und
+          in den Gassen keinen Kauf treiben“; Vorkäufer erst nach 10 bzw. 11 Uhr (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6)
+        aussage: '1752: Markttage Dienstag, Donnerstag und Sonnabend „auf dem Marckte und bey denen Thüren“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    ausstattung:
+      wert:
+        pranger: true
+        schrang: true
+        brunnen: null
+        hauptwache: null
+      text: 'Pranger auf dem Markt (1614 erstmals gebaut; der nach 1740 ersetzte „alte Pranger“ soll etwa
+        50 Jahre gestanden haben, wäre also um 1690–1700 errichtet). Schrangen (Fisch-, Brot- und Fleischschrangen
+        von 1589/1601); 1719 ist „der Schrang bey der Kirche“ genannt. Ein Brunnen auf dem Markt ist nicht
+        belegt: Die Quellen nennen Brunnen der Stadt nur allgemein (1754) oder an anderem Ort (1717 „bey
+        Berend Tetzens Haus“, 1594 auf der Neustadt). Die „Haupt-Wache“ am Markt ist erst im Kriegsjahr
+        1713 genannt und für das Stichjahr nicht angesetzt. Erst nach beiden Kandidatenjahren: Wachthaus
+        am Schrang (1719), Dreh-Haus der Nachtwächter (1727). Zur Stadtwaage am Markt siehe features/gebaeude.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Pranger: alle Stellen nur OCR, am Bild zu prüfen (1614, 1718/19, nach 1740). Schrang:
+        Bau 1601 nur OCR, Lage „bey der Kirche“ 1719 am Bild geprüft, aber erst nach dem Stichjahr. Deshalb
+        insgesamt wahrscheinlich. Brunnen und Hauptwache bleiben null (kein Beleg für das Stichjahr).
+        Sollte der „alte Pranger“ erst um 1700 errichtet worden sein, könnte sich hier ein Unterschied
+        zwischen den Kandidatenjahren ergeben; die Stelle ist dafür zu ungenau.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 86 (Scan 88), Fußnote s
+        aussage: 1614 „ist in Husum zuerst ein Pranger auf dem Markte gebauet worden“ (nur OCR)
+      - id: Q0007
+        fundstelle: S. 72–73 (Scan 80–81)
+        aussage: Strafen am „Pranger“ am 19. Nov. 1718 und im April 1719 (nur OCR)
+      - id: Q0007
+        fundstelle: S. 176 (Scan 184)
+        aussage: 'Nach 1740: „Der alte Pranger auf dem Marckte / so ohngefehr pp. 50 Jahr gestanden“ wird
+          durch einen neuen mit steinerner Mauer ersetzt (nur OCR, Jahr der Stelle noch zu bestimmen)'
+      - id: Q0006
+        fundstelle: S. 75 (Scan 77)
+        aussage: 30. Juli 1601 lässt der Rat „den Fisch-Schrancken“ bauen; „Brod Schrancke“ 1589; „Fleisch
+          Schrancken“ (nur OCR, Lage nicht genannt)
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: '1719: „Auf der Norderseite des Schranges bey der Kirche wurde ein WachtHauß erbauet.“'
+      - id: Q0007
+        fundstelle: S. 46 (Scan 54)
+        aussage: 'Mai 1713: Dänische Kavallerie wird „auf dem Marckte bey der Haupt-Wache“ salutiert'
+      - id: Q0007
+        fundstelle: S. 67 (Scan 75)
+        aussage: '25. Dez. 1717: „Der Brun bey Berend Tetzens Haus wurde voll vom saltzem Wasser.“'
+      - id: Q0008
+        fundstelle: S. „263“ (Scan 301)
+        aussage: '20. Juni 1754: „Sonsten waren die Brunnen mit Kränzen ausgezieret“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

@@ -1,0 +1,100 @@
+feature:
+  id: GEL-0010
+  typ: schanze
+  name: Schanze beim Fincken-Teich (Husumer Schanze)
+  schema_version: 0.1
+  beschreibung: Feldschanze südlich der Stadt beim Fincken-Teich bzw. Fincken-Haus, 1696 begonnen und
+    am 11. April 1700 von der dänischen Armee beschossen, eingenommen und geschleift (Q0006, S. 143, 145).
+    Die Existenz hängt vom Stichjahr und vom Stichtag ab.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Die Schanze wurde 1696 begonnen und bestand bis zum 11. April 1700; an diesem Tag wurde sie
+        beschossen, geräumt, eingenommen und „demoliret“. Für das frühere Kandidatenjahr gilt deshalb:
+        vorhanden bis zum 11. April, danach geschleift. Für das spätere Kandidatenjahr: nicht mehr vorhanden;
+        ob Reste (Wälle, Gräben) sichtbar blieben, sagt keine Quelle.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Beide Stellen in Q0006 sind nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+        Der Wert true gilt für das Stichjahr laut projekt.yaml und nur für einen Stichtag vor dem 11.
+        April; die Projektleitung muss den Stichtag festlegen. Unterschied zwischen den Kandidatenjahren:
+        im früheren Jahr vorhanden (bis April), im späteren geschleift. Die „2 Husumer Schanzen“ von 1645
+        sind nicht verortet und werden nicht gleichgesetzt.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 143 (Scan 145)
+        aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147)
+        aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
+          und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
+          OCR)'
+      - id: Q0006
+        fundstelle: S. 111 (Scan 113)
+        aussage: '1645: „die 2 Husumer Schanzen“ von den Schweden eingenommen; Lage nicht genannt'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: false
+        text: 'Stichtag nach dem 11. April des früheren Kandidatenjahrs oder späteres Kandidatenjahr:
+          Schanze geschleift.'
+        belegstufe: wahrscheinlich
+        begruendung: Nach Q0006 am 11. April 1700 „eingenommen und demoliret“ (nur OCR, am Bild zu prüfen);
+          ein Wiederaufbau ist nicht berichtet.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 145 (Scan 147)
+          aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
+            und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
+            OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+    name_stichjahr:
+      wert: Husumer Schanze beim Fincken-Hause
+      text: Laß nennt sie 1696 die Schanze „beim Fincken-Teiche“, 1700 die „Husumer Schanze beim Fincken-Hause“.
+      belegstufe: wahrscheinlich
+      begruendung: Beide Benennungen stehen in Laß' Erzählung von 1750 und sind nur OCR, am Bild zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 143 (Scan 145)
+        aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147)
+        aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
+          und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
+          OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: beim Fincken-Teich bzw. Fincken-Haus; dieses stand 1752 auf dem Seedeich der Südermarsch
+          südlich der Stadt
+      text: Keine Geometrie. Das „Fincken-Hauß“ steht nach Laß 1752 auf dem See- oder Haffdeich der Südermarsch
+        (Abschnitt Finckendeich). Dass die Schanze von 1696–1700 dort lag, ist aus dem Namen gefolgert.
+      belegstufe: wahrscheinlich
+      begruendung: Ortsangabe aus Q0006, Verortung des Fincken-Hauses aus Q0008; beides nur OCR, am Bild
+        zu prüfen. Keine Koordinaten ohne Karte (Regel 6). Form und Größe der Schanze sind nicht überliefert.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 143 (Scan 145)
+        aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147)
+        aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
+          und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
+          OCR)'
+      - id: Q0008
+        fundstelle: S. 60–64 (Scan 70–74)
+        aussage: '1752: auf dem Seedeich der Südermarsch das „Fincken-Hauß“; der Seedeich besteht aus
+          Neuem, Fincken- und Altem Deich (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

@@ -7,33 +7,72 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 'Koßtieg: besteht 1651 und vermutlich auch im Stichjahr.'
+      text: Der Kuhsteig besteht 1572, 1604/1609 und 1651 und ist 1739 wieder genannt; vermutlich auch
+        im Stichjahr.
       belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      begruendung: 'Q0001 zeigt den Weg 1651; Q0006 nennt ihn 1572, 1604 und 1609 (am Bild geprüft). Nach
+        dem Stichjahr ist er nur nach OCR belegt (1739; nur OCR, am Bild zu prüfen). Kontinuität damit
+        nicht geprüft belegt: höchstens wahrscheinlich (Regel 9).'
       quellen:
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Wegband bei x ≈ 1215–1250 von Pixel (1215, 1040) bis (1250, 600)
         aussage: Weg nach Norden, außerhalb der Bebauung zwischen Feldern
-      autor: {typ: ki, name: claude-opus-5-5}
+      - id: Q0006
+        fundstelle: S. 65 (Scan 67)
+        aussage: '1572: „Wester-Galgenberg bey seel. Bürgermeister Luthens Fischteich im Kuhesteig“'
+      - id: Q0006
+        fundstelle: S. 79, 83 (Scan 81, 85)
+        aussage: '1604 und 1609: „Kuhe-Weg“, „Kuhweg“ (Galgen bis 1604 auf dem westersten Berge am Kuhweg;
+          Grenzbeschreibung 1609)'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: „Kuh-Steig“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: 'Koßtieg: besteht 1651 und vermutlich auch im Stichjahr.'
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Wegband bei x ≈ 1215–1250 von Pixel (1215, 1040) bis (1250, 600)
+          aussage: Weg nach Norden, außerhalb der Bebauung zwischen Feldern
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Kohſtieg
-      text: 'Name in der Schreibung von Q0001 (normiert: Kuhstieg; heute Kuhsteig).'
+      text: Name in der Schreibung von Q0001 (1651). Bei Laß „Kuhesteig“ (1572), „Kuhe-Weg“, „Kuhweg“
+        (1604, 1609), „Kuh-Steig“ (1739). Heute Kuhsteig.
       belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001, Lesung bei Vergrößerung eindeutig. Q0001 zeigt den Zustand 1651;
-        Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      begruendung: 'Q0001 zeigt den Weg 1651; Q0006 nennt ihn 1572, 1604 und 1609 (am Bild geprüft). Nach
+        dem Stichjahr ist er nur nach OCR belegt (1739; nur OCR, am Bild zu prüfen). Kontinuität damit
+        nicht geprüft belegt: höchstens wahrscheinlich (Regel 9). Der Wert bleibt bei der Schreibung der
+        Karte, weil ein geprüfter Beleg näher am Stichjahr fehlt.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung senkrecht bei Pixel (1275–1300, 630–780)
         aussage: Beschriftung „Kohſtieg“
-      autor: {typ: ki, name: claude-opus-5-5}
+      - id: Q0006
+        fundstelle: S. 65 (Scan 67)
+        aussage: '1572: „Wester-Galgenberg bey seel. Bürgermeister Luthens Fischteich im Kuhesteig“'
+      - id: Q0006
+        fundstelle: S. 79, 83 (Scan 81, 85)
+        aussage: '1604 und 1609: „Kuhe-Weg“, „Kuhweg“ (Galgen bis 1604 auf dem westersten Berge am Kuhweg;
+          Grenzbeschreibung 1609)'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: „Kuh-Steig“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie:
       - wert: Koßtieg
@@ -50,6 +89,21 @@ feature:
         ersetzt_am: 2026-11-15
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: 'Lesung korrigiert: Kohſtieg statt Koßtieg'
+      - wert: Kohſtieg
+        text: 'Name in der Schreibung von Q0001 (normiert: Kuhstieg; heute Kuhsteig).'
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001, Lesung bei Vergrößerung eindeutig. Q0001 zeigt den Zustand
+          1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel
+          9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung senkrecht bei Pixel (1275–1300, 630–780)
+          aussage: Beschriftung „Kohſtieg“
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:

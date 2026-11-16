@@ -3,26 +3,45 @@ feature:
   typ: strasse
   name: Süderstraße
   schema_version: 0.1
-  beschreibung: Ausfallstraße von der Altstadt nach Süden.
+  beschreibung: 'Lange Hauptstraße der Stadt, bei Mejer 1651 beschriftet; an ihr lag nach einer Urkunde
+    von 1477 die Wedeme (Pastorat) (Q0006, S. 27, nur OCR). Liegt zur Au hin tief: 1610 und 1720 drang
+    Hochwasser in Ställe und Häuser (Q0006, S. 84; Q0007, S. 79).'
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Süderstraße besteht 1651 und vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Die Süderstraße besteht im Stichjahr: genannt 1477, 1610, 1651 (Q0001), für 1705 bei Krafft
+        und 1720.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1610 (Q0006), 1720 (Q0007) und Kraffts Angabe zu
+        1705 (Q0005); Q0001 zeigt und beschriftet die Straße 1651. Belege vor und nach beiden Stichjahr-Kandidaten
+        sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Der Beleg
+        von 1477 ist nur OCR, am Bild zu prüfen. Die Zuordnung zum Feature stützt sich auf die Beschriftung
+        im georeferenzierten Plan Q0001, nicht nur auf den heutigen Namen.
       quellen:
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel (955–1100, 1200–1225)
         aussage: Beschriftung „Suderſtraße“
-      - &id002
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Straßenband von Pixel (950, 1150) bis (1300, 1165) und weiter nach Osten
         aussage: beidseitig bebaute Straße südlich des Klosters
-      autor: {typ: ki, name: claude-opus-5-5}
+      - id: Q0006
+        fundstelle: S. 27 (Scan 29)
+        aussage: 'Urkunde 1477: Haus „in der Süder Straten bi der Wedeme“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Nach dem Bruch von Mühlendamm und Rödemisser Damm muss das Vieh in der
+          „Süder-Strasse“ aus den Ställen'
+      - id: Q0005
+        fundstelle: S. 103–104 (Scan 139–140)
+        aussage: Hinterhaus im Haus des Matthias Knutzen in der Süderstraße, als frühere Kapelle „noch
+          bis 1705. in dem Stande zu sehen gewesen“
+      - id: Q0007
+        fundstelle: S. 79 (Scan 87)
+        aussage: '31. Dez. 1720: Wasser „mitten in der Strasse bey Süden der Kirchen“; „Das Wasser lief
+          durch die Häuser in der Süder Strasse biß auf den Plan.“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie:
       - wert: true
@@ -35,17 +54,54 @@ feature:
         ersetzt_am: 2026-11-15
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Hochstufung durch Q0001
+      - wert: true
+        text: Die Süderstraße besteht 1651 und vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel (955–1100, 1200–1225)
+          aussage: Beschriftung „Suderſtraße“
+        - &id002
+          id: Q0001
+          fundstelle: Grundriss, Straßenband von Pixel (950, 1150) bis (1300, 1165) und weiter nach Osten
+          aussage: beidseitig bebaute Straße südlich des Klosters
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
-      wert: Suderſtraße
-      text: 'Name in der Schreibung von Q0001 (normiert: Süderstraße).'
-      belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
-        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      wert: Süder Strasse
+      text: „Süder Strasse“ (1720), „Süder-Strasse“ (Laß zu 1610), „Suderſtraße“ (Q0001, 1651), niederdeutsch
+        „Süder Straten“ (1477). Laß nennt 1720 daneben eine „Strasse bey Süden der Kirchen“; ob das der
+        Westteil der Süderstraße oder eine eigene Gasse ist, ist offen.
+      belegstufe: gesichert
+      begruendung: Der Name ist vor dem Stichjahr (1610, am Bild geprüft; 1651 in Q0001) und danach (1720,
+        am Bild geprüft) belegt. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft;
+        damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Als Wert steht die Schreibung des
+        dem Stichjahr nächsten geprüften Belegs (1720). Für die „Strasse bey Süden der Kirchen“ wurde
+        kein eigenes Feature angelegt, weil sie nur einmal (1720) und als Lagebeschreibung vorkommt.
       quellen:
-      - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel (955–1100, 1200–1225)
+        aussage: Beschriftung „Suderſtraße“
+      - id: Q0006
+        fundstelle: S. 27 (Scan 29)
+        aussage: 'Urkunde 1477: Haus „in der Süder Straten bi der Wedeme“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Nach dem Bruch von Mühlendamm und Rödemisser Damm muss das Vieh in der
+          „Süder-Strasse“ aus den Ställen'
+      - id: Q0007
+        fundstelle: S. 79 (Scan 87)
+        aussage: '31. Dez. 1720: Wasser „mitten in der Strasse bey Süden der Kirchen“; „Das Wasser lief
+          durch die Häuser in der Süder Strasse biß auf den Plan.“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie:
       - wert: Süderstraße
@@ -59,6 +115,18 @@ feature:
         ersetzt_am: 2026-11-15
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Name aus Q0001 statt heutigem Namen
+      - wert: Suderſtraße
+        text: 'Name in der Schreibung von Q0001 (normiert: Süderstraße).'
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:

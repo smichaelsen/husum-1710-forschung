@@ -57,19 +57,47 @@ feature:
       unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
     nutzung:
       wert: Garten
-      text: Hausgärten oder Hofland hinter den Häuserzeilen.
+      text: Hausgärten oder Hofland hinter den Häuserzeilen. 1712 nennt Laß „offene Gartens“ hinter den
+        Häusern, durch die man von außen in die Stadt gelangen konnte; die Gärten am Stadtrand waren demnach
+        nicht durch eine Mauer oder einen Wall abgeschlossen.
       belegstufe: wahrscheinlich
-      begruendung: Q0001 zeichnet schmale, quer zur Straße laufende Streifen mit Punktreihen hinter den
-        Häusern. Dieselbe Signatur steht auch für Äcker; die Deutung als Garten folgt aus der Lage unmittelbar
-        hinter den Häusern. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt,
-        daher höchstens wahrscheinlich (Regel 9).
+      begruendung: Q0001 zeichnet 1651 schmale, quer zur Straße laufende Streifen mit Punktreihen hinter
+        den Häusern; dieselbe Signatur steht auch für Äcker, die Deutung als Garten folgt aus der Lage.
+        Q0007 belegt 1712 (am Bild geprüft) Gärten hinter den Häusern allgemein, ohne Straße; dass gerade
+        dieser Streifen gemeint ist, ist eine Schlussfolgerung. Deshalb weiterhin wahrscheinlich. Der
+        Beleg von 1715 ist nur OCR, am Bild zu prüfen.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 1232–1650, y 915–1000
         aussage: Parzellenstreifen hinter der Nordzeile der Norderſtraße östlich des Kohſtiegs, bis zur
           Häuserzeile am nördlichen Weg; nach Osten setzt sich der Streifen bis x ≈ 1800 fort (nicht abgegriffen)
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712 (Pestwache): Wer „hinter ihren Häusern offene Gartens“ hat, muss schwören, niemanden
+          hindurchzulassen'
+      - id: Q0007
+        fundstelle: S. 58 (Scan 66)
+        aussage: '1715: Niemand darf Fremde „durch seinen Garten oder Hauß“ in die Stadt lassen (nur OCR)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Garten
+        text: Hausgärten oder Hofland hinter den Häuserzeilen.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeichnet schmale, quer zur Straße laufende Streifen mit Punktreihen hinter
+          den Häusern. Dieselbe Signatur steht auch für Äcker; die Deutung als Garten folgt aus der Lage
+          unmittelbar hinter den Häusern. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 1232–1650, y 915–1000
+          aussage: Parzellenstreifen hinter der Nordzeile der Norderſtraße östlich des Kohſtiegs, bis
+            zur Häuserzeile am nördlichen Weg; nach Osten setzt sich der Streifen bis x ≈ 1800 fort (nicht
+            abgegriffen)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet

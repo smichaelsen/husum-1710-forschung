@@ -3,31 +3,101 @@ feature:
   typ: strasse
   name: Zingel
   schema_version: 0.1
-  beschreibung: Straßenzug am Rand der Altstadt.
+  beschreibung: Südausgang der Stadt am „Zingel-Thor“, vor dem der Stein-Damm nach Rödemis beginnt (STR-0015).
+    Belegt erst ab 1713 (Q0007, S. 41, 44); die damals angelegte Batterie gehört nicht zum Stichjahr.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Straßenzug „Zingel“ besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Der Zingel (Sperre mit dem „Zingel-Thor“ am Südausgang der Stadt zum Stein-Damm) ist ab 1713
+        genannt.
+      belegstufe: wahrscheinlich
+      begruendung: Frühester Beleg 1713 (am Bild geprüft), also nach beiden Kandidatenjahren; im Band
+        bis 1700 (Q0006) wurde der Name bei der OCR-Suche nicht gefunden. Ohne Beleg vor dem Stichjahr
+        höchstens wahrscheinlich; der Abstand zum späteren Kandidatenjahr beträgt drei, zum früheren dreizehn
+        Jahre. In den Quellen ist der Zingel eine Sperre bzw. ein Tor („Zingel-Thor“) am Ausgang zum Stein-Damm
+        nach Rödemis und eine Ortsangabe („ausserhalb dem Zingel“, „beym Zingel“); dass ein Straßenzug
+        so hieß, ist nicht gesagt. Die Gleichsetzung mit der heutigen Straße Zingel beruht auf dem Namen
+        und auf der Richtung nach Rödemis. Batterie, Faschinen und Graben von 1713 gehören nicht zum Zustand
+        im Stichjahr.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: 'Jan./Febr. 1713: Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ auf die Russen
+          feuern; Gefecht „bey dem Rödemisser Siehl“'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“'
+      - id: Q0007
+        fundstelle: S. 71 (Scan 79)
+        aussage: 'Aug. 1718: verdorbenes Fleisch „ausserhalb dem Zingel“ verscharrt'
+      - id: Q0007
+        fundstelle: S. 76 (Scan 84)
+        aussage: 'Sept. 1720: Tranbrennerei „in Achatius Harmanns Hoff ausserhalb des Zingels“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 101 (Scan 109)
+        aussage: '14. Aug. 1730: Blitzschlag „in ein Haus beym Zingel“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Straßenzug „Zingel“ besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Zingel
-      text: Heutiger Name „Zingel“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: „Zingel“ (1718, 1720, 1730), „Zingel-Thor“ (1713).
+      belegstufe: wahrscheinlich
+      begruendung: Frühester Beleg 1713 (am Bild geprüft), also nach beiden Kandidatenjahren; im Band
+        bis 1700 (Q0006) wurde der Name bei der OCR-Suche nicht gefunden. Ohne Beleg vor dem Stichjahr
+        höchstens wahrscheinlich; der Abstand zum späteren Kandidatenjahr beträgt drei, zum früheren dreizehn
+        Jahre. In den Quellen ist der Zingel eine Sperre bzw. ein Tor („Zingel-Thor“) am Ausgang zum Stein-Damm
+        nach Rödemis und eine Ortsangabe („ausserhalb dem Zingel“, „beym Zingel“); dass ein Straßenzug
+        so hieß, ist nicht gesagt. Die Gleichsetzung mit der heutigen Straße Zingel beruht auf dem Namen
+        und auf der Richtung nach Rödemis. Batterie, Faschinen und Graben von 1713 gehören nicht zum Zustand
+        im Stichjahr.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: 'Jan./Febr. 1713: Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ auf die Russen
+          feuern; Gefecht „bey dem Rödemisser Siehl“'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“'
+      - id: Q0007
+        fundstelle: S. 71 (Scan 79)
+        aussage: 'Aug. 1718: verdorbenes Fleisch „ausserhalb dem Zingel“ verscharrt'
+      - id: Q0007
+        fundstelle: S. 76 (Scan 84)
+        aussage: 'Sept. 1720: Tranbrennerei „in Achatius Harmanns Hoff ausserhalb des Zingels“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 101 (Scan 109)
+        aussage: '14. Aug. 1730: Blitzschlag „in ein Haus beym Zingel“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Zingel
+        text: Heutiger Name „Zingel“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:

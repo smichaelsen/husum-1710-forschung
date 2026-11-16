@@ -3,28 +3,60 @@ feature:
   typ: grube
   name: Kleykuhle
   schema_version: 0.1
-  beschreibung: Fläche am Nordufer westlich des Hafens, in Q0001 (1651) als „Kleÿkuhle“ beschriftet.
+  beschreibung: Fläche am Nordufer westlich des Hafens, in Q0001 (1651) als „Kleÿkuhle“ beschriftet; hier
+    endet der Porrenkooger Deich. Bis zur Eisflut vom 25. Febr. 1718 standen bei der Kleikuhle einige
+    Häuser auf dem Deich (Q0007, S. 68). 1549 reichte der Brand der Großen Straße bis hierher (Q0006,
+    S. 52 f.).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Kleykuhle besteht 1651, vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Die Kleikuhle besteht im Stichjahr: genannt 1549, 1651 (Q0001), 1718 und 1721.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1549 (Q0006) sowie 1718 und 1721 (Q0007); Q0001
+        beschriftet die Kleikuhle 1651. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
+        geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9).
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 385–517, y 1220–1298
         aussage: gelb lavierte Fläche am Nordufer westlich der Hafenbebauung, Beschriftung Kleÿkuhle,
           am Ufer Schilf
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 395–520, y 1235–1270
         aussage: Beschriftung „Kleÿkuhle“
+      - id: Q0006
+        fundstelle: S. 52 f. (Scan 54/55)
+        aussage: 'Brand 1549: Südseite der „grossen Strasse“ brennt „biß an die Kley-Kuhle“'
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      - id: Q0007
+        fundstelle: S. 82 (Scan 90)
+        aussage: '3. Mai 1721: Ein Bataillon wird „bey der Brücke und Kley-Kuhle eingeschiffet“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Kleykuhle besteht 1651, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 385–517, y 1220–1298
+          aussage: gelb lavierte Fläche am Nordufer westlich der Hafenbebauung, Beschriftung Kleÿkuhle,
+            am Ufer Schilf
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 395–520, y 1235–1270
+          aussage: Beschriftung „Kleÿkuhle“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         flaeche:
@@ -56,18 +88,44 @@ feature:
       historie: []
       unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
     name_stichjahr:
-      wert: Kleÿkuhle
-      text: 'Name in der Schreibung von Q0001 (normiert: Kleikuhle).'
-      belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
-        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      wert: Kley-Kuhle
+      text: „Kley-Kuhle“ (1549, 1718, 1721), „Kleÿkuhle“ (Q0001, 1651).
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1549 (Q0006) sowie 1718 und 1721 (Q0007); Q0001
+        beschriftet die Kleikuhle 1651. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
+        geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Als Wert steht die Schreibung
+        der geprüften Belege vor und nach dem Stichjahr.
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 395–520, y 1235–1270
+        aussage: Beschriftung „Kleÿkuhle“
+      - id: Q0006
+        fundstelle: S. 52 f. (Scan 54/55)
+        aussage: 'Brand 1549: Südseite der „grossen Strasse“ brennt „biß an die Kley-Kuhle“'
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      - id: Q0007
+        fundstelle: S. 82 (Scan 90)
+        aussage: '3. Mai 1721: Ein Bataillon wird „bey der Brücke und Kley-Kuhle eingeschiffet“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Kleÿkuhle
+        text: 'Name in der Schreibung von Q0001 (normiert: Kleikuhle).'
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     nutzung:
       wert: Kleientnahme
       text: Vermutlich Grube zur Entnahme von Klei.
@@ -80,4 +138,38 @@ feature:
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
+      historie: []
+    bebauung:
+      wert:
+        haeuser_auf_dem_deich: true
+        anzahl: null
+      text: Bei der Kleikuhle stehen im Stichjahr „einige Häuser“ auf dem Purrenkooger Deich. Sie wurden
+        am 25. Febr. 1718 vom Eis weggespült und nicht wieder aufgebaut, standen also in beiden Kandidatenjahren.
+        Ihre Zahl ist nicht genannt. 1721 wird an Brücke und Kleikuhle ein Bataillon eingeschifft; die
+        Kleikuhle war also vom Wasser aus zugänglich.
+      belegstufe: wahrscheinlich
+      begruendung: Das Ende der Häuser 1718 ist in Q0007 am Bild geprüft. Seit wann sie standen, sagt
+        Laß nicht; ein Beleg vor dem Stichjahr fehlt, und Q0001 zeichnet die Fläche 1651 unbebaut (siehe
+        widersprueche). Daher nur wahrscheinlich. Anzahl null (Regel 6). Die Häuser selbst gehören nach
+        features/gebaeude und sind dort nicht von dieser Bearbeitung angelegt.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      - id: Q0007
+        fundstelle: S. 82 (Scan 90)
+        aussage: '3. Mai 1721: Ein Bataillon wird „bey der Brücke und Kley-Kuhle eingeschiffet“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0001
+        fundstelle: Grundriss, Pixel x 385–517, y 1220–1298
+        aussage: Mejer zeichnet 1651 die Kleikuhle unbebaut und auf dem Deichband keine Häuser
+        bewertung: 'Kein zwingender Widerspruch: Die Häuser können zwischen 1651 und 1718 gebaut worden
+          sein, oder Mejers schematischer Plan lässt sie weg. Für das Stichjahr bleibt ihre Existenz deshalb
+          nur wahrscheinlich.'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []

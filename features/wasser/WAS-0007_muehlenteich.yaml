@@ -1,31 +1,75 @@
 feature:
   id: WAS-0007
   typ: teich
-  name: Mühlenteich (Muhlen dam)
+  name: Mühlenteich mit Mühlendamm
   schema_version: 0.1
   beschreibung: Großer Stauteich östlich der Stadt, aus dem die Au abfließt; in Q0001 (1651) als „Muhlen
-    dam“ beschriftet. Am Westufer ein Damm mit der Wassermühle (GEB-0293).
+    dam“ beschriftet. Am Westufer der „Mühlen-Damm“ mit Umlauf und der Wassermühle (GEB-0293). Der Damm
+    brach 1610 und wurde 1756 weggespült; 1674 regelten Stadt und Amt die Reparaturen (Q0006, S. 84, 132;
+    Q0008, S. 302). Laß nennt den Teich 1752 „eine See“ von etwa ¼ Meile Länge (Q0008, S. 4).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Teich besteht 1651, vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Der Mühlenteich mit seinem Damm besteht im Stichjahr: Damm 1610 gebrochen, 1674 Gegenstand
+        eines Reparaturvergleichs, Teich 1651 gezeichnet (Q0001) und 1752 beschrieben; 1756 wird der Damm
+        weggespült.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1610 und 1674 (Q0006) sowie 1752 und 1756 (Q0008);
+        Q0001 zeigt Teich und Damm 1651. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
+        geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Der Beleg von 1619 ist
+        nur OCR, am Bild zu prüfen.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 2425–3225, y 1120–1971
         aussage: 'Muhlen dam: großer Teich im Osten, reicht über den östlichen Blattrand hinaus (Ostkante
           = Blattrand)'
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
         aussage: Beschriftung „Muhlen dam“
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Der „Oster Husumer Mühlen-Damm“ bricht, die Schleusen darin und „des Galgenbergs-Damm“
+          werden weggerissen'
+      - id: Q0006
+        fundstelle: S. 88 (Scan 90)
+        aussage: '1619: ganze Au und „Mühlen-Teich“ samt Fischerei gehören zu Husum (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 132 (Scan 134)
+        aussage: Vergleich Stadt/Amt, Husum 13. Febr. 1674, über Reparaturen am „Mühlen-Damm“, dem zugehörigen
+          „Umlauf“ und dem „Stein-Damm“
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6), Fußnote d
+        aussage: '1752: Die Au nimmt ihren Lauf „durch den Mühlen Teich (eine See so ¼ Meile lang und
+          am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat)“; Lesung des Bruchs ¼ nicht ganz
+          sicher'
+      - id: Q0008
+        fundstelle: S. 302 (Scan 330)
+        aussage: '20. Jan. 1756: „Der Mühlen-Damm ward weggespület: und das saltze Wasser stunde bis an
+          die unterste Treppe in der Husumer Wasser-Mühle.“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Teich besteht 1651, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 2425–3225, y 1120–1971
+          aussage: 'Muhlen dam: großer Teich im Osten, reicht über den östlichen Blattrand hinaus (Ostkante
+            = Blattrand)'
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
+          aussage: Beschriftung „Muhlen dam“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         flaeche:
@@ -90,14 +134,75 @@ feature:
       unsicherheit: Lage ±300 m (weit außerhalb der Passpunkte, Transformation extrapoliert; nur größenordnungsmäßig,
         Schätzung)
     name_stichjahr:
-      wert: Muhlen dam
-      text: 'Name in der Schreibung von Q0001 (normiert: Mühlendamm). Die Beschriftung steht in der Wasserfläche;
-        ob sie den Teich oder den Damm meint, ist nicht sicher.'
+      wert: Mühlen Teich
+      text: 'Teich: „Mühlen-Teich“ (1619), „Mühlen Teich“ (1752). Die Beschriftung „Muhlen dam“ in Q0001
+        (1651) steht in der Wasserfläche und meint wohl den Damm, der bei Laß „Mühlen-Damm“ heißt (siehe
+        Attribut damm).'
       belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
-        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      begruendung: Für den Teich ist der Name vor dem Stichjahr nur nach OCR belegt (1619; nur OCR, am
+        Bild zu prüfen), danach 1752 am Bild geprüft. Daher wahrscheinlich. Der bisherige Wert „Muhlen
+        dam“ war die Kartenbeschriftung, deren Bezug auf Teich oder Damm offen ist; die Textquellen trennen
+        beide Namen.
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
+        aussage: Beschriftung „Muhlen dam“
+      - id: Q0006
+        fundstelle: S. 88 (Scan 90)
+        aussage: '1619: ganze Au und „Mühlen-Teich“ samt Fischerei gehören zu Husum (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6), Fußnote d
+        aussage: '1752: Die Au nimmt ihren Lauf „durch den Mühlen Teich (eine See so ¼ Meile lang und
+          am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat)“; Lesung des Bruchs ¼ nicht ganz
+          sicher'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie:
+      - wert: Muhlen dam
+        text: 'Name in der Schreibung von Q0001 (normiert: Mühlendamm). Die Beschriftung steht in der
+          Wasserfläche; ob sie den Teich oder den Damm meint, ist nicht sicher.'
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+    damm:
+      wert:
+        name: Mühlen-Damm
+        umlauf: true
+        schleusen: null
+      text: Der Teich wird vom „Mühlen-Damm“ gestaut („Oster Husumer Mühlen-Damm“ 1610). Zum Damm gehört
+        1674 ein „Umlauf“; 1610 lagen Schleusen im Damm, die das Hochwasser wegriss. Ob im Stichjahr wieder
+        Schleusen im Damm lagen, ist nicht gesagt. Unterhalt nach dem Vergleich von 1674 zwischen Stadt
+        und Amt geteilt. 1756 wird der Damm weggespült (nach beiden Kandidatenjahren).
+      belegstufe: gesichert
+      begruendung: Damm und Name sind 1610 und 1674 (Q0006) und 1756 (Q0008) am Bild geprüft; Q0001 zeichnet
+        den Damm 1651. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit
+        ist die Kontinuität über das Stichjahr belegt (Regel 9). Der Umlauf ist nur 1674 belegt und wird
+        als Teil des Damms mitgeführt; die Schleusen bleiben null, weil sie nur vor 1610 belegt sind.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Der „Oster Husumer Mühlen-Damm“ bricht, die Schleusen darin und „des Galgenbergs-Damm“
+          werden weggerissen'
+      - id: Q0006
+        fundstelle: S. 132 (Scan 134)
+        aussage: Vergleich Stadt/Amt, Husum 13. Febr. 1674, über Reparaturen am „Mühlen-Damm“, dem zugehörigen
+          „Umlauf“ und dem „Stein-Damm“
+      - id: Q0008
+        fundstelle: S. 302 (Scan 330)
+        aussage: '20. Jan. 1756: „Der Mühlen-Damm ward weggespület: und das saltze Wasser stunde bis an
+          die unterste Treppe in der Husumer Wasser-Mühle.“'
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
+        aussage: Beschriftung „Muhlen dam“
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

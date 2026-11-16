@@ -1,20 +1,27 @@
 feature:
   id: WAS-0004
   typ: deich
-  name: Seedeich
+  name: Deiche am Heverstrom (Porrenkooger Deich)
   schema_version: 0.1
   beschreibung: Deiche zwischen Stadt, Marsch und dem „Hewer ſtroem“. Q0001 (1651) zeigt beiderseits des
-    Stroms schraffierte Bänder; keines ist als Deich beschriftet.
+    Stroms schraffierte Bänder; das nördliche ist der Deich des Porrenkoogs („Purrenkooger Teich“), der
+    bei der Kleikuhle endet. Anfang 1702 brach er, 1703–1718 litt er großen Schaden, 1719 wurde ein „halber
+    Mond“ geschlagen (Q0007, S. 6; Q0008, S. 3). Das südliche Band ist als Deich unsicher.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 1651 begrenzen schraffierte Bänder (Deichsignatur) den Strom im Norden und Süden; vermutlich
-        bestehen sie auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt die Bänder ohne Beschriftung. Die Deutung als Deich stützt sich auf die
-        Signatur (Band mit Querschraffur, wie beim beschrifteten „Lagetaich“, WAS-0009) und auf die Beschriftung
-        „Purren Koeg“ für das Land hinter dem nördlichen Band. Q0001 zeigt den Zustand 1651; Kontinuität
-        bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      text: 'Der Deich des Porrenkoogs (nördliches Band in Q0001) besteht im Stichjahr: genannt 1634,
+        gezeichnet 1651, 1718 mit Häusern bei der Kleikuhle und einem Siel. Das südliche Band in Q0001
+        ist weiterhin nicht sicher als Deich zu deuten; 1752 nennt Laß südlich des Stroms den See- oder
+        Haffdeich der Südermarsch.'
+      belegstufe: gesichert
+      begruendung: 'Für den Porrenkooger Deich: 1634 (Q0006) und 1718 (Q0007) am Bild geprüft, 1651 in
+        Q0001 als Band mit Deichsignatur vor dem „Purren Koeg“. Belege vor und nach beiden Stichjahr-Kandidaten
+        sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Die Gleichsetzung
+        des nördlichen Bands in Q0001 mit dem „Purrenkooger Teich“ ist eine Schlussfolgerung aus der Lage
+        vor dem beschrifteten Koog und am Ende bei der Kleikuhle (dort standen 1718 die Häuser „auf dem
+        Purrenkooger Teich bey der Kley-Kuhle“). Für das südliche Band gilt die Stufe nicht; der Beleg
+        von 1752 dazu ist nur OCR, am Bild zu prüfen. Zum Zustand siehe Attribut zustand.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 20–390, y 1268–1355
@@ -24,6 +31,23 @@ feature:
         fundstelle: Grundriss, Pixel x 0–876, y 1535–1660
         aussage: schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg;
           unbeschriftet, Deutung als Deich unsicher
+      - id: Q0006
+        fundstelle: S. 100 (Scan 102)
+        aussage: 'Nach der Flut 1634: bei Ebbe konnte man „gegen den Purren Koegs-Teich mit Wagens überfahren“'
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      - id: Q0007
+        fundstelle: S. 69 (Scan 77)
+        aussage: '18. April 1718: Kajedeich „bey dem Purrenkooger Siehl“'
+      - id: Q0007
+        fundstelle: S. 88 (Scan 96)
+        aussage: '1724: Nordhusumer Gilde schießt „bey dem Porrenkooger Teich nach der Scheibe“ (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 60–64 (Scan 70–74)
+        aussage: '1752: See- oder Haffdeich der Südermarsch, 902 Ruten lang, aus Neuem, Fincken- und Altem
+          Deich; darauf das „Fincken-Hauß“ (nur OCR)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -39,6 +63,29 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: 1651 begrenzen schraffierte Bänder (Deichsignatur) den Strom im Norden und Süden; vermutlich
+          bestehen sie auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt die Bänder ohne Beschriftung. Die Deutung als Deich stützt sich auf die
+          Signatur (Band mit Querschraffur, wie beim beschrifteten „Lagetaich“, WAS-0009) und auf die
+          Beschriftung „Purren Koeg“ für das Land hinter dem nördlichen Band. Q0001 zeigt den Zustand
+          1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel
+          9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 20–390, y 1268–1355
+          aussage: schraffiertes Band (Deichsignatur) zwischen Purren Koeg und Hewer ſtroem, vom Blattrand
+            bis zur Kleykuhle
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 0–876, y 1535–1660
+          aussage: schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg;
+            unbeschriftet, Deutung als Deich unsicher
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
@@ -107,3 +154,73 @@ feature:
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
+    name_stichjahr:
+      wert: Purrenkooger Teich
+      text: 'Nördlicher Deich: „Purrenkooger Teich“ (1718), „Purren Koegs-Teich“ (Laß zu 1634), „Porrenkooger
+        Teich“ (1724). Für das südliche Band ist kein Name aus der Zeit des Stichjahrs belegt.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Namensbelege von 1634 (Q0006) und 1718 (Q0007). Belege vor
+        und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität über
+        das Stichjahr belegt (Regel 9). Als Wert steht die Schreibung von 1718. Die Zuordnung zum nördlichen
+        Band ist eine Schlussfolgerung (siehe existenz_stichjahr).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 100 (Scan 102)
+        aussage: 'Nach der Flut 1634: bei Ebbe konnte man „gegen den Purren Koegs-Teich mit Wagens überfahren“'
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      - id: Q0007
+        fundstelle: S. 88 (Scan 96)
+        aussage: '1724: Nordhusumer Gilde schießt „bey dem Porrenkooger Teich nach der Scheibe“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    zustand:
+      wert: intakt
+      text: 'Im früheren Kandidatenjahr ist der Porrenkooger Deich nach den Quellen unbeschädigt: Der
+        erste gemeldete Bruch fällt auf Anfang 1702. Im späteren Kandidatenjahr liegt der Deich mitten
+        im Zeitraum 1703–1718, in dem er „grossen Schaden gelitten und durchgebrochen“ ist; ob er in jenem
+        Jahr gerade offen lag oder notdürftig geschlossen war, sagt keine Quelle. Der „halbe Mond“ (Ausweichdeich)
+        wurde erst im Sommer 1719 geschlagen und gehört zu keinem der beiden Jahre. Die Häuser auf dem
+        Deich bei der Kleikuhle standen bis 1718 (siehe GEL-0005).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Der Wert gilt für das Stichjahr laut projekt.yaml. Dass der Deich vor 1702 intakt
+        war, ist nicht direkt gesagt, sondern daraus gefolgert, dass Laß Schäden erst ab 1702/1703 meldet;
+        der Durchbruch Anfang 1702 ist zudem nur OCR, am Bild zu prüfen. Die Schadenszeit 1703–1718 und
+        der halbe Mond 1719 sind am Bild geprüft (Q0008). Unterschied zwischen den Kandidatenjahren: früheres
+        Jahr „intakt“, späteres Jahr „beschädigt, zeitweise gebrochen“.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 6 (Scan 14)
+        aussage: Ende 1701 Salzwasser stark gestiegen; Anfang 1702 schwerer Sturm, der Purrenkoog bricht
+          durch (nur OCR)
+      - id: Q0008
+        fundstelle: S. 3 (Scan 5), Fußnote c
+        aussage: Der Deich des Porrenkoogs hat „Anno 1703–1718. grossen Schaden gelitten und durchgebrochen“;
+          1719 im Sommer wurde „der halbe Mond geschlagen“
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: beschädigt, zeitweise gebrochen
+        text: 'Zustand im späteren Kandidatenjahr: innerhalb der Schadenszeit 1703–1718.'
+        belegstufe: wahrscheinlich
+        begruendung: Q0008 nennt für 1703–1718 große Schäden und Durchbrüche (am Bild geprüft), aber nicht
+          den Zustand in einem einzelnen Jahr.
+        quellen:
+        - id: Q0008
+          fundstelle: S. 3 (Scan 5), Fußnote c
+          aussage: Der Deich des Porrenkoogs hat „Anno 1703–1718. grossen Schaden gelitten und durchgebrochen“;
+            1719 im Sommer wurde „der halbe Mond geschlagen“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16

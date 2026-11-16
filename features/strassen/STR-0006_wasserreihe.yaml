@@ -3,31 +3,85 @@ feature:
   typ: strasse
   name: Wasserreihe
   schema_version: 0.1
-  beschreibung: Straße parallel zum Binnenhafen.
+  beschreibung: Häuserreihe bzw. Straße am Wasser. 1652 brannte hier die Salzbude ab (Q0006, S. 115);
+    1756 stand sie mit der Krämerstraße und der Gasse bei der Brücke unter Wasser (Q0008, S. 310). Lage
+    nicht aus einer Karte belegt.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Wasserreihe besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 'Die Wasser-Reihe besteht im Stichjahr: genannt 1652 (Salzbude), 1724 und 1756.'
+      belegstufe: gesichert
+      begruendung: Der Name ist 1652 (Q0006) und 1756 (Q0008) am Bild geprüft belegt, dazwischen 1724
+        (nur OCR, am Bild zu prüfen). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
+        geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Behauptet ist nur, dass
+        es im Stichjahr eine Häuserreihe bzw. Straße dieses Namens gab; das Feature hat keine Geometrie.
+        Für die Lage am Hafen spricht, dass die Wasser-Reihe 1756 zusammen mit der Krämerstraße und der
+        Gasse bei der Brücke überflutet wurde. Die Gleichsetzung mit dem heutigen Straßenzug gleichen
+        Namens ist eine eigene Schlussfolgerung und wird im Attribut verlauf bewertet, nicht hier.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 115 (Scan 117), Fußnote
+        aussage: '6. April 1652: „die Salz-Bude in der Wasser-Reihe“ brennt ab, Schaden 10000 Rthlr.'
+      - id: Q0007
+        fundstelle: S. 87 (Scan 95)
+        aussage: '2. Juni 1724: Brand „in der Wasser-Reihe“, bald gelöscht (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 310 (Scan 352)
+        aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+          völlig unter Wasser gesetzet“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Wasserreihe besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
-      wert: Wasserreihe
-      text: Heutiger Name „Wasserreihe“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: Wasser-Reihe
+      text: „Wasser-Reihe“ (1652, 1724, 1756).
+      belegstufe: gesichert
+      begruendung: Der Name ist 1652 (Q0006) und 1756 (Q0008) am Bild geprüft belegt, dazwischen 1724
+        (nur OCR, am Bild zu prüfen). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
+        geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Behauptet ist nur, dass
+        es im Stichjahr eine Häuserreihe bzw. Straße dieses Namens gab; das Feature hat keine Geometrie.
+        Für die Lage am Hafen spricht, dass die Wasser-Reihe 1756 zusammen mit der Krämerstraße und der
+        Gasse bei der Brücke überflutet wurde. Die Gleichsetzung mit dem heutigen Straßenzug gleichen
+        Namens ist eine eigene Schlussfolgerung und wird im Attribut verlauf bewertet, nicht hier.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 115 (Scan 117), Fußnote
+        aussage: '6. April 1652: „die Salz-Bude in der Wasser-Reihe“ brennt ab, Schaden 10000 Rthlr.'
+      - id: Q0007
+        fundstelle: S. 87 (Scan 95)
+        aussage: '2. Juni 1724: Brand „in der Wasser-Reihe“, bald gelöscht (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 310 (Scan 352)
+        aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+          völlig unter Wasser gesetzet“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Wasserreihe
+        text: Heutiger Name „Wasserreihe“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linie: null

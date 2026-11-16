@@ -3,31 +3,108 @@ feature:
   typ: strasse
   name: Krämerstraße
   schema_version: 0.1
-  beschreibung: Straße der Kaufleute nahe dem Markt.
+  beschreibung: 'Straße an Brücke und Schleuse, nach heutiger Lage zwischen Markt und Hafen. 1549 beidseitig
+    abgebrannt; hieß nach Laß früher „Waterstrasse“ (Q0006, S. 52 f.). Liegt tief: Ende 1701, 1718 und
+    1756 stand bei Sturmfluten das Wasser in der Straße (Q0007, S. 6, 68; Q0008, S. 310).'
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Krämerstraße besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 'Die Krämerstraße besteht im Stichjahr: Sie ist 1549 (Brand beider Seiten), 1585, Ende 1701,
+        1718 und 1756 genannt. Ende 1701 und 1718 stand bei Sturmfluten das Wasser bis in die Straße.'
+      belegstufe: gesichert
+      begruendung: 'Am Bild geprüft sind die Belege von 1549 und 1585 (Q0006) sowie 1718 (Q0007) und 1756
+        (Q0008). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die
+        Kontinuität über das Stichjahr belegt (Regel 9). Der Beleg von Ende 1701 ist nur OCR, am Bild
+        zu prüfen. Dass die „Krämer-Strasse“ der Quellen dieses Feature ist, ist eine Schlussfolgerung:
+        Sie stützt sich auf den heutigen Namen und auf die in den Quellen genannte Lage an Brücke und
+        Schleuse (1549, 1585) und im Flutbereich des Hafens (1701, 1718, 1756). Die Gleichsetzung mit
+        dem heutigen Straßenzug gleichen Namens ist eine eigene Schlussfolgerung und wird im Attribut
+        verlauf bewertet, nicht hier.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 52 f. (Scan 54/55)
+        aussage: 'Brand 1549: beide Seiten der Krämerstraße brennen ab; „in der Krämer-Strasse langst
+          der Brücken“. „Die Krämerstrasse hat vormals die Waterstrasse … geheissen“'
+      - id: Q0006
+        fundstelle: S. 68 (Scan 70)
+        aussage: '1585: Verkauf der Stelle samt Bollwerk „vom Schleussen-Flügel ins Osten“; Fußnote k
+          (um 1750): die Häuser liegen „in der Kramerstrasse“'
+      - id: Q0007
+        fundstelle: S. 6 (Scan 14)
+        aussage: 'Ende 1701: Südwestwinde trieben das Salzwasser „dann und wann bis in die Kramer Strasse“
+          (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: Wasser „biß zu Ende der Krämer-Strasse“'
+      - id: Q0008
+        fundstelle: S. 310 (Scan 352)
+        aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+          völlig unter Wasser gesetzet“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Krämerstraße besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
-      wert: Krämerstraße
-      text: Heutiger Name „Krämerstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: Kramer Strasse
+      text: „Kramer Strasse“ (Ende 1701), daneben „Krämer-Strasse“ (1718) und „Krämer Strasse“ (1756).
+        Nach Laß hieß sie früher „Waterstrasse“.
+      belegstufe: wahrscheinlich
+      begruendung: Der Beleg von Ende 1701 liegt dem Stichjahr am nächsten, ist aber nur OCR, am Bild
+        zu prüfen. Am Bild geprüft sind die Namensbelege von 1718 und 1756. Für die Zeit vor 1700 steht
+        der Name nur in Laß' Erzählung von 1750 (zum Brand 1549 und in Fußnote k zu 1585) und nach OCR
+        für 1604; ein am Bild geprüfter zeitgenössischer Beleg vor dem Stichjahr fehlt. Daher wahrscheinlich;
+        wird die Stelle von 1701 am Bild bestätigt, ist der Name für das Stichjahr direkt belegt. Wann
+        „Waterstrasse“ außer Gebrauch kam, sagt Laß nicht.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 6 (Scan 14)
+        aussage: 'Ende 1701: Südwestwinde trieben das Salzwasser „dann und wann bis in die Kramer Strasse“
+          (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: Wasser „biß zu Ende der Krämer-Strasse“'
+      - id: Q0008
+        fundstelle: S. 310 (Scan 352)
+        aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+          völlig unter Wasser gesetzet“'
+      - id: Q0006
+        fundstelle: S. 52 f. (Scan 54/55)
+        aussage: 'Brand 1549: beide Seiten der Krämerstraße brennen ab; „in der Krämer-Strasse langst
+          der Brücken“. „Die Krämerstrasse hat vormals die Waterstrasse … geheissen“'
+      - id: Q0006
+        fundstelle: S. 68 (Scan 70)
+        aussage: '1585: Verkauf der Stelle samt Bollwerk „vom Schleussen-Flügel ins Osten“; Fußnote k
+          (um 1750): die Häuser liegen „in der Kramerstrasse“'
+      - id: Q0006
+        fundstelle: S. 78 (Scan 80)
+        aussage: '1604: Weg „durch die Kramer Strasse über den Damm“ nach Rödemis (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Krämerstraße
+        text: Heutiger Name „Krämerstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:

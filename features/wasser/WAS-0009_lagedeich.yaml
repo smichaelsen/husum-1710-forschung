@@ -8,24 +8,48 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Deich besteht 1651, vermutlich auch im Stichjahr.
+      text: Der Deich besteht 1651; nach Laß wurde der Lagedeich 1584 aufgeführt und bestand 1752. Vermutlich
+        auch im Stichjahr.
       belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      begruendung: 'Q0001 zeigt den Deich 1651. Q0008 nennt 1752 den Lagedeich der Südermarsch und datiert
+        seinen Bau auf 1584; diese Stelle ist nur OCR, am Bild zu prüfen. Ein am Bild geprüfter Beleg
+        nach dem Stichjahr fehlt damit: höchstens wahrscheinlich (Regel 9).'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 1350–1512, y 2055–2170
         aussage: schraffiertes Band mit Beschriftung „Lagetaich“ (?) südöstlich von Rodemiß bis zum unteren
           Blattrand
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 1405–1550, y 2040–2140
         aussage: Beschriftung „Lagetaich“ (Lesung unsicher, auch „Lagedeich“ möglich)
+      - id: Q0008
+        fundstelle: S. 60–64 (Scan 70–74)
+        aussage: '1752: Lagedeich der Südermarsch, 1584 aufgeführt, 1867 Ruten 10 Fuß lang, von Rantrum
+          an Mildstedt vorbei nach Rödemis (nur OCR)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Deich besteht 1651, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 1350–1512, y 2055–2170
+          aussage: schraffiertes Band mit Beschriftung „Lagetaich“ (?) südöstlich von Rodemiß bis zum
+            unteren Blattrand
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 1405–1550, y 2040–2140
+          aussage: Beschriftung „Lagetaich“ (Lesung unsicher, auch „Lagedeich“ möglich)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
@@ -58,15 +82,36 @@ feature:
         Schätzung)
     name_stichjahr:
       wert: Lagetaich
-      text: Name in der Schreibung von Q0001; Lesung des fünften bis siebten Buchstabens unsicher („Lagetaich“
-        oder „Lagedeich“).
+      text: Name in der Schreibung von Q0001 (Lesung unsicher). Laß nennt 1752 den „Lagedeich“ der Südermarsch;
+        das stützt die Lesung als Lagedeich.
       belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001, Lesung unsicher. Q0001 zeigt den Zustand 1651; Kontinuität bis
-        zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      begruendung: 'Q0001 zeigt den Deich 1651. Q0008 nennt 1752 den Lagedeich der Südermarsch und datiert
+        seinen Bau auf 1584; diese Stelle ist nur OCR, am Bild zu prüfen. Ein am Bild geprüfter Beleg
+        nach dem Stichjahr fehlt damit: höchstens wahrscheinlich (Regel 9). Die Gleichsetzung des bei
+        Mejer beschrifteten Stücks mit Laß'' Lagedeich beruht auf Namen und Lage bei Rödemis.'
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 1405–1550, y 2040–2140
+        aussage: Beschriftung „Lagetaich“ (Lesung unsicher, auch „Lagedeich“ möglich)
+      - id: Q0008
+        fundstelle: S. 60–64 (Scan 70–74)
+        aussage: '1752: Lagedeich der Südermarsch, 1584 aufgeführt, 1867 Ruten 10 Fuß lang, von Rantrum
+          an Mildstedt vorbei nach Rödemis (nur OCR)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Lagetaich
+        text: Name in der Schreibung von Q0001; Lesung des fünften bis siebten Buchstabens unsicher („Lagetaich“
+          oder „Lagedeich“).
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001, Lesung unsicher. Q0001 zeigt den Zustand 1651; Kontinuität
+          bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet

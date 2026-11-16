@@ -1,0 +1,86 @@
+feature:
+  id: WAS-0010
+  typ: graben
+  name: Linie und Graben zwischen Husum und Nordhusum (1700)
+  schema_version: 0.1
+  beschreibung: Verteidigungslinie mit Graben, 1700 zwischen Husum und Nordhusum angelegt und zum Porrenkoog
+    geleitet (Q0006, S. 145, Fußnote y). Nur für das Jahr 1700 belegt; über Dauer und Rückbau ist nichts
+    bekannt. Die Existenz hängt vom Stichjahr und vom Stichtag ab.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Linie und Graben wurden 1700 angelegt, im Zusammenhang mit dem dänischen Einmarsch im April.
+        Für das frühere Kandidatenjahr ist der Graben damit belegt, allerdings erst ab dem Frühjahr; ob
+        er Anfang des Jahres schon bestand, ist offen. Für das spätere Kandidatenjahr gibt es keinen Beleg:
+        Die Quellen nennen den Graben nach 1700 nicht mehr. Die Schanze beim Fincken-Teich (GEL-0010)
+        wurde am 11. April 1700 geschleift; ob Graben und Schanze gleichzeitig bestanden, ist nicht belegt.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Einzige Stelle ist Fußnote y in Q0006 zum Jahr 1700; sie ist nur OCR, am Bild zu prüfen.
+        Der Wert gilt für das Stichjahr laut projekt.yaml. Monat und Urheber der Anlage nennt die Stelle
+        nicht; die Verbindung mit den Ereignissen vom April ergibt sich aus ihrer Stellung im Text. Unterschied
+        zwischen den Kandidatenjahren: im früheren Jahr vorhanden (ab Anlage), im späteren unbelegt.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147), Fußnote y
+        aussage: '1700: zwischen Husum und Nordhusum „eine Linie und Graben von 26 Fuß breit und 10 biß
+          12 Fuß tief verfertiget, und nach dem Porren-Koege hingeleitet“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147)
+        aussage: '6. April 1700: dänische Armee in Husum, Hauptquartier auf dem Schloss; 11. April: Schanze
+          beim Fincken-Hause eingenommen; Turmwache 17 Tage und Nächte (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: null
+        text: 'Späteres Kandidatenjahr: Fortbestand nicht belegt.'
+        belegstufe: erfunden
+        begruendung: Keine Quelle nennt den Graben nach 1700; ob er offen blieb, verfiel oder verfüllt
+          wurde, ist unbekannt. Keine Angabe ohne Quelle.
+        quellen: []
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+    verlauf:
+      wert:
+        linien: null
+        beschreibung: zwischen Husum und Nordhusum, nach Westen in den Porrenkoog geleitet
+      text: Keine Geometrie. Nordhusum liegt nach Q0001 nordwestlich der Stadt („Northuſum“), der Porrenkoog
+        westlich (GEL-0002).
+      belegstufe: wahrscheinlich
+      begruendung: Beschreibung aus Q0006 (nur OCR, am Bild zu prüfen). Keine Koordinaten ohne Karte (Regel
+        6).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147), Fußnote y
+        aussage: '1700: zwischen Husum und Nordhusum „eine Linie und Graben von 26 Fuß breit und 10 biß
+          12 Fuß tief verfertiget, und nach dem Porren-Koege hingeleitet“ (nur OCR)'
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 270–360, y 620–830
+        aussage: Beschriftung „Northuſum“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    abmessungen:
+      wert:
+        breite_fuss: 26
+        tiefe_fuss_min: 10
+        tiefe_fuss_max: 12
+      text: 26 Fuß breit, 10 bis 12 Fuß tief. Nicht in Meter umgerechnet; welcher Fuß gemeint ist, sagt
+        Laß nicht.
+      belegstufe: wahrscheinlich
+      begruendung: Zahlen aus Q0006, Fußnote y; nur OCR, am Bild zu prüfen. Ob sich die Breite auf den
+        Graben allein oder auf Linie und Graben zusammen bezieht, ist nach dem Wortlaut nicht eindeutig.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147), Fußnote y
+        aussage: '1700: zwischen Husum und Nordhusum „eine Linie und Graben von 26 Fuß breit und 10 biß
+          12 Fuß tief verfertiget, und nach dem Porren-Koege hingeleitet“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

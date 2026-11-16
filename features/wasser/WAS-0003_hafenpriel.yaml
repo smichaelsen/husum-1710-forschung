@@ -8,18 +8,32 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 1651 verbindet ein Strom den Hafen mit dem Meer, vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Ein Strom verbindet den Hafen mit dem Meer: 1651 gezeichnet (Q0001), 1643 als nie zu überdeichende
+        Au zwischen Schobüll und Simonsberg genannt, 1710 mit Tonnen- und Bakenmeister, 1752 als „Hever-Stromm“
+        beschrieben.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1643 (Q0006), 1710 (Q0007) und 1752 (Q0008); Q0001
+        zeigt den Strom 1651. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft;
+        damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Der Verlauf im Einzelnen (Attribut
+        verlauf) bleibt davon unberührt.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 20–517, y 1298–1655
         aussage: Hewer ſtroem, Wasserfläche (dunkle Rinne im Norden, blau lavierte Fläche im Süden)
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 40–270, y 1440–1520
         aussage: Beschriftung „Hewer ſtroem“
+      - id: Q0006
+        fundstelle: S. 110 (Scan 112)
+        aussage: '1643: Bitte, die Au zwischen Schobüll und Simonsberg nie zu überdeichen'
+      - id: Q0007
+        fundstelle: S. 25 (Scan 33)
+        aussage: '1710: „der Tonnen- und Backen-Meister / so auch der Visitirer und Wacht-Meister“ werden
+          vereidigt, damit keine fremden Schiffe und Waren von verdächtigen Orten hereinkommen'
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6)
+        aussage: '1752: Die Au „ergiesset sich endlich in den Hever-Stromm“; Tonnen und Baken auf dem
+          Heverstrom, „etwann 5 biß 6 Meilen lang“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -35,6 +49,24 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: 1651 verbindet ein Strom den Hafen mit dem Meer, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 20–517, y 1298–1655
+          aussage: Hewer ſtroem, Wasserfläche (dunkle Rinne im Norden, blau lavierte Fläche im Süden)
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 40–270, y 1440–1520
+          aussage: Beschriftung „Hewer ſtroem“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
@@ -100,15 +132,35 @@ feature:
       unsicherheit: am Hafen ±70 m, am westlichen Blattrand ±150 m (extrapoliert, Schätzung)
     name_stichjahr:
       wert: Hewer ſtroem
-      text: 'Name in der Schreibung von Q0001 (normiert: Heverstrom). Ob der zweite Buchstabe der ersten
-        Silbe als w oder v zu lesen ist, ist nicht sicher; das bisherige Exzerpt las „Hever stroem“.'
-      belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
-        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      text: 'Name in der Schreibung von Q0001 (1651; normiert: Heverstrom). Laß schreibt 1752 „Hever-Stromm“.
+        Ob der zweite Buchstabe der ersten Silbe in Q0001 als w oder v zu lesen ist, ist nicht sicher.'
+      belegstufe: gesichert
+      begruendung: Der Name ist 1651 (Beschriftung in Q0001) und 1752 (Q0008, am Bild geprüft) belegt,
+        also vor und nach beiden Kandidatenjahren (Regel 9). Der Wert bleibt bei der Schreibung der Karte;
+        ein Beleg näher am Stichjahr fehlt.
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 40–270, y 1440–1520
+        aussage: Beschriftung „Hewer ſtroem“
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6)
+        aussage: '1752: Die Au „ergiesset sich endlich in den Hever-Stromm“; Tonnen und Baken auf dem
+          Heverstrom, „etwann 5 biß 6 Meilen lang“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Hewer ſtroem
+        text: 'Name in der Schreibung von Q0001 (normiert: Heverstrom). Ob der zweite Buchstabe der ersten
+          Silbe als w oder v zu lesen ist, ist nicht sicher; das bisherige Exzerpt las „Hever stroem“.'
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet

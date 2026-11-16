@@ -3,24 +3,50 @@ feature:
   typ: bruecke
   name: Brücke über die Au
   schema_version: 0.1
-  beschreibung: Querung der Au am Ostende des Hafenbeckens. Q0001 (1651) zeigt dort ein Bauwerk mit Bogenöffnung
-    quer über dem Wasserlauf, an dem der Weg von der Stadt nach Rodemiß ansetzt.
+  beschreibung: Querung der Au im Zug des Damms nach Rödemis (STR-0015), nach Laß 1484 „samt der Brücken
+    oder Schleusse“ angelegt (Q0006, S. 33 f.). Q0001 (1651) zeigt am Ostende des Hafenbeckens ein Bauwerk
+    mit Bogenöffnung quer über dem Wasserlauf, an dem der Weg nach Rodemiß ansetzt. Vorgänger war eine
+    Brücke südlich der Hohlen Gasse (bis 1483/84). Zur Schleuse siehe WAS-0005.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 1651 führt am Ostende des Hafenbeckens ein Bauwerk über die Au; vermutlich besteht die Querung
-        auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt das Bauwerk quer über dem Wasser und südlich davon den Weg nach Rodemiß.
-        Ob es eine Brücke, ein Tor über einer Brücke oder ein Siel mit Überfahrt ist, ist nicht bezeichnet.
-        Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens
-        wahrscheinlich (Regel 9).
+      text: 'Über die Au führt im Stichjahr der Damm nach Rödemis mit einer Brücke bzw. Schleuse: nach
+        Laß 1484 angelegt und um 1750 an derselben Stelle „jetzo noch verhanden“. Die ältere Brücke südlich
+        der Hohlen Gasse wurde 1483/84 aufgegeben und besteht im Stichjahr nicht mehr. Das Bauwerk von
+        1484 wurde 1610 weggerissen und danach erneuert (Schleusenbau 1624–1626, siehe WAS-0005). Q0001
+        zeigt 1651 am Ostende des Hafenbeckens ein Bauwerk über der Au mit dem Weg nach Rodemiß.'
+      belegstufe: gesichert
+      begruendung: 'Laß (Q0006, am Bild geprüft) datiert die Querung auf 1484 und nennt sie 1750 als noch
+        am selben Ort vorhanden; der Damm ist außerdem 1713 und 1720 in Q0007 am Bild geprüft belegt,
+        das Bauwerk 1651 in Q0001 gezeichnet. Belege vor und nach beiden Stichjahr-Kandidaten sind am
+        Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Laß schreibt
+        „Brücken oder Schleusse“: Ob Brücke und Schleuse ein Bauwerk oder zwei waren, bleibt offen; gesichert
+        ist die Querung als solche. Dass das Bauwerk in Q0001 diese Querung ist, ist eine Schlussfolgerung
+        aus seiner Lage am Weg nach Rodemiß. Achtung: „die Brücke“, an der nach Laß Schiffe anlegen und
+        Brückengeld gezahlt wird (1643, 1671, 1717, 1721, 1756), ist vermutlich die Schiffbrücke (STR-0007)
+        und kein Beleg für dieses Feature; auch das ist eine Deutung des Bearbeiters.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel (805, 1280)
         aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
           (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
           eine Häuserzeile und der Weg nach Rodemiß
+      - id: Q0006
+        fundstelle: S. 33 f. (Scan 35/36)
+        aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+          da sie jetzo noch verhanden, geleget worden.“ Vorher lag eine Brücke über die Au „recht Süden
+          mittagwerts von der Hohlen-Gasse nach Rödemis“; nach dem Deichbruch 1483 wurde die „Auwer-Brücke
+          gegen Osten nach der Rödemisser Vor-Geest verleget“
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
+          und Brückengerüst „auf Poggenberg“ werden weggerissen'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: Batterie am Zingel-Thor, „der Stein-Damm … bis an Köpkens Haus“ befestigt'
+      - id: Q0007
+        fundstelle: S. 77 (Scan 85)
+        aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -37,6 +63,25 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: 1651 führt am Ostende des Hafenbeckens ein Bauwerk über die Au; vermutlich besteht die Querung
+          auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt das Bauwerk quer über dem Wasser und südlich davon den Weg nach Rodemiß.
+          Ob es eine Brücke, ein Tor über einer Brücke oder ein Siel mit Überfahrt ist, ist nicht bezeichnet.
+          Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens
+          wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel (805, 1280)
+          aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
+            (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
+            eine Häuserzeile und der Weg nach Rodemiß
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         referenzpunkt: [503332.0, 6036487.8]

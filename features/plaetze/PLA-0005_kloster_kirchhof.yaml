@@ -1,0 +1,149 @@
+feature:
+  id: PLA-0005
+  typ: kirchhof
+  name: Kloster-Kirchhof (St. Jürgens Kirchhof)
+  schema_version: 0.1
+  beschreibung: Kirchhof beim Gasthaus St. Jürgen („Kloster“, GEB-0006), auf dem 1531 Gasthaus und Kapelle
+    errichtet wurden (Q0005, S. 293). Begräbnisplatz mit Mauern und Glockenhaus (Q0006, S. 106). Nicht
+    zu verwechseln mit dem Kirchhof des Grauen Klosters am Schloss, der 1572 aufgehoben wurde.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Der Kloster-Kirchhof besteht im Stichjahr: genannt nach 1571, 1637, 1715 und 1723.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1571 ff. und 1637 (Q0006), 1715 (Q0007) und Kraffts
+        Angabe von 1723 (Q0005). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft;
+        damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Dass „St. Jürgens Kirchhof“, „S.
+        Georgii-Kirchhof“ und „Kloster-Kirchhof“ denselben Platz meinen, folgt daraus, dass Laß und Krafft
+        das Gasthaus St. Jürgen durchweg „Kloster“ nennen; es ist eine Schlussfolgerung des Bearbeiters.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571 lässt der Herzog „die bey Osten St. Jürgens Kirchhofes stehenden Armenhäuser
+          und Kathen abbrechen“ und „das jetzo annoch stehende lange weise Armenhaus erbauen“
+      - id: Q0006
+        fundstelle: S. 106 (Scan 108)
+        aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+          der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“'
+      - id: Q0006
+        fundstelle: S. 104–106 (Scan 106–108)
+        aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+          „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“'
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: 1531 wurde „auf dem S. Georgii-Kirchhofe das noch stehende Gast-Haus und Capelle aufgerichtet“
+          (Stand 1723)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Kloster-Kirchhof
+      text: „Kloster-Kirchhof“ (1637), „Kloster Kirchhoff“ (1715); daneben „St. Jürgens Kirchhof“ (Laß)
+        und „S. Georgii-Kirchhof“ (Krafft 1723).
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1571 ff. und 1637 (Q0006), 1715 (Q0007) und Kraffts
+        Angabe von 1723 (Q0005). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft;
+        damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Dass „St. Jürgens Kirchhof“, „S.
+        Georgii-Kirchhof“ und „Kloster-Kirchhof“ denselben Platz meinen, folgt daraus, dass Laß und Krafft
+        das Gasthaus St. Jürgen durchweg „Kloster“ nennen; es ist eine Schlussfolgerung des Bearbeiters.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 106 (Scan 108)
+        aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+          der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“'
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“'
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571 lässt der Herzog „die bey Osten St. Jürgens Kirchhofes stehenden Armenhäuser
+          und Kathen abbrechen“ und „das jetzo annoch stehende lange weise Armenhaus erbauen“
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: 1531 wurde „auf dem S. Georgii-Kirchhofe das noch stehende Gast-Haus und Capelle aufgerichtet“
+          (Stand 1723)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: beim Gasthaus St. Jürgen (GEB-0006); östlich davon das lange weiße Armenhaus
+      text: Keine Geometrie. Gasthaus und Kapelle stehen auf dem Kirchhof; östlich des Kirchhofs steht
+        das nach 1571 gebaute lange weiße Armenhaus. Q0001 beschriftet 1651 „Cloſter“ zwischen Norder-
+        und Suderſtraße.
+      belegstufe: wahrscheinlich
+      begruendung: Lagebeschreibung aus Q0006 und Q0005 (am Bild geprüft); eine Fläche ist in Q0001 für
+        dieses Feature nicht abgegriffen. Keine Koordinaten ohne Abgriff (Regel 6).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571 lässt der Herzog „die bey Osten St. Jürgens Kirchhofes stehenden Armenhäuser
+          und Kathen abbrechen“ und „das jetzo annoch stehende lange weise Armenhaus erbauen“
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: 1531 wurde „auf dem S. Georgii-Kirchhofe das noch stehende Gast-Haus und Capelle aufgerichtet“
+          (Stand 1723)
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 1240–1310, y 1080–1105
+        aussage: Beschriftung „Cloſter“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Begräbnisplatz
+      text: Begräbnisplatz; 1637 Gebühren an das Gasthaus, 1715 Begräbnis des Scharfrichters.
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1571 ff. und 1637 (Q0006), 1715 (Q0007) und Kraffts
+        Angabe von 1723 (Q0005). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft;
+        damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Dass „St. Jürgens Kirchhof“, „S.
+        Georgii-Kirchhof“ und „Kloster-Kirchhof“ denselben Platz meinen, folgt daraus, dass Laß und Krafft
+        das Gasthaus St. Jürgen durchweg „Kloster“ nennen; es ist eine Schlussfolgerung des Bearbeiters.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 106 (Scan 108)
+        aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+          der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“'
+      - id: Q0006
+        fundstelle: S. 104–106 (Scan 106–108)
+        aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+          „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    ausstattung:
+      wert:
+        mauern: true
+        glockenhaus: true
+      text: 1637 hat der Kirchhof Mauern und ein Glockenhaus, die der Vorsteher des Gasthauses instand
+        hält.
+      belegstufe: wahrscheinlich
+      begruendung: 'Am Bild geprüft, aber nur für 1637 belegt; ein Beleg nach dem Stichjahr fehlt. Kontinuität
+        nicht belegt: höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 106 (Scan 108)
+        aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+          der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

@@ -3,31 +3,88 @@ feature:
   typ: strasse
   name: Hohle Gasse
   schema_version: 0.1
-  beschreibung: Gasse zwischen Markt und Hafen.
+  beschreibung: Gasse zum Hafen. Nach Laß lag vor 1484 südlich in ihrer Verlängerung die alte Brücke über
+    die Au nach Rödemis (Q0006, S. 33 f.); 1526 sollten die Häuser vom Hövet „bis an die Holle Gate“ abgebrochen
+    werden (Q0006, S. 43, nur OCR).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Hohle Gasse besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Eine „Holle Gate“ bzw. „Hohlen-Gasse“ ist 1526, 1540 und in Laß' Sprachgebrauch von 1750 genannt;
+        sie führte nach Süden auf die Stelle der alten Aubrücke (vor 1484) zu und reichte an das Hövet
+        (Hafen).
+      belegstufe: wahrscheinlich
+      begruendung: Die urkundlichen Nennungen von 1526 und 1540 sind nur OCR, am Bild zu prüfen. Am Bild
+        geprüft ist nur Laß' Ortsangabe von 1750 (zum Jahr 1484), die den Namen als zu seiner Zeit geläufig
+        zeigt. In Q0007 (1701–1734) kommt der Name nicht vor. Ein am Bild geprüfter Beleg vor dem Stichjahr
+        fehlt; daher wahrscheinlich. Die Gleichsetzung mit der heutigen Hohlen Gasse beruht allein auf
+        dem Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 33 f. (Scan 35/36)
+        aussage: 'Laß (1750) zu 1484: Vor dem Dammbau lag die Brücke über die Au „recht Süden mittagwerts
+          von der Hohlen-Gasse nach Rödemis und dem breiten Wege zu“'
+      - id: Q0006
+        fundstelle: S. 43 (Scan 45)
+        aussage: 'Privileg 1526: „die nächst dem Hövet stehenden Hauser bis an die Holle Gate abzubrechen“
+          (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 51 (Scan 53)
+        aussage: Brand 1540 ab dem Eckhaus der Hohlen Gasse („Holen-Gate“) zur „Hans Baxens Strasse“ (nur
+          OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Hohle Gasse besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Hohle Gasse
-      text: Heutiger Name „Hohle Gasse“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Bei Laß (1750) „Hohlen-Gasse“ (gebeugte Form), in den Urkunden niederdeutsch „Holle Gate“
+        (1526) und „Holen-Gate“ (1540). Der Wert ist die ungebeugte Form der Schreibung von 1750.
+      belegstufe: wahrscheinlich
+      begruendung: Die urkundlichen Nennungen von 1526 und 1540 sind nur OCR, am Bild zu prüfen. Am Bild
+        geprüft ist nur Laß' Ortsangabe von 1750 (zum Jahr 1484), die den Namen als zu seiner Zeit geläufig
+        zeigt. In Q0007 (1701–1734) kommt der Name nicht vor. Ein am Bild geprüfter Beleg vor dem Stichjahr
+        fehlt; daher wahrscheinlich. Die Gleichsetzung mit der heutigen Hohlen Gasse beruht allein auf
+        dem Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 33 f. (Scan 35/36)
+        aussage: 'Laß (1750) zu 1484: Vor dem Dammbau lag die Brücke über die Au „recht Süden mittagwerts
+          von der Hohlen-Gasse nach Rödemis und dem breiten Wege zu“'
+      - id: Q0006
+        fundstelle: S. 43 (Scan 45)
+        aussage: 'Privileg 1526: „die nächst dem Hövet stehenden Hauser bis an die Holle Gate abzubrechen“
+          (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 51 (Scan 53)
+        aussage: Brand 1540 ab dem Eckhaus der Hohlen Gasse („Holen-Gate“) zur „Hans Baxens Strasse“ (nur
+          OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Hohle Gasse
+        text: Heutiger Name „Hohle Gasse“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linie: null

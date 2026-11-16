@@ -1,0 +1,65 @@
+feature:
+  id: STR-0016
+  typ: strasse
+  name: Fahrweg vom Markt zum Schloss (unter dem Rathaus)
+  schema_version: 0.1
+  beschreibung: Durchfahrt unter dem Rathaus und Fahrweg vom Markt nach Norden zum Schloss, 1593 bei der
+    Vergabe des Rathausplatzes zur Bedingung gemacht (Q0006, S. 72). Der Schwibbogen ist 1722 genannt
+    (Q0007, S. 85). Zum Rathaus selbst siehe GEB-0004.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Unter dem 1601 gebauten Rathaus führt ein Fahrweg vom Markt zum Schloss; der Schwibbogen ist
+        1722 und um 1750 genannt.
+      belegstufe: wahrscheinlich
+      begruendung: 'Vor dem Stichjahr ist nur die Auflage von 1593 belegt (am Bild geprüft), nicht ihre
+        Ausführung; den Schwibbogen nennt Q0007 erst 1722 (am Bild geprüft), Q0006 um 1750 (nur OCR, am
+        Bild zu prüfen). Dass der Fahrweg im Stichjahr bestand, ist damit sehr plausibel, aber nicht beidseitig
+        geprüft belegt: wahrscheinlich.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '29. Juli 1593: Die Husumer sollen auf der Stelle am Markt „ein Rath-Hauß aufbauen, darunter
+          einen freyen grosen Fahr-Weg vom Marckte nach dem Schlosse aber lassen“'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Bürgermeister und Ratsverwandter empfangen den Präsidenten „unter dem Rathhause
+          bey dem Schwiebogen“'
+      - id: Q0006
+        fundstelle: S. 35 (Scan 37), Fußnote b
+        aussage: 'Um 1750: kleiner „Zwiebogen, so annoch zwischen dem grossen unter dem Rathhause, und
+          des Hardes Voigts Hause ist“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: null
+      text: Kein Name belegt; die Quelle umschreibt ihn als „Fahr-Weg vom Marckte nach dem Schlosse“.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle.
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien: null
+        beschreibung: vom Markt durch den großen Bogen unter dem Rathaus nach Norden zum Schloss
+      text: Keine Geometrie; Richtung nach der Auflage von 1593.
+      belegstufe: wahrscheinlich
+      begruendung: Beschreibung aus Q0006 (1593, am Bild geprüft). Keine Koordinaten ohne Karte (Regel
+        6).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '29. Juli 1593: Die Husumer sollen auf der Stelle am Markt „ein Rath-Hauß aufbauen, darunter
+          einen freyen grosen Fahr-Weg vom Marckte nach dem Schlosse aber lassen“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

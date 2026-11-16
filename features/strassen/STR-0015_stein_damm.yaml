@@ -1,0 +1,142 @@
+feature:
+  id: STR-0015
+  typ: strasse
+  name: Stein-Damm (Damm nach Rödemis)
+  schema_version: 0.1
+  beschreibung: Damm mit Fahrweg von der Stadt über die Niederung der Au nach Rödemis, nach Laß 1484 samt
+    Brücke bzw. Schleuse angelegt (Q0006, S. 33 f.). Beginnt vor dem Zingel-Thor (STR-0010). 1610 bei
+    Hochwasser gebrochen; 1713 (nach beiden Kandidatenjahren) mit Faschinen, Graben, Schlagbäumen und
+    einer Batterie versehen (Q0007, S. 44).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Der Damm nach Rödemis besteht im Stichjahr: 1484 angelegt, 1610 gebrochen, 1674 Gegenstand
+        eines Reparaturvergleichs, 1713 und 1720 genannt, um 1750 „jetzo noch verhanden“.'
+      belegstufe: gesichert
+      begruendung: 'Der „Stein-Damm“ ist 1674 (Q0006) und 1713 (Q0007) am Bild geprüft belegt, der Damm
+        zwischen Husum und Rödemis 1484 mit Laß'' Zusatz „jetzo noch“ (1750) und als „Rödemisser Damm“
+        1610 und 1720. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit
+        ist die Kontinuität über das Stichjahr belegt (Regel 9). Dass „Stein-Damm“, „Rödemisser Damm“
+        und der Damm von 1484 dasselbe Bauwerk meinen, ist eine Schlussfolgerung: 1619 läuft die Grenze
+        zu Rödemis quer über den Stein-Damm (nur OCR, am Bild zu prüfen), 1713 liegt er am Zingel-Thor
+        bei Rödemisser Teich und Schmiede.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 33 f. (Scan 35/36)
+        aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+          da sie jetzo noch verhanden, geleget worden.“
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Nach dem Mühlendamm bricht der „Rödemisser Damm“'
+      - id: Q0006
+        fundstelle: S. 88 (Scan 90)
+        aussage: '1619: Grenze Husum–Rödemis vom Sielzug der Milda „quer über den Stein-Damm“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 132 (Scan 134)
+        aussage: Vergleich Stadt/Amt, Husum 13. Febr. 1674, über Reparaturen am „Mühlen-Damm“, dem „Umlauf“
+          und dem „Stein-Damm“
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“'
+      - id: Q0007
+        fundstelle: S. 77 (Scan 85)
+        aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (805, 1280)
+        aussage: Bauwerk quer über der Au am Ostende des Hafenbeckens; südlich davon eine Häuserzeile
+          und der Weg nach Rodemiß
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Stein-Damm
+      text: „Stein-Damm“ (1619, 1674, 1713); daneben „Rödemisser Damm“ (1610, 1720) und nur „der Damm“
+        (1604, 1713).
+      belegstufe: gesichert
+      begruendung: 'Der „Stein-Damm“ ist 1674 (Q0006) und 1713 (Q0007) am Bild geprüft belegt, der Damm
+        zwischen Husum und Rödemis 1484 mit Laß'' Zusatz „jetzo noch“ (1750) und als „Rödemisser Damm“
+        1610 und 1720. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit
+        ist die Kontinuität über das Stichjahr belegt (Regel 9). Dass „Stein-Damm“, „Rödemisser Damm“
+        und der Damm von 1484 dasselbe Bauwerk meinen, ist eine Schlussfolgerung: 1619 läuft die Grenze
+        zu Rödemis quer über den Stein-Damm (nur OCR, am Bild zu prüfen), 1713 liegt er am Zingel-Thor
+        bei Rödemisser Teich und Schmiede.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 88 (Scan 90)
+        aussage: '1619: Grenze Husum–Rödemis vom Sielzug der Milda „quer über den Stein-Damm“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 132 (Scan 134)
+        aussage: Vergleich Stadt/Amt, Husum 13. Febr. 1674, über Reparaturen am „Mühlen-Damm“, dem „Umlauf“
+          und dem „Stein-Damm“
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“'
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Nach dem Mühlendamm bricht der „Rödemisser Damm“'
+      - id: Q0007
+        fundstelle: S. 77 (Scan 85)
+        aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien: null
+        beschreibung: vom Südausgang der Stadt (Zingel-Thor) über die Au-Niederung nach Rödemis
+      text: Keine Geometrie. Q0001 zeigt 1651 südlich des Bauwerks über der Au einen Weg nach Rodemiß.
+        1713 werden am Damm „Köpkens Haus“, „Köpkens Wehle“, der Rödemisser Teich und der Hof des Rödemisser
+        Schmieds genannt.
+      belegstufe: wahrscheinlich
+      begruendung: Beschreibung aus Q0006 und Q0007; der Weg ist in Q0001 gezeichnet, aber für dieses
+        Feature noch nicht abgegriffen. Keine Koordinaten ohne Abgriff (Regel 6). Q0001 zeigt den Zustand
+        1651.
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (805, 1280)
+        aussage: Bauwerk quer über der Au am Ostende des Hafenbeckens; südlich davon eine Häuserzeile
+          und der Weg nach Rodemiß
+      - id: Q0006
+        fundstelle: S. 33 f. (Scan 35/36)
+        aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+          da sie jetzo noch verhanden, geleget worden.“
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „2 Schlag-Bäume … bey Köpkens Hauß auf dem Damm“; Brustwehr „bey dem Rödemisser
+          Teiche“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    belag:
+      wert: steindamm
+      text: Der Name „Stein-Damm“ weist auf eine Befestigung mit Steinen. Ob die Fahrbahn gepflastert
+        oder die Böschung mit Steinen gepackt war, sagt keine Quelle.
+      belegstufe: wahrscheinlich
+      begruendung: Allein aus dem Namen gefolgert, der 1674 und 1713 am Bild geprüft belegt ist; eine
+        Beschreibung des Belags gibt es nicht. Daher nur wahrscheinlich.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 132 (Scan 134)
+        aussage: Vergleich Stadt/Amt, Husum 13. Febr. 1674, über Reparaturen am „Mühlen-Damm“, dem „Umlauf“
+          und dem „Stein-Damm“
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

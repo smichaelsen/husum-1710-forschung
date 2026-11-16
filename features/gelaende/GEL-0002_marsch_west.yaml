@@ -8,21 +8,48 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Westlich der Stadt liegt 1651 der „Purren Koeg“, vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Dass es Marschland ist, sagt Q0001 nicht ausdrücklich; die Beschriftung „Koeg“ (Koog)
-        spricht dafür. Die Beschriftungen „Suder,“ und „Marſch.“ stehen südlich des Stroms bzw. südlich
-        von Rodemiß. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Der Porrenkoog westlich der Stadt besteht im Stichjahr: Beliebung von 1529, genannt 1634,
+        1651 (Q0001), 1700 (Graben „nach dem Porren-Koege“), 1702 (Deichbruch), 1718 und 1756. Anfang
+        1702 brach der Deich und der Koog wurde überflutet; bis 1718 folgten weitere Schäden (siehe WAS-0004).
+        Im früheren Kandidatenjahr liegt der Koog vor diesen Einbrüchen, im späteren mitten in der Schadenszeit.'
+      belegstufe: gesichert
+      begruendung: 'Am Bild geprüft sind die Belege von 1634 (Q0006: „Purren Koegs-Teich“), 1718 (Q0007:
+        „Purrenkooger Teich“, „Purrenkooger Siehl“) und 1756 (Q0008); Q0001 beschriftet den Koog 1651.
+        Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität
+        über das Stichjahr belegt (Regel 9). Die Stellen von 1529/1589, 1700 und 1702 sind nur OCR, am
+        Bild zu prüfen.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 20–345, y 330–1355
         aussage: 'Purren Koeg: Fläche zwischen westlichem Blattrand, der schraffierten Linie im Nordosten
           („die Maas“) und dem Band am Hewer ſtroem'
-      - &id001
-        id: Q0001
+      - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 60–260, y 930–1070
         aussage: Beschriftung „Purren Koeg“
+      - id: Q0007
+        fundstelle: S. 6–9 (Scan 14–17), Fußnote d
+        aussage: Beliebung des Nordhusumer bzw. Purrenkoogs von 1529, bestätigt 1589 (nur OCR)
+      - id: Q0006
+        fundstelle: S. 100 (Scan 102)
+        aussage: 'Nach der Flut 1634: bei Ebbe konnte man „gegen den Purren Koegs-Teich mit Wagens überfahren“'
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147), Fußnote y
+        aussage: '1700: zwischen Husum und Nordhusum „eine Linie und Graben von 26 Fuß breit und 10 biß
+          12 Fuß tief verfertiget, und nach dem Porren-Koege hingeleitet“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 6 (Scan 14)
+        aussage: Ende 1701 Salzwasser stark gestiegen; Anfang 1702 schwerer Sturm, der Purrenkoog bricht
+          durch (nur OCR)
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      - id: Q0007
+        fundstelle: S. 69 (Scan 77)
+        aussage: '18. April 1718: Kajedeich „bey dem Purrenkooger Siehl“'
+      - id: Q0008
+        fundstelle: S. 310 (Scan 352)
+        aussage: '7. Okt. 1756: Der Koog „an der Wester-Seite der Stadt Husum“ wird überflutet'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -38,6 +65,27 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: Westlich der Stadt liegt 1651 der „Purren Koeg“, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Dass es Marschland ist, sagt Q0001 nicht ausdrücklich; die Beschriftung „Koeg“ (Koog)
+          spricht dafür. Die Beschriftungen „Suder,“ und „Marſch.“ stehen südlich des Stroms bzw. südlich
+          von Rodemiß. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 20–345, y 330–1355
+          aussage: 'Purren Koeg: Fläche zwischen westlichem Blattrand, der schraffierten Linie im Nordosten
+            („die Maas“) und dem Band am Hewer ſtroem'
+        - &id001
+          id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 60–260, y 930–1070
+          aussage: Beschriftung „Purren Koeg“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     nutzung:
       wert: Weideland
       text: Überwiegend als Viehweide genutzt.
@@ -88,14 +136,52 @@ feature:
       unsicherheit: Lage ±150 m (außerhalb der Passpunkte, Transformation extrapoliert; Schätzung)
     name_stichjahr:
       wert: Purren Koeg
-      text: 'Name in der Schreibung von Q0001 (normiert: Porrenkoog).'
-      belegstufe: wahrscheinlich
-      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
-        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      text: „Purren Koeg“ (Q0001, 1651; ebenso in „Purren Koegs-Teich“ zu 1634). Später „Porren-Koeg“
+        (1700), „Purrenkoog“ (1702), „Purrenkooger“ (1718), „Porrenkoog“ (Laß 1750). Heute Porrenkoog.
+      belegstufe: gesichert
+      begruendung: 'Am Bild geprüft sind die Belege von 1634 (Q0006: „Purren Koegs-Teich“), 1718 (Q0007:
+        „Purrenkooger Teich“, „Purrenkooger Siehl“) und 1756 (Q0008); Q0001 beschriftet den Koog 1651.
+        Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität
+        über das Stichjahr belegt (Regel 9). Die Stellen von 1529/1589, 1700 und 1702 sind nur OCR, am
+        Bild zu prüfen. Der Wert bleibt bei der Schreibung von Q0001, weil die näher am Stichjahr liegenden
+        einfachen Namensformen (1700, 1702) nur OCR sind; am Bild geprüft ist 1718 nur die Ableitung „Purrenkooger“.'
       quellen:
-      - *id001
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 60–260, y 930–1070
+        aussage: Beschriftung „Purren Koeg“
+      - id: Q0006
+        fundstelle: S. 100 (Scan 102)
+        aussage: 'Nach der Flut 1634: bei Ebbe konnte man „gegen den Purren Koegs-Teich mit Wagens überfahren“'
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147), Fußnote y
+        aussage: '1700: zwischen Husum und Nordhusum „eine Linie und Graben von 26 Fuß breit und 10 biß
+          12 Fuß tief verfertiget, und nach dem Porren-Koege hingeleitet“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 6 (Scan 14)
+        aussage: Ende 1701 Salzwasser stark gestiegen; Anfang 1702 schwerer Sturm, der Purrenkoog bricht
+          durch (nur OCR)
+      - id: Q0007
+        fundstelle: S. 68 (Scan 76)
+        aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+          / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+      - id: Q0006
+        fundstelle: S. 61 f. (Scan 63/64)
+        aussage: 'Laß zu 1561: Wester-Ziegelhof „in der Wester-Ende zu Ausgang der Fischer- König- oder
+          Pracher-Strasse, nahe am Porrenkoog“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Purren Koeg
+        text: 'Name in der Schreibung von Q0001 (normiert: Porrenkoog).'
+        belegstufe: wahrscheinlich
+        begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet

@@ -1,0 +1,86 @@
+feature:
+  id: STR-0014
+  typ: strasse
+  name: Plan
+  schema_version: 0.1
+  beschreibung: Platz oder Gasse „auf dem Plan“ nahe der Süderstraße. Vor 1623 als Wohnort des Organisten
+    genannt (Q0005, S. 318); 1720 lief das Hochwasser durch die Häuser der Süderstraße bis hierher (Q0007,
+    S. 79). Lage und Form sind nicht aus einer Karte belegt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Der „Plan“ ist vor 1623, 1720 und um 1750 als Ort in der Stadt genannt.
+      belegstufe: gesichert
+      begruendung: Der Ortsname ist vor dem Stichjahr bei Krafft (zu einem 1623 gestorbenen Organisten,
+        am Bild geprüft) und danach 1720 bei Laß (am Bild geprüft) belegt. Belege vor und nach beiden
+        Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt
+        (Regel 9). Krafft schreibt 1723 und gebraucht den Namen als bekannt. Ob es eine Gasse oder eine
+        platzartige Fläche war, sagt keine Quelle; als Straßen-Feature geführt, weil Laß den „Plaan“ 1750
+        neben einer Straße als Deutung der „Dweer Strasse“ nennt.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 318 (Scan 354)
+        aussage: Organist Martinus Friedemann († 1623) „wohnte in dieser Stadt auf dem Plahn in gar schlechter
+          Gelegenheit“
+      - id: Q0007
+        fundstelle: S. 79 (Scan 87)
+        aussage: '31. Dez. 1720: „Das Wasser lief durch die Häuser in der Süder Strasse biß auf den Plan.“'
+      - id: Q0006
+        fundstelle: S. 30 (Scan 32), Fußnote o
+        aussage: 'Laß (1750) deutet die „Dweer Strasse“ von 1465: sie „muß vielleicht der Plaan, und Spieckerbarstrasse
+          seyn“ (nur OCR, zweiter Name unsicher gelesen)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Plan
+      text: „Plahn“ (Krafft), „Plan“ (Laß zu 1720), „Plaan“ (Laß 1750).
+      belegstufe: gesichert
+      begruendung: Der Ortsname ist vor dem Stichjahr bei Krafft (zu einem 1623 gestorbenen Organisten,
+        am Bild geprüft) und danach 1720 bei Laß (am Bild geprüft) belegt. Belege vor und nach beiden
+        Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt
+        (Regel 9). Krafft schreibt 1723 und gebraucht den Namen als bekannt. Als Wert steht die Schreibung
+        des dem Stichjahr nächsten geprüften Belegs (1720).
+      quellen:
+      - id: Q0005
+        fundstelle: S. 318 (Scan 354)
+        aussage: Organist Martinus Friedemann († 1623) „wohnte in dieser Stadt auf dem Plahn in gar schlechter
+          Gelegenheit“
+      - id: Q0007
+        fundstelle: S. 79 (Scan 87)
+        aussage: '31. Dez. 1720: „Das Wasser lief durch die Häuser in der Süder Strasse biß auf den Plan.“'
+      - id: Q0006
+        fundstelle: S. 30 (Scan 32), Fußnote o
+        aussage: 'Laß (1750) deutet die „Dweer Strasse“ von 1465: sie „muß vielleicht der Plaan, und Spieckerbarstrasse
+          seyn“ (nur OCR, zweiter Name unsicher gelesen)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien: null
+        beschreibung: Lage nicht bestimmt; an oder hinter der Häuserzeile der Süderstraße
+      text: Keine Geometrie. 1720 lief das Wasser „durch die Häuser in der Süder Strasse biß auf den Plan“;
+        der Plan grenzte also an die Rückseite einer Häuserzeile der Süderstraße oder lag ihr gegenüber.
+        Laß hält ihn 1750 für einen Teil der „Dweer Strasse“, der Westgrenze des St.-Jürgen-Bezirks von
+        1465.
+      belegstufe: wahrscheinlich
+      begruendung: Lagehinweis aus Q0007 (1720, am Bild geprüft); Laß' Deutung von 1750 ist nur OCR, am
+        Bild zu prüfen und selbst eine Vermutung („vielleicht“). Keine Koordinaten ohne Karte (Regel 6).
+      quellen:
+      - id: Q0007
+        fundstelle: S. 79 (Scan 87)
+        aussage: '31. Dez. 1720: „Das Wasser lief durch die Häuser in der Süder Strasse biß auf den Plan.“'
+      - id: Q0006
+        fundstelle: S. 30 (Scan 32), Fußnote o
+        aussage: 'Laß (1750) deutet die „Dweer Strasse“ von 1465: sie „muß vielleicht der Plaan, und Spieckerbarstrasse
+          seyn“ (nur OCR, zweiter Name unsicher gelesen)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

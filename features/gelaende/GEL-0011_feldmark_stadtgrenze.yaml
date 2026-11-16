@@ -1,0 +1,117 @@
+feature:
+  id: GEL-0011
+  typ: feldmark
+  name: Feldmark und Stadtgrenze (Grenzsteine von 1609)
+  schema_version: 0.1
+  beschreibung: Grenze der Stadtfeldmark, 1609 mit Grenzsteinen festgelegt und im Wortlaut überliefert
+    (Q0006, S. 83 f.); gegen Rödemis 1619 geregelt. Die Sägens-Artikel von 1739 nennen dieselben Örtlichkeiten
+    wieder (Q0007, S. 137 f., nur OCR). Kein Verlauf als Geometrie.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die 1609 mit Grenzsteinen bezeichnete Stadtgrenze gilt vermutlich auch im Stichjahr; 1739
+        werden ein Grenzstein vor dem Süderstraßentor und mehrere Grenzpunkte von 1609 wieder genannt.
+      belegstufe: wahrscheinlich
+      begruendung: 'Die Grenzbeschreibung von 1609 ist in Q0006 am Bild geprüft. Nach dem Stichjahr gibt
+        es nur die Sägens-Artikel von 1739, und die sind nur OCR, am Bild zu prüfen. Kontinuität damit
+        nicht geprüft belegt: höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 83 f. (Scan 85/86)
+        aussage: 'Stadtgrenze 1609 mit Grenzsteinen, Norden und Süden im Wortlaut: im Norden „Herrschaftl.
+          Koppel“, „Neuenstädter Mühlen-Weg“, „Kuhweg“, „Narrendahler Wath“; „Oster-Husumer hohlen Mühlen-Weg“;
+          im Süden „Bleichhöfe“, „Lammerfenne“, „Poggenberg“'
+      - id: Q0006
+        fundstelle: S. 83 (Scan 85)
+        aussage: '1609: Grenze „nach dem Stecken-Hause und Oster-Ende der Stadt“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 88 (Scan 90)
+        aussage: '1619: Grenze Husum–Rödemis vom „Sielzug wodurch die Milda in die Aue fliesst“ quer über
+          den „Stein-Damm“; ganze Au und „Mühlen-Teich“ samt Fischerei gehören zu Husum (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: Nordhusum, „Bauer-Heck“, „Herrschafftl. Garten Koppel“,
+          „Narrenthal“, Grenzstein „ausser dem Süder Strassen Thor“, „Bleicher Höfe“, „Holen-Weg“, „Borck
+          Mühlen“, „Oster Korn Mühlen“, „Allmanns-Fenne“, „Kuh-Steig“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien: null
+        grenzpunkte_nord:
+        - Herrschaftl. Koppel
+        - Neuenstädter Mühlen-Weg
+        - Kuhweg
+        - Narrendahler Wath
+        grenzpunkte_ost:
+        - Stecken-Haus
+        - Oster-Ende der Stadt
+        - Oster-Husumer hohler Mühlen-Weg
+        grenzpunkte_sued:
+        - Bleichhöfe
+        - Lammerfenne
+        - Poggenberg
+        beschreibung: Grenzpunkte nach der Beschreibung von 1609; Reihenfolge und Lage im Gelände nicht
+          bestimmt
+      text: Keine Geometrie. Genannt sind im Norden die herrschaftliche Koppel, der Neuenstädter Mühlenweg,
+        der Kuhweg und die Narrendahler Wath, im Süden Bleichhöfe, Lammerfenne und Poggenberg; gegen Rödemis
+        läuft die Grenze 1619 vom Sielzug der Milda quer über den Stein-Damm, Au und Mühlenteich gehören
+        ganz zu Husum. Die Zuordnung der Punkte zu Himmelsrichtungen folgt dem Exzerpt; die Ostpunkte
+        sind dort nicht ausdrücklich als Ostgrenze bezeichnet.
+      belegstufe: wahrscheinlich
+      begruendung: Grenzpunkte aus Q0006 (1609 am Bild geprüft; „Stecken-Haus“, „Oster-Ende“ und die Regelung
+        von 1619 nur OCR, am Bild zu prüfen). Der volle Wortlaut ist im Exzerpt nicht wiedergegeben und
+        am Scan nachzulesen. Die Gleichsetzung der „Herrschaftl. Koppel“ mit der „Korn Coppell“ (GEL-0004)
+        und des „Kuhwegs“ mit dem Kuhsteig (STR-0013) liegt nahe, ist aber nicht geprüft. Keine Koordinaten
+        ohne Karte (Regel 6).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 83 f. (Scan 85/86)
+        aussage: 'Stadtgrenze 1609 mit Grenzsteinen, Norden und Süden im Wortlaut: im Norden „Herrschaftl.
+          Koppel“, „Neuenstädter Mühlen-Weg“, „Kuhweg“, „Narrendahler Wath“; „Oster-Husumer hohlen Mühlen-Weg“;
+          im Süden „Bleichhöfe“, „Lammerfenne“, „Poggenberg“'
+      - id: Q0006
+        fundstelle: S. 83 (Scan 85)
+        aussage: '1609: Grenze „nach dem Stecken-Hause und Oster-Ende der Stadt“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 88 (Scan 90)
+        aussage: '1619: Grenze Husum–Rödemis vom „Sielzug wodurch die Milda in die Aue fliesst“ quer über
+          den „Stein-Damm“; ganze Au und „Mühlen-Teich“ samt Fischerei gehören zu Husum (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: Nordhusum, „Bauer-Heck“, „Herrschafftl. Garten Koppel“,
+          „Narrenthal“, Grenzstein „ausser dem Süder Strassen Thor“, „Bleicher Höfe“, „Holen-Weg“, „Borck
+          Mühlen“, „Oster Korn Mühlen“, „Allmanns-Fenne“, „Kuh-Steig“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    grenzsteine:
+      wert:
+        vorhanden: true
+        anzahl: null
+      text: Die Grenze wurde 1609 mit Grenzsteinen bezeichnet; 1739 steht ein Grenzstein „ausser dem Süder
+        Strassen Thor“. Zahl und Standorte sind im Exzerpt nicht erfasst.
+      belegstufe: wahrscheinlich
+      begruendung: Setzung 1609 am Bild geprüft (Q0006); der Beleg von 1739 ist nur OCR, am Bild zu prüfen.
+        Anzahl null (Regel 6).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 83 f. (Scan 85/86)
+        aussage: 'Stadtgrenze 1609 mit Grenzsteinen, Norden und Süden im Wortlaut: im Norden „Herrschaftl.
+          Koppel“, „Neuenstädter Mühlen-Weg“, „Kuhweg“, „Narrendahler Wath“; „Oster-Husumer hohlen Mühlen-Weg“;
+          im Süden „Bleichhöfe“, „Lammerfenne“, „Poggenberg“'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: Nordhusum, „Bauer-Heck“, „Herrschafftl. Garten Koppel“,
+          „Narrenthal“, Grenzstein „ausser dem Süder Strassen Thor“, „Bleicher Höfe“, „Holen-Weg“, „Borck
+          Mühlen“, „Oster Korn Mühlen“, „Allmanns-Fenne“, „Kuh-Steig“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

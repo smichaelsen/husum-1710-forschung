@@ -25,16 +25,39 @@ feature:
       widersprueche: []
       historie: []
     name_stichjahr:
-      wert: null
-      text: Name unbekannt; in Q0001 nicht beschriftet.
-      belegstufe: erfunden
-      begruendung: Keine Angabe ohne Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: Twite
+      text: „Twite“ (Laß zu 1588), „Twiete“ (1605). Der Name gilt wahrscheinlich nur für den Südteil des
+        Features (heute Twiete); für den Nordteil ist kein Name belegt.
+      belegstufe: wahrscheinlich
+      begruendung: 'Am Bild geprüft ist nur der Beleg zu 1588 in Laß'' Erzählung von 1750; 1605 ist nur
+        OCR, am Bild zu prüfen. Ein Beleg nach dem Stichjahr fehlt im ausgewerteten Teil von Q0007 (eine
+        Nennung „Tuite“ im nicht ausgewerteten Anhang, Scan 288, ist ungeprüft). Die Gleichsetzung mit
+        diesem Feature ist eine Schlussfolgerung: Der Südteil entspricht der heutigen Twiete (Q0003),
+        und 1588 lag die Twite vom Kirchturm aus jenseits des Markts, was zu einer Gasse westlich des
+        Markts passt. Daher wahrscheinlich.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 70 (Scan 72)
+        aussage: '1588: Ein Seiltänzer fährt vom „Tralligwerck des Kirchthurms“ über den Markt „nach der
+          Twite“'
+      - id: Q0006
+        fundstelle: S. 79 (Scan 81)
+        aussage: '1605: Totschlag „in der Twiete“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: Name unbekannt; in Q0001 nicht beschriftet.
+        belegstufe: erfunden
+        begruendung: Keine Angabe ohne Quelle.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:

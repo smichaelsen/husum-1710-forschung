@@ -3,31 +3,109 @@ feature:
   typ: strasse
   name: Neustadt
   schema_version: 0.1
-  beschreibung: Straßenzug; der Name deutet auf eine Stadterweiterung.
+  beschreibung: Straßenzug und Stadtteil westlich des Schlosses, 1526 dem Flecken einverleibt (Q0006,
+    S. 42, nur OCR). Die Gärten der Anwohner stießen an den Schlossgarten (Q0008, S. 265, 285 f.). 1594
+    ist hier ein öffentlicher Brunnen („Soth“ mit „Sothseule“) genannt, 1606 14 Buden des Hoyerschen Freihauses
+    (Q0006, S. 72, 80). Hinter der Neustadt lag der Neue Kirchhof (PLA-0004).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Straßenzug „Neustadt“ besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 'Die Neustadt besteht im Stichjahr als bebauter Straßenzug westlich von Schloss und Schlossgarten:
+        1526 dem Flecken einverleibt, genannt 1594, 1606, 1651 (Q0001), 1713 (Durchzug) und 1753.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1594 und 1606 (Q0006), Kraffts Angabe zu 1572 (Q0005),
+        1713 (Q0007) und 1753 (Q0008); Q0001 beschriftet 1651 die Häuserzeile westlich des Schlosses.
+        Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität
+        über das Stichjahr belegt (Regel 9). Der Beleg von 1526 ist nur OCR, am Bild zu prüfen. Die Lage
+        westlich des Schlossgartens ergibt sich aus Q0001 und aus den angrenzenden Gärten (1753), nicht
+        nur aus dem heutigen Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 42 (Scan 44)
+        aussage: '1526: die „Neu-Stadt bey dem Grauen-Kloster“ wird dem Flecken einverleibt (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '1594: Schmied Hans Pauelsen „auf der Neustadt … auf der südersten Seite des Sothes“;
+          die „Sothseule“ darf nicht verrückt werden'
+      - id: Q0006
+        fundstelle: S. 80 (Scan 82)
+        aussage: '1606: Hoyersches Freihaus mit „14 Buden auf der Neustadt mit Hof und Garten“'
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 430–585, y 755–790
+        aussage: Beschriftung „Nweſtadt“ (Lesung unsicher) westlich des Schlossbezirks
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: 1572 werden die Gebeine vom Klosterkirchhof „an einen andern Ort auf der Neustadt“ gebracht
+      - id: Q0007
+        fundstelle: S. 46 (Scan 54)
+        aussage: '21. Mai 1713: die zweite Brigade der Gefangenen wird „die Neustadt hindurch geführet“'
+      - id: Q0008
+        fundstelle: S. 265 (Scan 293)
+        aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen,
+          mithin von dem Neustätter Thor bis an des Autoris dieser Samlung Haus“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Straßenzug „Neustadt“ besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Neustadt
-      text: Heutiger Name „Neustadt“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
-        zu klären
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: „Neustadt“ (1594, 1606, 1713), „Nweſtadt“ (Q0001, 1651, Lesung unsicher), „Neustatt“ (1753);
+        1526 „Neu-Stadt bey dem Grauen-Kloster“.
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1594 und 1606 (Q0006), Kraffts Angabe zu 1572 (Q0005),
+        1713 (Q0007) und 1753 (Q0008); Q0001 beschriftet 1651 die Häuserzeile westlich des Schlosses.
+        Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität
+        über das Stichjahr belegt (Regel 9). Der Beleg von 1526 ist nur OCR, am Bild zu prüfen. Die Lage
+        westlich des Schlossgartens ergibt sich aus Q0001 und aus den angrenzenden Gärten (1753), nicht
+        nur aus dem heutigen Namen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 42 (Scan 44)
+        aussage: '1526: die „Neu-Stadt bey dem Grauen-Kloster“ wird dem Flecken einverleibt (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '1594: Schmied Hans Pauelsen „auf der Neustadt … auf der südersten Seite des Sothes“;
+          die „Sothseule“ darf nicht verrückt werden'
+      - id: Q0006
+        fundstelle: S. 80 (Scan 82)
+        aussage: '1606: Hoyersches Freihaus mit „14 Buden auf der Neustadt mit Hof und Garten“'
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 430–585, y 755–790
+        aussage: Beschriftung „Nweſtadt“ (Lesung unsicher) westlich des Schlossbezirks
+      - id: Q0007
+        fundstelle: S. 46 (Scan 54)
+        aussage: '21. Mai 1713: die zweite Brigade der Gefangenen wird „die Neustadt hindurch geführet“'
+      - id: Q0008
+        fundstelle: S. 265 (Scan 293)
+        aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen,
+          mithin von dem Neustätter Thor bis an des Autoris dieser Samlung Haus“'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Neustadt
+        text: Heutiger Name „Neustadt“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
+          zu klären
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linie: null

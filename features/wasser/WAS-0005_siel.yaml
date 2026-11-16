@@ -1,21 +1,69 @@
 feature:
   id: WAS-0005
   typ: siel
-  name: Siel am Hafen
+  name: Stadtschleuse an der Au
   schema_version: 0.1
-  beschreibung: Siel- bzw. Schleusenbauwerk an der Mündung der Au. Q0001 (1651) zeigt kein beschriftetes
-    Siel; Kandidat ist das Bauwerk mit Bogenöffnung über der Au (siehe BRU-0001). Existenz offen.
+  beschreibung: Schleuse der Stadt an der Au oberhalb des Hafens, im Zug des Damms nach Rödemis. 1585
+    mit Flügel und Bollwerk genannt, 1610 vom Hochwasser weggerissen, 1624–1626 neu gebaut; 1750 und 1752
+    vorhanden (Q0006, S. 33 f., 68, 84, 93; Q0008, S. 4). Nach Laß lagen die Häuser am Bollwerk in der
+    Krämerstraße. Q0001 (1651) zeigt kein beschriftetes Siel; Kandidat ist das Bauwerk mit Bogenöffnung
+    über der Au (siehe BRU-0001).
   attribute:
     existenz_stichjahr:
-      wert: null
-      text: Ob im Stichjahr ein Siel oder eine Schleuse bestand, ist offen. Q0001 zeigt kein Bauwerk,
-        das als Siel beschriftet oder eindeutig als solches erkennbar wäre.
-      belegstufe: erfunden
-      begruendung: Kein Beleg. Der bisherige Wert true war nur funktional gefolgert (KI-Weltwissen). Q0001
-        zeigt an der Mündung der Au in das Hafenbecken ein Bauwerk mit Bogenöffnung (Pixel x 795–815,
-        y 1262–1292), dessen Funktion nicht bezeichnet ist; zwischen Kleykuhle und Hafen zeichnet Mejer
-        zudem keinen Deich, durch den ein Siel führen müsste. Deshalb null statt true.
-      quellen: []
+      wert: true
+      text: 'An der Au besteht im Stichjahr eine Schleuse der Stadt: Eine Schleuse mit Flügel und Bollwerk
+        ist 1585 genannt, 1610 weggerissen, 1624–1626 neu gebaut; Laß nennt sie 1750 „jetzo noch verhanden“
+        und 1752 „Stadts Schleuse“, durch die die Au in den Hafen läuft. Im Stichjahr steht demnach der
+        Neubau von 1624–1626 oder ein nicht überlieferter Nachfolger.'
+      belegstufe: gesichert
+      begruendung: 'Am Bild geprüft: 1585, 1610, 1624 (Q0006) vor dem Stichjahr; „jetzo noch“ (1750, Q0006)
+        und „Stadts Schleuse“ (1752, Q0008) danach. Belege vor und nach beiden Stichjahr-Kandidaten sind
+        am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Zwischen 1626
+        und 1750 berichten die ausgewerteten Quellen von keiner Zerstörung der Stadtschleuse. Die Stellen
+        von 1713 und 1718 (am Bild geprüft) nennen „Schleusen“ in der Mehrzahl und Arbeiten an „der Schleuse“;
+        ob damit die Stadtschleuse oder die Siele der Südermarsch (Rödemisser Siel) gemeint sind, ist
+        nicht eindeutig, sie tragen die Einstufung deshalb nicht. Q0001 beschriftet 1651 keine Schleuse;
+        der frühere Wert null beruhte allein darauf.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 68 (Scan 70)
+        aussage: '1585: Verkauf der Stelle „samt dem Bolwercke, so die Gemeine dem Tiefe zum besten machen
+          lassen“, vom „Schleussen-Flügel ins Osten biß an Claus Barm Bolwerck“, „lang 72 Fuß“, samt Platz
+          an der Gasse „von Peter Bartels Hauß biß an die Schleusse“; Fußnote k: die Häuser liegen „in
+          der Kramerstrasse“'
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
+          und Brückengerüst „auf Poggenberg“ werden weggerissen'
+      - id: Q0006
+        fundstelle: S. 93 (Scan 95)
+        aussage: '1624–1626: „zumahl in diesem Jahre die neue Schleusse 13000 Mk kostete“'
+      - id: Q0006
+        fundstelle: S. 101 (Scan 103)
+        aussage: „Die Erbauung einer neuen Schleusse in Anno 1624. so 4000 Rthlr. gekostet“
+      - id: Q0006
+        fundstelle: S. 33 f. (Scan 35/36)
+        aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+          da sie jetzo noch verhanden, geleget worden.“ Vorher lag eine Brücke über die Au „recht Süden
+          mittagwerts von der Hohlen-Gasse nach Rödemis“; nach dem Deichbruch 1483 wurde die „Auwer-Brücke
+          gegen Osten nach der Rödemisser Vor-Geest verleget“
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6), Fußnote d
+        aussage: '1752: „Das Wasser die Auwe genannt“ entspringt beim Treyaer Holz, läuft „durch den Mühlen
+          Teich … nach der Stadts Schleuse, machet an der Stadt einen ziemlichen Hafen aus, und ergiesset
+          sich endlich in den Hever-Stromm“'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '1. Febr. 1713: „Die Schweden liessen … die Schleusen öffnen und die gantze Süder-Marsch
+          unter Wasser setzen“; Gefecht „bey dem Rödemisser Siehl“'
+      - id: Q0007
+        fundstelle: S. 71 (Scan 79)
+        aussage: 'Aug. 1718: Schildwachen, „damit die Schleusen Arbeit nicht der Lundenberger Teich Arbeit
+          vorgezogen werden möchte“; am 19. Beginn „mit dem Kay-Teich bey der Schleuse“'
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (805, 1280)
+        aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens;
+          nicht als Schleuse beschriftet
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -32,6 +80,20 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: null
+        text: Ob im Stichjahr ein Siel oder eine Schleuse bestand, ist offen. Q0001 zeigt kein Bauwerk,
+          das als Siel beschriftet oder eindeutig als solches erkennbar wäre.
+        belegstufe: erfunden
+        begruendung: Kein Beleg. Der bisherige Wert true war nur funktional gefolgert (KI-Weltwissen).
+          Q0001 zeigt an der Mündung der Au in das Hafenbecken ein Bauwerk mit Bogenöffnung (Pixel x 795–815,
+          y 1262–1292), dessen Funktion nicht bezeichnet ist; zwischen Kleykuhle und Hafen zeichnet Mejer
+          zudem keinen Deich, durch den ein Siel führen müsste. Deshalb null statt true.
+        quellen: []
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         referenzpunkt: [503332.0, 6036487.8]
@@ -65,3 +127,108 @@ feature:
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
       unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
+    name_stichjahr:
+      wert: Stadts Schleuse
+      text: „Stadts Schleuse“ (1752); „Husumer Auen-Schleuse“ (Laß zu 1610); sonst nur „die Schleusse“.
+      belegstufe: wahrscheinlich
+      begruendung: Beide Benennungen sind am Bild geprüft, aber keine stammt aus der Zeit des Stichjahrs,
+        und sie weichen voneinander ab. Als Wert steht die jüngere (1752); höchstens wahrscheinlich (Regel
+        9).
+      quellen:
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6), Fußnote d
+        aussage: '1752: „Das Wasser die Auwe genannt“ entspringt beim Treyaer Holz, läuft „durch den Mühlen
+          Teich … nach der Stadts Schleuse, machet an der Stadt einen ziemlichen Hafen aus, und ergiesset
+          sich endlich in den Hever-Stromm“'
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
+          und Brückengerüst „auf Poggenberg“ werden weggerissen'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    ereignisse:
+      wert:
+      - jahr: 1484
+        art: bau
+        beschreibung: Damm nach Rödemis „samt der Brücken oder Schleusse“ angelegt
+      - jahr: 1585
+        art: verkauf
+        beschreibung: Stelle samt Bollwerk am Schleusenflügel an vier Nachbarn verkauft; Bollwerk 72 Fuß
+          lang
+      - jahr: 1610
+        art: zerstoerung
+        beschreibung: Hochwasser am 4. März reißt die „Husumer Auen-Schleuse“ mit dem Haus daneben weg
+      - jahr: 1624
+        art: neubau
+        beschreibung: neue Schleuse, Kosten 4000 Rthlr. bzw. 13000 Mk (1624–1626)
+      text: 'Baugeschichte bis zum Stichjahr. Das Bollwerk von 72 Fuß (1585) reichte vom Schleusenflügel
+        nach Osten; zwischen Gebäuden und Schleuse waren 24 Fuß frei zu lassen (diese Zahl nur OCR). Ob
+        Bollwerk und Maße nach der Zerstörung von 1610 und dem Neubau von 1624–1626 noch galten, ist nicht
+        belegt. Nach dem Stichjahr: 1713 öffnen die Schweden „die Schleusen“ und setzen die Südermarsch
+        unter Wasser; 1718 Arbeiten an „der Schleuse“; um 1750 Hauptreparatur der „Schleusen bey der Brücke“
+        (nur OCR). Fußmaße sind nicht umgerechnet; welcher Fuß gemeint ist, sagt Laß nicht.'
+      belegstufe: gesichert
+      begruendung: Alle vier Einträge sind in Q0006 am Bild geprüft. Das Attribut hält datierte Ereignisse
+        fest, keinen Zustand im Stichjahr; die Stufe bezieht sich auf die Ereignisse. Die Angaben zu 1713,
+        1718 und um 1750 stehen nur im Text, weil sie nach dem Stichjahr liegen und ihr Bezug auf die
+        Stadtschleuse nicht sicher ist.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 33 f. (Scan 35/36)
+        aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+          da sie jetzo noch verhanden, geleget worden.“ Vorher lag eine Brücke über die Au „recht Süden
+          mittagwerts von der Hohlen-Gasse nach Rödemis“; nach dem Deichbruch 1483 wurde die „Auwer-Brücke
+          gegen Osten nach der Rödemisser Vor-Geest verleget“
+      - id: Q0006
+        fundstelle: S. 68 (Scan 70)
+        aussage: '1585: Verkauf der Stelle „samt dem Bolwercke, so die Gemeine dem Tiefe zum besten machen
+          lassen“, vom „Schleussen-Flügel ins Osten biß an Claus Barm Bolwerck“, „lang 72 Fuß“, samt Platz
+          an der Gasse „von Peter Bartels Hauß biß an die Schleusse“; Fußnote k: die Häuser liegen „in
+          der Kramerstrasse“'
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
+          und Brückengerüst „auf Poggenberg“ werden weggerissen'
+      - id: Q0006
+        fundstelle: S. 93 (Scan 95)
+        aussage: '1624–1626: „zumahl in diesem Jahre die neue Schleusse 13000 Mk kostete“'
+      - id: Q0006
+        fundstelle: S. 101 (Scan 103)
+        aussage: „Die Erbauung einer neuen Schleusse in Anno 1624. so 4000 Rthlr. gekostet“
+      - id: Q0006
+        fundstelle: S. 91 (Scan 93)
+        aussage: '1624: zehn Eichen „zu ihrer Schleussen-Bau“ geschenkt (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '1. Febr. 1713: „Die Schweden liessen … die Schleusen öffnen und die gantze Süder-Marsch
+          unter Wasser setzen“; Gefecht „bey dem Rödemisser Siehl“'
+      - id: Q0007
+        fundstelle: S. 71 (Scan 79)
+        aussage: 'Aug. 1718: Schildwachen, „damit die Schleusen Arbeit nicht der Lundenberger Teich Arbeit
+          vorgezogen werden möchte“; am 19. Beginn „mit dem Kay-Teich bey der Schleuse“'
+      - id: Q0007
+        fundstelle: S. 69 (Scan 77)
+        aussage: '4./5. Juli 1718: „der Neue-Siehl bey Rödemis in completen Stande gebracht“'
+      - id: Q0007
+        fundstelle: Scan 221
+        aussage: 'Um 1750: „Haupt Reparation der Schleusen bey der Brücke“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 93 (Scan 95) gegen S. 101 (Scan 103)
+        aussage: 'Kosten der neuen Schleuse: „13000 Mk“ (S. 93, im Zusammenhang der Jahre 1624–1626) und
+          „4000 Rthlr.“ für die Erbauung „in Anno 1624“ (S. 101)'
+        wert:
+          kosten_mk: 13000
+          kosten_rthlr: 4000
+        bewertung: Innerer Widerspruch der Quelle oder zwei Angaben in verschiedener Währung; das Jahr
+          der ersten Angabe ist aus dem Zusammenhang nicht sicher. Beide Werte sind festgehalten, keiner
+          wird bevorzugt.
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie: []

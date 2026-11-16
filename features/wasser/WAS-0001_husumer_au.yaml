@@ -3,15 +3,21 @@ feature:
   typ: fluss
   name: Husumer Au
   schema_version: 0.1
-  beschreibung: Kleiner Fluss. Nach Q0001 (1651) kommt die „Huſumer awe“ aus dem Mühlenteich im Osten,
-    fließt südlich an der Stadt vorbei durch eine Niederung und mündet am Ostende des Hafenbeckens.
+  beschreibung: 'Kleiner Fluss. Nach Q0001 (1651) kommt die „Huſumer awe“ aus dem Mühlenteich im Osten,
+    fließt südlich an der Stadt vorbei durch eine Niederung und mündet am Ostende des Hafenbeckens; ebenso
+    Laß 1752: Mühlenteich, Wassermühle, Stadtschleuse, Hafen, Heverstrom (Q0008, S. 4). Ausgekleit 1597
+    und wieder 1726 (Q0006, S. 73; Q0007, S. 93).'
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Au fließt 1651 südlich an der Stadt vorbei und vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Die Au fließt im Stichjahr südlich an der Stadt vorbei: belegt 1610, 1643, 1651 (Q0001),
+        1722, 1726 und 1752. Im Stichjahr ist sie seit Langem nicht geräumt: Ausgekleit wurde sie 1597
+        und erst wieder 1726.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft sind die Belege von 1610 und 1643 (Q0006), 1722 und 1726 (Q0007) und
+        1752 (Q0008); Q0001 zeigt den Lauf 1651. Belege vor und nach beiden Stichjahr-Kandidaten sind
+        am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Die Auskleiung
+        von 1597 ist nur OCR, am Bild zu prüfen.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 816–1415, y 1275–1482
@@ -23,6 +29,27 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 1825–2095, y 1450–1475
         aussage: Beschriftung „Huſumer awe“
+      - id: Q0006
+        fundstelle: S. 73 (Scan 75)
+        aussage: '1597: „die krumme Bucht in der Husumer Aue ausgekleiet“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Hochwasser reißt die „Husumer Auen-Schleuse“ weg'
+      - id: Q0006
+        fundstelle: S. 110 (Scan 112)
+        aussage: '1643: Bitte, die Au zwischen Schobüll und Simonsberg nie zu überdeichen'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: seltsame Fische „alhier in der Aue“'
+      - id: Q0007
+        fundstelle: S. 93 (Scan 101)
+        aussage: '1726: „Die Husumer Aue ist in diesem Jahre ausgekleyet. Der Anfang geschahe auf der
+          Süderste Seite / dann auf der Norder-Seiten“, fertig um Pfingsten'
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6), Fußnote d
+        aussage: '1752: „Das Wasser die Auwe genannt“ entspringt beim Treyaer Holz, läuft „durch den Mühlen
+          Teich … nach der Stadts Schleuse, machet an der Stadt einen ziemlichen Hafen aus, und ergiesset
+          sich endlich in den Hever-Stromm“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -38,6 +65,27 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: Die Au fließt 1651 südlich an der Stadt vorbei und vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 816–1415, y 1275–1482
+          aussage: Husumer awe, Mittellinie vom Bauwerk am Ostende des Hafenbeckens bis zum Graben bei
+            x 1410
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 1415–2440, y 1340–1545
+          aussage: Husumer awe, Mittellinie vom Graben bei x 1410 bis zur Wassermühle am Mühlendamm
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 1825–2095, y 1450–1475
+          aussage: Beschriftung „Huſumer awe“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
@@ -136,3 +184,39 @@ feature:
       widersprueche: []
       historie: []
       unsicherheit: ±8 m
+    name_stichjahr:
+      wert: Husumer Aue
+      text: „Husumer Aue“ (1726), „Huſumer awe“ (Q0001, 1651), „Aue“ (1722), „Auwe“ (1752). Nicht zu verwechseln
+        mit der „Husumer alten Aue“, die Laß 1752 als früheren Lauf der Milda in der Südermarsch nennt.
+      belegstufe: gesichert
+      begruendung: Der Name ist vor dem Stichjahr (1610 „Husumer Auen-Schleuse“, am Bild geprüft; 1651
+        in Q0001) und danach (1726, am Bild geprüft) belegt. Belege vor und nach beiden Stichjahr-Kandidaten
+        sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Als Wert
+        steht die Schreibung von 1726.
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 1825–2095, y 1450–1475
+        aussage: Beschriftung „Huſumer awe“
+      - id: Q0006
+        fundstelle: S. 84 (Scan 86)
+        aussage: '4. März 1610: Hochwasser reißt die „Husumer Auen-Schleuse“ weg'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: seltsame Fische „alhier in der Aue“'
+      - id: Q0007
+        fundstelle: S. 93 (Scan 101)
+        aussage: '1726: „Die Husumer Aue ist in diesem Jahre ausgekleyet. Der Anfang geschahe auf der
+          Süderste Seite / dann auf der Norder-Seiten“, fertig um Pfingsten'
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6), Fußnote d
+        aussage: '1752: „Das Wasser die Auwe genannt“ entspringt beim Treyaer Holz, läuft „durch den Mühlen
+          Teich … nach der Stadts Schleuse, machet an der Stadt einen ziemlichen Hafen aus, und ergiesset
+          sich endlich in den Hever-Stromm“'
+      - id: Q0008
+        fundstelle: S. 64 (Scan 74)
+        aussage: '1752: „Husumer alte Aue“ als früherer Lauf der Milda in der Südermarsch'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

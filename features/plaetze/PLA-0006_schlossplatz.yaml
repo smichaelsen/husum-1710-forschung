@@ -1,0 +1,77 @@
+feature:
+  id: PLA-0006
+  typ: platz
+  name: Schloßplatz
+  schema_version: 0.1
+  beschreibung: Freie Fläche vor dem Schloss, 1754 als „Schloß-Platz“ Aufstellungsort einer Bürgerkompanie
+    (Q0008, Scan 300). Für die Zeit des Stichjahrs nur mittelbar belegt. Zum Schloss siehe GEB-0002, zum
+    Garten GEL-0001.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Vor dem Schloss liegt eine offene Fläche; als „Schloß-Platz“ 1754 genannt, als Ort von Verhandlungen
+        unter freiem Himmel 1720.
+      belegstufe: wahrscheinlich
+      begruendung: Der Name „Schloß-Platz“ ist erst 1754 belegt (am Bild geprüft; um 1750 nur OCR, am
+        Bild zu prüfen), also Jahrzehnte nach beiden Kandidatenjahren. Dass es vor dem Schloss schon früher
+        eine offene Fläche gab, legen die Verhandlung unter freiem Himmel 1720 (am Bild geprüft) und der
+        Vorplatz mit dem Herrenstall von 1646 (nur OCR, am Bild zu prüfen) nahe. Ohne Beleg aus der Zeit
+        des Stichjahrs höchstens wahrscheinlich (Regel 9). Der Schlossumbau von 1753 kann den Platz verändert
+        haben.
+      quellen:
+      - id: Q0008
+        fundstelle: S. „262“ (Scan 300)
+        aussage: '20. Juni 1754: Zwei Kompanien stehen „bey dem Norder-Thor, die 3te aber also auf dem
+          Schloß-Platz postiret“'
+      - id: Q0007
+        fundstelle: S. 77 (Scan 85)
+        aussage: '1720: Urteilsverkündung „aufm Schloß vor des Amt-Inspectors Jessens logis“, Tisch „unter
+          dem freyen Himmel“'
+      - id: Q0007
+        fundstelle: Scan 221
+        aussage: 'Um 1750: „Amt-Hauß“ und „Schloß-Platz“ bei einem Königsbesuch (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 35 (Scan 37)
+        aussage: Vorplatz der früheren Klosteranlage, auf dem 1646 der „füderste Herrenstall“ stand (nur
+          OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Schloß-Platz
+      text: „Schloß-Platz“ (1754). Ob der Name schon im Stichjahr galt, ist offen.
+      belegstufe: wahrscheinlich
+      begruendung: Der Name „Schloß-Platz“ ist erst 1754 belegt (am Bild geprüft; um 1750 nur OCR, am
+        Bild zu prüfen), also Jahrzehnte nach beiden Kandidatenjahren. Dass es vor dem Schloss schon früher
+        eine offene Fläche gab, legen die Verhandlung unter freiem Himmel 1720 (am Bild geprüft) und der
+        Vorplatz mit dem Herrenstall von 1646 (nur OCR, am Bild zu prüfen) nahe. Ohne Beleg aus der Zeit
+        des Stichjahrs höchstens wahrscheinlich (Regel 9). Der Schlossumbau von 1753 kann den Platz verändert
+        haben.
+      quellen:
+      - id: Q0008
+        fundstelle: S. „262“ (Scan 300)
+        aussage: '20. Juni 1754: Zwei Kompanien stehen „bey dem Norder-Thor, die 3te aber also auf dem
+          Schloß-Platz postiret“'
+      - id: Q0007
+        fundstelle: Scan 221
+        aussage: 'Um 1750: „Amt-Hauß“ und „Schloß-Platz“ bei einem Königsbesuch (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: beim Schloss (GEB-0002); genaue Lage und Ausdehnung nicht belegt
+      text: Keine Geometrie. Die Quellen sagen nicht, auf welcher Seite des Schlosses der Platz lag.
+      belegstufe: erfunden
+      begruendung: Keine Angabe ohne Quelle (Regel 6).
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

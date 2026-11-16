@@ -3,20 +3,40 @@ feature:
   typ: garten
   name: Schlossgarten
   schema_version: 0.1
-  beschreibung: Garten beim Schloss. Q0001 (1651) zeigt einen eingefriedeten, regelmäßig in Quartiere
-    geteilten Garten, der das Graben-Quadrat im Norden, Osten und Süden umgibt.
+  beschreibung: Herrschaftlicher Garten beim Schloss. Q0001 (1651) zeigt einen eingefriedeten, regelmäßig
+    in Quartiere geteilten Garten, der das Graben-Quadrat im Norden, Osten und Süden umgibt. An der Westseite
+    grenzt er mit einem Plankwerk an die Gärten der Bürger auf der Neustadt (Q0008, S. 265, 285 f.).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 1651 gehört ein großer Garten zum Schloss, vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Der herrschaftliche Garten beim Schloss besteht im Stichjahr: 1651 gezeichnet (Q0001), im
+        Schreiben vom 4. April 1712 mit Rückblick auf frühere Zeit genannt, 1753 als „Herrschaftlicher
+        Garten“.'
+      belegstufe: gesichert
+      begruendung: Q0001 zeigt den Garten 1651; das Schreiben von 1712 und die Stellen von 1753 (Q0008)
+        sind am Bild geprüft. Das Schreiben blickt mit „vorhin“ und „vormahls“ auf die Zeit vor 1712 zurück.
+        Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität
+        über das Stichjahr belegt (Regel 9).
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 682–1020, y 548–897
         aussage: eingefriedeter, in Quartiere geteilter Garten nördlich, östlich und südlich des Graben-Quadrats
           (ohne Graben und Vorhof)
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: 'Schreiben vom 4. April 1712 an Amtmann Henning Friedrich von Bassewiz: „Reparation um
+          dortigem Garten seyenden Plankwerks“; die anwohnenden Bürger können nicht bestreiten, „daß sie
+          vorhin, die Einfriedigung, auf 4 Fuß hoch halten müssen … obgleich das Plankwerk nachhero auf
+          8 Fuß verhöhet“; sie behaupten, „vormahls 18 Fuß von ihren Garten-Grund zum Herrschaftl. Garten
+          gegeben“ zu haben'
+      - id: Q0008
+        fundstelle: S. 265 (Scan 293)
+        aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen“,
+          müssen ein Plankwerk von 8 Fuß Höhe zur Hälfte unterhalten'
+      - id: Q0008
+        fundstelle: S. 285 (Scan 313)
+        aussage: 'Kaufvertrag über das Amthaus, 18. Juni 1753: „die ganze Wester-Seite, nemlich zwischen
+          dem bisherigen Herrschaftl. und der auf der Neustadt wohnenden Bürger Garten“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -32,6 +52,21 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: 1651 gehört ein großer Garten zum Schloss, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 682–1020, y 548–897
+          aussage: eingefriedeter, in Quartiere geteilter Garten nördlich, östlich und südlich des Graben-Quadrats
+            (ohne Graben und Vorhof)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         flaeche:
@@ -126,3 +161,78 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+    einfriedung:
+      wert:
+        art: Plankwerk
+        seite: Westseite, gegen die Gärten der Bürger auf der Neustadt
+        hoehe_fuss: null
+      text: 'An der Westseite trennt ein Plankwerk den Schlossgarten von den Gärten der Bürger auf der
+        Neustadt; die Anwohner müssen es zur Hälfte unterhalten. Die Höhe im Stichjahr ist nicht bestimmbar:
+        „vorhin“ 4 Fuß, im April 1712 bereits auf 8 Fuß erhöht; wann erhöht wurde, sagt das Schreiben
+        nicht. Die Behauptung der Bürger, sie hätten früher 18 Fuß Gartengrund an den herrschaftlichen
+        Garten abgetreten, ist nach dem Schreiben unbelegt. Q0001 zeigt 1651 im Norden des Gartens einen
+        Zaun oder eine Hecke mit Torbau.'
+      belegstufe: gesichert
+      begruendung: 'Das Plankwerk an der Grenze zur Neustadt ist im Schreiben vom 4. April 1712 für die
+        Zeit davor („vorhin“) und für 1712 sowie 1753 belegt, alles am Bild geprüft (Q0008); die Westseite
+        nennt der Kaufvertrag von 1753. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
+        geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Gesichert ist das Plankwerk,
+        nicht seine Höhe: Sie bleibt null, weil die Erhöhung von 4 auf 8 Fuß nicht datiert ist; beide
+        Werte stehen als Alternativen. Zwischen den Kandidatenjahren kann hier ein Unterschied liegen
+        (früheres Jahr eher 4, späteres eher 8 Fuß), belegt ist er nicht. Fußmaße nicht umgerechnet.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: 'Schreiben vom 4. April 1712 an Amtmann Henning Friedrich von Bassewiz: „Reparation um
+          dortigem Garten seyenden Plankwerks“; die anwohnenden Bürger können nicht bestreiten, „daß sie
+          vorhin, die Einfriedigung, auf 4 Fuß hoch halten müssen … obgleich das Plankwerk nachhero auf
+          8 Fuß verhöhet“; sie behaupten, „vormahls 18 Fuß von ihren Garten-Grund zum Herrschaftl. Garten
+          gegeben“ zu haben'
+      - id: Q0008
+        fundstelle: S. 265 (Scan 293)
+        aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen“,
+          müssen ein Plankwerk von 8 Fuß Höhe zur Hälfte unterhalten'
+      - id: Q0008
+        fundstelle: S. 285 (Scan 313)
+        aussage: 'Kaufvertrag über das Amthaus, 18. Juni 1753: „die ganze Wester-Seite, nemlich zwischen
+          dem bisherigen Herrschaftl. und der auf der Neustadt wohnenden Bürger Garten“'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert:
+          hoehe_fuss: 4
+        text: Höhe vor der Erhöhung („vorhin“).
+        belegstufe: wahrscheinlich
+        begruendung: Im Schreiben von 1712 als früherer Zustand genannt; Zeitpunkt der Erhöhung unbekannt.
+        quellen:
+        - id: Q0008
+          fundstelle: S. 285–286 (Scan 313–314)
+          aussage: 'Schreiben vom 4. April 1712 an Amtmann Henning Friedrich von Bassewiz: „Reparation
+            um dortigem Garten seyenden Plankwerks“; die anwohnenden Bürger können nicht bestreiten, „daß
+            sie vorhin, die Einfriedigung, auf 4 Fuß hoch halten müssen … obgleich das Plankwerk nachhero
+            auf 8 Fuß verhöhet“; sie behaupten, „vormahls 18 Fuß von ihren Garten-Grund zum Herrschaftl.
+            Garten gegeben“ zu haben'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      - wert:
+          hoehe_fuss: 8
+        text: Höhe nach der Erhöhung, belegt für April 1712 und 1753.
+        belegstufe: wahrscheinlich
+        begruendung: Im April 1712 schon erhöht; gilt für das Stichjahr nur, wenn die Erhöhung davor lag.
+        quellen:
+        - id: Q0008
+          fundstelle: S. 285–286 (Scan 313–314)
+          aussage: 'Schreiben vom 4. April 1712 an Amtmann Henning Friedrich von Bassewiz: „Reparation
+            um dortigem Garten seyenden Plankwerks“; die anwohnenden Bürger können nicht bestreiten, „daß
+            sie vorhin, die Einfriedigung, auf 4 Fuß hoch halten müssen … obgleich das Plankwerk nachhero
+            auf 8 Fuß verhöhet“; sie behaupten, „vormahls 18 Fuß von ihren Garten-Grund zum Herrschaftl.
+            Garten gegeben“ zu haben'
+        - id: Q0008
+          fundstelle: S. 265 (Scan 293)
+          aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen“,
+            müssen ein Plankwerk von 8 Fuß Höhe zur Hälfte unterhalten'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
