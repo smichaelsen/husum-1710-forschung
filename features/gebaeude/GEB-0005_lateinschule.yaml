@@ -4,20 +4,58 @@ feature:
   name: Lateinschule (Gelehrtenschule)
   modell: landmarke
   schema_version: 0.1
-  beschreibung: Gelehrtenschule der Stadt, in der Reformationszeit gegründet.
+  beschreibung: 'Stadtschule (Lateinschule): Schulgebäude um 1531 aus dem Material des Grauen Klosters
+    gebaut (Q0005, Q0006), fünf Klassen; der Kantor wohnt „auf der Schule“. Lage nicht belegt.'
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Gelehrtenschule besteht im Stichjahr. Ob sie in einem eigenen Gebäude untergebracht ist,
-        ist offen.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 'Die Stadtschule besteht im Stichjahr in einem eigenen Schulgebäude: Es wurde um 1531 gebaut;
+        1717 und 1718 wohnt der Kantor „auf der Schule“. Rektor ist von 1688 bis 1712 Christianus Prætorius;
+        1710 schützt der Rat die „ordentliche Stadt-Schule“ gegen Klippschulen.'
+      belegstufe: gesichert
+      begruendung: Bau um 1531 (Q0005 S. 321; Q0006 S. 95) und Schulgebäude 1717/1718 (Q0007 S. 65, S.
+        69) sind am Bild geprüft und klammern 1700 und 1710 ein; der Schulbetrieb ist für beide Jahre
+        durch die Amtszeit des Rektors (Q0005 S. 339) und für 1710 direkt (Q0007 S. 23) am Bild belegt.
+        Ob das Gebäude von 1531 im Stichjahr unverändert steht, sagt keine Quelle.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 321 (Scan 357)
+        aussage: Aus dem Material des abgebrochenen Grauen Klosters „ward daraus um die Zeit, da das Gast-Haus
+          1531. aufgebauet worden, auch zugleich die Schule erbauet“ (am Bild geprüft)
+      - id: Q0006
+        fundstelle: S. 95 (Scan 97)
+        aussage: „Circa 1531 wurde das hiesige Schul-Gebäude aufgeführet“ (am Bild geprüft)
+      - id: Q0005
+        fundstelle: S. 339 (Scan 375)
+        aussage: Christianus Prætorius „zum Rectorat hieselbst Anno 1688. vociret“; „Er starb endlich
+          1712., nachdem er 24. Jahr das Rectorat verwaltet.“ (am Bild geprüft)
+      - id: Q0007
+        fundstelle: S. 23–24 (Scan 31–32)
+        aussage: 'Befehl des Rats vom 5. Sept. 1710: Verbot der „Klip-Schulen“ zum Schutz der „ordentlichen
+          Stadt-Schule“, auch „grose Stadts-Schule“ (Scan 31 am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 65–66 (Scan 73–74)
+        aussage: '1717: dem Cantor 10 Rthlr. „zur Reparation seiner Wohn-Stube auf der Schulen“ (Scan
+          73 am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 69 (Scan 77)
+        aussage: '1718: Cantor Heinsius stirbt „auf seiner Cammer auf der Schule“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Gelehrtenschule besteht im Stichjahr. Ob sie in einem eigenen Gebäude untergebracht
+          ist, ist offen.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
     lage:
       wert: null
       text: Lage unbekannt.
@@ -28,5 +66,113 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    bauzeit:
+      wert:
+        baujahr_circa: 1531
+        baumaterial_herkunft: Material des abgebrochenen Grauen Klosters
+      text: Aus dem Material des abgebrochenen Grauen Klosters „ward daraus um die Zeit, da das Gast-Haus
+        1531. aufgebauet worden, auch zugleich die Schule erbauet“ (Krafft); „Circa 1531 wurde das hiesige
+        Schul-Gebäude aufgeführet“ (Laß). 1533 schenkt Christian III. der Schule 1100 Mk.
+      belegstufe: gesichert
+      begruendung: Zwei übereinstimmende Stellen, beide am Bild geprüft (die OCR von Q0005 liest falsch
+        1535). Zur Geltung für das Stichjahr siehe existenz_stichjahr.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 321 (Scan 357)
+        aussage: Aus dem Material des abgebrochenen Grauen Klosters „ward daraus um die Zeit, da das Gast-Haus
+          1531. aufgebauet worden, auch zugleich die Schule erbauet“ (am Bild geprüft)
+      - id: Q0006
+        fundstelle: S. 95 (Scan 97)
+        aussage: „Circa 1531 wurde das hiesige Schul-Gebäude aufgeführet“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    klassen:
+      wert:
+        klassen: 5
+        schulkollegen: 5
+      text: Seit der neuen Schulfundation Herzog Friedrichs vom 8. Oktober 1632 hat die Schule fünf Schulkollegen
+        und ebenso viele Klassen; 1722 werden „5 Classen“ genannt. Die fünf Stellen (Rektor, Konrektor,
+        Subrektor, Kantor, Schreib- und Rechenmeister) sind für 1700 und 1710 namentlich besetzt.
+      belegstufe: wahrscheinlich
+      begruendung: „5 Classen“ ist für 1722 am Bild geprüft (Q0007 S. 85). Die Fundation von 1632 steht
+        auf Q0005 S. 321–322, wovon nur Scan 357 am Bild geprüft ist. Die fünf Kollegen sind für beide
+        Stichjahr-Kandidaten bei Krafft überwiegend am Bild belegt (Q0005 S. 339–365). Für die Klassenzahl
+        im Stichjahr selbst fehlt ein direkter Beleg, daher wahrscheinlich.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 321–322 (Scan 357–358)
+        aussage: Neue Schulfundation Herzog Friedrichs vom 8. Okt. 1632; seitdem fünf Schulkollegen und
+          ebenso viele Klassen (Scan 357 am Bild geprüft)
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Schule mit „5 Classen“ (am Bild geprüft)'
+      - id: Q0005
+        fundstelle: S. 339–365 (Scan 375–401)
+        aussage: Rektor Prætorius 1688–1712; Konrektor Kistener 1669–1705, Bendel ab 1706; Subrektor Ebio
+          1674–1704/05, Brodersen ab 1704; Kantor Steinbrecher 1687–1702, Laurentius 1702–1712; Schreib-
+          und Rechenmeister Petersen 1697–1722 (Scan 375, 386, 389, 393, 397, 401 am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    kantorwohnung:
+      wert:
+        vorhanden: true
+        ort: auf der Schule
+      text: 'Der Kantor wohnt im Schulgebäude: 1717 erhält er 10 Rthlr. „zur Reparation seiner Wohn-Stube
+        auf der Schulen“, 1718 stirbt Cantor Heinsius „auf seiner Cammer auf der Schule“. Laß schreibt
+        1750, die früheren Kantoren hätten „auf der Schule gewohnet: so nicht mehr geschicht“. Rektor
+        und Konrektor haben 1750 freie Häuser, Subrektor und Kantor nicht; 1705 erhält der abgehende Konrektor
+        Kistener „ein freyes Haus“.'
+      belegstufe: wahrscheinlich
+      begruendung: 1717 und 1718 am Bild geprüft, aber nach dem Stichjahr. Dass es vorher schon so war,
+        sagt nur Q0006 S. 96, Fußnote r (nur OCR, am Bild zu prüfen).
+      quellen:
+      - id: Q0007
+        fundstelle: S. 65–66 (Scan 73–74)
+        aussage: '1717: dem Cantor 10 Rthlr. „zur Reparation seiner Wohn-Stube auf der Schulen“ (Scan
+          73 am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 69 (Scan 77)
+        aussage: '1718: Cantor Heinsius stirbt „auf seiner Cammer auf der Schule“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 96 (Scan 98)
+        aussage: '„Die Herren Rector & Conrector haben freye Häuser. Die Herren Subrector & Cantor nicht“
+          (am Bild geprüft); Fußnote r: Die früheren Kantoren haben „auf der Schule gewohnet: so nicht
+          mehr geschicht“ (nur OCR)'
+      - id: Q0005
+        fundstelle: S. 350 (Scan 386)
+        aussage: '1705: Kistener nimmt seine Dimission, „da ihm, nebst einem freyen Haus, ein gewisses
+          an Geld jährlich gereichet ward“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Stadt-Schule
+      text: Der Rat nennt sie 1710 die „ordentliche Stadt-Schule“ und „grose Stadts-Schule“; Laß schreibt
+        um 1750 „Stadts-Schule“, „Latein. Schule“ und „Lycaeum“.
+      belegstufe: wahrscheinlich
+      begruendung: Für 1710 am Bild geprüft (Q0007 S. 23, Scan 31). Für das Stichjahr aus projekt.yaml
+        (derzeit 1700) fehlt ein Beleg im Wortlaut, daher wahrscheinlich; bei Stichjahr 1710 wäre die
+        Bezeichnung direkt belegt.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 23–24 (Scan 31–32)
+        aussage: 'Befehl des Rats vom 5. Sept. 1710: Verbot der „Klip-Schulen“ zum Schutz der „ordentlichen
+          Stadt-Schule“, auch „grose Stadts-Schule“ (Scan 31 am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 17, Fußnote (Scan 27)
+        aussage: „Stadts-Schule“, „Latein. Schule“, „Lycaeum“ mit Rector und vier Kollegen (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

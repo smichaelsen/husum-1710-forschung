@@ -1,0 +1,60 @@
+feature:
+  id: GEB-0313
+  typ: schuetzenhof
+  name: Schützenhof
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Schützenhof an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs „mitten im Flecken“
+    (Q0006, Zustand 1750). Bestand im Stichjahr ist eine Annahme.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Laß schreibt 1750, der „Schützen Hof“ stehe an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+        „mitten im Flecken“. Wann der Schützenhof gebaut wurde, sagt er nicht; dass er im Stichjahr steht,
+        ist eine Annahme.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Eine Schützengilde nennt Laß für 1586 und 1619 (Q0006, im Exzerpt ohne
+        Fundstelle und nur OCR), den Schützenhof für 1750 (am Bild geprüft). Zwischen 1561 und 1750 fehlt
+        jeder Beleg für das Gebäude; der Abstand zum Stichjahr beträgt 40 bis 50 Jahre. Das reicht nicht
+        für wahrscheinlich.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 61 f. (Scan 63/64)
+        aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+          „mitten im Flecken“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: „mitten im Flecken“, an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+      text: Wo der Kirchen-Ziegelhof lag, sagt Laß nur mit „mitten im Flecken“. Der Mönchen-Ziegelhof
+        lag „besüden dem Munkenweg“, der Wester-Ziegelhof in der Westerende; beide helfen nicht weiter.
+      belegstufe: historisch_erfunden
+      begruendung: Zustand 1750 (am Bild geprüft); für das Stichjahr gilt die Lage nur unter der Annahme,
+        dass der Schützenhof schon stand.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 61 f. (Scan 63/64)
+        aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+          „mitten im Flecken“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

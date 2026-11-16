@@ -1,0 +1,108 @@
+feature:
+  id: GEB-0305
+  typ: stadttor
+  name: Norder Thor
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Stadttor bei der Osterende am Ausgang der Norderstraße; mit Namen erstmals 1712 genannt
+    (Q0007). Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends
+        verschlossen, Schlüssel bei Magistratspersonen) belegt. Mit Namen erscheint das Norder Tor 1712
+        („3 Galgen bey dem Norder- Oster- und Südersten Thor“), 1725 (Brand „bey dem Norder Thor“) und
+        1754.
+      belegstufe: wahrscheinlich
+      begruendung: Tore allgemein sind für 1700 (nur OCR) und 1711 (am Bild geprüft) belegt. Das Norder
+        Tor ist mit Namen erst 1712 belegt (am Bild geprüft), zwei Jahre nach dem späteren Stichjahr-Kandidaten.
+        Dass es 1700 und 1710 schon stand, ist sehr plausibel, aber nicht direkt belegt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 146 (Scan 148)
+        aussage: '1700: „Ein jeder Bürger muste in Person die Wachen bey den Thoren abwarten.“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: „Die zum Anfang dieses Jahrs eingenommene 3 Galgen bey dem Norder- Oster- und
+          Südersten Thor / wurden wieder aufgerichtet“; Bürgerwache „bey den Thoren auch den Schlagbäumen“
+          (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 91 (Scan 99)
+        aussage: '4. Okt. 1725: „Der Brand fing um 2½ Uhr Nachmittags bey dem Norder Thor (1696 brannten
+          9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“, in der Oster-Ende
+          (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. „262“ (Scan 300)
+        aussage: '20. Juni 1754: Der König zieht „durch die Norder-Strasse nach dem hiesigen Schloß hinauf“;
+          zwei Kompanien stehen „bey dem Norder-Thor“, die dritte „auf dem Schloß-Platz“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: bei der Osterende, am östlichen Ausgang der Norderstraße
+      text: 1725 beginnt ein Brand in der Oster-Ende „bey dem Norder Thor … auf der Süderseite“; Laß verweist
+        auf den Brand von 1696 „auf dieser Gegend“, den er im ersten Band „in der Norderstrasse“ ansetzt.
+        1754 zieht der König „durch die Norder-Strasse nach dem hiesigen Schloß hinauf“, zwei Kompanien
+        stehen „bey dem Norder-Thor“. 1752 liegt die Borkmühle „vor dem Husumer Norder-Thor“. Das Tor
+        liegt demnach am östlichen Ende der Norderstraße bei der Osterende (STR-0003, STR-0009), nicht
+        an der Nordseite der Stadt beim Schloss. Das ist ein Schluss des Bearbeiters und an einer Karte
+        zu prüfen.
+      belegstufe: wahrscheinlich
+      begruendung: Stellen am Bild geprüft, aber für 1725, 1752 und 1754; die Lage ist aus mehreren Angaben
+        erschlossen, nicht wörtlich belegt. Q0006 S. 143 nur OCR.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 91 (Scan 99)
+        aussage: '4. Okt. 1725: „Der Brand fing um 2½ Uhr Nachmittags bey dem Norder Thor (1696 brannten
+          9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“, in der Oster-Ende
+          (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 143 (Scan 145)
+        aussage: '1696: „starcke Feuers-Brunst in der Norderstrasse“, 9 Häuser und 13 Ställe abgebrannt
+          (nur OCR)'
+      - id: Q0008
+        fundstelle: S. „262“ (Scan 300)
+        aussage: '20. Juni 1754: Der König zieht „durch die Norder-Strasse nach dem hiesigen Schloß hinauf“;
+          zwei Kompanien stehen „bey dem Norder-Thor“, die dritte „auf dem Schloß-Platz“ (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 63–64 (Scan 73–74)
+        aussage: '1752: „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
+        abgeliefert werden, sie also Torflügel haben. Schlagbäume „bey allen Thoren“ (1712) und Galgen
+        vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten und gehören nicht ins Modell. Eine
+        Stadtmauer oder Wälle nennt Laß nirgends.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

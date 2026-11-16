@@ -1,0 +1,126 @@
+feature:
+  id: GEB-0314
+  typ: herrschaftliches_haus
+  name: Herrschaftliches Haus am Markt (östlich des Rathauses)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Haus am Markt zwischen dem Rathaus im Westen und dem Wandmacherschen Haus im Osten, mit
+    Wohnkellern, Ställen, Höfen und Garten, 1740 „vormals“ herrschaftlich (Q0007); 1661 ein „Herrschaftl.
+    Haus“ (Q0006).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Eine Urkunde von 1740 nennt das vormals herrschaftliche Haus „am Marckte zwischen dem Rath
+        Hause an der Wester- und dem Wandmacherschen Hause an der Oster-Seite“ mit einer Besitzfolge seit
+        1529 (Marten Bussert, Detlef Ebbesen). 1605 besitzen Gerd Stetings Erben ein Haus „zu Osten beym
+        Rath-Hauße“. 1661 huldigen die Prediger „auf dem Herrschaftl. Hause“. Laß nennt 1750 neben dem
+        kleinen Bogen am Rathaus „des Hardes Voigts Hause“. Ob alle vier Stellen dasselbe Haus meinen,
+        ist nicht gesagt.
+      belegstufe: wahrscheinlich
+      begruendung: Ein Haus östlich am Rathaus ist für 1605 und ein „Herrschaftl. Haus“ für 1661 am Bild
+        geprüft (Q0006 S. 79, S. 123); die Urkunde von 1740 mit der Besitzfolge seit 1529 ist nur OCR
+        und am Bild zu prüfen. Die Gleichsetzung ist ein Schluss des Bearbeiters.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 150 (Scan 158)
+        aussage: 'Urkunde 1740: vormals herrschaftliches Haus „am Marckte zwischen dem Rath Hause an der
+          Wester- und dem Wandmacherschen Hause an der Oster-Seite“, mit Wohnkellern, Ställen, Höfen,
+          Garten; Besitzfolge seit 1529 (Marten Bussert, Detlef Ebbesen) (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 79 (Scan 81)
+        aussage: '1605: Gerd Stetings Erben besitzen ein Haus „zu Osten beym Rath-Hauße“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 123 (Scan 125)
+        aussage: '1661 Huldigung: Magistrat „auf dem Rathhause“, Bürgerschaft „auf dem Markte“, Prediger
+          „auf dem Herrschaftl. Hause“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 35 (Scan 37), Fußnote b
+        aussage: Kleiner Bogen „zwischen dem grossen unter dem Rathhause, und des Hardes Voigts Hause“
+          (Zustand 1750) (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: am Markt, östlich neben dem Rathaus
+      text: Am Markt (PLA-0001), an der Ostseite des Rathauses (GEB-0004); östlich schließt 1740 das Wandmachersche
+        Haus an. Koordinaten sind nicht belegt; sie hängen an der Lage des Rathauses.
+      belegstufe: wahrscheinlich
+      begruendung: Urkunde von 1740 nur OCR, am Bild zu prüfen; ein Haus „zu Osten beym Rath-Hauße“ ist
+        für 1605 am Bild geprüft.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 150 (Scan 158)
+        aussage: 'Urkunde 1740: vormals herrschaftliches Haus „am Marckte zwischen dem Rath Hause an der
+          Wester- und dem Wandmacherschen Hause an der Oster-Seite“, mit Wohnkellern, Ställen, Höfen,
+          Garten; Besitzfolge seit 1529 (Marten Bussert, Detlef Ebbesen) (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 79 (Scan 81)
+        aussage: '1605: Gerd Stetings Erben besitzen ein Haus „zu Osten beym Rath-Hauße“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    eigentuemer:
+      wert: null
+      text: 'Ob das Haus im Stichjahr der Herrschaft gehört (und etwa dem Hardesvogt als Wohnung dient),
+        ist nicht belegt: 1661 „Herrschaftl. Haus“, 1740 „vormals“ herrschaftlich, 1750 „des Hardes Voigts
+        Hause“.'
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle für das Stichjahr: Die Belege liegen 40 Jahre davor und 30
+        bis 50 Jahre danach und sagen nicht, wann das Haus den Besitzer wechselte.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 123 (Scan 125)
+        aussage: '1661 Huldigung: Magistrat „auf dem Rathhause“, Bürgerschaft „auf dem Markte“, Prediger
+          „auf dem Herrschaftl. Hause“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 150 (Scan 158)
+        aussage: 'Urkunde 1740: vormals herrschaftliches Haus „am Marckte zwischen dem Rath Hause an der
+          Wester- und dem Wandmacherschen Hause an der Oster-Seite“, mit Wohnkellern, Ställen, Höfen,
+          Garten; Besitzfolge seit 1529 (Marten Bussert, Detlef Ebbesen) (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 35 (Scan 37), Fußnote b
+        aussage: Kleiner Bogen „zwischen dem grossen unter dem Rathhause, und des Hardes Voigts Hause“
+          (Zustand 1750) (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nebengebaeude:
+      wert:
+        wohnkeller: true
+        staelle: true
+        hoefe: true
+        garten: true
+      text: Zum Haus gehören 1740 Wohnkeller, Ställe, Höfe und ein Garten.
+      belegstufe: wahrscheinlich
+      begruendung: Zustand 1740. Nur OCR, am Bild zu prüfen.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 150 (Scan 158)
+        aussage: 'Urkunde 1740: vormals herrschaftliches Haus „am Marckte zwischen dem Rath Hause an der
+          Wester- und dem Wandmacherschen Hause an der Oster-Seite“, mit Wohnkellern, Ställen, Höfen,
+          Garten; Besitzfolge seit 1529 (Marten Bussert, Detlef Ebbesen) (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt; belegt sind nur Wohnkeller (1740).
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

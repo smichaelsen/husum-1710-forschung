@@ -1,0 +1,113 @@
+feature:
+  id: GEB-0298
+  typ: armenhaus
+  name: Langes weißes Armenhaus am St.-Jürgens-Kirchhof
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Langes weißes Armenhaus östlich des St.-Jürgens-Kirchhofs, nach 1571 vom Herzog an Stelle
+    älterer Armenhäuser und Katen gebaut, 1750 noch stehend (Q0006). Liegt beim Gasthaus St. Jürgen (GEB-0006).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Vor dem Schlossbau ließ der Herzog „die bey Osten St. Jürgens Kirchhofes stehenden Armenhäuser
+        und Kathen abbrechen“ und „darauf das jetzo annoch stehende lange weise Armenhaus erbauen“. Es
+        steht also in beiden Stichjahr-Kandidaten.
+      belegstufe: gesichert
+      begruendung: Bau nach 1571 und Bestand 1750 („jetzo annoch stehende“) stehen in derselben, am Bild
+        geprüften Stelle; die Kontinuität über das Stichjahr ist damit von der Quelle behauptet (Regel
+        9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571, vor dem Schlossbau, lässt der Herzog „die bey Osten St. Jürgens Kirchhofes
+          stehenden Armenhäuser und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich
+          getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
+          Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: östlich des St.-Jürgens-Kirchhofs („bey Osten St. Jürgens Kirchhofes“)
+      text: Östlich des St.-Jürgens-Kirchhofs, auf dem Platz älterer Armenhäuser und eines dazugetauschten
+        Bürgerhauses. Koordinaten sind nicht belegt. Mejer (Q0001) zeichnet östlich des „Cloſters“ zwei
+        Höfe (siehe GEB-0006, grundriss); ob das Armenhaus dort zu suchen ist, ist nicht geprüft.
+      belegstufe: gesichert
+      begruendung: Die Lageangabe steht in der am Bild geprüften Stelle und gilt für den Bau, der 1750
+        noch steht. Belegt ist nur die Lage in Worten, kein Punkt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571, vor dem Schlossbau, lässt der Herzog „die bey Osten St. Jürgens Kirchhofes
+          stehenden Armenhäuser und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich
+          getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
+          Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bauzeit:
+      wert:
+        baujahr: null
+        zeitraum: nach 1571, vor oder zu Beginn des Schlossbaus (ab 1577)
+      text: Gebaut auf Befehl des Herzogs, als er 1571 den Schlossbau beschloss; das Jahr nennt Laß nicht
+        (null). Zahlmeister war der Hardesschreiber Eler Lovedanz.
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft; der Bau steht im Stichjahr (siehe existenz_stichjahr). Kein Baujahr
+        ohne Grundlage (Regel 6).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571, vor dem Schlossbau, lässt der Herzog „die bey Osten St. Jürgens Kirchhofes
+          stehenden Armenhäuser und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich
+          getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
+          Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    fassade_details:
+      wert:
+        form: lang
+        farbe: weiß
+      text: 'Laß nennt es 1750 das „lange weise Armenhaus“: ein langgestreckter, weißer Bau. Länge, Geschosse
+        und Dach sind nicht belegt.'
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild geprüft, aber Beschreibung des Zustands 1750. Die Form dürfte seit der Bauzeit
+        bestehen; die weiße Farbe ist für das Stichjahr nicht eigens belegt (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571, vor dem Schlossbau, lässt der Herzog „die bey Osten St. Jürgens Kirchhofes
+          stehenden Armenhäuser und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich
+          getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
+          Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Armenhaus
+      text: Armenhaus, Nachfolger der älteren Armenhäuser und Katen am St.-Jürgens-Kirchhof. Wie es sich
+        zum Gasthaus (GEB-0006) verhält, ob Teil der Anlage oder eigene Stiftung, sagt die Stelle nicht.
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft; Laß nennt den Bau 1750 weiter „Armenhaus“, die Nutzung ist damit über
+        das Stichjahr hinweg behauptet (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Nach 1571, vor dem Schlossbau, lässt der Herzog „die bey Osten St. Jürgens Kirchhofes
+          stehenden Armenhäuser und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich
+          getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
+          Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

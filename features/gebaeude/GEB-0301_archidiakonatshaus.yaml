@@ -1,0 +1,81 @@
+feature:
+  id: GEB-0301
+  typ: predigerhaus
+  name: Archidiakonatshaus
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Haus des Archidiakons, 1709 als „von Alters her zu dem Archidiaconat gehöriges Hauß“ genannt
+    (Q0007). Lage unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Ein Mandat aus Gottorf vom 18. Juni 1709 befiehlt, das „von Alters her zu dem Archidiaconat
+        gehöriges Hauß“ binnen vier Wochen zu räumen; am 24. Juni 1709 wurde der neue Archidiakon Krafft
+        eingeführt. Das Haus besteht demnach schon lange vor 1709.
+      belegstufe: wahrscheinlich
+      begruendung: „von Alters her“ behauptet die Kontinuität vor 1709; die Stelle ist aber nur OCR und
+        am Bild zu prüfen.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 21 (Scan 29)
+        aussage: 'Mandat Gottorf 18. Juni 1709: das „von Alters her zu dem Archidiaconat gehöriges Hauß“
+          ist binnen 4 Wochen zu räumen (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 20–21 (Scan 28–29)
+        aussage: '1709: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude genannt;
+          das Diakonatshaus wird repariert (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert: null
+      text: Lage unbekannt.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Q0005–Q0008 nennen die Lage nicht. Koordinaten
+        kann erst eine Karte liefern.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Haus des Archidiakons
+      text: Zum Archidiakonat gehöriges Haus. Archidiakon ist von 1691 bis Juni 1709 Joachimus Giese,
+        ab dem 24. Juni 1709 M. Joh. Melchior Krafft. Wer das Haus bis zur Räumung 1709 bewohnte, gibt
+        das Exzerpt nicht an. Beim Stichjahr 1710 ist Krafft als Bewohner anzunehmen, bei 1700 ist der
+        Bewohner offen; ein Bewohner ist deshalb nicht als Wert eingetragen.
+      belegstufe: wahrscheinlich
+      begruendung: Zweck des Hauses nach Q0007 S. 21 (nur OCR, am Bild zu prüfen). Amtszeiten nach Q0005
+        S. 268 und S. 222 (am Bild geprüft).
+      quellen:
+      - id: Q0007
+        fundstelle: S. 21 (Scan 29)
+        aussage: 'Mandat Gottorf 18. Juni 1709: das „von Alters her zu dem Archidiaconat gehöriges Hauß“
+          ist binnen 4 Wochen zu räumen (nur OCR)'
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: Giese „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
+          „endlich 1709. im Junio“ (am Bild geprüft)
+      - id: Q0005
+        fundstelle: S. 222 (Scan 258)
+        aussage: 'Krafft: „Den 24. Junii 1709. war der St. Johannis-Tag, ward introduciret“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

@@ -1,0 +1,111 @@
+feature:
+  id: GEB-0300
+  typ: pastorat
+  name: Pastorat (Pastorat-Haus)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Wohnhaus des Hauptpastors, nach Laß in der Süderstraße; nach einer Resolution von 1723
+    seit über 140 Jahren Sitz des Konsistoriums (Q0005, Q0006, Q0007).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1448 wurde vereinbart, dem Pastor „eine eigene Wedme, oder Pastorat-Haus“ zu bauen. 1723 heißt
+        es, das Konsistorium werde „über die 140 Jahre im Pastorat-Hause“ gehalten; 1712 erklärt Hauptpastor
+        Rechelius „im Pastorat-Hause“ seinen Abschied und behält das Haus auf Lebenszeit. Das Pastorat
+        steht also in beiden Stichjahr-Kandidaten.
+      belegstufe: gesichert
+      begruendung: Q0007 S. 86 (am Bild geprüft) belegt die Nutzung des Pastorat-Hauses über mehr als
+        140 Jahre bis 1723, also durchgehend über 1700 und 1710 (Regel 9); Q0005 S. 206 (am Bild geprüft)
+        nennt es 1712 als Wohnung des seit 1685 amtierenden Pastors. Ob es über die ganze Zeit dasselbe
+        Gebäude war, sagt keine Quelle.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 103 (Scan 139)
+        aussage: '1448: Vereinbarung, dem Pastor „eine eigene Wedme, oder Pastorat-Haus“ zu bauen (am
+          Bild geprüft)'
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: Hauptpastor Rechelius (Pastor seit 1685, † 1713) solle „Lebenslang im Pastorat-Hause“
+          wohnen bleiben; seine Erklärung gab er 1712 „im Pastorat-Hause“ ab (am Bild geprüft)
+      - id: Q0007
+        fundstelle: S. 86 (Scan 94)
+        aussage: 'Resolution vom 3. Febr. 1723: Das Konsistorium wird „über die 140 Jahre im Pastorat-Hause“
+          gehalten (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 39 (Scan 47), Fußnote
+        aussage: Rachelius nahm 1712 Abschied „im Pastorat-Hause gegen den Hrn. AmtMann von Bassewitz
+          und den Hrn. Bürger Meister Friedrich Jensen“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: in der Süderstraße
+      text: 1477 liegt ein Haus „in der Süder Straten bi der Wedeme“; Laß schreibt 1750, das Pastorat
+        liege „eben an dem Ort, da selbiges noch belegen“. Neben der Wedeme lag 1477 eine Hofstelle, die
+        Laß für „des Herrn Rectoris hoff“ hält. Hausstelle und Straßenseite in der Süderstraße (STR-0004)
+        sind nicht belegt.
+      belegstufe: wahrscheinlich
+      begruendung: Lage 1477 und unveränderte Lage 1750 stehen bei Laß; damit wäre die Kontinuität behauptet.
+        Beide Stellen sind aber nur OCR und am Bild zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 26–27 (Scan 28–29)
+        aussage: 'Urkunde 1477: Haus „in der Süder Straten bi der Wedeme“; Laß: das Pastorat liege „eben
+          an dem Ort, da selbiges noch belegen“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 28 (Scan 30)
+        aussage: '1477: Hofstelle „zwische de Wedeme und des verschreven Kalandes Huse“; Laß dazu: „muß
+          des Herrn Rectoris hoff seyn“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert:
+        wohnung: Hauptpastor
+        konsistorium: true
+      text: Wohnung des Hauptpastors, von 1685 bis 1713 Simon Rechelius (in beiden Stichjahr-Kandidaten);
+        hier tagt das Konsistorium. 1712 verlangt das Stadt-Reglement, „die Prediger- und Schul-Häuser
+        in untadelhaften Stande“ zu bringen; 1752 werden die Häuser der Prediger aus der Stadtkasse repariert.
+      belegstufe: gesichert
+      begruendung: Wohnung des Pastors 1712 (Q0005 S. 206) und Konsistorium „über die 140 Jahre“ bis 1723
+        (Q0007 S. 86) sind am Bild geprüft und decken beide Stichjahr-Kandidaten ab.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: Hauptpastor Rechelius (Pastor seit 1685, † 1713) solle „Lebenslang im Pastorat-Hause“
+          wohnen bleiben; seine Erklärung gab er 1712 „im Pastorat-Hause“ ab (am Bild geprüft)
+      - id: Q0007
+        fundstelle: S. 86 (Scan 94)
+        aussage: 'Resolution vom 3. Febr. 1723: Das Konsistorium wird „über die 140 Jahre im Pastorat-Hause“
+          gehalten (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 35–37 (Scan 43–45)
+        aussage: 'Stadt-Reglement vom 11. Juli 1712, Punkt 5: „wie die Prediger- und Schul-Häuser in untadelhaften
+          Stande gebracht“ (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 17 (Scan 27)
+        aussage: '1752: „Die Häuser so die Prediger bewohnen müssen aus der Stadt Cassa repariret werden“
+          (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

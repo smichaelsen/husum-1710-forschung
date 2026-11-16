@@ -1,0 +1,85 @@
+feature:
+  id: GEB-0304
+  typ: kran
+  name: Kran am Hafen
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: 'Hafenkran der Stadt („Krahn oder Wippe“): Privileg von 1526, 1671 in Betrieb, 1734 erneut
+    der Stadt überlassen (Q0006, Q0007). Gestalt unbekannt.'
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1526 erhält der Flecken das Recht, „das Hövet beym Wasser zu bauen, auch einen Krahn oder
+        Wippe daselbst aufzurichten“; 1592 darf der „baufällige Krahn“ neu gebaut werden. 1671 haben sich
+        Schiffer „bey dem Krahnmeister“ anzugeben und „das Krahn Pfahl- und Brücken-Geld“ zu erlegen.
+        1734 überlässt die Herrschaft der Stadt „den Krahn wiederum aufs neue auf 20 Jahre“.
+      belegstufe: wahrscheinlich
+      begruendung: 1671 am Bild geprüft (Q0006 S. 130); 1734 („wiederum“) nur OCR. Beide klammern das
+        Stichjahr ein, die Kontinuität ist aber nicht ausdrücklich belegt und der spätere Beleg nicht
+        am Bild geprüft.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 43 (Scan 45)
+        aussage: 'Privileg 1526: „das Hövet beym Wasser zu bauen, auch einen Krahn oder Wippe daselbst
+          aufzurichten“, dazu „die nächst dem Hövet stehenden Hauser bis an die Holle Gate abzubrechen“
+          (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 52, 71 (Scan 54, 73)
+        aussage: 1546 Kran-Nutzung verlängert; 1592 darf der „baufällige Krahn“ neu gebaut werden (nur
+          OCR)
+      - id: Q0006
+        fundstelle: S. 130 (Scan 132)
+        aussage: '1671: Schiffer haben sich „bey dem Krahnmeister“ anzugeben und „das Krahn Pfahl- und
+          Brücken-Geld“ zu erlegen (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 117 (Scan 125)
+        aussage: '20. April 1734: Die Herrschaft überlässt der Kommune „den Krahn wiederum aufs neue auf
+          20 Jahre“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: am Hövet beim Wasser, bei der Schiffbrücke
+      text: Nach dem Privileg von 1526 am „Hövet beym Wasser“, bei dem die Häuser „bis an die Holle Gate“
+        abgebrochen werden durften; 1671 wird Krangeld zusammen mit Pfahl- und Brückengeld erhoben. Der
+        Kran steht also am Hafen bei der Schiffbrücke (STR-0007, WAS-0002); die Stelle ist nicht genauer
+        belegt.
+      belegstufe: wahrscheinlich
+      begruendung: 1526 nur OCR; „bei der Schiffbrücke“ ist ein Schluss aus der gemeinsamen Abgabe von
+        1671 (am Bild geprüft). Keine der Stellen betrifft das Stichjahr selbst.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 43 (Scan 45)
+        aussage: 'Privileg 1526: „das Hövet beym Wasser zu bauen, auch einen Krahn oder Wippe daselbst
+          aufzurichten“, dazu „die nächst dem Hövet stehenden Hauser bis an die Holle Gate abzubrechen“
+          (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 130 (Scan 132)
+        aussage: '1671: Schiffer haben sich „bey dem Krahnmeister“ anzugeben und „das Krahn Pfahl- und
+          Brücken-Geld“ zu erlegen (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Bauart unbekannt; das Privileg von 1526 spricht von „Krahn oder Wippe“.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 43 (Scan 45)
+        aussage: 'Privileg 1526: „das Hövet beym Wasser zu bauen, auch einen Krahn oder Wippe daselbst
+          aufzurichten“, dazu „die nächst dem Hövet stehenden Hauser bis an die Holle Gate abzubrechen“
+          (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

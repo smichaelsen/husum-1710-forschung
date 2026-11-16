@@ -1,0 +1,73 @@
+feature:
+  id: GEB-0317
+  typ: pranger
+  name: Pranger auf dem Markt
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Pranger auf dem Markt, erstmals 1614 gebaut; der nach 1740 ersetzte „alte Pranger“ stand
+    etwa 50 Jahre (Q0006, Q0007). Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1614 „ist in Husum zuerst ein Pranger auf dem Markte gebauet worden“. Nach 1740 wird „Der
+        alte Pranger auf dem Marckte / so ohngefehr pp. 50 Jahr gestanden“ ersetzt; er wäre demnach um
+        1690 bis 1700 oder kurz danach gebaut. 1718 und 1719 wird am Pranger gestraft, 1724 erhält er
+        „einen neuen Untersatz“.
+      belegstufe: wahrscheinlich
+      begruendung: 'Alle Stellen nur OCR, am Bild zu prüfen. Das Jahr der Stelle auf Scan 184 ist im Exzerpt
+        noch nicht bestimmt, die Rückrechnung deshalb unsicher: Liegt das Baujahr des „alten Prangers“
+        nach 1700, stünde beim Stichjahr 1700 noch der Vorgänger von 1614 oder keiner.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 86 (Scan 88), Fußnote s
+        aussage: 1614 „ist in Husum zuerst ein Pranger auf dem Markte gebauet worden“ (nur OCR)
+      - id: Q0007
+        fundstelle: S. 176 (Scan 184)
+        aussage: 'Nach 1740: „Der alte Pranger auf dem Marckte / so ohngefehr pp. 50 Jahr gestanden“ wird
+          durch einen neuen mit steinerner Mauer ersetzt (Jahr der Stelle im Exzerpt noch nicht bestimmt)
+          (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 72–73 (Scan 80–81)
+        aussage: '„Pranger“: Strafen am 19. Nov. 1718 und im April 1719 (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 87 (Scan 95)
+        aussage: 'Mai 1724: „der Pranger mit einem neuen Untersatz verbessert“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: auf dem Markt
+      text: Auf dem Markt (PLA-0001); die Stelle auf dem Platz ist nicht belegt.
+      belegstufe: wahrscheinlich
+      begruendung: 1614 und nach 1740 „auf dem Markte“. Nur OCR, am Bild zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 86 (Scan 88), Fußnote s
+        aussage: 1614 „ist in Husum zuerst ein Pranger auf dem Markte gebauet worden“ (nur OCR)
+      - id: Q0007
+        fundstelle: S. 176 (Scan 184)
+        aussage: 'Nach 1740: „Der alte Pranger auf dem Marckte / so ohngefehr pp. 50 Jahr gestanden“ wird
+          durch einen neuen mit steinerner Mauer ersetzt (Jahr der Stelle im Exzerpt noch nicht bestimmt)
+          (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt. 1724 wird der „Untersatz“ erneuert; die steinerne Mauer gehört erst zum
+        Pranger nach 1740.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

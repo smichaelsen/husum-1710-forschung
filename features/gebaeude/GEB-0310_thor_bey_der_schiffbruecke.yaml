@@ -1,0 +1,81 @@
+feature:
+  id: GEB-0310
+  typ: stadttor
+  name: Thor bey der Schiffbrücke
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Tor bei der Schiffbrücke, 1731 neu aufgesetzt (Q0007). Ein Vorgänger im Stichjahr ist
+    eine Annahme. Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1731 wird das Tor bei der Schiffbrücke nach dem Exzerpt neu aufgesetzt (Zimmermeisterarbeit).
+        Das spricht für ein älteres Tor an derselben Stelle; belegt ist ein Vorgänger nicht. Dass die
+        Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends verschlossen,
+        Schlüssel bei Magistratspersonen) belegt. Das Tor von 1731 selbst liegt nach den Stichjahr-Kandidaten
+        und gehört nicht ins Modell.
+      belegstufe: historisch_erfunden
+      begruendung: Herleitung aus dem Neuaufsetzen 1731 und aus den 1700 und 1711 allgemein belegten Toren.
+        Q0007 S. 103 (gedruckte Zählung; Scan 113) ist nur OCR, und das Exzerpt gibt die Stelle nur in
+        Umschreibung; der Wortlaut ist am Bild zu prüfen.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 103 (Scan 113)
+        aussage: '1731: Tor bei der Schiffbrücke neu aufgesetzt (Zimmermeister; Betrag 246, Währung im
+          Exzerpt offen) (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 146 (Scan 148)
+        aussage: '1700: „Ein jeder Bürger muste in Person die Wachen bey den Thoren abwarten.“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: bei der Schiffbrücke
+      text: Bei der Schiffbrücke (STR-0007), also am Zugang vom Hafen in die Stadt; die Stelle ist nicht
+        genauer belegt.
+      belegstufe: historisch_erfunden
+      begruendung: Lage des Tors von 1731 (nur OCR); für das Stichjahr gilt sie nur unter der Annahme
+        eines Vorgängers an derselben Stelle.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 103 (Scan 113)
+        aussage: '1731: Tor bei der Schiffbrücke neu aufgesetzt (Zimmermeister; Betrag 246, Währung im
+          Exzerpt offen) (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
+        abgeliefert werden, sie also Torflügel haben. Schlagbäume „bey allen Thoren“ (1712) und Galgen
+        vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten und gehören nicht ins Modell. Eine
+        Stadtmauer oder Wälle nennt Laß nirgends.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

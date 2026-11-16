@@ -1,0 +1,64 @@
+feature:
+  id: GEB-0312
+  typ: muehle
+  name: Borkmühle vor dem Norder Tor
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Borkmühle vor dem Norder Tor, 1713 erstmals genannt (Q0007, Q0008). Antrieb und Gestalt
+    unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1713 werden Geschütze „bey der Borck Mühle niedergesetzet“; die Sägens-Artikel (bestätigt
+        1739) nennen die „Borck Mühlen“; 1752 gehört „die Borck-Mühle vor dem Husumer Norder-Thor“ Hans
+        Hinrich Erichsen.
+      belegstufe: wahrscheinlich
+      begruendung: Erster Beleg 1713, drei Jahre nach dem späteren Stichjahr-Kandidaten, und nur OCR;
+        1752 am Bild geprüft. Seit wann die Mühle steht, ist nicht belegt.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 45 (Scan 53)
+        aussage: '3. Mai 1713: Geschütze werden „bey der Borck Mühle niedergesetzet“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: Grenzstein „ausser dem Süder Strassen Thor“; „Faulen
+          Gang auf der Neustadt“ mit Pforte; „Borck Mühlen“ (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 63–64 (Scan 73–74)
+        aussage: '1752: „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: „vor dem Husumer Norder-Thor“
+      text: Vor dem Norder Tor (GEB-0305), also außerhalb der Stadt bei der Osterende. Möglich ist, dass
+        Mejers Windmühle nordöstlich der Stadt (GEB-0294) diese Mühle ist; belegt ist das nicht.
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild geprüft, aber Zustand 1752 (Regel 9).
+      quellen:
+      - id: Q0008
+        fundstelle: S. 63–64 (Scan 73–74)
+        aussage: '1752: „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Antrieb (Wind, Wasser oder Pferd) und Gestalt sind nicht belegt.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

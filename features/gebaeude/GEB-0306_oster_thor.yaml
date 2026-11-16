@@ -1,0 +1,73 @@
+feature:
+  id: GEB-0306
+  typ: stadttor
+  name: Oster Thor
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Stadttor, 1712 als „Oster Thor“ genannt (Q0007). Lage und Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends
+        verschlossen, Schlüssel bei Magistratspersonen) belegt. Mit Namen erscheint das Oster Tor nur
+        1712: „3 Galgen bey dem Norder- Oster- und Südersten Thor“.'
+      belegstufe: wahrscheinlich
+      begruendung: Tore allgemein sind für 1700 (nur OCR) und 1711 (am Bild geprüft) belegt. Das Oster
+        Tor ist mit Namen nur 1712 belegt (am Bild geprüft), zwei Jahre nach dem späteren Stichjahr-Kandidaten.
+        Dass es 1700 und 1710 schon stand, ist plausibel, aber nicht direkt belegt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 146 (Scan 148)
+        aussage: '1700: „Ein jeder Bürger muste in Person die Wachen bey den Thoren abwarten.“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: „Die zum Anfang dieses Jahrs eingenommene 3 Galgen bey dem Norder- Oster- und
+          Südersten Thor / wurden wieder aufgerichtet“; Bürgerwache „bey den Thoren auch den Schlagbäumen“
+          (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert: null
+      text: Lage nicht belegt. Dem Namen nach im Osten der Stadt. Weil das Norder Tor bei der Osterende
+        liegt (GEB-0305), ist offen, an welcher Straße das Oster Tor steht.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Q0005–Q0008 nennen die Lage nicht. Koordinaten
+        kann erst eine Karte liefern.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
+        abgeliefert werden, sie also Torflügel haben. Schlagbäume „bey allen Thoren“ (1712) und Galgen
+        vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten und gehören nicht ins Modell. Eine
+        Stadtmauer oder Wälle nennt Laß nirgends.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

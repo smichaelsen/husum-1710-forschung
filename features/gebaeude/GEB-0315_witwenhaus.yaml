@@ -1,0 +1,68 @@
+feature:
+  id: GEB-0315
+  typ: witwenhaus
+  name: Prediger-Witwenhaus
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Witwenhaus für die Witwen der Hauptpastoren und anderer Prediger (Q0005). Lage unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Krafft nennt 1723 das „bekandte Witwen-Hause, so absonderlich von je hero für der Haupt-Pastoren
+        Witwen gewidmet gewesen“ und das auch anderen Predigerwitwen „vergönnet wird“. Schon 1561 hat
+        die Gemeinde „die Schulen und Wittwen Gebäude“ baulich zu erhalten.
+      belegstufe: wahrscheinlich
+      begruendung: „von je hero“ und das Präsens von 1723 behaupten die Kontinuität über das Stichjahr;
+        beide Stellen (Q0005 S. 152; Q0006 S. 62) sind aber nur OCR und am Bild zu prüfen.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 152 (Scan 188)
+        aussage: Das „bekandte Witwen-Hause, so absonderlich von je hero für der Haupt-Pastoren Witwen
+          gewidmet gewesen“, auch anderen Predigerwitwen „vergönnet wird“ (Präsens, 1723) (nur OCR)
+      - id: Q0006
+        fundstelle: S. 62 (Scan 64)
+        aussage: '1561: Die Gemeinde hat „die Schulen und Wittwen Gebäude“ baulich zu erhalten (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert: null
+      text: Lage unbekannt.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Q0005–Q0008 nennen die Lage nicht. Koordinaten
+        kann erst eine Karte liefern.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Wohnung für Predigerwitwen
+      text: Vor allem den Witwen der Hauptpastoren gewidmet, auch anderen Predigerwitwen überlassen.
+      belegstufe: wahrscheinlich
+      begruendung: Nur OCR, am Bild zu prüfen.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 152 (Scan 188)
+        aussage: Das „bekandte Witwen-Hause, so absonderlich von je hero für der Haupt-Pastoren Witwen
+          gewidmet gewesen“, auch anderen Predigerwitwen „vergönnet wird“ (Präsens, 1723) (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

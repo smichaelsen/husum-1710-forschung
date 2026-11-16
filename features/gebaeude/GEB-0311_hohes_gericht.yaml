@@ -1,0 +1,105 @@
+feature:
+  id: GEB-0311
+  typ: galgen
+  name: Hohes Gericht (Galgen)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Richtstätte der Stadt mit Galgen, seit 1604 hinter dem Narrental auf der Nordhusumer Feldmark;
+    1707/08 verbessert (Q0006, Q0007). Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Bis 1604 stand der Galgen auf dem „westersten Berge“ am Kuhweg; seit dem 31. August 1604 steht
+        er „hinter dem Narren-Thal auf der Nordhusumer Feldmark in der Heide“. 1652 wird an der „Gerichts-stelle“
+        ein neuer Galgen gebaut, 1687 ist vom „gewöhnl. Executions- und Richt-Plaz“ die Rede, 1707/08
+        wird das „Hohe Gericht“ verbessert, 1729 am Galgen hingerichtet.
+      belegstufe: wahrscheinlich
+      begruendung: Die Verlegung von 1604 ist am Bild geprüft (Q0006 S. 79). Alle späteren Belege, auch
+        der von 1707/08 zwischen den Stichjahr-Kandidaten, sind nur OCR und am Bild zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 79 (Scan 81)
+        aussage: Bis 1604 Galgen auf dem „westersten Berge“ am Kuhweg; seit 31. Aug. 1604 „hinter dem
+          Narren-Thal auf der Nordhusumer Feldmark in der Heide“ (am Bild geprüft)
+      - id: Q0006
+        fundstelle: S. 115 (Scan 117)
+        aussage: '1652: neuer Galgen an der „Gerichts-stelle“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 140 (Scan 142)
+        aussage: '1687: „gewöhnl. Executions- und Richt-Plaz“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: '1707/08: Das „Hohe Gericht“ wird verbessert (nach der Kämmereirechnung Martini 1707
+          bis 1708) (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 100 (Scan 108)
+        aussage: '22. Febr. 1729: Hinrichtung am Galgen (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: „hinter dem Narren-Thal auf der Nordhusumer Feldmark in der Heide“
+      text: Standort seit 1604. Dass das 1707/08 verbesserte Hohe Gericht noch dort steht, ist anzunehmen,
+        aber nicht gesagt. Nach 1719 wird in der Allmende ein Ort „bey dem Gerichte“ genannt. Die drei
+        Galgen an den Toren (1711/1712) gehören zur Pestabwehr und sind nicht die Richtstätte.
+      belegstufe: wahrscheinlich
+      begruendung: 1604 am Bild geprüft; Kontinuität bis zum Stichjahr ist nicht belegt (Regel 9). Q0007
+        S. 125 nur OCR.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 79 (Scan 81)
+        aussage: Bis 1604 Galgen auf dem „westersten Berge“ am Kuhweg; seit 31. Aug. 1604 „hinter dem
+          Narren-Thal auf der Nordhusumer Feldmark in der Heide“ (am Bild geprüft)
+      - id: Q0007
+        fundstelle: S. 125 (Scan 133)
+        aussage: 'Nach 1719, Allmende: „bey dem Gerichte“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bauzustand:
+      wert: vor der Verbesserung von 1707/08
+      text: 1707/08 wird das „Hohe Gericht“ verbessert. Beim Stichjahr 1700 ist der Zustand davor anzusetzen,
+        bei 1710 der verbesserte. Was verbessert wurde, gibt das Exzerpt nicht an.
+      belegstufe: wahrscheinlich
+      begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+        das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 17 (Scan 25)
+        aussage: '1707/08: Das „Hohe Gericht“ wird verbessert (nach der Kämmereirechnung Martini 1707
+          bis 1708) (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: verbessert (1707/08)
+        text: Zustand bei Stichjahr 1710.
+        belegstufe: wahrscheinlich
+        begruendung: Q0007 S. 17; nur OCR, am Bild zu prüfen.
+        quellen:
+        - id: Q0007
+          fundstelle: S. 17 (Scan 25)
+          aussage: '1707/08: Das „Hohe Gericht“ wird verbessert (nach der Kämmereirechnung Martini 1707
+            bis 1708) (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt (Galgen; Zahl der Pfosten, Material und Unterbau nicht belegt).
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen: []
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

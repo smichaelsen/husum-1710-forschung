@@ -4,17 +4,20 @@ feature:
   name: Kloster zum Ritter St. Jürgen
   modell: landmarke
   schema_version: 0.1
-  beschreibung: Armen- und Altenstift („Kloster“) der Stadt.
+  beschreibung: 'Gasthaus oder Kloster St. Jürgen: Armenhaus mit Kapelle auf dem St.-Jürgens-Kirchhof,
+    1531 aus dem Material des Grauen Klosters gebaut (Q0005, Q0008). Die Quellen nennen es „Gast-Haus“
+    und „Kloster“.'
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Das „Cloſter“ besteht 1651 und vermutlich auch im Stichjahr. Ob die heute erhaltenen Gebäude
-        schon stehen, ist offen.
-      belegstufe: wahrscheinlich
-      begruendung: Die Gleichsetzung von Mejers „Cloſter“ mit dem Kloster zum Ritter St. Jürgen stützt
-        sich auf die Lage (Abweichung 49 m zur heutigen Klosterkirche in Q0003, innerhalb der Unsicherheit).
-        Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens
-        wahrscheinlich (Regel 9).
+      text: 'Gasthaus und Kapelle wurden 1531 auf dem St.-Georgs-Kirchhof gebaut und stehen im Stichjahr:
+        Krafft nennt sie 1723 „das noch stehende Gast-Haus und Capelle“, Laß schreibt 1752, „das jetzige
+        Kloster-Gebäude“ sei 1531 erbaut. Mejer zeichnet 1651 das „Cloſter“.'
+      belegstufe: gesichert
+      begruendung: Bau 1531 und Bestand 1723 bzw. 1752 stehen jeweils in derselben, am Bild geprüften
+        Stelle (Q0005 S. 293; Q0008 S. 25); die Kontinuität über 1700 und 1710 ist damit von zwei Quellen
+        behauptet (Regel 9). Die Gleichsetzung von Mejers „Cloſter“ (Q0001) mit dem Gasthaus stützt sich
+        auf die Lage und auf den Sprachgebrauch der Textquellen („Kloster“ für das Gasthaus).
       quellen:
       - &id001
         id: Q0001
@@ -25,6 +28,17 @@ feature:
         id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 1240–1310, y 1080–1105
         aussage: Beschriftung „Cloſter“
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein Armen-Haus“
+          gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das noch stehende
+          Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
+      - id: Q0008
+        fundstelle: S. 25 (Scan 35)
+        aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in ziemlich
+          gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
+          werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
+          Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -40,6 +54,27 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: Das „Cloſter“ besteht 1651 und vermutlich auch im Stichjahr. Ob die heute erhaltenen Gebäude
+          schon stehen, ist offen.
+        belegstufe: wahrscheinlich
+        begruendung: Die Gleichsetzung von Mejers „Cloſter“ mit dem Kloster zum Ritter St. Jürgen stützt
+          sich auf die Lage (Abweichung 49 m zur heutigen Klosterkirche in Q0003, innerhalb der Unsicherheit).
+          Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens
+          wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel (1335, 1060)
+          aussage: Bau mit zwei Türmchen am Nordende der Anlage neben der Beschriftung Cloſter; entspricht
+            Prüfpunkt C1
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 1240–1310, y 1080–1105
+          aussage: Beschriftung „Cloſter“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
     lage:
       wert:
         referenzpunkt: [503784.4, 6036757.3]
@@ -76,16 +111,60 @@ feature:
         grund: Q0001 (Mejer 1651) eingearbeitet
       unsicherheit: Lage ±50 m (Restfehler am Prüfpunkt C1)
     nutzung:
-      wert: Armen- und Altenstift
-      text: Wohnstift für bedürftige und alte Einwohner.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: Gasthaus (Armenhaus) für alte Leute, mit Speisung und Predigt
+      text: 'Armenhaus der Stadt: Alte Leute werden vom Speisemeister gespeist (1713 kurz durch 16 ß wöchentlich
+        ersetzt, dann wieder wie zuvor; 1752 vierzehn alte Personen, täglich zweimal gespeist). Vorsteher
+        verwalten Gasthaus, Kirche und Armenkasten; der Stadtsekretär führt 1705 „die Kirchen- Armen-
+        und Gasthauses Register“. Im Kloster finden Zusammenkünfte und Wahlen statt (1676 Vorsteher, 1720
+        Kantorwahl).'
+      belegstufe: gesichert
+      begruendung: Zweck 1531 („Armen-Haus“, Q0005 S. 293) und Speisung der alten Leute 1713 (Q0007 S.
+        44) sind am Bild geprüft und klammern beide Stichjahr-Kandidaten ein; 1752 ebenso (Q0008 S. 24).
+        Einzelheiten aus Q0006 S. 137 und Q0007 S. 12 nur OCR. Die bisherige Angabe aus KI-Weltwissen
+        wird im Kern bestätigt.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein Armen-Haus“
+          gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das noch stehende
+          Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: '1713: „Speise-Meister im hiesigen Gast-Hause“ schafft am 6. März die Speisung der alten
+          Leute ab (16 ß wöchentlich), ab 1. Okt. wieder wie zuvor (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 24 (Scan 34)
+        aussage: '1752: „Anitzo sind 14 alte Personen im Kloster so täglich 2 mahl gespeiset werden“;
+          sonntags predigt der Küster von 12 bis 1 Uhr (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Ordre vom 17. Juli 1705: Vorsteherwahl für „die Kirche / das Gast-Hauß oder die Armen-Kiste“
+          (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 12 (Scan 20)
+        aussage: '1705: Der Stadtsekretär führt „die Kirchen- Armen- und Gasthauses Register“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 137 (Scan 139)
+        aussage: '1676: Vorsteher sollen „in der Küsterey oder … auf dem Kloster“ zusammenkommen (nur
+          OCR)'
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: '8. Jan. 1720: Cantor Froebus „auf dem Kloster erwählet“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Armen- und Altenstift
+        text: Wohnstift für bedürftige und alte Einwohner.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
     grundriss:
       wert:
         polygon:
@@ -116,3 +195,230 @@ feature:
       widersprueche: []
       historie: []
       unsicherheit: Lage ±50 m; Form und Größe grob (Symbolzeichnung), Kanten ±15 m
+    bauzeit:
+      wert:
+        baujahr: 1531
+        baumaterial_herkunft: Material des abgebrochenen Grauen Klosters
+      text: Nach der Reformation wurde das Graue Kloster abgerissen und aus dem Material „an einer andern
+        Stelle ein Armen-Haus“ gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe
+        das noch stehende Gast-Haus und Capelle aufgerichtet ward“.
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft (Q0005 S. 293; Q0008 S. 25); Q0006 S. 44 f. nennt dasselbe Jahr (nur
+        OCR). Zur Geltung für das Stichjahr siehe existenz_stichjahr.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein Armen-Haus“
+          gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das noch stehende
+          Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
+      - id: Q0008
+        fundstelle: S. 25 (Scan 35)
+        aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in ziemlich
+          gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
+          werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
+          Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
+      - id: Q0006
+        fundstelle: S. 44 f. (Scan 46/47)
+        aussage: Das „Gasthaus (welches samt der Capelle aus des abgebrochenen Grauen Klosters Materialien
+          auf Georgii Kirchhoff hernach 1531 ordentlich ausgebauet)“ (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    kapelle:
+      wert:
+        vorhanden: true
+      text: 'Zum Gasthaus gehört eine Kapelle, 1531 mit ihm gebaut und 1723 noch stehend. In ihr predigt
+        an Sonn- und Festtagen der Küster der Stadtkirche (1752: sonntags von 12 bis 1 Uhr); in der Passionszeit
+        predigen Archidiakon und Diakon „im Kloster“, zweimal im Jahr ist Abendmahl. Laß vermutet eine
+        ältere St.-Jürgens-Kapelle in den „Querwohnungen“ an der Westseite des Kirchhofs.'
+      belegstufe: gesichert
+      begruendung: Bau 1531 und Bestand 1723 („das noch stehende Gast-Haus und Capelle“) am Bild geprüft
+        (Q0005 S. 293); damit ist die Kontinuität belegt (Regel 9). Die Predigten sind für 1752 am Bild
+        geprüft (Q0008 S. 24–25), für die Zeit davor nur OCR (Q0005 S. 315).
+      quellen:
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein Armen-Haus“
+          gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das noch stehende
+          Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
+      - id: Q0008
+        fundstelle: S. 24 (Scan 34)
+        aussage: '1752: „Anitzo sind 14 alte Personen im Kloster so täglich 2 mahl gespeiset werden“;
+          sonntags predigt der Küster von 12 bis 1 Uhr (am Bild geprüft)'
+      - id: Q0005
+        fundstelle: S. 315 (Scan 351)
+        aussage: Die Küster haben „an dem hiesigen Closter die Sonn- und Fest-Tags Predigten, obwohlen
+          ohne Ordination, verwaltet, und dafür vom Closter salariret“ (nur OCR)
+      - id: Q0006
+        fundstelle: S. 29 f. (Scan 31/32), Fußnote o
+        aussage: Die „an der Westerseite bey St. Jürgens-Kirchhof in Brantmauer“ allein stehenden „Querwohnungen“
+          müssten St. Jürgens Kapelle gewesen sein (Zustand 1750) (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert:
+      - Gast-Hauß
+      - Kloster
+      text: 'Die Quellen nennen die Einrichtung abwechselnd „Gast-Hauß“ (1705: „die Kirche / das Gast-Hauß
+        oder die Armen-Kiste“; 1713 „Gast-Hause“) und „Kloster“ (1637 „Kloster-Kirchhof“, 1715 „Kloster
+        Kirchhoffe“, 1720 „auf dem Kloster“). Der Bezug auf St. Jürgen steht im Namen des Kirchhofs („S.
+        Georgii-Kirchhof“, „St. Jürgens Kirchhof“). Der Arbeitsname „Kloster zum Ritter St. Jürgen“ ist
+        in den ausgewerteten Teilen von Q0005–Q0008 nicht im Wortlaut belegt.'
+      belegstufe: gesichert
+      begruendung: Beide Namen sind vor und nach dem Stichjahr am Bild geprüft (Q0006 S. 106 für 1637;
+        Q0007 S. 11 für 1705, S. 44 für 1713, S. 53 für 1715, S. 75 für 1720) und klammern 1700 und 1710
+        ein (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 106 (Scan 108)
+        aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+          der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 11 (Scan 19)
+        aussage: 'Ordre vom 17. Juli 1705: Vorsteherwahl für „die Kirche / das Gast-Hauß oder die Armen-Kiste“
+          (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: '1713: „Speise-Meister im hiesigen Gast-Hause“ schafft am 6. März die Speisung der alten
+          Leute ab (16 ß wöchentlich), ab 1. Okt. wieder wie zuvor (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: '8. Jan. 1720: Cantor Froebus „auf dem Kloster erwählet“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    insassen:
+      wert:
+        anzahl: null
+        art: alte Personen
+      text: Wie viele Menschen im Stichjahr im Gasthaus lebten, ist nicht belegt (null). 1528 waren für
+        das Graue Kloster als Armenwohnung etwa 26 Arme vorgesehen; 1752 sind es „14 alte Personen im
+        Kloster so täglich 2 mahl gespeiset werden“. Herzogin Augusta erwarb 1612 und 1614 das Recht,
+        je zwei Personen „ins Kloster“ einzusetzen.
+      belegstufe: wahrscheinlich
+      begruendung: 'Zahl null nach Regel 6: Die Zahlen von 1528 und 1752 liegen zu weit vom Stichjahr.
+        Dass alte Leute die Insassen sind, ist für 1713 und 1752 am Bild geprüft (Q0007 S. 44; Q0008 S.
+        24). Die Angaben zu 1528, 1612 und 1614 nur OCR.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 24 (Scan 34)
+        aussage: '1752: „Anitzo sind 14 alte Personen im Kloster so täglich 2 mahl gespeiset werden“;
+          sonntags predigt der Küster von 12 bis 1 Uhr (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: '1713: „Speise-Meister im hiesigen Gast-Hause“ schafft am 6. März die Speisung der alten
+          Leute ab (16 ß wöchentlich), ab 1. Okt. wieder wie zuvor (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 46–48 (Scan 48–50)
+        aussage: '1528: Friedrich I. räumt das Graue Kloster als Armenwohnungen ein, etwa 26 Arme (nur
+          OCR)'
+      - id: Q0006
+        fundstelle: S. 85 (Scan 87), Fußnote
+        aussage: '1612, 1614: Herzogin Augusta stiftet dem Gasthaus zweimal 500 Rthlr. gegen das Recht,
+          je zwei Personen „ins Kloster“ einzusetzen (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    uhr:
+      wert:
+        vorhanden: true
+        belegt_seit: 1669
+      text: Das Kloster hat eine Uhr („Stunden Zeiger alda“). Zu ihrer Reparatur trägt die Stadtkasse
+        die Hälfte bei; Laß belegt das mit „Claus Haggens Cämmerey-Rechnung de 1669“.
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft (Q0008 S. 25). Laß nennt die Uhr 1752 als vorhanden und belegt sie
+        mit einer Rechnung von 1669; sie ist damit vor und nach dem Stichjahr bezeugt (Regel 9).
+      quellen:
+      - id: Q0008
+        fundstelle: S. 25 (Scan 35)
+        aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in ziemlich
+          gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
+          werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
+          Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    kirchhof:
+      wert:
+        name: Kloster-Kirchhof
+        nutzung: Begräbnisplatz
+      text: 'Der Kirchhof des Gasthauses („Kloster-Kirchhof“, „St. Jürgens Kirchhof“) ist einer der drei
+        Begräbnisplätze der Stadt: 1637 erhält das Gasthaus Gebühren für Begräbnisse „aufm Kloster-Kirchhof“,
+        1715 wird der Scharfrichter dort begraben. Östlich davon steht das lange weiße Armenhaus (GEB-0298).'
+      belegstufe: gesichert
+      begruendung: 1637 und 1715 am Bild geprüft (Q0006 S. 106; Q0007 S. 53); die Belege klammern beide
+        Stichjahr-Kandidaten ein (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 106 (Scan 108)
+        aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+          der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+          begraben“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 104–106 (Scan 106–108)
+        aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+          „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    kirchhof_einfriedung:
+      wert:
+        mauern: true
+        glockenhaus: true
+      text: 'Gegen die Begräbnisgebühren hält der Vorsteher „die Mauren das Glocken-Hauß etc. im Stande“
+        (1637): Der Kirchhof ist ummauert und hat ein Glockenhaus. Gestalt und Stelle des Glockenhauses
+        sind nicht beschrieben.'
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild geprüft, aber Bezugsjahr 1637; dass Mauern und Glockenhaus im Stichjahr noch
+        stehen, ist nicht eigens belegt (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 106 (Scan 108)
+        aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+          der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nebengebaeude:
+      wert:
+        vorhanden: true
+      text: 1752 hat das Kloster ein „Neben-Gebäude“, das sich „leichte zu einem Werck- und Zucht-Haus“
+        einrichten ließe; das Kloster-Gebäude selbst sei „in ziemlich gutem Stande“. Seit wann das Nebengebäude
+        steht, sagt Laß nicht.
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild geprüft, aber Zustand 1752, rund ein halbes Jahrhundert nach dem Stichjahr
+        (Regel 9).
+      quellen:
+      - id: Q0008
+        fundstelle: S. 25 (Scan 35)
+        aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in ziemlich
+          gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
+          werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
+          Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

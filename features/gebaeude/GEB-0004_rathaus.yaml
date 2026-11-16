@@ -4,20 +4,50 @@ feature:
   name: Rathaus
   modell: landmarke
   schema_version: 0.1
-  beschreibung: Rathaus der Stadt an der Großstraße.
+  beschreibung: Rathaus der Stadt am Markt, 1601 erbaut, mit Durchfahrt vom Markt nach dem Schloss (Q0006);
+    steht 1750 noch.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Ein Rathaus steht im Stichjahr an der Großstraße; der Bau geht auf das frühe 17. Jahrhundert
-        zurück.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Das Rathaus wurde 1601 zwischen Ostern und Allerheiligen gebaut; Laß nennt es 1750 das „jetzige
+        annoch vor Augen stehende Rath-Hauß“. Es steht also in beiden Stichjahr-Kandidaten. 1709 wird
+        die Bürgerschaft zur Archidiakonswahl aufs Rathaus geladen.
+      belegstufe: gesichert
+      begruendung: Bau 1601 und Bestand 1750 stehen in derselben, am Bild geprüften Stelle (Q0006 S. 74);
+        die Kontinuität ist damit von der Quelle selbst behauptet (Regel 9). Dazu Belege von 1709 und
+        1712 (Q0007 S. 20, S. 35, am Bild geprüft). Die bisherige Angabe „an der Großstraße“ war KI-Weltwissen
+        und entfällt (siehe lagebeschreibung).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 74 (Scan 76)
+        aussage: '1601: Die Stelle „zum Engel genant“ wird „mit dem jetzigen annoch vor Augen stehenden
+          Rath-Hause“ unter Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern und
+          Allerheiligen bebauet“; Fußnote a: Baubeginn 16. April, vollendet am Allerheiligenabend „von
+          Peter Mastricht aus Tönningen“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 20 (Scan 28)
+        aussage: 'Jan. 1709: Zur Archidiakonswahl werden die Bürger „aus denen 6 Quartieren“ aufs Rathaus
+          geladen (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 35 (Scan 43)
+        aussage: '21. Juli 1712: Amtmann von Bassewitz erhält Votum und Session „auf dem Rath-Hause“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Ein Rathaus steht im Stichjahr an der Großstraße; der Bau geht auf das frühe 17. Jahrhundert
+          zurück.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
     lage:
       wert:
         referenzpunkt: null
@@ -33,14 +63,297 @@ feature:
       historie: []
     material:
       wert:
-        mauerwerk: Backstein
-      text: Backsteinbau.
-      belegstufe: historisch_erfunden
-      begruendung: Öffentliche Bauten der Region um 1600 sind in der Regel aus Backstein; für dieses Gebäude
-        unbelegt.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        mauerwerk: Mauersteine
+        werkstein: gehauene Steine
+        dach: Pfannen und Ziegeln
+        moertel: Kalk
+        holz: Eichenbretter; Bretter und Holz
+      text: 'Baumaterial nach der Kämmereirechnung von 1601: Mauersteine (ein gemauerter Bau; die Deutung
+        als Backstein liegt nahe, steht aber nicht da), gehauene Steine für einzelne Teile, Pfannen und
+        Ziegel für das Dach, Kalk, Eichenbretter sowie Bretter und Holz. Farbe und Verband des Mauerwerks
+        sind nicht belegt.'
+      belegstufe: gesichert
+      begruendung: Posten der Baurechnung am Bild geprüft (Q0006 S. 74, Fußnote a); der Bau von 1601 steht
+        1750 noch, die Mauern sind also die des Stichjahrs. Die Dachdeckung kann seit 1601 erneuert worden
+        sein (1702 wurde das Rathaus „ziemlich ausgebessert“); „Pfannen und Ziegeln“ gilt sicher nur für
+        den Bau von 1601. Bestätigt die bisherige Annahme „Backstein“ nur der Sache nach, nicht im Wortlaut.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 74 (Scan 76), Fußnote a
+        aussage: 'Kämmereirechnung 1601: Arbeitsleute 1523 Mk 11 ß; Bretter und Holz 829 Mk 5 ß 9 ₰; Mauersteine
+          1335 Mk 11 ß 6 ₰; gehauene Steine 149 Mk 6 ß; Pfannen und Ziegeln 319 Mk 14 ß 8 ₰; Kalk 1016
+          Mk 10 ß 6 ₰; Eichenbretter 308 Mk 7 ß; außerordentliche Ausgaben 1178 Mk 15 ß (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie:
+      - wert:
+          mauerwerk: Backstein
+        text: Backsteinbau.
+        belegstufe: historisch_erfunden
+        begruendung: Öffentliche Bauten der Region um 1600 sind in der Regel aus Backstein; für dieses
+          Gebäude unbelegt.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
+    bauzeit:
+      wert:
+        baujahr: 1601
+        baubeginn: 16. April 1601
+        vollendet: Allerheiligenabend 1601
+        ausfuehrung: Peter Mastricht aus Tönningen
+        bauaufsicht: Eler Lobedanz, Ratsverwandter und Kämmerer
+      text: '1593 gab der Herzog den Husumern die dazu gekaufte Stelle am Markt, damit sie „alda ein Rath-Hauß
+        aufbauen“; die Gemeinde kaufte das nahe Haus eines Reifschlägers hinzu. Gebaut wurde 1601 unter
+        Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern und Allerheiligen“: Baubeginn
+        16. April, vollendet am Allerheiligenabend „von Peter Mastricht aus Tönningen“ (nach Lovedanz’
+        Kämmereirechnung 1601). Ob Mastricht Baumeister im heutigen Sinn oder ausführender Meister war,
+        sagt die Quelle nicht.'
+      belegstufe: gesichert
+      begruendung: Am Bild geprüft (Q0006 S. 72 und S. 74 mit Fußnote a). Der Bau von 1601 steht 1750
+        noch; die Baudaten gelten für beide Stichjahr-Kandidaten.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '29. Juli 1593: Der Herzog gibt den Husumern „die zu dem Ende erkaufte Stelle am Marckt
+          (auf welcher vormals ein Wirths-Hauß, der Engel genant, gestanden …)“, damit sie „alda ein Rath-Hauß
+          aufbauen, darunter einen freyen grosen Fahr-Weg vom Marckte nach dem Schlosse aber lassen solten“;
+          die Gemeinde kauft das nahe Haus eines Reifschlägers dazu (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 74 (Scan 76)
+        aussage: '1601: Die Stelle „zum Engel genant“ wird „mit dem jetzigen annoch vor Augen stehenden
+          Rath-Hause“ unter Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern und
+          Allerheiligen bebauet“; Fußnote a: Baubeginn 16. April, vollendet am Allerheiligenabend „von
+          Peter Mastricht aus Tönningen“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
+    lagebeschreibung:
+      wert:
+        ort: am Markt
+        stelle: Stelle „zum Engel genant“ (früheres Wirtshaus)
+        durchfahrt_richtung: vom Markt nach dem Schloss
+      text: 'Das Rathaus steht am Markt, auf der Stelle, „auf welcher vormals ein Wirths-Hauß, der Engel
+        genant, gestanden“. Unter ihm führt ein Fahrweg vom Markt nach dem Schloss; es steht demnach an
+        der Seite des Markts, die zum Schloss weist (Schluss des Bearbeiters). Östlich schließt ein Haus
+        an: 1605 das von Gerd Stetings Erben „zu Osten beym Rath-Hauße“, 1740 das vormals herrschaftliche
+        Haus (GEB-0314). Koordinaten sind nicht belegt. Das Attribut lage (erfunden: „an der Großstraße,
+        nahe dem Markt“) ist nicht geändert und widerspricht dieser Angabe.'
+      belegstufe: gesichert
+      begruendung: 'Stelle am Markt und Fahrweg nach dem Schloss sind am Bild geprüft (Q0006 S. 72, S.
+        74: Auflage 1593, Bau 1601, Bestand 1750) und gelten damit für beide Stichjahr-Kandidaten. Welche
+        Marktseite das ist, sagt die Quelle nicht wörtlich; das steht deshalb nur im Text. Der Nachbar
+        im Osten 1740 nur OCR.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '29. Juli 1593: Der Herzog gibt den Husumern „die zu dem Ende erkaufte Stelle am Marckt
+          (auf welcher vormals ein Wirths-Hauß, der Engel genant, gestanden …)“, damit sie „alda ein Rath-Hauß
+          aufbauen, darunter einen freyen grosen Fahr-Weg vom Marckte nach dem Schlosse aber lassen solten“;
+          die Gemeinde kauft das nahe Haus eines Reifschlägers dazu (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 74 (Scan 76)
+        aussage: '1601: Die Stelle „zum Engel genant“ wird „mit dem jetzigen annoch vor Augen stehenden
+          Rath-Hause“ unter Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern und
+          Allerheiligen bebauet“; Fußnote a: Baubeginn 16. April, vollendet am Allerheiligenabend „von
+          Peter Mastricht aus Tönningen“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 79 (Scan 81)
+        aussage: '1605: Gerd Stetings Erben besitzen ein Haus „zu Osten beym Rath-Hauße“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 150 (Scan 158)
+        aussage: 'Urkunde 1740: vormals herrschaftliches Haus „am Marckte zwischen dem Rath Hause an der
+          Wester- und dem Wandmacherschen Hause an der Oster-Seite“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    durchfahrt:
+      wert:
+        vorhanden: true
+        verbindung: vom Markt nach dem Schloss
+        form: Schwibbogen
+      text: 1593 machte der Herzog zur Auflage, unter dem Rathaus „einen freyen grosen Fahr-Weg vom Marckte
+        nach dem Schlosse“ zu lassen. 1722 empfangen Bürgermeister und Rat den Präsidenten „unter dem
+        Rathhause bey dem Schwiebogen“. Breite und Höhe der Durchfahrt sind nicht belegt.
+      belegstufe: gesichert
+      begruendung: Auflage 1593 und Schwibbogen 1722 sind am Bild geprüft und klammern mit dem Bau von
+        1601 beide Stichjahr-Kandidaten ein (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 72 (Scan 74)
+        aussage: '29. Juli 1593: Der Herzog gibt den Husumern „die zu dem Ende erkaufte Stelle am Marckt
+          (auf welcher vormals ein Wirths-Hauß, der Engel genant, gestanden …)“, damit sie „alda ein Rath-Hauß
+          aufbauen, darunter einen freyen grosen Fahr-Weg vom Marckte nach dem Schlosse aber lassen solten“;
+          die Gemeinde kauft das nahe Haus eines Reifschlägers dazu (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten
+          „unter dem Rathhause bey dem Schwiebogen“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nebenbogen:
+      wert:
+        vorhanden: true
+        lage: zwischen dem großen Bogen unter dem Rathaus und dem Haus des Hardesvogts
+      text: 'Neben der Durchfahrt liegt ein kleiner Bogen: Vom Markt ging „durch den kleinen Zwiebogen,
+        so annoch zwischen dem grossen unter dem Rathhause, und des Hardes Voigts Hause ist, ein kleiner
+        enger Gang gleich aus nach dem Norden“ (der frühere Klostergang). Auf welcher Seite des großen
+        Bogens er liegt, sagt die Stelle nicht.'
+      belegstufe: wahrscheinlich
+      begruendung: Zustand 1750 („annoch“). Nur OCR, am Bild zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 35 (Scan 37), Fußnote b
+        aussage: Vom „jetzigen Stadt-Markt“ ging „durch den kleinen Zwiebogen, so annoch zwischen dem
+          grossen unter dem Rathhause, und des Hardes Voigts Hause ist, ein kleiner enger Gang gleich
+          aus nach dem Norden“ (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    baurechnung:
+      wert:
+        posten:
+        - posten: Arbeitsleute
+          betrag: 1523 Mk 11 ß
+        - posten: Bretter und Holz
+          betrag: 829 Mk 5 ß 9 ₰
+        - posten: Mauersteine
+          betrag: 1335 Mk 11 ß 6 ₰
+        - posten: gehauene Steine
+          betrag: 149 Mk 6 ß
+        - posten: Pfannen und Ziegeln
+          betrag: 319 Mk 14 ß 8 ₰
+        - posten: Kalk
+          betrag: 1016 Mk 10 ß 6 ₰
+        - posten: Eichenbretter
+          betrag: 308 Mk 7 ß
+        - posten: außerordentliche Ausgaben
+          betrag: 1178 Mk 15 ß
+        gesamtsumme: null
+      text: Posten der Kämmereirechnung von Eler Lovedanz 1601. Dazu kommen Material aus den Jahren 1593
+        und 1594 und eine Gesamtsumme, die in der OCR unleserlich und am Bild nachzulesen sind (daher
+        null). „Mk“ steht für das Zeichen der Mark lübisch.
+      belegstufe: gesichert
+      begruendung: Einzelposten am Bild geprüft; es sind Angaben zum Bau von 1601, der im Stichjahr steht.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 74 (Scan 76), Fußnote a
+        aussage: 'Kämmereirechnung 1601: Arbeitsleute 1523 Mk 11 ß; Bretter und Holz 829 Mk 5 ß 9 ₰; Mauersteine
+          1335 Mk 11 ß 6 ₰; gehauene Steine 149 Mk 6 ß; Pfannen und Ziegeln 319 Mk 14 ß 8 ₰; Kalk 1016
+          Mk 10 ß 6 ₰; Eichenbretter 308 Mk 7 ß; außerordentliche Ausgaben 1178 Mk 15 ß (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Sitz von Bürgermeister und Rat; Versammlungs- und Wahlort der Bürgerschaft
+      text: Auf dem Rathaus tagt der Rat (1661 Huldigung des Magistrats „auf dem Rathhause“; 1664 „oberste
+        Raths Stube“), wählt die Bürgerschaft (1706 den Diakon, 1709 den Archidiakon) und hat ab 1712
+        der Amtmann als Präsident Sitz und Stimme. Vom Rathaus bläst der Stadtmusikant (1652); hier werden
+        Komödien (1608) und Hochzeiten (1626) gehalten, Noteimer verwahrt (1664), 1716 Mehl gewogen; 1712
+        fährt der Pfandwagen „vom Rath-Hause ab“. 1714 ist „die kleine brettern Cammer auf der Diehle“
+        genannt, in der die Nachtwächter sitzen.
+      belegstufe: gesichert
+      begruendung: Für 1661, 1709, 1712, 1714 und 1716 am Bild geprüft (Q0006 S. 123; Q0007 S. 20, S.
+        35, S. 53, S. 62); die Belege klammern beide Stichjahr-Kandidaten ein. Die übrigen Einzelheiten
+        (1608, 1626, 1652, 1664, 1706) nur OCR.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 123 (Scan 125)
+        aussage: '1661 Huldigung: Magistrat „auf dem Rathhause“, Bürgerschaft „auf dem Markte“, Prediger
+          „auf dem Herrschaftl. Hause“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 125 (Scan 127)
+        aussage: '1664: „oberste Raths Stube“; lederne Noteimer „aufs Rathhause“ geschenkt (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 14 (Scan 22)
+        aussage: '13. April 1706: Johann von Strassen auf dem Rathaus zum Diakon gewählt (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 20 (Scan 28)
+        aussage: 'Jan. 1709: Zur Archidiakonswahl werden die Bürger „aus denen 6 Quartieren“ aufs Rathaus
+          geladen (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 35 (Scan 43)
+        aussage: '21. Juli 1712: Amtmann von Bassewitz erhält Votum und Session „auf dem Rath-Hause“ (am
+          Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: Der Pfandwagen fährt „vom Rath-Hause ab“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 53 (Scan 61)
+        aussage: '24. Dez. 1714: Beinahe-Brand „auf dem Rath-Hause in der kleinen brettern Cammer auf
+          der Diehle“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 62 (Scan 70)
+        aussage: '1716: Mehl wird „auf das Rath-Hauß gebracht und alda gewogen“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    ratsweinkeller:
+      wert:
+        vorhanden: true
+        im_rathaus: null
+      text: 1606 wird ein „Raths-Keller“ genannt, an den die Weinkeller-Freiheit des Hoyerschen Freihauses
+        überlassen werden darf; 1725 wird der „Raths-Wein-Keller“ auf sechs Jahre für jährlich 505 Mk.
+        verpachtet. Dass er im Rathaus liegt, sagt Laß an keiner der beiden Stellen (daher null).
+      belegstufe: wahrscheinlich
+      begruendung: 1725 am Bild geprüft, aber nach dem Stichjahr; 1606 nur OCR, am Bild zu prüfen. Beide
+        klammern das Stichjahr ein, ohne dass die Kontinuität belegt ist.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 78 (Scan 80), Fußnote l
+        aussage: '1606: Die Weinkeller-Freiheit des Hoyerschen Freihauses darf „an dem Raths-Keller“ oder
+          an einen Bürger überlassen werden (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 90 (Scan 98)
+        aussage: '6. März 1725: „Raths-Wein-Keller“ auf 6 Jahre für jährlich 505 Mk. verpachtet (am Bild
+          geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bauzustand:
+      wert: vor der Ausbesserung von 1702
+      text: 1702 wurde „das Rathhause ziemlich ausgebessert“. Beim Stichjahr 1700 ist der Zustand davor
+        anzusetzen (rund hundert Jahre nach dem Bau), bei 1710 der ausgebesserte. Was ausgebessert wurde,
+        sagt die Quelle nicht.
+      belegstufe: wahrscheinlich
+      begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+        das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 10 (Scan 18)
+        aussage: '1702: „das Rathhause ziemlich ausgebessert“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: ziemlich ausgebessert (1702)
+        text: Zustand bei Stichjahr 1710.
+        belegstufe: wahrscheinlich
+        begruendung: Q0007 S. 10; nur OCR, am Bild zu prüfen.
+        quellen:
+        - id: Q0007
+          fundstelle: S. 10 (Scan 18)
+          aussage: '1702: „das Rathhause ziemlich ausgebessert“ (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16

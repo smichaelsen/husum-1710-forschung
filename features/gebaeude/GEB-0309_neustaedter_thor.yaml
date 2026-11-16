@@ -1,0 +1,90 @@
+feature:
+  id: GEB-0309
+  typ: stadttor
+  name: Neustädter Thor
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Stadttor auf der Neustadt, erst 1753 als „Neustätter Thor“ belegt (Q0008). Bestand im
+    Stichjahr ist eine Annahme. Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Belegt ist das „Neustätter Thor“ erst 1753. Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen
+        „bey den Thoren“) und 1711 (Tore abends verschlossen, Schlüssel bei Magistratspersonen) belegt.
+        1712 nennt Laß aber nur das Norder, das Oster und das Süderste Tor. Dass das Neustädter Tor im
+        Stichjahr steht, ist eine Annahme.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Tore sind 1700 und 1711 allgemein belegt, die Neustadt ist seit 1526 dem
+        Flecken einverleibt (Q0006 S. 42, nur OCR); ein Tor an ihrem Ausgang fügt sich in dieses Bild.
+        Der einzige Beleg mit Namen (Q0008 S. 265, am Bild geprüft) ist von 1753, über 40 Jahre nach dem
+        Stichjahr; das reicht nicht für wahrscheinlich.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 146 (Scan 148)
+        aussage: '1700: „Ein jeder Bürger muste in Person die Wachen bey den Thoren abwarten.“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 265 (Scan 293)
+        aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen,
+          mithin von dem Neustätter Thor bis an des Autoris dieser Samlung Haus inclusive“ unterhalten
+          das Plankwerk zur Hälfte (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: Grenzstein „ausser dem Süder Strassen Thor“; „Faulen
+          Gang auf der Neustadt“ mit Pforte; „Borck Mühlen“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 42 (Scan 44)
+        aussage: '1526: „Neu-Stadt bey dem Grauen-Kloster“ dem Flecken einverleibt (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: auf der Neustadt, an der Seite des herrschaftlichen Gartens
+      text: 1753 beginnt beim Neustädter Tor die Reihe der Neustadt-Grundstücke, deren Gärten an den herrschaftlichen
+        Garten stoßen (STR-0008, GEL-0001). Die Stelle ist nicht genauer belegt.
+      belegstufe: historisch_erfunden
+      begruendung: Zustand 1753 (am Bild geprüft); für das Stichjahr gilt die Lage nur unter der Annahme,
+        dass das Tor schon stand.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 265 (Scan 293)
+        aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen,
+          mithin von dem Neustätter Thor bis an des Autoris dieser Samlung Haus inclusive“ unterhalten
+          das Plankwerk zur Hälfte (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
+        abgeliefert werden, sie also Torflügel haben. Schlagbäume „bey allen Thoren“ (1712) und Galgen
+        vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten und gehören nicht ins Modell. Eine
+        Stadtmauer oder Wälle nennt Laß nirgends.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

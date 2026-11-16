@@ -1,0 +1,97 @@
+feature:
+  id: GEB-0308
+  typ: stadttor
+  name: Zingel-Thor
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Stadttor am Zingel, am Beginn des Steindamms nach Rödemis; mit Namen erstmals 1713 genannt
+    (Q0007). Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends
+        verschlossen, Schlüssel bei Magistratspersonen) belegt. Mit Namen erscheint das Zingel-Tor 1713:
+        Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ feuern; im März 1713 wird „bey dem Zingel-Thor
+        eine Battarie angeleget“. 1718 wird Fleisch „ausserhalb dem Zingel“ verscharrt.'
+      belegstufe: wahrscheinlich
+      begruendung: Tore allgemein sind für 1700 (nur OCR) und 1711 (am Bild geprüft) belegt. Das Zingel-Tor
+        ist mit Namen erst 1713 belegt (am Bild geprüft), drei Jahre nach dem späteren Stichjahr-Kandidaten.
+        Dass es 1700 und 1710 schon stand, ist sehr plausibel, aber nicht direkt belegt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 146 (Scan 148)
+        aussage: '1700: „Ein jeder Bürger muste in Person die Wachen bey den Thoren abwarten.“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: 'Jan.–Febr. 1713: Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ auf die Russen
+          feuern; Gefecht „bey dem Rödemisser Siehl“; die Alliierten besetzen „jedes Thor mit 90 Mann“
+          (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“
+          (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 71 (Scan 79)
+        aussage: '1718: verdorbenes Fleisch „ausserhalb dem Zingel“ verscharrt (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: am Zingel, am stadtseitigen Ende des Steindamms nach Rödemis
+      text: 1713 wird beim Zingel-Tor eine Batterie angelegt und „der Stein-Damm dahero an der Wester
+        Seite bis an Köpkens Haus mit Fachinen“ versehen; das Gefecht findet „bey dem Rödemisser Siehl“
+        statt. Das Tor liegt also am Zingel (STR-0010), wo der Steindamm nach Rödemis beginnt. Die Batterie
+        von 1713 gehört nicht ins Modell.
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild geprüft (Q0007 S. 41, S. 44), aber für 1713; „am stadtseitigen Ende des Steindamms“
+        ist ein Schluss aus dem Zusammenhang.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: 'Jan.–Febr. 1713: Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ auf die Russen
+          feuern; Gefecht „bey dem Rödemisser Siehl“; die Alliierten besetzen „jedes Thor mit 90 Mann“
+          (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 44 (Scan 52)
+        aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an der
+          Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“
+          (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
+        abgeliefert werden, sie also Torflügel haben. Schlagbäume „bey allen Thoren“ (1712) und Galgen
+        vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten und gehören nicht ins Modell. Eine
+        Stadtmauer oder Wälle nennt Laß nirgends.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

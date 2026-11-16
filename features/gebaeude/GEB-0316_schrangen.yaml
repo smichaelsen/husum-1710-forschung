@@ -1,0 +1,89 @@
+feature:
+  id: GEB-0316
+  typ: schrangen
+  name: Schrangen bei der Kirche
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Verkaufsstände (Schrangen) für Brot, Fisch und Fleisch, 1589 und 1601 gebaut; 1719 ein
+    „Schrang bey der Kirche“ (Q0006, Q0007). Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1589 bauen Präsident, Rat und Gemeinde den „Brod Schrancke“ mit Laden für die Bäcker; am 30.
+        Juli 1601 lässt der Rat „den Fisch-Schrancken“ bauen; den „Fleisch Schrancken“ unterhalten die
+        Rechensleute. 1719 wird „Auf der Norderseite des Schranges bey der Kirche“ ein Wachthaus gebaut
+        (das Wachthaus liegt nach den Stichjahr-Kandidaten und gehört nicht ins Modell). Ob der Schrang
+        von 1719 einer der drei von 1589/1601 ist und welcher, sagt Laß nicht.
+      belegstufe: wahrscheinlich
+      begruendung: 1719 am Bild geprüft (Q0007 S. 75), aber nach dem Stichjahr; 1589/1601 nur OCR (Q0006
+        S. 75). Die Belege klammern das Stichjahr ein, die Kontinuität ist nicht ausdrücklich belegt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 75 (Scan 77)
+        aussage: 1589 „Brod Schrancke“ von Präsident, Rat und Gemeinde gebaut, mit Laden für die Bäcker;
+          am 30. Juli 1601 lässt der Rat „den Fisch-Schrancken“ bauen; „Fleisch Schrancken“ von den Rechensleuten
+          unterhalten (nur OCR)
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: '1719: „Auf der Norderseite des Schranges bey der Kirche wurde ein WachtHauß erbauet.“
+          (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: bei der Kirche
+      text: „bey der Kirche“ (1719), also am Markt oder Kirchhof bei der Marienkirche (GEB-0001); die
+        Seite ist nicht belegt. Für die Schrangen von 1589 und 1601 nennt Laß keine Lage.
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild geprüft, aber für 1719 (Regel 9).
+      quellen:
+      - id: Q0007
+        fundstelle: S. 75 (Scan 83)
+        aussage: '1719: „Auf der Norderseite des Schranges bey der Kirche wurde ein WachtHauß erbauet.“
+          (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert:
+        waren:
+        - Brot
+        - Fisch
+        - Fleisch
+      text: Verkaufsstände für Brot (Bäcker), Fisch und Fleisch.
+      belegstufe: wahrscheinlich
+      begruendung: Bezugsjahre 1589 und 1601. Nur OCR, am Bild zu prüfen.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 75 (Scan 77)
+        aussage: 1589 „Brod Schrancke“ von Präsident, Rat und Gemeinde gebaut, mit Laden für die Bäcker;
+          am 30. Juli 1601 lässt der Rat „den Fisch-Schrancken“ bauen; „Fleisch Schrancken“ von den Rechensleuten
+          unterhalten (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt; der Brotschrangen hatte Laden für die Bäcker (Zahl in der OCR verderbt).
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 75 (Scan 77)
+        aussage: 1589 „Brod Schrancke“ von Präsident, Rat und Gemeinde gebaut, mit Laden für die Bäcker;
+          am 30. Juli 1601 lässt der Rat „den Fisch-Schrancken“ bauen; „Fleisch Schrancken“ von den Rechensleuten
+          unterhalten (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

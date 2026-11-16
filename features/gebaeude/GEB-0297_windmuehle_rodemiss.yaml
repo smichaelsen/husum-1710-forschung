@@ -4,24 +4,48 @@ feature:
   name: Windmühle bei Rodemiß
   modell: landmarke
   schema_version: 0.1
-  beschreibung: Windmühle auf der Anhöhe östlich von Rodemiß, südlich der Au, nach Q0001 (1651). Unbeschriftet.
+  beschreibung: Windmühle auf der Anhöhe östlich von Rodemiß, südlich der Au, nach Q0001 (1651); in den
+    Textquellen „Rödemisser Wind-Mühle“. 1722 umgeweht und danach auf dem Galgenberg in Osterhusum wieder
+    errichtet (Q0007).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Mühle steht 1651, vermutlich auch im Stichjahr.
+      text: Die Mühle steht 1651 bei Mejer. 1722 wirft ein Sturm „die Rödemisser und Norder Wind-Mühle“
+        um; die Rödemisser Mühle stand also bis dahin, vermutlich auch im Stichjahr, am alten Platz.
       belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
-      quellen: &id001
-      - id: Q0001
+      begruendung: Q0001 zeigt den Zustand 1651, Q0007 S. 85 (am Bild geprüft) das Ende 1722. Beide klammern
+        das Stichjahr ein, aber Laß sagt nicht, seit wann die 1722 umgewehte Mühle stand, und die Gleichsetzung
+        mit Mejers Symbol beruht auf Name und Lage. Daher weiter wahrscheinlich (Regel 9).
+      quellen:
+      - &id001
+        id: Q0001
         fundstelle: Grundriss, Pixel (1285, 1850)
         aussage: Windmühlensymbol auf der Anhöhe östlich der Beschriftung Rodemiß (x 1260–1308, y 1790–1854);
           Punkt = Fuß des Symbols
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Sturm wirft „die Rödemisser und Norder Wind-Mühle“ um. „Die Rödemisser Mühle ist
+          hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ (am Bild geprüft)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Mühle steht 1651, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel (1285, 1850)
+          aussage: Windmühlensymbol auf der Anhöhe östlich der Beschriftung Rodemiß (x 1260–1308, y 1790–1854);
+            Punkt = Fuß des Symbols
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
     lage:
       wert:
         referenzpunkt: [503788.3, 6036164.8]
@@ -50,7 +74,50 @@ feature:
       belegstufe: wahrscheinlich
       begruendung: Symbol bzw. Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum
         Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
-      quellen: *id001
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Rödemisser Wind-Mühle
+      text: Laß nennt sie 1722 „die Rödemisser … Wind-Mühle“ und „Die Rödemisser Mühle“, 1755 „Rödemisser
+        Wind-Mühle“. Mejers Plan beschriftet sie nicht.
+      belegstufe: wahrscheinlich
+      begruendung: Für 1722 am Bild geprüft, also nach beiden Stichjahr-Kandidaten (Regel 9); 1755 nur
+        OCR.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Sturm wirft „die Rödemisser und Norder Wind-Mühle“ um. „Die Rödemisser Mühle ist
+          hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 240–242 (Scan 268–270)
+        aussage: Pachtvertrag vom 13. Dez. 1755 über „Osters Husumer Wasser- und 2 Wind-Mühlen, wie auch
+          der Rödemisser Wind-Mühle“ (zusammen „4 Mühlen“) (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    versetzung:
+      wert:
+        umgeweht: 1722
+        neuer_standort: Galgenberg in Osterhusum
+      text: '„Die Rödemisser Mühle ist hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ Die
+        Versetzung liegt nach beiden Stichjahr-Kandidaten: Im Stichjahr steht die Mühle am alten Platz
+        bei Rödemis. Karten und Ansichten nach 1722 zeigen sie dort nicht mehr.'
+      belegstufe: wahrscheinlich
+      begruendung: Das Ereignis von 1722 ist am Bild geprüft. Es liegt nach dem Stichjahr; das Attribut
+        hält fest, was daraus für das Stichjahr folgt (alter Standort), und das hängt an der nur wahrscheinlichen
+        Existenz der Mühle im Stichjahr.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 85 (Scan 93)
+        aussage: '1722: Sturm wirft „die Rödemisser und Norder Wind-Mühle“ um. „Die Rödemisser Mühle ist
+          hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ (am Bild geprüft)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

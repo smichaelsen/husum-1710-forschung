@@ -59,3 +59,52 @@ feature:
       erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
+    identifikation:
+      wert:
+        name_in_textquellen: Oster Wind-Mühle
+        zuordnung: eine der beiden Mühlen GEB-0295 und GEB-0296; welche, ist offen
+      text: Laß nennt 1717 und 1725 eine „Oster Wind-Mühle“ (1717 Segel gestohlen „auf der Oster- und
+        Norder-Wind-Mühle“, 1725 Sturmschaden), immer in der Einzahl; 1534 heißt es „bey Osten der beyden
+        Windmühlen“. 1752 gehören zur Wassermühle „4 Wind-Mühlen“, 1755 „2 Wind-Mühlen“ in Osterhusum
+        und die Rödemisser Windmühle. Mejer zeichnet 1651 östlich von Osterhusum zwei Windmühlen (GEB-0295,
+        GEB-0296). Welche davon die Oster Windmühle ist und ob im Stichjahr beide stehen, ist offen.
+      belegstufe: historisch_erfunden
+      begruendung: Zusammenführung durch den Bearbeiter aus Name und Lage; keine Quelle verortet die Oster
+        Windmühle genauer. Q0007 S. 65 und S. 90 sowie Q0008 S. 63–64 am Bild geprüft; Q0006 S. 50 und
+        Q0008 S. 240–242 nur OCR.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 65 (Scan 73)
+        aussage: '1717: Segel gestohlen „auf der Oster- und Norder-Wind-Mühle“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 90 (Scan 98)
+        aussage: '1725: Sturm beschädigt die „Oster Wind-Mühle“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 50 (Scan 52)
+        aussage: '1534: Huldigung „bey Osten der beyden Windmühlen“ (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 59, 63–64 (Scan 69, 73–74)
+        aussage: '1752, herrschaftliche Pachtstücke: „Die Wasser-Mühle in Oster-Husum nebst 4 Wind-Mühlen“;
+          „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (Scan 73–74 am Bild
+          geprüft)'
+      - id: Q0008
+        fundstelle: S. 240–242 (Scan 268–270)
+        aussage: Pachtvertrag vom 13. Dez. 1755 über „Osters Husumer Wasser- und 2 Wind-Mühlen, wie auch
+          der Rödemisser Wind-Mühle“ (zusammen „4 Mühlen“) (nur OCR)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0008
+        fundstelle: S. 240–242 (Scan 268–270)
+        aussage: Pachtvertrag vom 13. Dez. 1755 über „Osters Husumer Wasser- und 2 Wind-Mühlen, wie auch
+          der Rödemisser Wind-Mühle“, zusammen „4 Mühlen“, also drei Windmühlen.
+        wert:
+          windmuehlen: 3
+        bewertung: Q0008 S. 59 und S. 63–64 (1752, Scan 73–74 am Bild geprüft) nennt „Die Wasser-Mühle
+          in Oster-Husum nebst 4 Wind-Mühlen“. Entweder ist zwischen 1752 und 1755 eine Windmühle weggefallen,
+          oder eine der Angaben zählt anders. Nicht aufgelöst; beide liegen nach dem Stichjahr. Mejer
+          zeigt 1651 vier Windmühlen. Q0008 S. 240–242 nur OCR.
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie: []

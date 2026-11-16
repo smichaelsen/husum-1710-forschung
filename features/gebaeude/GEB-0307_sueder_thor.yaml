@@ -1,0 +1,133 @@
+feature:
+  id: GEB-0307
+  typ: stadttor
+  name: Süder Thor (Süderstes Thor)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Stadttor, 1712 als „Süderstes Thor“ genannt; 1739 ein „Süder Strassen Thor“ (Q0007). Verhältnis
+    zum Zingel-Thor (GEB-0308) offen. Gestalt unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends
+        verschlossen, Schlüssel bei Magistratspersonen) belegt. Mit Namen erscheint es 1712 als „Süderstes
+        Thor“; 1739 liegt ein Grenzstein „ausser dem Süder Strassen Thor“. Ob „Süderstes Thor“, „Süder
+        Strassen Thor“ und „Zingel-Thor“ (GEB-0308) ein, zwei oder drei Tore bezeichnen, ist offen. Hier
+        ist ein eigenes Tor an der Süderstraße angesetzt.
+      belegstufe: wahrscheinlich
+      begruendung: Tore allgemein sind für 1700 (nur OCR) und 1711 (am Bild geprüft) belegt. Das „Süderste
+        Thor“ ist nur 1712 belegt (am Bild geprüft), das „Süder Strassen Thor“ 1739 (nur OCR). Dass es
+        1700 und 1710 schon stand, ist plausibel, aber nicht direkt belegt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 146 (Scan 148)
+        aussage: '1700: „Ein jeder Bürger muste in Person die Wachen bey den Thoren abwarten.“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: „Die zum Anfang dieses Jahrs eingenommene 3 Galgen bey dem Norder- Oster- und
+          Südersten Thor / wurden wieder aufgerichtet“; Bürgerwache „bey den Thoren auch den Schlagbäumen“
+          (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: Grenzstein „ausser dem Süder Strassen Thor“; „Faulen
+          Gang auf der Neustadt“ mit Pforte; „Borck Mühlen“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert:
+          eigenes_bauwerk: false
+          identisch_mit: GEB-0308
+        text: Das „Süderste Thor“ von 1712 ist das Zingel-Tor; ein eigenes Tor an der Süderstraße gäbe
+          es dann im Stichjahr nicht oder nur unter dem Namen von 1739.
+        belegstufe: historisch_erfunden
+        begruendung: 1712 nennt Laß nur drei Tore (Norder, Oster, Süderstes); das Zingel-Tor liegt am
+          Weg nach Süden (Rödemis) und erscheint in der Aufzählung nicht eigens. Die Gleichsetzung ist
+          nicht belegt.
+        quellen:
+        - id: Q0007
+          fundstelle: S. 37 (Scan 45)
+          aussage: '1712: „Die zum Anfang dieses Jahrs eingenommene 3 Galgen bey dem Norder- Oster- und
+            Südersten Thor / wurden wieder aufgerichtet“; Bürgerwache „bey den Thoren auch den Schlagbäumen“
+            (am Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+    name_stichjahr:
+      wert: Süderstes Thor
+      text: '1712: „bey dem Norder- Oster- und Südersten Thor“. In den Sägens-Artikeln (bestätigt 1739)
+        heißt ein Tor „Süder Strassen Thor“.'
+      belegstufe: wahrscheinlich
+      begruendung: 1712 am Bild geprüft, aber nach beiden Stichjahr-Kandidaten (Regel 9).
+      quellen:
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: „Die zum Anfang dieses Jahrs eingenommene 3 Galgen bey dem Norder- Oster- und
+          Südersten Thor / wurden wieder aufgerichtet“; Bürgerwache „bey den Thoren auch den Schlagbäumen“
+          (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: Süder Strassen Thor
+        text: Name in den Sägens-Artikeln, bestätigt 1739.
+        belegstufe: wahrscheinlich
+        begruendung: Bezugsjahr 1739; nur OCR, am Bild zu prüfen.
+        quellen:
+        - id: Q0007
+          fundstelle: S. 137–138 (Scan 145–146)
+          aussage: 'Sägens-Artikel, bestätigt 1739: Grenzstein „ausser dem Süder Strassen Thor“; „Faulen
+            Gang auf der Neustadt“ mit Pforte; „Borck Mühlen“ (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: am Ausgang der Süderstraße
+      text: Wenn das „Süderste Thor“ das „Süder Strassen Thor“ von 1739 ist, liegt es am Ausgang der Süderstraße
+        (STR-0004); an welchem Ende, ist nicht belegt.
+      belegstufe: historisch_erfunden
+      begruendung: Herleitung aus dem Namen von 1739 (nur OCR) und der Gleichsetzung der beiden Namen;
+        die Lage selbst nennt keine Quelle.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 137–138 (Scan 145–146)
+        aussage: 'Sägens-Artikel, bestätigt 1739: Grenzstein „ausser dem Süder Strassen Thor“; „Faulen
+          Gang auf der Neustadt“ mit Pforte; „Borck Mühlen“ (nur OCR)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert: null
+      text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
+        abgeliefert werden, sie also Torflügel haben. Schlagbäume „bey allen Thoren“ (1712) und Galgen
+        vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten und gehören nicht ins Modell. Eine
+        Stadtmauer oder Wälle nennt Laß nirgends.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
+        nicht beschrieben.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 26 (Scan 34)
+        aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+          Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+          Magistrats-Personen überliefert“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 38 (Scan 46)
+        aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

@@ -4,16 +4,20 @@ feature:
   name: Schloss vor Husum
   modell: landmarke
   schema_version: 0.1
-  beschreibung: Renaissanceschloss der Gottorfer Herzöge nördlich der Altstadt, von Gräben umgeben. Im
-    Stichjahr Sitz des herzoglichen Amtmanns.
+  beschreibung: Schloss der Gottorfer Herzöge nördlich der Stadt, 1577 bis 1582 an der Stelle des Grauen
+    Klosters gebaut (Q0005, Q0006); Witwensitz, später Wohnung des Amtmanns. Wer im Stichjahr Amtmann
+    war, ist offen (Attribut amtmann).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Das Schloss steht 1651 und vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Die bisherige Angabe zur Bauzeit (spätes 16. Jahrhundert) war KI-Weltwissen ohne Quelle
-        und entfällt. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      text: 'Das Schloss wurde 1577 bis 1582 gebaut und steht im Stichjahr: Im April 1700 liegt das dänische
+        Hauptquartier auf dem Schloss, 1712 wird in der Schlosskirche getauft, 1713 logiert der König
+        von Dänemark „aufm Schloß“. Mejer zeichnet es 1651.'
+      belegstufe: gesichert
+      begruendung: Bau 1577–1582 (Q0006 S. 65 f.; Q0005 S. 293) und Nutzung 1712, 1713 und 1717 (Q0007
+        S. 37, S. 41, S. 65) sind am Bild geprüft und klammern 1700 und 1710 ein; die Kontinuität ist
+        damit belegt (Regel 9). Die Nachricht vom April 1700 (Q0006 S. 145) ist nur OCR. Q0001 zeigt das
+        Schloss 1651.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel (900, 818)
@@ -21,6 +25,30 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 1020–1230, y 780–840
         aussage: Beschriftung „das Fürſtliche Schlos“
+      - id: Q0006
+        fundstelle: S. 65 f. (Scan 67/68)
+        aussage: 1577 „der Anfang mit dem Bau dieses Herrschaftlichen Schlosses“; am 26. Februar legt
+          der Sohn des Hardesvogts Matth. Paysen den ersten Stein. „Der Bau hat 5 Jahre gedauret und ist
+          nur erst 1582. völlig fertig geworden.“ (am Bild geprüft)
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: Schloss an der Stelle des Grauen Klosters; 1572 Gebeine vom Klosterkirchhof umgebettet;
+          Schlossbau begonnen 26. Febr. 1577, vollendet 1582 (am Bild geprüft)
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147)
+        aussage: '6. April 1700: dänische Armee, 8000 Mann, unter dem Herzog von Württemberg in Husum,
+          Hauptquartier auf dem Schloss (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: Der Administrator mit Gemahlin und Prinzessin Schwester sind „in der Schloß Kirche“
+          Paten „bey des Amt-Manns von Bassewitzen kleinem Fräulein“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der König von Dänemark logiert „aufm Schloß“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 64–65 (Scan 72–73)
+        aussage: '31. Aug. 1717: König und Kronprinz „logirten auf dem Schloß“ und besehen die Ställe.
+          „Den 1 Octobr. hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“ (Scan 73 am Bild geprüft)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -36,6 +64,25 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: Das Schloss steht 1651 und vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Die bisherige Angabe zur Bauzeit (spätes 16. Jahrhundert) war KI-Weltwissen ohne
+          Quelle und entfällt. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt,
+          daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel (900, 818)
+          aussage: Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt
+            S1
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 1020–1230, y 780–840
+          aussage: Beschriftung „das Fürſtliche Schlos“
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
     lage:
       wert:
         referenzpunkt: [503386.0, 6036881.5]
@@ -100,17 +147,90 @@ feature:
         autor: *id002
         erfasst_am: 2026-11-16
     nutzung:
-      wert: Amtssitz des Gottorfer Amtmanns
-      text: Sitz des herzoglich-gottorfischen Amtmanns; zeitweise auch fürstlicher Witwensitz.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; deckt sich mit der Angabe in CLAUDE.md zu Henning
-        Friedrich von Bassewitz (1710)
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert:
+        art: herrschaftliches Schloss
+        witwensitz_bis: 1684
+        wohnung_des_amtmanns: belegt 1712 bis 1. Oktober 1717
+        bewohner_im_stichjahr: null
+      text: 'Herrschaftliches Schloss, den verwitweten Herzoginnen „zu deren Apenage und Witwen-Sitz etliche
+        mal verordnet“: Augusta 1616 bis 1639, Maria Elisabeth 1661 bis zu ihrem Tod am 24. Juni 1684.
+        Danach führte Christian V. die Gemahlin Herzog Christian Albrechts „auf das Husumer Schloß“; sie
+        hielt sich „einige Zeitlang“ dort auf (Hofprediger Giese bis 1691). 1669 heißt Husum „Hoch-Fürstl.
+        Witthums-Residentz“. Im April 1700 liegt das dänische Hauptquartier auf dem Schloss. Der Amtmann
+        wohnt im Schloss: 1712 lässt Amtmann von Bassewitz in der Schlosskirche taufen, am 1. Oktober
+        1717 hat er „das Schloß geräumet“. 1713 stirbt der Amtsschreiber Jessen „auf dem Fürstlichen Schlosse“;
+        1713, 1714 und 1717 logiert der König von Dänemark dort. Wer das Schloss 1700 und 1710 bewohnte,
+        sagt keine der Quellen (null); Krafft nennt für diese Jahre keinen Hofprediger und keinen Hofstaat.'
+      belegstufe: wahrscheinlich
+      begruendung: Witwensitz bis 1684 und Aufenthalt bis 1691 (Q0005 S. 268, S. 314; Q0008 S. 53) sowie
+        die Wohnung des Amtmanns 1712–1717 (Q0007 S. 37, S. 65) sind am Bild geprüft. Für 1700 und 1710
+        selbst liegt nur die OCR-Stelle zum April 1700 vor; dass schon damals ein Amtmann im Schloss wohnte,
+        ist ein Rückschluss aus 1712–1717. Daher wahrscheinlich. Ersetzt die bisherige Angabe aus KI-Weltwissen.
+      quellen:
+      - id: Q0005
+        fundstelle: S. 294 (Scan 330)
+        aussage: Das Schloss sei „denen verwitweten Hertzoginnen zu deren Apenage und Witwen-Sitz etliche
+          mal verordnet gewesen“ (nur OCR)
+      - id: Q0005
+        fundstelle: S. 268 (Scan 304)
+        aussage: Giese war Nachmittagsprediger der Herzogin Maria Elisabeth „auf dem hiesigen Schloß“,
+          Hofprediger bis zu deren Tod am 24. Juni 1684, dann der „Hertzogin Friderica Amalia auf diesem
+          Schloß“; „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“ (am Bild geprüft)
+      - id: Q0005
+        fundstelle: S. 314 (Scan 350)
+        aussage: Hofprediger „bey Ihro Königl. Hoheit Hertzogs Christian Albrechts Gemahlin, als sich
+          selbige einige Zeitlang auf diesen Schloß aufgehalten“ (am Bild geprüft)
+      - id: Q0005
+        fundstelle: S. 203 (Scan 239)
+        aussage: '1669: „Hoch-Fürstl. Witthums-Residentz Husum“ (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 53, Fußnote (Scan 63)
+        aussage: Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ führte Christian V. die
+          Gemahlin Christian Albrechts „auf das Husumer Schloß“ (am Bild geprüft)
+      - id: Q0006
+        fundstelle: S. 86 (Scan 88)
+        aussage: '1616: Herzogin Augusta bezieht „ihr Leib-Geding nemlich das Schloß zu Husum“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 107 (Scan 109)
+        aussage: '1639: Augusta stirbt auf dem Husumer Schloss; das Amt Husum wird der Herzogin Maria
+          Elisabeth „zum Witthum verschrieben“ (nur OCR)'
+      - id: Q0006
+        fundstelle: S. 145 (Scan 147)
+        aussage: '6. April 1700: dänische Armee, 8000 Mann, unter dem Herzog von Württemberg in Husum,
+          Hauptquartier auf dem Schloss (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: Der Administrator mit Gemahlin und Prinzessin Schwester sind „in der Schloß Kirche“
+          Paten „bey des Amt-Manns von Bassewitzen kleinem Fräulein“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 41 (Scan 49)
+        aussage: '9. Febr. 1713: der König von Dänemark logiert „aufm Schloß“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 64–65 (Scan 72–73)
+        aussage: '31. Aug. 1717: König und Kronprinz „logirten auf dem Schloß“ und besehen die Ställe.
+          „Den 1 Octobr. hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“ (Scan 73 am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 48 (Scan 56)
+        aussage: '12. Dez. 1713: Amtsschreiber Jessen stirbt „auf dem Fürstlichen Schlosse“ (nur OCR)'
+      - id: Q0007
+        fundstelle: S. 50 (Scan 58)
+        aussage: 'Juni 1714: der König mit Hofstaat „aufs Schloß zu Husum“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Amtssitz des Gottorfer Amtmanns
+        text: Sitz des herzoglich-gottorfischen Amtmanns; zeitweise auch fürstlicher Witwensitz.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; deckt sich mit der Angabe in CLAUDE.md zu Henning
+          Friedrich von Bassewitz (1710)
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Textquellen Q0005–Q0008 eingearbeitet
     bautyp:
       wert: mehrflügelige Renaissanceanlage aus Backstein mit Türmen
       text: Backsteinbau der Renaissance mit mehreren Flügeln und Türmen. Gestalt im Stichjahr unklar,
@@ -136,6 +256,231 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Pixel (900, 818)
         aussage: Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt S1
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bauzeit:
+      wert:
+        baubeginn: 1577
+        vollendet: 1582
+        vorgaenger: Graues Kloster (Barfüßer)
+      text: 1571 fiel der Entschluss, „an dem Orte, da vormahls das graue Kloster gestanden, ein Schloß
+        zu bauen“; 1572 wurden die Gebeine vom Klosterkirchhof umgebettet. Am 26. Februar 1577 wurde der
+        erste Stein gelegt; „Der Bau hat 5 Jahre gedauret und ist nur erst 1582. völlig fertig geworden.“
+      belegstufe: gesichert
+      begruendung: Zwei Quellen stimmen überein, beide Stellen am Bild geprüft (Q0006 S. 64–66; Q0005
+        S. 293). Der Bau steht im Stichjahr (siehe existenz_stichjahr); die Baudaten gelten für beide
+        Stichjahr-Kandidaten.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 64 (Scan 66)
+        aussage: '1571: Entschluss, „an dem Orte, da vormahls das graue Kloster gestanden, ein Schloß
+          zu bauen“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 65 f. (Scan 67/68)
+        aussage: 1577 „der Anfang mit dem Bau dieses Herrschaftlichen Schlosses“; am 26. Februar legt
+          der Sohn des Hardesvogts Matth. Paysen den ersten Stein. „Der Bau hat 5 Jahre gedauret und ist
+          nur erst 1582. völlig fertig geworden.“ (am Bild geprüft)
+      - id: Q0005
+        fundstelle: S. 293 (Scan 329)
+        aussage: Schloss an der Stelle des Grauen Klosters; 1572 Gebeine vom Klosterkirchhof umgebettet;
+          Schlossbau begonnen 26. Febr. 1577, vollendet 1582 (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0006
+        fundstelle: S. 65 f. (Scan 67/68)
+        aussage: Das Schloss stehe, „wo 1532. das Minoriten-Kloster erbauet worden“.
+        bewertung: 'Widerspruch innerhalb von Q0006 (S. 35: Klostergründung 1494) und zu Q0005 S. 293
+          (1495 gestiftet und gebaut). „1532“ ist vermutlich ein Druckfehler; auch 1494 und 1495 weichen
+          voneinander ab. Betrifft nur den Vorgängerbau, nicht die Bauzeit des Schlosses. Nicht aufgelöst.'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie: []
+    schlosskirche:
+      wert:
+        vorhanden: true
+      text: 'Im Schloss gibt es eine „Schloß Kirche“: 1660 Predigt bei der Leiche Herzog Friedrichs, 1712
+        Taufe der Tochter des Amtmanns von Bassewitz, 1714 Gottesdienst der Miliz. Lage im Schloss und
+        Gestalt sind nicht beschrieben. 1725 wird eine Kammerjungfer des Amtmanns „in hiesiger Capelle“
+        beigesetzt; ob damit die Schlosskirche gemeint ist, ist offen.'
+      belegstufe: wahrscheinlich
+      begruendung: Für 1712 und 1714 am Bild geprüft (Q0007 S. 37, S. 50), für 1660 nur OCR (Q0006 S.
+        122). Der Beleg vor dem Stichjahr ist also nicht am Bild geprüft; daher wahrscheinlich.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 122 (Scan 124)
+        aussage: '1659/60: Leiche Herzog Friedrichs auf dem Schloss; Predigt „in der Schloß Kirche“ (nur
+          OCR)'
+      - id: Q0007
+        fundstelle: S. 37 (Scan 45)
+        aussage: '1712: Der Administrator mit Gemahlin und Prinzessin Schwester sind „in der Schloß Kirche“
+          Paten „bey des Amt-Manns von Bassewitzen kleinem Fräulein“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 50 (Scan 58)
+        aussage: 'Juni 1714: Miliz hält Gottesdienst „in der Schloß-Kirche“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 90–91 (Scan 98–99)
+        aussage: '1725: Beisetzung einer Kammerjungfer des Amtmanns Gersdorff „in hiesiger Capelle“ (am
+          Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    amtmann:
+      wert:
+        name: null
+        kandidaten:
+        - Graf Friedr. Reventlow
+        - Der Land-Rath von Wohnsfleth
+      text: 'Wer 1700 und 1710 Amtmann zu Husum war, ist offen. Laß’ Liste nennt nach dem Tod der Herzogin
+        Maria Elisabeth (1684) „Graf Friedr. Reventlow“, dann ohne Jahre „Der Land-Rath von Wohnsfleth“,
+        dann „Der [G]eneral-Major Bannier“, „1711. jedoch nur ein halb Jahr“, „von Bassewitz“ „von 1711
+        bis 1713“ und „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722. Danach fallen 1700 und 1710
+        in die Amtszeit Reventlows oder Wohnsfleths; die Grenze zwischen beiden nennt Laß nicht. Bassewitz
+        ist erst ab 1711 Amtmann (urkundlich im April 1712: „Henning Friedrich von Bassewiz auf Dalwitz“).
+        Die Lücke besteht für beide Stichjahr-Kandidaten; die Annahme in CLAUDE.md, Bassewitz residiere
+        1710 als Amtmann im Schloss, ist durch Q0005–Q0008 nicht gedeckt.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Liste in Q0008 S. 53–54 am Bild geprüft (1711; die OCR liest 1741). Der Name bleibt
+        null, weil die Quelle zwei Amtmänner ohne Jahresgrenze nennt (Regel 6: keine Jahreszahl ohne Grundlage;
+        Regel 8: nicht auflösen). Die beiden Kandidaten sind nur wahrscheinlich, weil die Liste für 1684
+        bis 1711 lückenhaft ist und an anderer Stelle der Quelle Q0007 widerspricht. An anderer Quelle
+        zu klären.'
+      quellen:
+      - id: Q0008
+        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+        aussage: 'Amtmänner: nach 1684 „Graf Friedr. Reventlow“; „Der Land-Rath von Wohnsfleth“ (ohne
+          Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“ „von
+          1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722; Nicolas Baron von Gersdorff
+          1722 bis 1735 (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 285–286 (Scan 313–314)
+        aussage: Schreiben vom 4. April 1712 an den „Amtmann zu Husum … Henning Friedrich von Bassewiz
+          auf Dalwitz“ (am Bild geprüft)
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: '1712: „damahligen Herrn Amtmann und Stadt-Præsidenten, nunmehrigen Hn. geheimten Raht
+          von Bassewitz“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 35 (Scan 43)
+        aussage: '21. Juli 1712: Amtmann von Bassewitz erhält den „Characteur als Praesident in Husum“
+          (am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0007
+        fundstelle: S. 64–65 (Scan 72–73)
+        aussage: „Den 1 Octobr. [1717] hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“
+        wert:
+          bassewitz_als_amtmann_genannt_bis: 1717
+        bewertung: 'Q0008 S. 54 lässt Bassewitz nur „von 1711 bis 1713“ amtieren und Sehestedt 1713 bis
+          1722 folgen; Q0007 nennt ihn noch am 1. Oktober 1717 „Amt-Mann“. Beide Stellen am Bild geprüft.
+          Möglich: Laß gibt in Q0007 den früheren Titel weiter, oder die Jahreszahlen der Liste sind ungenau.
+          Nicht aufgelöst. Der Widerspruch betrifft die Zeit nach beiden Stichjahr-Kandidaten, zeigt aber,
+          dass die Liste in Q0008 nicht verlässlich datiert.'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie: []
+    dachdeckung:
+      wert:
+        material: Schiefer
+      text: 1721 beginnt die „Reparation des hiesigen Schlosses“; dazu kommt aus Kopenhagen „ein Schifer-Decker
+        so 1400 Rthlr. haben solte“. Am 9. September 1721 wird „der gröste Fleyer aufm Schloß“ aufgesetzt.
+        Daraus folgt, dass das Schloss ganz oder in Teilen mit Schiefer gedeckt war und Wetterfahnen trug;
+        ob schon im Stichjahr, sagt die Quelle nicht.
+      belegstufe: wahrscheinlich
+      begruendung: 'Rückschluss aus der Reparatur von 1721, elf bzw. 21 Jahre nach den Stichjahr-Kandidaten:
+        Ein Schieferdecker für eine Reparatur setzt ein Schieferdach voraus. Von S. 81–83 ist nur Scan
+        90 am Bild geprüft; auf welchem Scan die Sätze stehen, vermerkt das Exzerpt nicht, sie sind deshalb
+        wie OCR-Stellen behandelt und am Bild zu prüfen.'
+      quellen:
+      - id: Q0007
+        fundstelle: S. 81–83 (Scan 89–91)
+        aussage: '1721: „d. 30 Juny wurde mit Reparation des hiesigen Schlosses der Anfang gemachet. Es
+          kahm von Copenhagen ein Schifer-Decker so 1400 Rthlr. haben solte.“ 9. Sept. „der gröste Fleyer
+          aufm Schloß“ aufgesetzt; Huldigung vor „Amtmann Christian Seestett“ (nur Scan 90 am Bild geprüft)'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    umbauten:
+      wert:
+      - jahr: 1721
+        art: Reparatur (Schieferdecker aus Kopenhagen)
+      - jahr: 1753
+        art: Reparatur und Umbau zur ständigen Wohnung des Amtmanns
+      text: 'Nach dem Stichjahr wurde das Schloss zweimal verändert: 1721 Reparatur (siehe dachdeckung);
+        1753 bezog Amtmann von Ahlefeld „das hiesige Schloß, so auf Seiner Königl. Mayest. Kosten sehr
+        repariret und geändert worden, als eine beständige Wohnung“. Im selben Jahr wurde das Amthaus
+        samt „Jäger-Hof“ und „Hüner-Hof“ verkauft. Folge für das Modell: Zustände und Ansichten nach 1753,
+        auch der heutige Bau (Q0003), geben das Schloss des Stichjahrs nicht ohne Weiteres wieder und
+        belegen es höchstens als wahrscheinlich (Regel 9). Beide Stichjahr-Kandidaten liegen vor beiden
+        Eingriffen; zwischen 1700 und 1710 ist kein Umbau genannt.'
+      belegstufe: wahrscheinlich
+      begruendung: Der Umbau von 1753 ist am Bild geprüft (Q0008 S. 266), die Reparatur von 1721 nicht
+        sicher (siehe dachdeckung). Beide Ereignisse liegen nach dem Stichjahr; das Attribut hält fest,
+        was daraus für das Stichjahr folgt, und bleibt deshalb bei wahrscheinlich.
+      quellen:
+      - id: Q0008
+        fundstelle: S. 266 (Scan 294)
+        aussage: 'August 1753: Amtmann von Ahlefeld bezieht „das hiesige Schloß, so auf Seiner Königl.
+          Mayest. Kosten sehr repariret und geändert worden, als eine beständige Wohnung“ (am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 81–83 (Scan 89–91)
+        aussage: '1721: „d. 30 Juny wurde mit Reparation des hiesigen Schlosses der Anfang gemachet. Es
+          kahm von Copenhagen ein Schifer-Decker so 1400 Rthlr. haben solte.“ 9. Sept. „der gröste Fleyer
+          aufm Schloß“ aufgesetzt; Huldigung vor „Amtmann Christian Seestett“ (nur Scan 90 am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 285 (Scan 313)
+        aussage: Kaufvertrag vom 18. Juni 1753 über das „hiesige Amthaus cum Dependentiis“, mit „Jäger-Hof
+          Lit. C.“ und „Hüner-Hof Lit. D.“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    nebengebaeude:
+      wert:
+        staelle: true
+        herrenstall: true
+        wall: null
+      text: 'Zum Schloss gehören Ställe: 1717 besehen König und Kronprinz „die Ställe“; ein „Herrenstall“
+        wird 1646 und 1750 als Grenze des alten Klosterkirchhofs genannt („füderste“ bzw. „süderste Herrenstall“).
+        1588 werden Hingerichtete „hinter dem Schlosse“ „im Wall begraben“, der einzige Hinweis auf einen
+        Wall (null). 1720 wohnt der Amtsinspektor Jessen auf dem Schloss. Ein Amthaus mit Jägerhof und
+        Hühnerhof ist erst 1753 belegt. Torhaus (GEB-0003), Türme und Gräben des Schlosses beschreiben
+        Q0005–Q0008 nicht.'
+      belegstufe: wahrscheinlich
+      begruendung: Ställe 1717 und Logis 1720 am Bild geprüft (Q0007 S. 65, S. 77), aber nach dem Stichjahr;
+        Herrenstall und Wall nur OCR (Q0006 S. 35, S. 69). Lage und Gestalt der Nebengebäude sind nicht
+        belegt.
+      quellen:
+      - id: Q0007
+        fundstelle: S. 64–65 (Scan 72–73)
+        aussage: '31. Aug. 1717: König und Kronprinz „logirten auf dem Schloß“ und besehen die Ställe.
+          „Den 1 Octobr. hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“ (Scan 73 am Bild geprüft)'
+      - id: Q0007
+        fundstelle: S. 77 (Scan 85)
+        aussage: '1720: Urteilsverkündung „aufm Schloß vor des Amt-Inspectors Jessens logis“, Tisch „unter
+          dem freyen Himmel“ (am Bild geprüft)'
+      - id: Q0006
+        fundstelle: S. 35 (Scan 37), Fußnote b
+        aussage: „südersten Herrenstall“ als Westgrenze des alten Klosterkirchhofs (1750); „füderste Herrenstall“
+          1646 (nur OCR)
+      - id: Q0006
+        fundstelle: S. 69 (Scan 71)
+        aussage: '1588: Hinrichtungen „hinter dem Schlosse“, die Gerichteten „im Wall begraben“ (nur OCR)'
+      - id: Q0008
+        fundstelle: S. 285 (Scan 313)
+        aussage: Kaufvertrag vom 18. Juni 1753 über das „hiesige Amthaus cum Dependentiis“, mit „Jäger-Hof
+          Lit. C.“ und „Hüner-Hof Lit. D.“ (am Bild geprüft)
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
