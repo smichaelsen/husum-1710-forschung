@@ -119,9 +119,31 @@ quellen:
       Krafft war ab 1709 Archidiakon, ab 1712 Hauptpastor in Husum (Q0007) und für diese
       Jahre Zeitzeuge; für ältere Zeit Auswertung von Akten und Urkunden, viele im
       Wortlaut. Schwerpunkt Personen und Ämter, kaum Baubeschreibung. Digitalisat
-      gemeinfrei, Lizenz NoC-NC (keine kommerzielle Nutzung der Scans). Datei noch nicht
-      abgelegt (Größe, Entscheidung offen). Registriert auf Vorschlag V-001, Freigabe
+      gemeinfrei, Lizenz NoC-NC (keine kommerzielle Nutzung der Scans). Abgelegt sind nur Auszüge der zitierten Bildbereiche
+      als unveränderte MDZ-PDFs (je mit MDZ-Deckblatt; Entscheidung Projektleitung
+      2026-11-16). Dateiname: scanAAAA-BBBB = Bildnummern im MDZ-Viewer. Registriert auf Vorschlag V-001, Freigabe
       Projektleitung 2026-11-15.
+      SHA-256 Q0005_krafft_1723_mdz_scan0001-0007.pdf: 64eb9f34182e39d9acc94fe59ffd1e20c878d3cd099f7dd444fa161193a2dc05
+      SHA-256 Q0005_krafft_1723_mdz_scan0138-0139.pdf: e0ab38c8d04144afef4ae74a76fb347e5af7db94132e97ab488515feb60f2a47
+      SHA-256 Q0005_krafft_1723_mdz_scan0181-0181.pdf: b799827e4d63e59e95a0c29ee291d6278e66e7dcaca2f939d47c3bff916ae9c4
+      SHA-256 Q0005_krafft_1723_mdz_scan0264-0264.pdf: b1add6aae36a5c8af900606e8c34d33b7a83011c7679c7786c6d03651d2172c0
+      SHA-256 Q0005_krafft_1723_mdz_scan0292-0292.pdf: dd98944bb2a19cc2792825eec0b3ebbdddc345c187e2ed91b1ca87c6a3a34cb5
+      SHA-256 Q0005_krafft_1723_mdz_scan0312-0312.pdf: cab13df705714869fa09dc5633e7beeedb8d7965f597765b4b3e61660e3a78ce
+      SHA-256 Q0005_krafft_1723_mdz_scan0329-0329.pdf: 1aa2def2f8bba577c8b19750b4efc6506da6ff00bcb187790d476595534794f9
+      SHA-256 Q0005_krafft_1723_mdz_scan0351-0351.pdf: 45b0abddb81953b4ebc11cf707e87ec30efdf3b4b6997ba50fff58adf5267bdc
+      SHA-256 Q0005_krafft_1723_mdz_scan0359-0360.pdf: 413a0c3a8cc15c25c2f778e99bf4b77a97601b3a0d3687cbf02c9665c8147eb9
+      SHA-256 Q0005_krafft_1723_mdz_scan0368-0368.pdf: 754b6f6f05adc75fc40100744f147f7e8f17ead8541d9a8f2adec6dc62d6dbcd
+    dateien:
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0001-0007.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0138-0139.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0181-0181.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0264-0264.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0292-0292.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0312-0312.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0329-0329.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0351-0351.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0359-0360.pdf
+      - quellen/dateien/Q0005_krafft_1723_mdz_scan0368-0368.pdf
     exzerpt: quellen/exzerpte/Q0005.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
