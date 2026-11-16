@@ -139,9 +139,29 @@ quellen:
       Flensburg: Holwein 1750. Annalen mit Anhängen zu Bildnissen und Epitaphien in der
       Kirche. Kompilation aus älteren Chroniken (Heimreich, Holmer, Diarium Jacob Sax)
       und Urkunden; für 1700 etwa 50 Jahre Abstand. Widerspruch zu Q0008 beim Turmverdeck
-      (1669 oder 1731), siehe Exzerpte. Digitalisat gemeinfrei, Lizenz NoC-NC. Datei noch
-      nicht abgelegt (Größe, Entscheidung offen). Registriert auf Vorschlag V-023,
+      (1669 oder 1731), siehe Exzerpte. Digitalisat gemeinfrei, Lizenz NoC-NC. Abgelegt sind nur Auszüge der zitierten Bildbereiche
+      als unveränderte MDZ-PDFs (je mit MDZ-Deckblatt; Entscheidung Projektleitung
+      2026-11-16). Dateiname: scanAAAA-BBBB = Bildnummern im MDZ-Viewer. Registriert auf Vorschlag V-023,
       Freigabe Projektleitung 2026-11-15.
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0037-0043.pdf: bfa2314324cafedbe25ee0fd7b3700c686324a5ce7ceaac17d510544d94f7d0b
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0066-0066.pdf: d16f637605ddc230d3e02972513a1025fbd6f4ff20fa0ff4289bece387dc6b4f
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0073-0073.pdf: 357e42a59f692fa3f5cdded2eb94b13bd21d5c0f82da7524972a075d17f29715
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0077-0077.pdf: f6f2423814388d0eb5ea28f85a90d0088a54e9384321f271e28052a06663175b
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0081-0081.pdf: 95c4140799a53f0338ea38cd6ed5a350011adcd1c91a9c8da58b35e986af04f2
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0109-0109.pdf: fdf715d3d3b2608c8ebeb528d80849c30ca67ee7319bdbfacfdecf77a01d7946
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0131-0131.pdf: ca5e1bec5397f180b0f412af948fca789c8049b79f4c4ab877781b0136017fbc
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0145-0149.pdf: 37bcb99caedb697fb4becad88fc8ee3b103727c522c9400df47b12def658b70e
+      SHA-256 Q0006_lass_1089-1700_mdz_scan0162-0162.pdf: c1f043c264cf83f69eaf9a90e32534850da5eb4338eaad8d8ae8e1b964a812cf
+    dateien:
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0037-0043.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0066-0066.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0073-0073.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0077-0077.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0081-0081.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0109-0109.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0131-0131.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0145-0149.pdf
+      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0162-0162.pdf
     exzerpt: quellen/exzerpte/Q0006.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
