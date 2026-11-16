@@ -180,9 +180,15 @@ quellen:
       prüfen). Beschreibung von Stadt, Kirche und Ämtern um 1750 mit Rückblicken.
       S. 15: Höhenrechnung des Kirchturms 1602–1731 (am Scan geprüft); welches Fußmaß,
       ist offen. Bezugszeit 1602–1752 nach den ausgewerteten Stellen; andere Stellen
-      reichen weiter zurück. Digitalisat gemeinfrei, Lizenz NoC-NC. Datei noch nicht
-      abgelegt (Größe, Entscheidung offen). Registriert auf Vorschlag V-017, Freigabe
+      reichen weiter zurück. Digitalisat gemeinfrei, Lizenz NoC-NC. Abgelegt sind nur Auszüge der zitierten Bildbereiche
+      als unveränderte MDZ-PDFs (je mit MDZ-Deckblatt; Entscheidung Projektleitung
+      2026-11-16). Dateiname: scanAAAA-BBBB = Bildnummern im MDZ-Viewer. Registriert auf Vorschlag V-017, Freigabe
       Projektleitung 2026-11-15.
+      SHA-256 Q0008_lass_1752_mdz_scan0006-0007.pdf: 2b867b2ca21bfcb88f0206e30aab70a153eac634da51361b3f23f91c44210d5c
+      SHA-256 Q0008_lass_1752_mdz_scan0024-0026.pdf: e7830091c7bb44106bd1fd541d7fdd9eaa9b5e3187639a510e76afe9aa38aa58
+    dateien:
+      - quellen/dateien/Q0008_lass_1752_mdz_scan0006-0007.pdf
+      - quellen/dateien/Q0008_lass_1752_mdz_scan0024-0026.pdf
     exzerpt: quellen/exzerpte/Q0008.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
