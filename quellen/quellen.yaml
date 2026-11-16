@@ -160,8 +160,27 @@ quellen:
       Verordnungen und Urkunden im Wortlaut. Laß nennt Kämmereirechnungen und ein Diarium
       als Vorlagen; die Jahre ab etwa 1720 vermutlich selbst erlebt. Deckt beide
       Stichjahr-Kandidaten ab (Personal, Bauten, Tore, Fluten, Brände). Digitalisat
-      gemeinfrei, Lizenz NoC-NC. Datei noch nicht abgelegt (Größe, Entscheidung offen).
+      gemeinfrei, Lizenz NoC-NC. Abgelegt sind nur Auszüge der zitierten Bildbereiche
+      als unveränderte MDZ-PDFs (je mit MDZ-Deckblatt; Entscheidung Projektleitung
+      2026-11-16). Dateiname: scanAAAA-BBBB = Bildnummern im MDZ-Viewer.
       Registriert auf Vorschlag V-024, Freigabe Projektleitung 2026-11-15.
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0009-0029.pdf: 23b9296739705bda3d449a34aa59ee5fda5eee84d0f1690efae749bf38e1492d
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0043-0043.pdf: 5340cfb7918517ca0c215ee02238b0d419cc5ab8397a5e7f99859ec84094026c
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0046-0047.pdf: a6a646a6d23884a4b535161f0bb755644936f00918f0a9cc270409c4df89a084
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0074-0074.pdf: a20f6ee47e090e0188929cb383c0e5b5f20ef17133849251e3f081c6d9e7efb7
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0087-0087.pdf: b3a3a655496a13907e2e6d34389b0a3c885af5e353709a6934e314d31a110362
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0093-0095.pdf: cf6958d69e4e8d7ed2d0cecbea8f5c6cb56fcc21be4863d56cc2ff411b974ca4
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0099-0099.pdf: 0dd9b3db8781767ea449994ce348777f642bc0ab2c541ffa86b5e158c55cc436
+      SHA-256 Q0007_lass_1701-1750_mdz_scan0113-0113.pdf: 796a11e032d051e43bf560ba0b030e737753f1bcb4ccda3b6f0048b4aa69fce0
+    dateien:
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0009-0029.pdf
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0043-0043.pdf
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0046-0047.pdf
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0074-0074.pdf
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0087-0087.pdf
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0093-0095.pdf
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0099-0099.pdf
+      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0113-0113.pdf
     exzerpt: quellen/exzerpte/Q0007.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
