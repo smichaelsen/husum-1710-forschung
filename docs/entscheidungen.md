@@ -515,3 +515,38 @@ Annahme (KI-Weltwissen, Quelle ausstehend).
   Hafen, Marsch und Geest Geometrie haben (siehe `docs/offene_fragen.md`, Abschnitt 5).
 - Das feine Kachelmuster der Grastextur bleibt aus der Höhe sichtbar. Eine saubere
   Lösung ist zufällig variierte Kachelung im Shader; sie gehört in die Engine-Entscheidung.
+
+## E-031 – Neue Attributnamen aus der Einarbeitung von Q0001 und Q0005 bis Q0008 (vorgelegt)
+
+Datum: 2026-11-16. Autor: claude-fable-5-2. Status: der Projektleitung vorgelegt.
+
+**Entscheidung:** Die Einarbeitung verwendet Attributnamen, die bisher nicht in
+`CLAUDE.md` genannt sind. Das Schema lässt freie Attributnamen zu; dokumentiert sind
+sie erst hier.
+
+- Features allgemein: `bauzeit`, `lagebeschreibung`, `name_stichjahr`, `ereignisse`,
+  `bauzustand`, `umbauten`, `identifikation`, `abmessungen`, `nebengebaeude`.
+- Kirche und Kloster: `mittelkirche`, `chor`, `kapellen`, `tueren`, `windfang`,
+  `emporen`, `altar`, `kanzel`, `taufe`, `orgel`, `glocken`, `turmuhr`, `turm_abschluss`,
+  `turm_hoehe_umrechnung`, `buecherschrank`, `ausstattung`, `anbauten`, `kirchhof_linde`,
+  `kapelle`, `uhr`, `insassen`, `kirchhof_einfriedung`.
+- Schloss und Rathaus: `schlosskirche`, `amtmann`, `dachdeckung`, `durchfahrt`,
+  `nebenbogen`, `baurechnung`, `ratsweinkeller`, `klassen`, `kantorwohnung`, `versetzung`.
+- Straßen, Plätze, Wasser, Gelände: `markttage`, `schiffbarkeit`, `zustand`, `damm`,
+  `einfriedung`, `bebauung`, `grenzsteine`, `gestaltung`.
+- Neue `typ`-Werte: `koppel`, `grube`, `niederung`, `kirchhof`, `teich`, `windmuehle`,
+  `wassermuehle` sowie die Typen der Features GEB-0298 ff.
+
+**Regeln dazu:**
+- `ereignisse` hält datierte Ereignisse fest, keinen Zustand im Stichjahr.
+- Fußmaße der Quellen stehen in eigenen Schlüsseln (`breite_fuss`, `hoehe_fuss`) und
+  werden nicht umgerechnet. Eine Umrechnung ist ein eigenes Attribut mit
+  `historisch_erfunden`, weil das Fußmaß offen ist.
+- Unterscheidet sich ein Attribut zwischen 1700 und 1710, steht der Wert für das
+  Stichjahr aus `projekt.yaml` im Feld `wert`, der andere Zustand unter `alternativen`
+  und im Text. Bei einem Wechsel des Stichjahrs sind diese Attribute umzustellen
+  (Liste in `docs/offene_fragen.md`, Abschnitt 6).
+
+**Offen:** Soll die Liste ins Schema, damit der Validator Tippfehler in Attributnamen
+erkennt?
+

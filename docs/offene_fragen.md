@@ -188,3 +188,96 @@ brauchen:
       Quelle im Register steht? (Vorschlag: ja, warten.)
 - [ ] Koordinaten: Alle Geometrien sind `null`, bis eine georeferenzierte Karte in
       QGIS vorliegt. `gis/husum1700.qgz` ist noch nicht angelegt.
+
+## 6. Befunde und Rückfragen aus der Einarbeitung vom 2026-11-16
+
+Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerpten.
+
+### Widerspruch zu CLAUDE.md
+
+- [ ] **Amtmann 1710 ist nicht Bassewitz.** Q0008 (Scan 63–64, am Bild geprüft) führt
+      Bassewitz als Amtmann 1711–1713, davor 1711 ein halbes Jahr Bannier, davor Graf
+      Reventlow (ab 1684) und Landrat von Wohnsfleth ohne Jahre. Q0007 belegt Bassewitz
+      erst am 21.7.1712. Wer 1700 und 1710 amtierte, ist offen (GEB-0002 `amtmann`,
+      PER-0069 bis PER-0072). Das Argument für 1710 in `CLAUDE.md` („Bassewitz residiert
+      als Amtmann im Schloss“) ist durch die registrierten Quellen nicht gedeckt.
+- [x] Krafft als Archidiakon 1710: bestätigt (eingeführt 24.6.1709; Q0005, Q0007).
+      1700 ist Joachim Giese Archidiakon.
+
+### Belegte Unterschiede 1700 gegen 1710 (zu Abschnitt 4)
+
+- Personal: Archidiakon Giese → Krafft; Diakon Richardi → von Strassen (1706); Küster
+  Matthiæ → Carstens (1701/02); Konrektor → Bendel (1706); Subrektor Ebio → Brodersen
+  (1704); Kantor Steinbrecher → Laurentius (1702); Landesherr Friedrich IV. († 1702) →
+  Carl Friedrich. Unverändert: Hauptpastor Rechelius, Rektor Prætorius, Organist Bruhn.
+- Bauten: Rathaus 1702 ausgebessert; Empore der Kirche 1705/06 erweitert; Bücherschrank
+  unter dem Turm ab 1708; Hinterhaus in der Süderstraße 1705 abgebrochen (GEB-0318);
+  Diakonatshaus 1709 repariert; Hohes Gericht 1707/08 verbessert.
+- Befestigung: Schanze beim Finckenteich (GEL-0010) am 11.4.1700 geschleift; Graben
+  Husum–Nordhusum (WAS-0010) im Frühjahr 1700 angelegt. **Für Stichjahr 1700 braucht es
+  einen Stichtag im Jahr.** Für 1710: Schanze weg, Graben unbelegt.
+- Deich am Porrenkoog: 1700 intakt, ab 1702 mehrfach gebrochen (WAS-0004).
+- Erst nach 1710, also in keinem der beiden Jahre: Galgen vor den Toren (1711),
+  Schlagbäume (1712), Feuerspritze (1712), Wachthaus am Schrang (1719).
+
+### Rückfragen zur Einstufung
+
+- [ ] **`gesichert` aus Namensbelegen:** STR-0002 Krämerstraße, STR-0006 Wasserreihe,
+      STR-0008 Neustadt sind als existent `gesichert`, weil der Name vor und nach dem
+      Stichjahr am Bild geprüft belegt ist; bei der Wasserreihe hängt die spätere Seite
+      allein an der Flut von 1756. Zu großzügig?
+- [ ] **`gesichert` aus Ratslisten:** PER-0024, -0025, -0026, -0027, -0030, -0031 gelten
+      1700 als anwesend, weil Eintritt davor und Tod danach in der Liste stehen.
+- [ ] **`gesichert` bei Lage in Worten:** GEB-0298 Armenhaus und GEB-0318 Hinterhaus
+      haben `lage` `gesichert` ohne Koordinate. GEB-0001 `turm` ist `gesichert` trotz
+      des Widerspruchs zum „Verdeck“ (betrifft nur den Abschluss).
+- [ ] **„Unbekannt“ zählt als `erfunden`:** 100 Personenattribute mit `wert: null`.
+      Eigene Kennzeichnung im Schema einführen?
+- [ ] **Statistik:** Einheiten für Schiffe, Quartiere, Pflüge, Paare fehlen
+      (Notbehelfe in STA-0025, -0030 bis -0032, -0042, -0016 bis -0018); `bezugsjahr`
+      kennt keinen Zeitraum. Fundstellen für STA-0033 (Glaser) und STA-0034 (Barbiere)
+      fehlen im Exzerpt Q0006 und sind nachzutragen.
+- [ ] **Personen zusammenführen?** Johannes Feddersen (PER-0038, Rat 1708) und Johann
+      Feddersen (PER-0041, Kläger 1710); Peter Thomsen 1699 (PER-0052) und 1710 (PER-0043).
+- [ ] **Konrektor um 1700:** Q0005 nennt Kistener 1669–1705, die Liste in Q0006
+      Dassovius 1669–1705 und Kistner ab 1706. Beide Stellen am Bild geprüft.
+
+### Karte und Lage
+
+- [ ] **Schloss:** Mejer (Q0001) setzt es 139 m östlich des heutigen Standorts.
+      Davon hängen Graben, Garten und Torhaus ab. Thurahs Grundriss (V-013) könnte klären.
+- [ ] **Rathaus:** `lage` sagt noch „an der Großstraße“ (erfunden); `lagebeschreibung`
+      nach Q0006 „am Markt“, mit Fahrweg zum Schloss darunter (STR-0016). Koordinate fehlt.
+- [ ] **Markt:** Ist Mejers Freifläche westlich der Kirche (PLA-0003) der Markt (PLA-0001)?
+- [ ] **Kirche:** Mitte der Kirchhof-Einfriedung bei Mejer liegt rund 22 m östlich des
+      Referenzpunkts von GEB-0001.
+- [ ] **Tore:** Lage aller sechs Tore (GEB-0305 bis GEB-0310) fehlt. Nach den Texten
+      liegt das Norder Thor bei der Osterende (Schluss der KI). Sind „Süderstes Thor“
+      und „Zingel-Thor“ dasselbe?
+- [ ] **Bauwerk über der Au** bei Mejer, Pixel (805, 1280): Brücke, Tor oder Schleuse?
+- [ ] **Mejer:** Mast- und Pfostensymbole (x 2680–2760, y 815–900): Galgen oder Baken?
+      Häuserzeile östlich des Kohſtiegs (y ≈ 895–915) fehlt in `gis/mejer_haeuserreihen.yaml`.
+      Passpunkte im Osten (Mühlendamm, Wassermühle) würden die Geometrien verbessern.
+- [ ] **Unsicherheitsklassen** in `gis/mejer_abgriff.yaml` (±20/70/150/300 m) bestätigen.
+- [ ] **WAS-0004** fasst zwei Deichbänder zusammen; `gesichert` gilt nur für das nördliche.
+
+### Darstellung (für die Blender-/Unity-Session)
+
+- [ ] **Turm der Marienkirche:** Im Stichjahr keine hohe Spitze (Stumpf bis zum
+      Gitterwerk, 240 Fuß; Aufsatz erst 1731). `abmessungen` ist angepasst, Blender und
+      Export zeichnen aber weiter eine spitze Pyramide. Welches Fußmaß gilt, ist offen.
+- [ ] Neue Flächen (Au, Hafen, Gärten, Kirchhof, Teiche) haben jetzt Geometrie;
+      `export_unity.py` stellt WAS- und GEL-Flächen noch nicht dar.
+- [ ] Mühlen und neue Gebäude sind `modell: landmarke` ohne Blender-Skript.
+
+### Quellenarbeit
+
+- [ ] **PDF-Auszüge** der neu zitierten Scans von Q0005 bis Q0008 fehlen unter
+      `quellen/dateien/` (mehrere hundert Scans; MDZ nur nacheinander).
+- [ ] **Prüfen am Bild:** alle mit „nur OCR“ vermerkten Stellen; besonders Q0007 Scan 32
+      (Mandat 14.11.1710, Haustaxierung) und Scan 9–10 (Preistafel 1699/1700).
+- [ ] **Nicht gelesen:** Q0005 S. 105–202 und Beilagen; Q0007 Register und Flut-Anhang;
+      Q0008 Urkunden-Anlagen.
+- [ ] **Registrierung** empfohlen: V-002 (Danckwerth, ULB Halle), V-013 (Thurah),
+      V-045 (Haupt 1887). Siehe `docs/quellen_vorschlaege.md`.
+

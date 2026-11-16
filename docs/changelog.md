@@ -3,6 +3,44 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-16 – Q0005 bis Q0008 (Krafft, Laß) eingearbeitet: Features, Personen, Statistik
+
+Autor: claude-fable-5-2 im Auftrag der Projektleitung.
+
+- **Exzerpte** Q0005 bis Q0008 erweitert (Prüfstand je Stelle: am Bild geprüft oder nur OCR).
+- **Gebäude:** GEB-0001 Marienkirche (Turm im Stichjahr ohne hohe Spitze, 240 Fuß bis
+  zum Gitterwerk; Ausstattung), GEB-0002 Schloss (Bau 1577–1582), GEB-0004 Rathaus
+  (Bau 1601 am Markt, Durchfahrt, Baurechnung), GEB-0005 Schule (um 1531), GEB-0006
+  Gasthaus St. Jürgen (1531), Mühlen. Neu: GEB-0298 bis GEB-0318 (Armenhaus, Pastorat,
+  Predigerhäuser, Waage, Kran, sechs Tore, Hohes Gericht, Borkmühle u. a.), alle ohne
+  Koordinaten und ohne Gestalt.
+- **Straßen, Wasser, Plätze, Gelände:** Existenz und Namen im Stichjahr; WAS-0005 heißt
+  jetzt Stadtschleuse und ist `gesichert` vorhanden. Neu: STR-0014 bis STR-0016,
+  PLA-0004 bis PLA-0006, WAS-0010, GEL-0010, GEL-0011.
+- **Personen:** PER-0001 bis PER-0077 (`art: belegt`), ohne `darstellung`.
+- **Statistik:** STA-0001 bis STA-0047. Keine Einwohner- oder Häuserzahl nahe am
+  Stichjahr; nichts hochgerechnet.
+- **Stufe `gesichert`** erstmals vergeben: nur bei am Bild geprüften Stellen und wenn
+  die Bezugszeit das Stichjahr einschließt oder Belege davor und danach vorliegen.
+  Grenzfälle stehen in `docs/offene_fragen.md`, Abschnitt 6.
+- **Verzerrung im Report:** 100 Personenattribute mit unbekanntem Wert (null) zählen
+  als `erfunden`, weil eine Kennzeichnung „unbekannt“ fehlt.
+- Neue Attributnamen: E-031 (vorgelegt).
+
+Belegstufen (`report.py --vergleich ec30865`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 0 (0 %) | 264 (8 %) | +264 |
+| `wahrscheinlich` | 80 (3 %) | 431 (13 %) | +351 |
+| `historisch_erfunden` | 741 (28 %) | 749 (22 %) | +8 |
+| `erfunden` | 1850 (69 %) | 1953 (57 %) | +103 |
+| **gesamt** | 2671 | 3397 | +726 |
+| gewichtet | 0,11 | 0,23 | +0,12 |
+
+Nur Features: 80 `gesichert`, 166 `wahrscheinlich`, 749 `historisch_erfunden`,
+1853 `erfunden` (gewichtet 0,15).
+
 ## 2026-11-16 – Q0001 (Mejer 1651): Wasser, Gelände, Schloss, Kloster, Mühlen
 
 Autor: claude-fable-5-2 im Auftrag der Projektleitung.
