@@ -1,0 +1,200 @@
+# Abgriff von Flächen, Linien und Punkten aus Q0001 (Mejer, Grundriss Husum 1651) –
+# alles außer Straßen und Häuserreihen (die stehen in den STR-Features bzw. in
+# gis/mejer_haeuserreihen.yaml).
+#
+# Erfasst: claude-fable-5-2, 2026-11-16, ungeprüft.
+# Pixel beziehen sich auf quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg
+# (3238 × 2198 px, Ursprung oben links, x nach rechts, y nach unten). Abgegriffen an
+# vergrößerten Bildausschnitten mit 20-/50-/100-px-Raster, Ablesegenauigkeit etwa ±3 px
+# (Details) bis ±10 px (lange Linien, Ufer).
+#
+# Umrechnung nach EPSG:25832: tools/georef.py → pixel_zu_ziel("Q0001", (x, y)),
+# Thin-Plate-Spline über die sechs Passpunkte aus gis/georef/Q0001_passpunkte.yaml
+# (E-023, Leave-one-out-RMS 70 m). Die umgerechneten Koordinaten stehen in den Features.
+#
+# Unsicherheitsklasse nach dem größten Abstand eines Punkts zum nächsten Passpunkt
+# (Festlegung claude-fable-5-2, Schätzung, keine Messung):
+#   A  < 150 px   ±20 m   (E-021)
+#   B  < 450 px   ±70 m   (Leave-one-out-RMS)
+#   C  < 1000 px  ±150 m  (extrapoliert)
+#   D  ≥ 1000 px  ±300 m  (weit extrapoliert, nur größenordnungsmäßig)
+# In den Klassen C und D ist die Geometrie im Feature `historisch_erfunden`
+# (Mejer zeigt das Objekt, die Koordinaten sind geschätzt), sonst `wahrscheinlich`.
+#
+# art: punkt | linie | flaeche
+
+autor: {typ: ki, name: claude-fable-5-2}
+erfasst_am: 2026-11-16
+quelle: Q0001
+
+abgriffe:
+  au_stadt:
+    feature: WAS-0001
+    art: linie
+    aussage: "Husumer awe, Mittellinie vom Bauwerk am Ostende des Hafenbeckens bis zum Graben bei x 1410"
+    pixel: [[816, 1275], [871, 1277], [907, 1300], [930, 1336], [962, 1395], [1007, 1382], [1053, 1395], [1098, 1414], [1144, 1391], [1203, 1382], [1235, 1436], [1266, 1482], [1303, 1473], [1362, 1455], [1415, 1425]]
+  au_ost:
+    feature: WAS-0001
+    art: linie
+    aussage: "Husumer awe, Mittellinie vom Graben bei x 1410 bis zur Wassermühle am Mühlendamm"
+    pixel: [[1415, 1425], [1450, 1440], [1490, 1475], [1540, 1445], [1575, 1437], [1600, 1462], [1660, 1530], [1700, 1515], [1800, 1495], [1850, 1500], [1900, 1528], [1925, 1495], [2000, 1512], [2050, 1545], [2100, 1500], [2150, 1492], [2200, 1495], [2250, 1465], [2300, 1436], [2350, 1430], [2408, 1412], [2418, 1370], [2440, 1340]]
+  hafenbecken:
+    feature: WAS-0002
+    art: flaeche
+    aussage: "Wasserfläche mit Schiffen und Masten zwischen Kleykuhle und dem Bauwerk über der Au"
+    pixel: [[517, 1262], [560, 1258], [640, 1252], [690, 1247], [790, 1245], [800, 1268], [800, 1292], [740, 1300], [650, 1305], [560, 1305], [517, 1300]]
+  hever_mitte:
+    feature: WAS-0003
+    art: linie
+    aussage: "Hewer ſtroem, Mittellinie vom Hafenbecken bis zum westlichen Blattrand"
+    pixel: [[517, 1300], [455, 1330], [400, 1375], [370, 1420], [300, 1470], [200, 1510], [125, 1545], [20, 1562]]
+  hever_flaeche:
+    feature: WAS-0003
+    art: flaeche
+    aussage: "Hewer ſtroem, Wasserfläche (dunkle Rinne im Norden, blau lavierte Fläche im Süden)"
+    pixel: [[517, 1298], [450, 1300], [400, 1302], [350, 1315], [325, 1380], [250, 1420], [100, 1450], [20, 1470], [20, 1655], [150, 1595], [250, 1560], [350, 1520], [415, 1425], [440, 1380], [470, 1325], [517, 1306]]
+  deich_nord:
+    feature: WAS-0004
+    art: linie
+    aussage: "schraffiertes Band (Deichsignatur) zwischen Purren Koeg und Hewer ſtroem, vom Blattrand bis zur Kleykuhle"
+    pixel: [[20, 1355], [100, 1335], [165, 1320], [200, 1295], [300, 1268], [390, 1268]]
+  deich_sued:
+    feature: WAS-0004
+    art: linie
+    aussage: "schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg; unbeschriftet, Deutung als Deich unsicher"
+    pixel: [[0, 1660], [340, 1622], [400, 1615], [500, 1568], [525, 1545], [600, 1540], [700, 1535], [800, 1540], [876, 1540]]
+  bauwerk_au:
+    feature: BRU-0001
+    art: punkt
+    aussage: "Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich eine Häuserzeile und der Weg nach Rodemiß"
+    pixel: [805, 1280]
+  graben_aussen:
+    feature: WAS-0006
+    art: flaeche
+    aussage: "Graben-Quadrat um das Schloss, Außenkante"
+    pixel: [[851, 771], [950, 771], [950, 866], [851, 866]]
+  graben_insel:
+    feature: WAS-0006
+    art: flaeche
+    aussage: "Insel im Graben-Quadrat (Innenkante des Grabens)"
+    pixel: [[875, 785], [923, 785], [923, 850], [875, 850]]
+  graben_mitte:
+    feature: WAS-0006
+    art: linie
+    aussage: "Mittellinie des Grabens (geschlossener Ring)"
+    pixel: [[863, 778], [937, 778], [937, 858], [863, 858], [863, 778]]
+  schloss:
+    feature: GEB-0002
+    art: punkt
+    aussage: "Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt S1"
+    pixel: [900, 818]
+  torhaus_kandidat:
+    feature: GEB-0003
+    art: punkt
+    aussage: "kleiner heller Giebelbau mit dunkler Öffnung in der Gebäudezeile am Weg südlich des Vorhofs (x 775–795, y 873–895)"
+    pixel: [785, 885]
+  schlossgarten:
+    feature: GEL-0001
+    art: flaeche
+    aussage: "eingefriedeter, in Quartiere geteilter Garten nördlich, östlich und südlich des Graben-Quadrats (ohne Graben und Vorhof)"
+    pixel: [[690, 548], [965, 553], [985, 640], [1000, 720], [1008, 800], [1020, 897], [870, 897], [852, 868], [952, 868], [952, 769], [850, 769], [735, 769], [720, 790], [720, 637], [690, 637], [682, 615]]
+  purren_koeg:
+    feature: GEL-0002
+    art: flaeche
+    aussage: "Purren Koeg: Fläche zwischen westlichem Blattrand, der schraffierten Linie im Nordosten („die Maas“) und dem Band am Hewer ſtroem"
+    pixel: [[25, 330], [110, 395], [175, 500], [235, 625], [280, 750], [310, 850], [325, 1000], [342, 1100], [345, 1150], [315, 1265], [200, 1295], [165, 1320], [20, 1355]]
+  korn_coppell:
+    feature: GEL-0004
+    art: flaeche
+    aussage: "Korn Coppell: eingefriedete Fläche nördlich des Schlossgartens, mit Tieren"
+    pixel: [[689, 231], [980, 236], [975, 400], [966, 553], [692, 548], [705, 400]]
+  kleykuhle:
+    feature: GEL-0005
+    art: flaeche
+    aussage: "gelb lavierte Fläche am Nordufer westlich der Hafenbebauung, Beschriftung Kleÿkuhle, am Ufer Schilf"
+    pixel: [[385, 1250], [420, 1220], [517, 1222], [517, 1292], [480, 1298], [400, 1298], [385, 1282]]
+  closter_fenen:
+    feature: GEL-0006
+    art: flaeche
+    aussage: "Cloſter fen̄en: Niederung zwischen den Gärten südlich der Suderſtraße und der Au, im Osten bis zum Graben bei x 1410"
+    pixel: [[880, 1247], [1180, 1250], [1183, 1233], [1300, 1242], [1407, 1262], [1410, 1410], [1362, 1443], [1303, 1461], [1266, 1470], [1240, 1425], [1203, 1370], [1144, 1379], [1098, 1402], [1053, 1383], [1007, 1370], [962, 1383], [940, 1336], [915, 1295], [880, 1268]]
+  gaerten_nordwest:
+    feature: GEL-0007
+    art: flaeche
+    aussage: "Parzellenstreifen zwischen der Häuserzeile am Weg südlich des Schlossbezirks und der Häuserzeile an der Nordseite der Straße nördlich der Kirche, westlich des Kohſtiegs"
+    pixel: [[885, 948], [1100, 945], [1205, 940], [1205, 1040], [1100, 1048], [1000, 1055], [885, 1062]]
+  gaerten_nordost:
+    feature: GEL-0008
+    art: flaeche
+    aussage: "Parzellenstreifen hinter der Nordzeile der Norderſtraße östlich des Kohſtiegs, bis zur Häuserzeile am nördlichen Weg; nach Osten setzt sich der Streifen bis x ≈ 1800 fort (nicht abgegriffen)"
+    pixel: [[1232, 922], [1400, 917], [1600, 915], [1650, 917], [1650, 953], [1600, 955], [1500, 975], [1400, 985], [1300, 992], [1232, 1000]]
+  gaerten_sued:
+    feature: GEL-0009
+    art: flaeche
+    aussage: "Parzellenstreifen hinter der Südzeile der Suderſtraße bis zum Graben am Rand der Cloſter fen̄en; nach Osten setzt sich der Streifen bis x ≈ 1640 fort (nicht abgegriffen)"
+    pixel: [[880, 1190], [1000, 1190], [1150, 1200], [1300, 1206], [1480, 1220], [1560, 1240], [1560, 1283], [1420, 1262], [1300, 1242], [1183, 1233], [1180, 1250], [880, 1247]]
+  kloster:
+    feature: GEB-0006
+    art: punkt
+    aussage: "Bau mit zwei Türmchen am Nordende der Anlage neben der Beschriftung Cloſter; entspricht Prüfpunkt C1"
+    pixel: [1335, 1060]
+  kloster_umriss:
+    feature: GEB-0006
+    art: flaeche
+    aussage: "Umriss der Anlage: Turmbau im Norden, schmaler Flügel nach Süden, östlich zwei grün lavierte Höfe"
+    pixel: [[1313, 1033], [1352, 1033], [1358, 1070], [1358, 1140], [1335, 1167], [1313, 1167]]
+  kirchhof:
+    feature: PLA-0002
+    art: flaeche
+    aussage: "Einfriedung (Linie) um das Kirchensymbol"
+    pixel: [[888, 1107], [965, 1107], [965, 1152], [888, 1152]]
+  freiflaeche_kirche:
+    feature: PLA-0003
+    art: flaeche
+    aussage: "unbebaute Fläche zwischen dem Häuserblock im Westen und der Einfriedung der Kirche"
+    pixel: [[852, 1090], [888, 1090], [888, 1152], [870, 1158], [852, 1150]]
+  teich_stadt:
+    feature: WAS-0008
+    art: flaeche
+    aussage: "blau lavierter ovaler Teich südlich des Wegs am Schlossbezirk"
+    pixel: [[723, 925], [735, 910], [760, 908], [773, 920], [772, 938], [755, 947], [735, 945]]
+  muehlenteich:
+    feature: WAS-0007
+    art: flaeche
+    aussage: "Muhlen dam: großer Teich im Osten, reicht über den östlichen Blattrand hinaus (Ostkante = Blattrand)"
+    pixel: [[2510, 1300], [2523, 1254], [2550, 1223], [2573, 1177], [2600, 1150], [2650, 1144], [2800, 1120], [2960, 1120], [3000, 1160], [3040, 1240], [3225, 1295], [3225, 1905], [3100, 1886], [3000, 1871], [2957, 1854], [2893, 1886], [2800, 1900], [2771, 1957], [2600, 1964], [2500, 1971], [2436, 1929], [2425, 1786], [2500, 1736], [2600, 1707], [2629, 1607], [2600, 1571], [2543, 1529], [2520, 1500]]
+  muehlendamm:
+    feature: WAS-0007
+    art: linie
+    aussage: "Damm am Westufer des Teichs (Doppellinie mit Schraffur) von der Wassermühle nach Süden; bei y ≈ 1490 ein zweiter Auslass mit kleinem Bauwerk"
+    pixel: [[2505, 1300], [2512, 1400], [2523, 1485], [2535, 1542]]
+  lagedeich:
+    feature: WAS-0009
+    art: linie
+    aussage: "schraffiertes Band mit Beschriftung „Lagetaich“ (?) südöstlich von Rodemiß bis zum unteren Blattrand"
+    pixel: [[1350, 2055], [1425, 2090], [1470, 2125], [1500, 2155], [1512, 2170]]
+  wassermuehle:
+    feature: GEB-0293
+    art: punkt
+    aussage: "Gebäude mit Wasserrad am Ausfluss des Teichs, Beschriftung Waſſermuhll (x 2419–2485, y 1292–1335)"
+    pixel: [2450, 1315]
+  windmuehle_nordost:
+    feature: GEB-0294
+    art: punkt
+    aussage: "Windmühlensymbol auf kleinem Hügel am Weg nordöstlich der Stadt (x 2020–2065, y 910–980); Punkt = Fuß des Symbols"
+    pixel: [2042, 970]
+  windmuehle_ost_nord:
+    feature: GEB-0295
+    art: punkt
+    aussage: "nördliches von zwei Windmühlensymbolen auf Hügeln östlich von Oſter huſum (x 2545–2592, y 888–950); Punkt = Fuß des Symbols"
+    pixel: [2567, 948]
+  windmuehle_ost_sued:
+    feature: GEB-0296
+    art: punkt
+    aussage: "südliches von zwei Windmühlensymbolen auf Hügeln östlich von Oſter huſum (x 2545–2592, y 968–1020); Punkt = Fuß des Symbols"
+    pixel: [2567, 1015]
+  windmuehle_rodemiss:
+    feature: GEB-0297
+    art: punkt
+    aussage: "Windmühlensymbol auf der Anhöhe östlich der Beschriftung Rodemiß (x 1260–1308, y 1790–1854); Punkt = Fuß des Symbols"
+    pixel: [1285, 1850]

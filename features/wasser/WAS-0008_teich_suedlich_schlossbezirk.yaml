@@ -1,0 +1,51 @@
+feature:
+  id: WAS-0008
+  typ: teich
+  name: Teich südlich des Schlossbezirks
+  schema_version: 0.1
+  beschreibung: Kleiner ovaler Teich südlich des Wegs am Schlossbezirk, östlich der Nord-Süd-Straße, nach
+    Q0001 (1651). Unbeschriftet.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1651 liegt hier ein Teich, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 723–773, y 908–947
+        aussage: blau lavierter ovaler Teich südlich des Wegs am Schlossbezirk
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche:
+        - [503264.7, 6036772.2]
+        - [503272.4, 6036789.4]
+        - [503288.2, 6036790.5]
+        - [503296.3, 6036776.3]
+        - [503295.2, 6036755.6]
+        - [503284.4, 6036745.1]
+        - [503272.0, 6036747.6]
+        beschreibung: unmittelbar südlich des Wegs am Schlossbezirk (STR-0012), rund 40–90 px östlich
+          der Nord-Süd-Straße (STR-0011); Passpunkt K1 liegt rund 50 px nordwestlich
+      text: 'Fläche nach Q0001: Oval etwa 50 × 40 px mit Wellenschraffur.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: teich_stadt) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 723–773, y 908–947
+        aussage: blau lavierter ovaler Teich südlich des Wegs am Schlossbezirk
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))

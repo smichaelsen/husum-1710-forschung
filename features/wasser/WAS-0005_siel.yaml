@@ -3,28 +3,65 @@ feature:
   typ: siel
   name: Siel am Hafen
   schema_version: 0.1
-  beschreibung: Siel- bzw. Schleusenbauwerk, das die Au durch den Deich entwässert. Existenz offen.
+  beschreibung: Siel- bzw. Schleusenbauwerk an der Mündung der Au. Q0001 (1651) zeigt kein beschriftetes
+    Siel; Kandidat ist das Bauwerk mit Bogenöffnung über der Au (siehe BRU-0001). Existenz offen.
   attribute:
     existenz_stichjahr:
-      wert: true
-      text: Ob und wo im Stichjahr ein Siel oder eine Schleuse bestand, ist offen.
-      belegstufe: erfunden
-      begruendung: 'KI-Weltwissen, Quelle ausstehend; nur funktional gefolgert: Eine Au, die durch einen
-        Deich ins Meer läuft, braucht ein Siel.'
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-    lage:
       wert: null
-      text: Lage unbekannt.
+      text: Ob im Stichjahr ein Siel oder eine Schleuse bestand, ist offen. Q0001 zeigt kein Bauwerk,
+        das als Siel beschriftet oder eindeutig als solches erkennbar wäre.
       belegstufe: erfunden
-      begruendung: Keine Angabe ohne Quelle.
+      begruendung: Kein Beleg. Der bisherige Wert true war nur funktional gefolgert (KI-Weltwissen). Q0001
+        zeigt an der Mündung der Au in das Hafenbecken ein Bauwerk mit Bogenöffnung (Pixel x 795–815,
+        y 1262–1292), dessen Funktion nicht bezeichnet ist; zwischen Kleykuhle und Hafen zeichnet Mejer
+        zudem keinen Deich, durch den ein Siel führen müsste. Deshalb null statt true.
       quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Ob und wo im Stichjahr ein Siel oder eine Schleuse bestand, ist offen.
+        belegstufe: erfunden
+        begruendung: 'KI-Weltwissen, Quelle ausstehend; nur funktional gefolgert: Eine Au, die durch einen
+          Deich ins Meer läuft, braucht ein Siel.'
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+    lage:
+      wert:
+        referenzpunkt: [503332.0, 6036487.8]
+        beschreibung: 'Kandidat: Bauwerk mit Bogenöffnung über der Au am Ostende des Hafenbeckens (dasselbe
+          Bauwerk wie BRU-0001)'
+      text: Falls es ein Siel gab, ist das Bauwerk über der Au am Ostende des Hafenbeckens der einzige
+        Kandidat in Q0001.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Q0001 zeigt genau ein Bauwerk quer über der Au an der Grenze zwischen
+        Fluss und Hafenbecken. Dass es ein Siel ist, zeigt die Quelle nicht. Koordinate aus gis/mejer_abgriff.yaml
+        (bauwerk_au), Thin-Plate-Spline nach gis/georef/Q0001_passpunkte.yaml.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (805, 1280)
+        aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
+          (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
+          eine Häuserzeile und der Weg nach Rodemiß
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie:
+      - wert: null
+        text: Lage unbekannt.
+        belegstufe: erfunden
+        begruendung: Keine Angabe ohne Quelle.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))

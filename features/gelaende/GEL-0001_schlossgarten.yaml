@@ -3,40 +3,126 @@ feature:
   typ: garten
   name: Schlossgarten
   schema_version: 0.1
-  beschreibung: Garten beim Schloss.
+  beschreibung: Garten beim Schloss. Q0001 (1651) zeigt einen eingefriedeten, regelmäßig in Quartiere
+    geteilten Garten, der das Graben-Quadrat im Norden, Osten und Süden umgibt.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Im Stichjahr gehört ein Garten zum Schloss.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 1651 gehört ein großer Garten zum Schloss, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 682–1020, y 548–897
+        aussage: eingefriedeter, in Quartiere geteilter Garten nördlich, östlich und südlich des Graben-Quadrats
+          (ohne Graben und Vorhof)
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Im Stichjahr gehört ein Garten zum Schloss.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     lage:
       wert:
-        flaeche: null
-        beschreibung: beim Schloss, im Bereich des heutigen Schlossparks
-      text: Beim Schloss, im Bereich des heutigen Schlossparks.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        flaeche:
+        - [503233.4, 6037129.5]
+        - [503435.4, 6037124.3]
+        - [503451.5, 6037046.9]
+        - [503463.5, 6036974.6]
+        - [503469.8, 6036901.9]
+        - [503479.7, 6036815.5]
+        - [503361.8, 6036801.8]
+        - [503350.2, 6036831.5]
+        - [503424.2, 6036835.1]
+        - [503426.0, 6036928.7]
+        - [503350.7, 6036929.7]
+        - [503271.2, 6036934.0]
+        - [503261.5, 6036914.6]
+        - [503257.6, 6037052.9]
+        - [503236.5, 6037052.8]
+        - [503230.1, 6037071.8]
+        beschreibung: nördlich, östlich und südlich des Graben-Quadrats; im Norden grenzt die „Korn Coppell“
+          an (GEL-0004), im Süden der Weg am Schlossbezirk; Graben und Vorhof sind ausgespart
+      text: Fläche nach Q0001.
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: schlossgarten) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 682–1020, y 548–897
+        aussage: eingefriedeter, in Quartiere geteilter Garten nördlich, östlich und südlich des Graben-Quadrats
+          (ohne Graben und Vorhof)
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0003
+        fundstelle: way 26216990 (Schwerpunkt)
+        aussage: Das heutige Schloss vor Husum liegt bei E 503249.0, N 6036906.0, rund 139 m westlich
+          von Mejers Graben-Quadrat (Prüfpunkt S1 der Georeferenzierung, Restfehler 139 m). Der Garten
+          läge dann entsprechend anders zum Schloss.
+        wert:
+          referenzpunkt: [503249.0, 6036906.0]
+        bewertung: 'Nicht aufgelöst. Gewählt ist die Lage nach Q0001, weil Q0001 die einzige registrierte
+          Quelle nahe am Stichjahr ist und Q0003 den heutigen Zustand zeigt (Kontinuität nicht belegt,
+          Regel 9). Gegen Q0001 spricht: Der Norden des Plans ist gestaucht, der Leave-one-out-Fehler
+          des nächsten Passpunkts K1 beträgt 112 m, also die Größenordnung der Abweichung. Für einen echten
+          Unterschied spricht: Mejer zeichnet das Graben-Quadrat östlich der Nord-Süd-Straße und am heutigen
+          Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie:
+      - wert:
+          flaeche: null
+          beschreibung: beim Schloss, im Bereich des heutigen Schlossparks
+        text: Beim Schloss, im Bereich des heutigen Schlossparks.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
     gestaltung:
-      wert: null
-      text: Gestaltung unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe ohne Quelle; ob formaler Barockgarten oder Nutzgarten, ist offen.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert: regelmäßig in rechteckige Quartiere geteilter Garten mit Wegekreuzen
+      text: Q0001 zeigt etwa fünf mal vier rechteckige Quartiere zwischen geraden Wegen; in der Mitte
+        ein Feld aus kleinen quadratischen Beeten (x 815–900, y 660–750); Baumsignaturen in den östlichen
+        Quartieren und südlich des Grabens; ein Teich in der Nordwestecke (x 690–705, y 570–600); im Norden
+        ein Zaun oder eine Hecke mit einem Torbau (x 810–840, y 543–556) und Eckbauten.
+      belegstufe: wahrscheinlich
+      begruendung: Zeichnung in Q0001; schematisch, Zahl und Form der Quartiere nicht verlässlich. Q0001
+        zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich
+        (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 690–1020, y 540–900
+        aussage: Garten mit Quartieren, Beeten, Bäumen, Teich und Einfriedung
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: Gestaltung unbekannt.
+        belegstufe: erfunden
+        begruendung: Keine Angabe ohne Quelle; ob formaler Barockgarten oder Nutzgarten, ist offen.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet

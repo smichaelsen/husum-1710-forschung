@@ -3,32 +3,98 @@ feature:
   typ: deich
   name: Seedeich
   schema_version: 0.1
-  beschreibung: Deich zwischen Stadt und Nordsee bzw. Vorland.
+  beschreibung: Deiche zwischen Stadt, Marsch und dem „Hewer ſtroem“. Q0001 (1651) zeigt beiderseits des
+    Stroms schraffierte Bänder; keines ist als Deich beschriftet.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Im Stichjahr schützt ein Seedeich die Stadt.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 1651 begrenzen schraffierte Bänder (Deichsignatur) den Strom im Norden und Süden; vermutlich
+        bestehen sie auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt die Bänder ohne Beschriftung. Die Deutung als Deich stützt sich auf die
+        Signatur (Band mit Querschraffur, wie beim beschrifteten „Lagetaich“, WAS-0009) und auf die Beschriftung
+        „Purren Koeg“ für das Land hinter dem nördlichen Band. Q0001 zeigt den Zustand 1651; Kontinuität
+        bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 20–390, y 1268–1355
+        aussage: schraffiertes Band (Deichsignatur) zwischen Purren Koeg und Hewer ſtroem, vom Blattrand
+          bis zur Kleykuhle
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 0–876, y 1535–1660
+        aussage: schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg;
+          unbeschriftet, Deutung als Deich unsicher
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Im Stichjahr schützt ein Seedeich die Stadt.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     verlauf:
       wert:
-        linie: null
-        beschreibung: westlich und südwestlich der Stadt; genauer Verlauf offen
-      text: Westlich und südwestlich der Stadt; genauer Verlauf offen.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        linien:
+        - - [502790.9, 6036415.4]
+          - [502848.7, 6036432.0]
+          - [502895.4, 6036444.2]
+          - [502919.7, 6036463.3]
+          - [502990.5, 6036483.3]
+          - [503054.6, 6036482.7]
+        - - [502792.1, 6036185.0]
+          - [503038.4, 6036231.8]
+          - [503081.2, 6036240.9]
+          - [503149.6, 6036281.4]
+          - [503165.7, 6036299.3]
+          - [503218.4, 6036308.7]
+          - [503289.0, 6036320.0]
+          - [503362.0, 6036324.7]
+          - [503419.2, 6036331.9]
+        beschreibung: 'erste Linie: Nordufer des Stroms vom Blattrand bis zur Kleykuhle (vor dem Purren
+          Koeg); zweite Linie: südlich des Stroms vom Blattrand nach Osten bis vor Poggenberg'
+      text: Zwei Linien nach Q0001. Die nördliche endet an der „Kleÿkuhle“; zwischen Kleykuhle und Hafen
+        ist kein Deich gezeichnet. Die südliche ist als Deich unsicher (könnte auch ein Weg mit Böschung
+        sein).
+      belegstufe: historisch_erfunden
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: deich_nord, deich_sued) und mit der
+        Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS
+        70 m) nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen
+        aber außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und
+        bekommt die niedrigere Stufe.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 20–390, y 1268–1355
+        aussage: schraffiertes Band (Deichsignatur) zwischen Purren Koeg und Hewer ſtroem, vom Blattrand
+          bis zur Kleykuhle
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 0–876, y 1535–1660
+        aussage: schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg;
+          unbeschriftet, Deutung als Deich unsicher
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          linie: null
+          beschreibung: westlich und südwestlich der Stadt; genauer Verlauf offen
+        text: Westlich und südwestlich der Stadt; genauer Verlauf offen.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: östliche Enden ±70 m, am westlichen Blattrand ±150 m (extrapoliert, Schätzung)
     bauweise:
       wert: Erddeich mit Grassoden
       text: Erddeich aus Klei, mit Grassoden abgedeckt.

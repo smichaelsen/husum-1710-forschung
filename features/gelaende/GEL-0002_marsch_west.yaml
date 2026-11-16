@@ -3,19 +3,41 @@ feature:
   typ: marsch
   name: Marsch westlich der Stadt
   schema_version: 0.1
-  beschreibung: Eingedeichtes Marschland zwischen Stadt und Seedeich.
+  beschreibung: Marschland westlich der Stadt. Q0001 (1651) nennt es „Purren Koeg“ und zeigt Parzellen,
+    teils mit Tieren, zwischen schraffierten Linien (Deichen?) im Nordosten und am Strom.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Westlich der Stadt liegt im Stichjahr Marschland.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Westlich der Stadt liegt 1651 der „Purren Koeg“, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Dass es Marschland ist, sagt Q0001 nicht ausdrücklich; die Beschriftung „Koeg“ (Koog)
+        spricht dafür. Die Beschriftungen „Suder,“ und „Marſch.“ stehen südlich des Stroms bzw. südlich
+        von Rodemiß. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 20–345, y 330–1355
+        aussage: 'Purren Koeg: Fläche zwischen westlichem Blattrand, der schraffierten Linie im Nordosten
+          („die Maas“) und dem Band am Hewer ſtroem'
+      - &id001
+        id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 60–260, y 930–1070
+        aussage: Beschriftung „Purren Koeg“
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Westlich der Stadt liegt im Stichjahr Marschland.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     nutzung:
       wert: Weideland
       text: Überwiegend als Viehweide genutzt.
@@ -25,5 +47,55 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche:
+        - [502736.3, 6037275.4]
+        - [502803.5, 6037226.5]
+        - [502858.1, 6037141.5]
+        - [502909.8, 6037036.9]
+        - [502950.1, 6036927.8]
+        - [502977.5, 6036837.2]
+        - [502995.9, 6036699.3]
+        - [503012.8, 6036612.1]
+        - [503017.2, 6036571.6]
+        - [503001.1, 6036485.4]
+        - [502919.7, 6036463.3]
+        - [502895.4, 6036444.2]
+        - [502790.9, 6036415.4]
+        beschreibung: zwischen westlichem Blattrand, der schraffierten Linie im Nordosten (dahinter der
+          Streifen „die Maas“ und die Häuserreihe von „Northuſum“) und dem Band am Nordufer des Stroms
+      text: Fläche des „Purren Koeg“ nach Q0001; die Westgrenze ist der Blattrand, nicht die wirkliche
+        Grenze.
+      belegstufe: historisch_erfunden
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: purren_koeg) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen aber
+        außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und bekommt
+        die niedrigere Stufe.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 20–345, y 330–1355
+        aussage: 'Purren Koeg: Fläche zwischen westlichem Blattrand, der schraffierten Linie im Nordosten
+          („die Maas“) und dem Band am Hewer ſtroem'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±150 m (außerhalb der Passpunkte, Transformation extrapoliert; Schätzung)
+    name_stichjahr:
+      wert: Purren Koeg
+      text: 'Name in der Schreibung von Q0001 (normiert: Porrenkoog).'
+      belegstufe: wahrscheinlich
+      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

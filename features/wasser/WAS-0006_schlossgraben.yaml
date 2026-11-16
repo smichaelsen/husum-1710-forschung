@@ -3,29 +3,100 @@ feature:
   typ: graben
   name: Schlossgraben
   schema_version: 0.1
-  beschreibung: Wassergraben um das Schloss.
+  beschreibung: Wassergraben um das Schloss. Q0001 (1651) zeigt ein geschlossenes Graben-Quadrat mit rechteckiger
+    Insel, darauf das Schloss.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Im Stichjahr umgeben Gräben das Schloss.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 1651 umgibt ein Graben-Quadrat das Schloss, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 851–950, y 771–866
+        aussage: Graben-Quadrat um das Schloss, Außenkante
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Im Stichjahr umgeben Gräben das Schloss.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     verlauf:
       wert:
-        linie: null
-        beschreibung: um die Schlossinsel
-      text: Um die Schlossinsel.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        linien:
+        - - [503359.9, 6036920.7]
+          - [503414.4, 6036920.1]
+          - [503412.8, 6036843.8]
+          - [503358.2, 6036841.7]
+          - [503359.9, 6036920.7]
+        flaeche:
+        - [503351.4, 6036927.7]
+        - [503424.4, 6036926.8]
+        - [503422.7, 6036836.9]
+        - [503349.6, 6036833.5]
+        insel:
+        - [503368.4, 6036913.7]
+        - [503403.8, 6036913.4]
+        - [503402.4, 6036850.9]
+        - [503367.0, 6036849.8]
+        beschreibung: geschlossenes Quadrat um die Schlossinsel; flaeche = Außenkante, insel = Innenkante,
+          linien = Mittellinie
+      text: Graben-Quadrat nach Q0001, außen etwa 99 × 95 px, Grabenbreite 14–25 px. Helle Unterbrechungen
+        der Grabenfläche in der Mitte der West-, Nord- und Südseite (x 851–875 bei y ≈ 825; x ≈ 897 bei
+        y 771–785 und y 850–866) sind vermutlich Brücken oder Dämme; sie sind nicht als eigene Features
+        erfasst.
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: graben_aussen, graben_insel, graben_mitte)
+        und mit der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte,
+        Leave-one-out-RMS 70 m) nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität
+        bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 851–950, y 771–866
+        aussage: Graben-Quadrat um das Schloss, Außenkante
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 875–923, y 785–850
+        aussage: Insel im Graben-Quadrat (Innenkante des Grabens)
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0003
+        fundstelle: way 26216990 (Schwerpunkt)
+        aussage: Das heutige Schloss vor Husum liegt bei E 503249.0, N 6036906.0, rund 139 m westlich
+          von Mejers Graben-Quadrat (Prüfpunkt S1 der Georeferenzierung, Restfehler 139 m). Der Graben
+          läge dann entsprechend weiter westlich.
+        wert:
+          referenzpunkt: [503249.0, 6036906.0]
+        bewertung: 'Nicht aufgelöst. Gewählt ist die Lage nach Q0001, weil Q0001 die einzige registrierte
+          Quelle nahe am Stichjahr ist und Q0003 den heutigen Zustand zeigt (Kontinuität nicht belegt,
+          Regel 9). Gegen Q0001 spricht: Der Norden des Plans ist gestaucht, der Leave-one-out-Fehler
+          des nächsten Passpunkts K1 beträgt 112 m, also die Größenordnung der Abweichung. Für einen echten
+          Unterschied spricht: Mejer zeichnet das Graben-Quadrat östlich der Nord-Süd-Straße und am heutigen
+          Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie:
+      - wert:
+          linie: null
+          beschreibung: um die Schlossinsel
+        text: Um die Schlossinsel.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)

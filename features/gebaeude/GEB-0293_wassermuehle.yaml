@@ -1,0 +1,78 @@
+feature:
+  id: GEB-0293
+  typ: wassermuehle
+  name: Wassermühle am Mühlendamm
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Wassermühle am Ausfluss des Mühlenteichs (WAS-0007) in die Au, in Q0001 (1651) als „Waſſermuhll“
+    beschriftet.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Mühle steht 1651, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen: &id001
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (2450, 1315)
+        aussage: Gebäude mit Wasserrad am Ausfluss des Teichs, Beschriftung Waſſermuhll (x 2419–2485,
+          y 1292–1335)
+      - &id002
+        id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 2195–2415, y 1295–1335
+        aussage: Beschriftung „Waſſermuhll“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: [504714.3, 6036699.2]
+        beschreibung: am Nordende des Damms am Westufer des Mühlenteichs, am Ausfluss der Au; östlich
+          von „Oſter huſum“
+      text: Lage nach Q0001.
+      belegstufe: historisch_erfunden
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: wassermuehle) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen aber
+        weit außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und
+        bekommt die niedrigere Stufe.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (2450, 1315)
+        aussage: Gebäude mit Wasserrad am Ausfluss des Teichs, Beschriftung Waſſermuhll (x 2419–2485,
+          y 1292–1335)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±300 m (weit außerhalb der Passpunkte, Transformation extrapoliert; nur größenordnungsmäßig,
+        Schätzung)
+    nutzung:
+      wert: Wassermühle
+      text: Wassermühle (Gebäude mit Wasserrad am Ausfluss des Teichs).
+      belegstufe: wahrscheinlich
+      begruendung: Symbol bzw. Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum
+        Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen: *id001
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Waſſermuhll
+      text: 'Bezeichnung in der Schreibung von Q0001 (normiert: Wassermühle).'
+      belegstufe: wahrscheinlich
+      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - *id002
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

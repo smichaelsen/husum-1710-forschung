@@ -1,0 +1,58 @@
+feature:
+  id: GEB-0297
+  typ: windmuehle
+  name: Windmühle bei Rodemiß
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Windmühle auf der Anhöhe östlich von Rodemiß, südlich der Au, nach Q0001 (1651). Unbeschriftet.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Mühle steht 1651, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen: &id001
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (1285, 1850)
+        aussage: Windmühlensymbol auf der Anhöhe östlich der Beschriftung Rodemiß (x 1260–1308, y 1790–1854);
+          Punkt = Fuß des Symbols
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: [503788.3, 6036164.8]
+        beschreibung: auf der Anhöhe östlich der Beschriftung „Rodemiß“, südlich der Au
+      text: Lage nach Q0001.
+      belegstufe: historisch_erfunden
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: windmuehle_rodemiss) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen aber
+        außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und bekommt
+        die niedrigere Stufe.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (1285, 1850)
+        aussage: Windmühlensymbol auf der Anhöhe östlich der Beschriftung Rodemiß (x 1260–1308, y 1790–1854);
+          Punkt = Fuß des Symbols
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±150 m (außerhalb der Passpunkte, Transformation extrapoliert; Schätzung)
+    nutzung:
+      wert: Windmühle
+      text: Windmühle (Symbol mit vier Flügeln auf einem Hügel).
+      belegstufe: wahrscheinlich
+      begruendung: Symbol bzw. Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum
+        Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen: *id001
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

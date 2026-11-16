@@ -3,6 +3,38 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-16 – Q0001 (Mejer 1651): Wasser, Gelände, Schloss, Kloster, Mühlen
+
+Autor: claude-fable-5-2 im Auftrag der Projektleitung.
+
+- **Hochgestuft auf `wahrscheinlich`** (Bezugszeit 1651, Regel 9): Existenz und Verlauf
+  bzw. Lage von WAS-0001 Au, WAS-0002 Binnenhafen, WAS-0006 Schlossgraben, BRU-0001
+  Aubrücke, GEB-0002 Schloss, GEB-0006 Kloster (mit Umriss), GEL-0001 Schlossgarten;
+  Existenz von WAS-0003, WAS-0004, GEL-0002.
+- **Neue Features:** WAS-0007 Mühlenteich, WAS-0008 Teich südlich des Schlossbezirks,
+  WAS-0009 „Lagetaich“, GEL-0004 Korn Coppell, GEL-0005 Kleykuhle, GEL-0006 Closter
+  fenen, GEL-0007 bis GEL-0009 Gartenstreifen, PLA-0002 Kirchhof, PLA-0003 Freifläche
+  westlich der Kirche, GEB-0293 Wassermühle, GEB-0294 bis GEB-0297 Windmühlen.
+- **WAS-0005 Siel:** `existenz_stichjahr` von true auf null. Mejer zeigt kein Siel; der
+  alte Wert war nur funktional gefolgert und steht in `historie`.
+- **Widerspruch Schloss:** Mejers Schloss liegt 139 m östlich des heutigen (Q0003).
+  Unaufgelöst unter `widersprueche` bei GEB-0002, GEB-0003, WAS-0006, GEL-0001.
+- **Abgriff:** `gis/mejer_abgriff.yaml` (Pixel, per TPS umgerechnet). Unsicherheit nach
+  Abstand zum nächsten Passpunkt gestuft (±20, ±70, ±150, ±300 m); ab ±150 m ist die
+  Geometrie `historisch_erfunden`. Die Stufung ist eine Festlegung der KI, keine Messung.
+- **Exzerpt Q0001:** Beschriftungen nachgetragen und berichtigt.
+
+Belegstufen (`report.py --vergleich 67b04bc`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 0 (0 %) | 0 (0 %) | +0 |
+| `wahrscheinlich` | 20 (1 %) | 80 (3 %) | +60 |
+| `historisch_erfunden` | 725 (28 %) | 741 (28 %) | +16 |
+| `erfunden` | 1870 (72 %) | 1850 (69 %) | −20 |
+| **gesamt** | 2615 | 2671 | +56 |
+| gewichtet | 0,10 | 0,11 | +0,01 |
+
 ## 2026-11-15 – Boden: Straßenränder, Erdstreifen, Rinnsteine, Horizont (E-030)
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung.

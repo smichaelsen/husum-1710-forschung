@@ -3,29 +3,136 @@ feature:
   typ: fluss
   name: Husumer Au
   schema_version: 0.1
-  beschreibung: Kleiner Fluss, der aus der Geest kommt und durch die Stadt in den Hafen mündet.
+  beschreibung: Kleiner Fluss. Nach Q0001 (1651) kommt die „Huſumer awe“ aus dem Mühlenteich im Osten,
+    fließt südlich an der Stadt vorbei durch eine Niederung und mündet am Ostende des Hafenbeckens.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Au fließt im Stichjahr durch die Stadt.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Die Au fließt 1651 südlich an der Stadt vorbei und vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 816–1415, y 1275–1482
+        aussage: Husumer awe, Mittellinie vom Bauwerk am Ostende des Hafenbeckens bis zum Graben bei x
+          1410
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 1415–2440, y 1340–1545
+        aussage: Husumer awe, Mittellinie vom Graben bei x 1410 bis zur Wassermühle am Mühlendamm
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 1825–2095, y 1450–1475
+        aussage: Beschriftung „Huſumer awe“
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Au fließt im Stichjahr durch die Stadt.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     verlauf:
       wert:
-        linie: null
-        beschreibung: von Osten aus der Geest durch die Stadt in den Binnenhafen
-      text: Von Osten aus der Geest durch die Stadt in den Binnenhafen.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        linien:
+        - - [503338.6, 6036491.1]
+          - [503376.7, 6036494.8]
+          - [503407.2, 6036486.2]
+          - [503431.0, 6036468.0]
+          - [503466.1, 6036436.2]
+          - [503501.8, 6036452.0]
+          - [503543.5, 6036452.0]
+          - [503585.6, 6036447.8]
+          - [503624.6, 6036473.0]
+          - [503677.9, 6036491.5]
+          - [503710.8, 6036458.6]
+          - [503741.8, 6036430.7]
+          - [503774.0, 6036443.6]
+          - [503825.1, 6036466.6]
+          - [503870.0, 6036497.4]
+        - - [503870.0, 6036497.4]
+          - [503901.2, 6036491.4]
+          - [503937.3, 6036470.8]
+          - [503978.6, 6036500.2]
+          - [504007.9, 6036510.8]
+          - [504030.2, 6036495.3]
+          - [504084.1, 6036451.6]
+          - [504116.7, 6036467.7]
+          - [504198.6, 6036494.4]
+          - [504240.1, 6036496.3]
+          - [504282.7, 6036480.8]
+          - [504301.3, 6036508.3]
+          - [504363.5, 6036503.7]
+          - [504406.1, 6036484.1]
+          - [504444.1, 6036523.3]
+          - [504484.1, 6036534.6]
+          - [504524.7, 6036537.5]
+          - [504563.2, 6036565.3]
+          - [504601.7, 6036592.3]
+          - [504641.6, 6036602.0]
+          - [504687.0, 6036621.6]
+          - [504692.3, 6036654.3]
+          - [504708.0, 6036679.3]
+        beschreibung: vom Mühlenteich („Muhlen dam“) nach Westen, in Windungen südlich der Stadt durch
+          die Niederung, Mündung am Ostende des Hafenbeckens
+      text: 'Mittellinie nach Q0001 in zwei Abschnitten: Stadtabschnitt (Hafen bis Graben am Ostrand der
+        „Cloſter fen̄en“) und Ostabschnitt bis zur Wassermühle. Die Au liegt bei Mejer südlich der Gärten
+        der Suderſtraße, nicht in der Bebauung. Von Norden und Süden münden mehrere Gräben ein (nicht
+        erfasst).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: au_stadt) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9). Der Ostabschnitt (au_ost) liegt außerhalb der
+        Passpunkte und ist extrapoliert; er wird trotzdem in derselben Linie geführt, mit eigener, größerer
+        Unsicherheit.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 816–1415, y 1275–1482
+        aussage: Husumer awe, Mittellinie vom Bauwerk am Ostende des Hafenbeckens bis zum Graben bei x
+          1410
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 1415–2440, y 1340–1545
+        aussage: Husumer awe, Mittellinie vom Graben bei x 1410 bis zur Wassermühle am Mühlendamm
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie:
+      - wert:
+          linie: null
+          beschreibung: von Osten aus der Geest durch die Stadt in den Binnenhafen
+        text: Von Osten aus der Geest durch die Stadt in den Binnenhafen.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Stadtabschnitt (erste Linie) ±70 m; Ostabschnitt (zweite Linie) ±150 m, am Mühlendamm
+        ±300 m (extrapoliert, Schätzung)
+    breite:
+      wert: 17.0
+      text: 'Darstellungsbreite etwa 17 m: Das Band der Au ist bei Mejer 18–22 px breit.'
+      belegstufe: historisch_erfunden
+      begruendung: Aus der Bandbreite in Q0001 (18–22 px) mit dem mittleren Maßstab der Georeferenzierung
+        (0,84 m/px) abgeleitet. Mejers Plan ist schematisch, Gewässer sind als Signatur vermutlich überbreit
+        gezeichnet; daher keine Messung, sondern Ableitung.
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 900–1500, y 1270–1490
+        aussage: Flussband mit Wellenschraffur, 18–22 px breit
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
+      unsicherheit: ±8 m

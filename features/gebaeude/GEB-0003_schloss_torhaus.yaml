@@ -19,14 +19,52 @@ feature:
       historie: []
     lage:
       wert:
-        referenzpunkt: null
-        beschreibung: südlich vor dem Schloss, am Zugang vom Stadtgebiet
-      text: Südlich vor dem Schloss, am Zugang vom Stadtgebiet.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        referenzpunkt: [503304.7, 6036815.0]
+        beschreibung: 'Kandidat: kleiner Giebelbau in der Gebäudezeile am Weg südlich des Vorhofs, südwestlich
+          des Graben-Quadrats'
+      text: Mejer zeigt westlich des Graben-Quadrats einen Vorhof (x 800–850, y 800–870), nördlich und
+        westlich davon Nebengebäude, südlich eine Gebäudezeile am Weg. In dieser Zeile steht ein kleiner
+        heller Giebelbau mit dunkler Öffnung; er ist der einzige Kandidat für ein Tor.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Der Zugang vom Weg (heute Schloßstraße/Asmussenstraße, Passpunkt K1 liegt
+        100 px westlich) in den Vorhof muss durch die südliche Gebäudezeile führen; der Giebelbau mit
+        Öffnung ist dort das einzige torartige Symbol. Dass er das Torhaus ist, zeigt Q0001 nicht. Koordinate
+        aus gis/mejer_abgriff.yaml (torhaus_kandidat), Thin-Plate-Spline nach gis/georef/Q0001_passpunkte.yaml.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (785, 885)
+        aussage: kleiner heller Giebelbau mit dunkler Öffnung in der Gebäudezeile am Weg südlich des Vorhofs
+          (x 775–795, y 873–895)
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0003
+        fundstelle: way 26216990 (Schwerpunkt)
+        aussage: Das heutige Schloss vor Husum liegt bei E 503249.0, N 6036906.0, rund 139 m westlich
+          von Mejers Graben-Quadrat (Prüfpunkt S1 der Georeferenzierung, Restfehler 139 m). Die Lage des
+          Torhauses relativ zum Schloss hängt an diesem Widerspruch.
+        wert:
+          referenzpunkt: [503249.0, 6036906.0]
+        bewertung: 'Nicht aufgelöst. Gewählt ist die Lage nach Q0001, weil Q0001 die einzige registrierte
+          Quelle nahe am Stichjahr ist und Q0003 den heutigen Zustand zeigt (Kontinuität nicht belegt,
+          Regel 9). Gegen Q0001 spricht: Der Norden des Plans ist gestaucht, der Leave-one-out-Fehler
+          des nächsten Passpunkts K1 beträgt 112 m, also die Größenordnung der Abweichung. Für einen echten
+          Unterschied spricht: Mejer zeichnet das Graben-Quadrat östlich der Nord-Süd-Straße und am heutigen
+          Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie:
+      - wert:
+          referenzpunkt: null
+          beschreibung: südlich vor dem Schloss, am Zugang vom Stadtgebiet
+        text: Südlich vor dem Schloss, am Zugang vom Stadtgebiet.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))

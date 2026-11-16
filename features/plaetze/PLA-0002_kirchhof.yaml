@@ -1,0 +1,49 @@
+feature:
+  id: PLA-0002
+  typ: kirchhof
+  name: Kirchhof der Marienkirche
+  schema_version: 0.1
+  beschreibung: Eingefriedeter Bezirk um die Kirche, nach Q0001 (1651). Ob er als Friedhof diente, zeigt
+    die Quelle nicht.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1651 umgibt eine Einfriedung die Kirche, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
+        aussage: Einfriedung (Linie) um das Kirchensymbol
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche:
+        - [503366.6, 6036603.8]
+        - [503427.6, 6036622.6]
+        - [503431.1, 6036589.9]
+        - [503370.1, 6036571.7]
+        beschreibung: um das Kirchensymbol (GEB-0001, Passpunkt P1); der Turm steht an der Westseite,
+          die Einfriedung reicht westlich und südlich über das Symbol hinaus
+      text: 'Fläche nach Q0001: Rechteck etwa 77 × 45 px. Die Linie ist im Westen und Süden deutlich,
+        im Norden nur westlich des Turms; die Nordkante ist deshalb unsicher.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: kirchhof) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
+        aussage: Einfriedung (Linie) um das Kirchensymbol
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))

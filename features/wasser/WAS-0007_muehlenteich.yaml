@@ -1,0 +1,105 @@
+feature:
+  id: WAS-0007
+  typ: teich
+  name: Mühlenteich (Muhlen dam)
+  schema_version: 0.1
+  beschreibung: Großer Stauteich östlich der Stadt, aus dem die Au abfließt; in Q0001 (1651) als „Muhlen
+    dam“ beschriftet. Am Westufer ein Damm mit der Wassermühle (GEB-0293).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Der Teich besteht 1651, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 2425–3225, y 1120–1971
+        aussage: 'Muhlen dam: großer Teich im Osten, reicht über den östlichen Blattrand hinaus (Ostkante
+          = Blattrand)'
+      - &id001
+        id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
+        aussage: Beschriftung „Muhlen dam“
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche:
+        - [504761.4, 6036716.8]
+        - [504768.7, 6036753.0]
+        - [504788.1, 6036779.2]
+        - [504803.3, 6036816.5]
+        - [504823.1, 6036839.8]
+        - [504862.6, 6036849.6]
+        - [504980.8, 6036883.3]
+        - [505108.4, 6036899.5]
+        - [505143.1, 6036872.9]
+        - [505180.5, 6036815.8]
+        - [505331.4, 6036791.8]
+        - [505371.3, 6036325.1]
+        - [505270.5, 6036328.0]
+        - [505189.8, 6036330.1]
+        - [505154.4, 6036339.0]
+        - [505105.3, 6036308.6]
+        - [505031.8, 6036289.1]
+        - [505012.1, 6036242.8]
+        - [504875.3, 6036221.2]
+        - [504795.3, 6036206.3]
+        - [504741.3, 6036232.1]
+        - [504723.8, 6036339.7]
+        - [504781.2, 6036385.1]
+        - [504859.7, 6036416.9]
+        - [504876.7, 6036495.8]
+        - [504851.2, 6036520.3]
+        - [504802.8, 6036546.5]
+        - [504782.5, 6036566.2]
+        linien:
+        - - [504757.4, 6036716.2]
+          - [504769.7, 6036641.2]
+          - [504784.0, 6036577.9]
+          - [504797.2, 6036535.8]
+        beschreibung: östlich von „Oſter huſum“; flaeche = Wasserfläche bis zum östlichen Blattrand (der
+          Teich reicht darüber hinaus), linien = Damm am Westufer
+      text: Wasserfläche und Damm nach Q0001. Am Nordende des Damms fließt die Au an der Wassermühle ab;
+        bei y ≈ 1490 zeigt Mejer einen zweiten Auslass mit kleinem Bauwerk (x 2500–2515, y 1480–1500),
+        der über einen Nebenarm in die Au führt.
+      belegstufe: historisch_erfunden
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: muehlenteich, muehlendamm) und mit
+        der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS
+        70 m) nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen
+        aber weit außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt
+        und bekommt die niedrigere Stufe.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 2425–3225, y 1120–1971
+        aussage: 'Muhlen dam: großer Teich im Osten, reicht über den östlichen Blattrand hinaus (Ostkante
+          = Blattrand)'
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 2505–2535, y 1300–1542
+        aussage: Damm am Westufer des Teichs (Doppellinie mit Schraffur) von der Wassermühle nach Süden;
+          bei y ≈ 1490 ein zweiter Auslass mit kleinem Bauwerk
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±300 m (weit außerhalb der Passpunkte, Transformation extrapoliert; nur größenordnungsmäßig,
+        Schätzung)
+    name_stichjahr:
+      wert: Muhlen dam
+      text: 'Name in der Schreibung von Q0001 (normiert: Mühlendamm). Die Beschriftung steht in der Wasserfläche;
+        ob sie den Teich oder den Damm meint, ist nicht sicher.'
+      belegstufe: wahrscheinlich
+      begruendung: Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+        ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

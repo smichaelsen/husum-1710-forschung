@@ -3,31 +3,73 @@ feature:
   typ: bruecke
   name: Brücke über die Au
   schema_version: 0.1
-  beschreibung: Mindestens eine Brücke führt im Stadtgebiet über die Au. Lage und Bauweise offen.
+  beschreibung: Querung der Au am Ostende des Hafenbeckens. Q0001 (1651) zeigt dort ein Bauwerk mit Bogenöffnung
+    quer über dem Wasserlauf, an dem der Weg von der Stadt nach Rodemiß ansetzt.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Im Stichjahr führt mindestens eine Brücke über die Au.
-      belegstufe: historisch_erfunden
-      begruendung: 'Gefolgert: Die Au teilt das Stadtgebiet, also muss es eine Querung geben. Lage und
-        Zahl unbelegt.'
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: 1651 führt am Ostende des Hafenbeckens ein Bauwerk über die Au; vermutlich besteht die Querung
+        auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt das Bauwerk quer über dem Wasser und südlich davon den Weg nach Rodemiß.
+        Ob es eine Brücke, ein Tor über einer Brücke oder ein Siel mit Überfahrt ist, ist nicht bezeichnet.
+        Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens
+        wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (805, 1280)
+        aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
+          (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
+          eine Häuserzeile und der Weg nach Rodemiß
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Im Stichjahr führt mindestens eine Brücke über die Au.
+        belegstufe: historisch_erfunden
+        begruendung: 'Gefolgert: Die Au teilt das Stadtgebiet, also muss es eine Querung geben. Lage und
+          Zahl unbelegt.'
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     lage:
-      wert: null
-      text: Lage unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe ohne Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert:
+        referenzpunkt: [503332.0, 6036487.8]
+        beschreibung: am Ostende des Hafenbeckens, wo die Au einmündet; in der Verlängerung einer Gasse
+          südlich der Suderſtraße
+      text: Lage des Bauwerks nach Q0001.
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: bauwerk_au) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (805, 1280)
+        aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
+          (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
+          eine Häuserzeile und der Weg nach Rodemiß
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: Lage unbekannt.
+        belegstufe: erfunden
+        begruendung: Keine Angabe ohne Quelle.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
     material:
       wert: Holz
       text: Holzbrücke.

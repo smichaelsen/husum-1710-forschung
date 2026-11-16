@@ -1,0 +1,51 @@
+feature:
+  id: PLA-0003
+  typ: platz
+  name: Freifläche westlich der Kirche
+  schema_version: 0.1
+  beschreibung: Unbebaute Fläche zwischen der Kirche und dem Häuserblock westlich davon, nach Q0001 (1651).
+    Mejer beschriftet sie nicht; ob sie der Markt ist (PLA-0001), ist offen.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1651 liegt westlich der Kirche eine unbebaute Fläche, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 852–888, y 1090–1158
+        aussage: unbebaute Fläche zwischen dem Häuserblock im Westen und der Einfriedung der Kirche
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche:
+        - [503342.6, 6036610.3]
+        - [503366.3, 6036617.2]
+        - [503370.1, 6036571.7]
+        - [503358.5, 6036564.5]
+        - [503346.0, 6036566.6]
+        beschreibung: zwischen der Einfriedung der Kirche (PLA-0002) im Osten, dem Häuserblock im Westen,
+          der Straße nördlich der Kirche und der Gasse südlich der Kirche
+      text: Fläche nach Q0001, etwa 36 × 65 px. Sie geht im Norden ohne Grenze in die Straße über. Der
+        heutige Marktplatz (PLA-0001, aus Q0002) liegt nach der Georeferenzierung weiter westlich und
+        ist größer; das Verhältnis beider Flächen ist offen.
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: freiflaeche_kirche) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 852–888, y 1090–1158
+        aussage: unbebaute Fläche zwischen dem Häuserblock im Westen und der Einfriedung der Kirche
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))

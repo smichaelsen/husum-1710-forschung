@@ -3,32 +3,81 @@ feature:
   typ: hafen
   name: Binnenhafen
   schema_version: 0.1
-  beschreibung: Hafen am Westrand der Altstadt, über einen Priel mit der Hever und der Nordsee verbunden.
+  beschreibung: Hafen am Südwestrand der Stadt. Q0001 (1651) zeigt ein Becken mit Schiffen zwischen der
+    „Kleÿkuhle“ im Westen und der Mündung der Au im Osten, nach Westen offen zum „Hewer ſtroem“.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Hafen besteht im Stichjahr.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Der Hafen besteht 1651 und vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Ob das Becken im Stichjahr dieselbe Ausdehnung hatte, ist offen. Q0001 zeigt den Zustand
+        1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 517–800, y 1245–1305
+        aussage: Wasserfläche mit Schiffen und Masten am Südrand der Bebauung
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Der Hafen besteht im Stichjahr.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     lage:
       wert:
-        flaeche: null
-        beschreibung: am Westrand der Altstadt, im Bereich des heutigen Binnenhafens
-      text: Am Westrand der Altstadt, im Bereich des heutigen Binnenhafens.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        flaeche:
+        - [503142.7, 6036486.8]
+        - [503171.7, 6036490.3]
+        - [503224.5, 6036498.0]
+        - [503256.2, 6036503.9]
+        - [503317.9, 6036506.0]
+        - [503327.2, 6036494.1]
+        - [503330.3, 6036480.8]
+        - [503292.4, 6036474.7]
+        - [503234.5, 6036468.1]
+        - [503174.3, 6036461.8]
+        - [503144.7, 6036462.8]
+        beschreibung: am Südwestrand der Stadt, südlich der Häuserblöcke westlich der Nord-Süd-Straße;
+          im Osten endet das Becken am Bauwerk über der Au
+      text: Becken nach Q0001. Am Nordufer stehen westlich Häuser bis ans Wasser; östlich davon (x 690–800,
+        y 1210–1250) liegt eine unbebaute Uferfläche, vor der die Masten gezeichnet sind. Das Südufer
+        ist unbebaut.
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: hafenbecken) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9). Passpunkt P3 (Südende der Nord-Süd-Straße am
+        Wasser) liegt am Nordufer.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 517–800, y 1245–1305
+        aussage: Wasserfläche mit Schiffen und Masten zwischen Kleykuhle und dem Bauwerk über der Au
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          flaeche: null
+          beschreibung: am Westrand der Altstadt, im Bereich des heutigen Binnenhafens
+        text: Am Westrand der Altstadt, im Bereich des heutigen Binnenhafens.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
     nutzung:
       wert: Handels- und Fischereihafen
       text: Umschlagplatz für Handel und Fischerei; tideabhängig.

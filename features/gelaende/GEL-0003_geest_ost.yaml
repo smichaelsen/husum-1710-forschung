@@ -28,3 +28,25 @@ feature:
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
+    lage:
+      wert:
+        flaeche: null
+        beschreibung: 'Q0001 zeichnet keine Grenze zwischen Geest und Marsch. Erkennbar sind: Ackerfluren
+          (Streifensignatur) nördlich und östlich der Stadt um Kohſtieg und „Oſter huſum“; eine Hangkante
+          mit Geländeschraffur südlich der Au („Rodemißer feldt“, Rodemiß); dazwischen die Niederung der
+          Au'
+      text: 'Keine Fläche: Mejer zeigt die Geest nicht als abgegrenztes Gebiet. Die Hangschraffur südlich
+        der Au ist der einzige Hinweis auf höheres Gelände.'
+      belegstufe: historisch_erfunden
+      begruendung: Herleitung aus den Signaturen in Q0001 (Hangschraffur, Ackerstreifen); eine Fläche
+        wird nicht angegeben, weil keine Grenze gezeichnet ist (Regel 6).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 1050–2600, y 1560–1900
+        aussage: Geländeschraffur (Hang) südlich der Au von Poggenberg bis zum Mühlenteich; Anhöhe mit
+          Windmühle bei Rodemiß
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

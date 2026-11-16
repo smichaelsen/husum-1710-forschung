@@ -9,28 +9,96 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Das Schloss steht im Stichjahr. Erbaut im späten 16. Jahrhundert unter den Gottorfer Herzögen.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Das Schloss steht 1651 und vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Die bisherige Angabe zur Bauzeit (spätes 16. Jahrhundert) war KI-Weltwissen ohne Quelle
+        und entfällt. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (900, 818)
+        aussage: Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt S1
+      - id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 1020–1230, y 780–840
+        aussage: Beschriftung „das Fürſtliche Schlos“
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Das Schloss steht im Stichjahr. Erbaut im späten 16. Jahrhundert unter den Gottorfer Herzögen.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     lage:
       wert:
-        referenzpunkt: null
-        beschreibung: nördlich der Altstadt, im Bereich des heutigen Schlosses vor Husum
-      text: Nördlich der Altstadt, im Bereich des heutigen Schlosses vor Husum.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+        referenzpunkt: [503386.0, 6036881.5]
+        beschreibung: nördlich der Stadt auf der Insel eines Graben-Quadrats, östlich der Nord-Süd-Straße,
+          nördlich des Wegs am Schlossbezirk; ringsum der Schlossgarten, westlich ein Vorhof mit Nebengebäuden
+      text: 'Lage nach Q0001: Mitte des Gebäudesymbols auf der Grabeninsel. Der Punkt liegt rund 139 m
+        östlich des heutigen Schlosses; der Widerspruch ist offen (siehe widersprueche, alternativen).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: schloss) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (900, 818)
+        aussage: Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt S1
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
+      erfasst_am: 2026-11-16
+      widersprueche:
+      - quelle: Q0003
+        fundstelle: way 26216990 (Schwerpunkt)
+        aussage: Das heutige Schloss vor Husum liegt bei E 503249.0, N 6036906.0, rund 139 m westlich
+          von Mejers Graben-Quadrat (Prüfpunkt S1 der Georeferenzierung, Restfehler 139 m).
+        wert:
+          referenzpunkt: &id001 [503249.0, 6036906.0]
+        bewertung: 'Nicht aufgelöst. Gewählt ist die Lage nach Q0001, weil Q0001 die einzige registrierte
+          Quelle nahe am Stichjahr ist und Q0003 den heutigen Zustand zeigt (Kontinuität nicht belegt,
+          Regel 9). Gegen Q0001 spricht: Der Norden des Plans ist gestaucht, der Leave-one-out-Fehler
+          des nächsten Passpunkts K1 beträgt 112 m, also die Größenordnung der Abweichung. Für einen echten
+          Unterschied spricht: Mejer zeichnet das Graben-Quadrat östlich der Nord-Süd-Straße und am heutigen
+          Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
+        autor: &id002 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+      historie:
+      - wert:
+          referenzpunkt: null
+          beschreibung: nördlich der Altstadt, im Bereich des heutigen Schlosses vor Husum
+        text: Nördlich der Altstadt, im Bereich des heutigen Schlosses vor Husum.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
+      alternativen:
+      - wert:
+          referenzpunkt: *id001
+          beschreibung: Standort des heutigen Schlosses vor Husum
+        text: Das Schloss stand im Stichjahr am heutigen Standort; Mejer hätte es dann zu weit östlich
+          gezeichnet oder die Georeferenzierung verzerrt den Norden des Plans.
+        belegstufe: historisch_erfunden
+        begruendung: Annahme der Standortkontinuität bis heute; durch keine registrierte Quelle belegt.
+          Q0003 zeigt nur den heutigen Zustand.
+        quellen:
+        - id: Q0003
+          fundstelle: way 26216990 (Schwerpunkt)
+          aussage: heutiges Schloss vor Husum
+        autor: *id002
+        erfasst_am: 2026-11-16
     nutzung:
       wert: Amtssitz des Gottorfer Amtmanns
       text: Sitz des herzoglich-gottorfischen Amtmanns; zeitweise auch fürstlicher Witwensitz.
@@ -53,5 +121,23 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-15
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon: null
+        beschreibung: Q0001 zeigt keinen Grundriss, sondern ein Gebäudesymbol in Schrägansicht mit mehreren
+          Türmen (33 × 54 px) auf einer rechteckigen Insel (48 × 65 px, siehe WAS-0006)
+      text: Kein Grundriss belegt. Mejers Symbol steht auf der Insel und füllt sie nicht aus.
+      belegstufe: erfunden
+      begruendung: 'Keine Angabe ohne Quelle: Q0001 zeichnet das Schloss als Symbol, nicht als Grundriss
+        (Regel 6). Die Beschreibung des Symbols stammt aus Q0001.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel (900, 818)
+        aussage: Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt S1
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

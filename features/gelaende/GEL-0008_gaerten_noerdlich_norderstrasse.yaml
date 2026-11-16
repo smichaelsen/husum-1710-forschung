@@ -1,0 +1,75 @@
+feature:
+  id: GEL-0008
+  typ: garten
+  name: Gärten nördlich der Norderstraße (östlich des Kohſtiegs)
+  schema_version: 0.1
+  beschreibung: Parzellenstreifen hinter der Nordzeile der Norderſtraße östlich des Kohſtiegs, nach Q0001
+    (1651).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 1651 liegen hier Parzellenstreifen hinter den Häusern, vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+        höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 1232–1650, y 915–1000
+        aussage: Parzellenstreifen hinter der Nordzeile der Norderſtraße östlich des Kohſtiegs, bis zur
+          Häuserzeile am nördlichen Weg; nach Osten setzt sich der Streifen bis x ≈ 1800 fort (nicht abgegriffen)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche:
+        - [503673.7, 6036831.3]
+        - [503823.2, 6036866.3]
+        - [503992.9, 6036898.7]
+        - [504034.8, 6036904.3]
+        - [504038.3, 6036877.9]
+        - [503996.9, 6036869.6]
+        - [503915.3, 6036840.9]
+        - [503831.8, 6036819.0]
+        - [503746.3, 6036798.4]
+        - [503686.6, 6036781.0]
+        beschreibung: nördlich der Norderſtraße (STR-0003), östlich des Kohſtiegs (STR-0013); im Norden
+          eine weitere Häuserzeile an einem Weg; abgegriffen bis x 1650, der Streifen reicht bei Mejer
+          bis x ≈ 1800
+      text: Fläche nach Q0001; Außengrenze des ganzen Streifens, einzelne Parzellen sind nicht erfasst.
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: gaerten_nordost) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 1232–1650, y 915–1000
+        aussage: Parzellenstreifen hinter der Nordzeile der Norderſtraße östlich des Kohſtiegs, bis zur
+          Häuserzeile am nördlichen Weg; nach Osten setzt sich der Streifen bis x ≈ 1800 fort (nicht abgegriffen)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
+    nutzung:
+      wert: Garten
+      text: Hausgärten oder Hofland hinter den Häuserzeilen.
+      belegstufe: wahrscheinlich
+      begruendung: Q0001 zeichnet schmale, quer zur Straße laufende Streifen mit Punktreihen hinter den
+        Häusern. Dieselbe Signatur steht auch für Äcker; die Deutung als Garten folgt aus der Lage unmittelbar
+        hinter den Häusern. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt,
+        daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 1232–1650, y 915–1000
+        aussage: Parzellenstreifen hinter der Nordzeile der Norderſtraße östlich des Kohſtiegs, bis zur
+          Häuserzeile am nördlichen Weg; nach Osten setzt sich der Streifen bis x ≈ 1800 fort (nicht abgegriffen)
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []

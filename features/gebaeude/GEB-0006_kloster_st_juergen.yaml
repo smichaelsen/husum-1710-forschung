@@ -8,26 +8,73 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Das Stift besteht im Stichjahr. Ob die heute erhaltenen Gebäude schon stehen, ist offen.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      text: Das „Cloſter“ besteht 1651 und vermutlich auch im Stichjahr. Ob die heute erhaltenen Gebäude
+        schon stehen, ist offen.
+      belegstufe: wahrscheinlich
+      begruendung: Die Gleichsetzung von Mejers „Cloſter“ mit dem Kloster zum Ritter St. Jürgen stützt
+        sich auf die Lage (Abweichung 49 m zur heutigen Klosterkirche in Q0003, innerhalb der Unsicherheit).
+        Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens
+        wahrscheinlich (Regel 9).
+      quellen:
+      - &id001
+        id: Q0001
+        fundstelle: Grundriss, Pixel (1335, 1060)
+        aussage: Bau mit zwei Türmchen am Nordende der Anlage neben der Beschriftung Cloſter; entspricht
+          Prüfpunkt C1
+      - &id002
+        id: Q0001
+        fundstelle: Grundriss, Beschriftung bei Pixel x 1240–1310, y 1080–1105
+        aussage: Beschriftung „Cloſter“
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Das Stift besteht im Stichjahr. Ob die heute erhaltenen Gebäude schon stehen, ist offen.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
     lage:
-      wert: null
-      text: Lage unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe ohne Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
+      wert:
+        referenzpunkt: [503784.4, 6036757.3]
+        beschreibung: zwischen Norder- und Suderſtraße, östlich der Einmündung des Kohſtiegs; Turmbau
+          an der Südseite der Norderſtraße
+      text: 'Lage nach Q0001: Turmbau am Nordende der Anlage. Der Punkt liegt 49 m von der heutigen Klosterkirche
+        entfernt, also innerhalb der Unsicherheit; das gilt nicht als Widerspruch.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: kloster) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9). Vergleich mit Q0003 (heutige Klosterkirche)
+        nur zur Plausibilität; Prüfpunkt C1 der Georeferenzierung, Restfehler 48,8 m.'
+      quellen:
+      - *id001
+      - *id002
+      - id: Q0003
+        fundstelle: node 5856748772
+        aussage: heutige Klosterkirche bei E 503807.0, N 6036714.0
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: Lage unbekannt.
+        belegstufe: erfunden
+        begruendung: Keine Angabe ohne Quelle.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-16
+        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        grund: Q0001 (Mejer 1651) eingearbeitet
+      unsicherheit: Lage ±50 m (Restfehler am Prüfpunkt C1)
     nutzung:
       wert: Armen- und Altenstift
       text: Wohnstift für bedürftige und alte Einwohner.
@@ -39,3 +86,33 @@ feature:
       erfasst_am: 2026-11-15
       widersprueche: []
       historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503762.8, 6036772.8]
+        - [503796.3, 6036778.7]
+        - [503804.9, 6036753.5]
+        - [503809.2, 6036702.6]
+        - [503790.2, 6036678.7]
+        - [503770.7, 6036675.0]
+        beschreibung: 'Umriss der ganzen Anlage, kein Gebäudegrundriss: Turmbau im Norden (mit zwei Türmchen),
+          schmaler Flügel nach Süden bis zur Suderſtraße, östlich davon zwei Höfe; westlich ein Hof mit
+          kleinem pyramidenförmigem Symbol (x 1285–1300, y 1045–1068) und eine Mauer- oder Zaunlinie'
+      text: Umriss nach Q0001, etwa 45 × 134 px. Mejer zeichnet Symbole in Schrägansicht; der Umriss ist
+        die Fläche, die die Symbole und Höfe einnehmen.
+      belegstufe: wahrscheinlich
+      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: kloster_umriss) und mit der Georeferenzierung
+        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
+        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
+        belegt, daher höchstens wahrscheinlich (Regel 9). Umriss von Symbolen abgegriffen, deshalb grob.'
+      quellen:
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 1313–1358, y 1033–1167
+        aussage: 'Umriss der Anlage: Turmbau im Norden, schmaler Flügel nach Süden, östlich zwei grün
+          lavierte Höfe'
+      autor: {typ: ki, name: claude-fable-5-2}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage ±50 m; Form und Größe grob (Symbolzeichnung), Kanten ±15 m
