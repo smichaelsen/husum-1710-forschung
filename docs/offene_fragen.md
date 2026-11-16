@@ -62,10 +62,11 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
     24.6.1709 Krafft; Hauptpastor Simon Rachelius (bis 1712); Diakon ab 1706 Johann von
     Strassen; Bürgermeister u. a. Peter Ipsen, Simon Petersen; Amtmann von Bassewitz
     1712 als Präsident belegt (Q0007 S. 20, 35, 38; Q0005).
-  - **Q0004:** Die Laterne stammt nach Q0007/Q0008 von 1731. Die Bezugszeit von Q0004
-    kann auf „1731-1807“ eingegrenzt werden (Vorschlag, wartet auf Freigabe).
-- Die PDFs der vier Digitalisate sind noch nicht unter `quellen/dateien/` abgelegt:
-  zusammen etwa 900 MB. Entscheidung offen (Auszüge, Git LFS oder außerhalb von Git).
+  - **Q0004:** Die Laterne stammt nach Q0007/Q0008 von 1731. Bezugszeit von Q0004 auf
+    „1731-1807“ geändert (Freigabe 2026-11-16).
+- [x] PDFs: Von Q0005 bis Q0008 liegen nur Auszüge der zitierten Bildbereiche unter
+  `quellen/dateien/` (Entscheidung 2026-11-16, zusammen 51 MB). Weitere Seiten bei
+  Bedarf als Auszug nachladen.
 - Kirchenbücher (Nr. 6) sind bei Archion digitalisiert und kostenpflichtig (V-004).
 - Bibliotheksliteratur zu Nr. 4, 7 und zu Hafen, Schule und Kloster: V-018, V-020,
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
