@@ -1,0 +1,23 @@
+statistik:
+  id: STA-0011
+  merkmal: Leichen ohne Glocken im Jahr 1713 („grosses Sterben“)
+  wert: 227
+  einheit: personen
+  bezugsjahr: 1713
+  raum: Kirchengemeinde Husum (Stadtkirche)
+  belegstufe: wahrscheinlich
+  begruendung: 1713 „grosses Sterben“, 227 Leichen ohne Glocken. Die Zahl steht neben, nicht in der Reihe
+    der Bestattungen mit Glockengeld. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Für
+    das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: S. 169 (Scan 171), Fußnote r
+    aussage: '1713: „grosses Sterben“, 227 Leichen ohne Glocken.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

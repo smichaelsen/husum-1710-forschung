@@ -1,0 +1,31 @@
+statistik:
+  id: STA-0022
+  merkmal: Abgegebene Stimmen bei der Diakonswahl am 13. April 1706
+  wert: 304
+  einheit: personen
+  bezugsjahr: 1706
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Laß nennt 248 Stimmen für Johann von Strassen; das Exzerpt führt daneben 47 und 9 weitere
+    Stimmen an; die Summe 304 hat der Bearbeiter des Exzerpts gebildet, sie steht nicht in der Quelle.
+    Gewählt wurde auf dem Rathaus; stimmberechtigt waren Bürger (1709: wer mindestens 2 Mk. einfache Schatzung
+    zahlt). Untergrenze der stimmberechtigten Bürger. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0007
+    fundstelle: S. 14 (Scan 22)
+    aussage: 'Diakonswahl 13. April 1706 auf dem Rathaus: 248, 47 und 9 Stimmen; gewählt Johann von Strassen
+      mit 248 Stimmen.'
+  - id: Q0007
+    fundstelle: S. 20 (Scan 28)
+    aussage: 'Januar 1709: zur Archidiakonswahl werden „alle und jede Bürger aus denen 6 Quartieren so
+      nur 2 Mk. an einfacher Schatzung erlegten“ geladen.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Summe aus drei OCR-Zahlen (248 + 47 + 9); Einzelwerte am Bild zu prüfen.
+  widersprueche: []
+  historie: []

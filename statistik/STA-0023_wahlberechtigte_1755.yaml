@@ -1,0 +1,23 @@
+statistik:
+  id: STA-0023
+  merkmal: Zur Diakonwahl angesagte Wahlberechtigte am 29. Jan. 1755
+  wert: 450
+  einheit: personen
+  bezugsjahr: 1755
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Zur Diakonwahl 1755 wurden 450 Wahlberechtigte angesagt. Die Zahl nähert die Zahl der wahlberechtigten
+    Bürger um 1755 an, nicht die Einwohnerzahl. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0008
+    fundstelle: Scan 303 (6. Stück; gedruckte Seitenzählung dort fehlerhaft)
+    aussage: 'Diakonwahl 29. Jan. 1755: 450 Wahlberechtigte angesagt, 398 anwesend.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

@@ -1,0 +1,28 @@
+statistik:
+  id: STA-0027
+  merkmal: Bürgermeister
+  wert: 2
+  einheit: personen
+  bezugsjahr: 1603
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Mit der Erhebung zur Stadt am 20. April 1603 erhält Husum zwei abwechselnd regierende
+    Bürgermeister und Ratspersonen auf Lebenszeit. Zwei Bürgermeister sind auch 1700 vorausgesetzt (Q0007,
+    S. 2: „Zwei Bürgermeister und der älteste Ratsverwandte“ im Unterkonsistorium, nur OCR) und 1751–1757
+    genannt (ab 1757 drei). Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Für das Stichjahr
+    (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das
+    Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0006
+    fundstelle: S. 76–77 (Scan 78–79)
+    aussage: '20. April 1603: zwei abwechselnd regierende Bürgermeister und Ratspersonen auf Lebenszeit.'
+  - id: Q0007
+    fundstelle: S. 2 (Scan 10)
+    aussage: '1700: zwei Bürgermeister und der älteste Ratsverwandte sitzen im Unterkonsistorium.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

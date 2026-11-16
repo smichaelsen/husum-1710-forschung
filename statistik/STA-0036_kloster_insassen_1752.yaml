@@ -1,0 +1,25 @@
+statistik:
+  id: STA-0036
+  merkmal: Insassen des Klosters (Gasthaus St. Jürgen)
+  wert: 14
+  einheit: personen
+  bezugsjahr: 1752
+  raum: Kloster (Gasthaus St. Jürgen), Husum
+  belegstufe: wahrscheinlich
+  begruendung: '1752: „Anitzo sind 14 alte Personen im Kloster so täglich 2 mahl gespeiset werden“. Betrifft
+    GEB-0006. Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr wäre sie gesichert.
+    tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich zu; die Stufe
+    ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens
+    wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht
+    angestellt.'
+  quellen:
+  - id: Q0008
+    fundstelle: S. 24 (Scan 34)
+    aussage: „Anitzo sind 14 alte Personen im Kloster so täglich 2 mahl gespeiset werden“.
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

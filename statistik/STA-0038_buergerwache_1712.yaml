@@ -1,0 +1,29 @@
+statistik:
+  id: STA-0038
+  merkmal: Bürgerwache je Abend (Pestabwehr August 1712)
+  wert: 31
+  einheit: personen
+  bezugsjahr: 1712
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Im August 1712 zieht jeden Abend eine Bürgerwache „von 31 Mann“ „bey den Thoren auch den
+    Schlagbäumen“ auf; dazu gehen „in jedem Quartier 2 Bürger alle Woche 2 mahl“ zur Krankenkontrolle
+    um. Ausnahmezustand der Pestabwehr, noch 1712 wieder aufgehoben (Q0007, S. 39); für die Stichjahr-Kandidaten
+    kein Regelzustand (1700 mussten nach Q0006, S. 146 die Bürger „in Person die Wachen bey den Thoren
+    abwarten“, ohne Zahl). Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr
+    wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich
+    zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.
+  quellen:
+  - id: Q0007
+    fundstelle: S. 37 (Scan 45)
+    aussage: 'Aug. 1712: Bürgerwache „von 31 Mann“ jeden Abend „bey den Thoren auch den Schlagbäumen“;
+      „in jedem Quartier 2 Bürger alle Woche 2 mahl“.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

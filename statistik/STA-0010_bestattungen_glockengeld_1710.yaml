@@ -1,0 +1,24 @@
+statistik:
+  id: STA-0010
+  merkmal: Bestattungen mit Glockengeld im Jahr 1710
+  wert: 64
+  einheit: personen
+  bezugsjahr: 1710
+  raum: Kirchengemeinde Husum (Stadtkirche)
+  belegstufe: wahrscheinlich
+  begruendung: 'Fortsetzung der Reihe von S. 168; 1710: 64. Reihe 1698–1706: 1698: 103, 1699: 74, 1700:
+    76, 1701: 82, 1702: 132, 1703: 90, 1704: 116, 1705: 124, 1706: 140. Untergrenze der Sterbefälle, da
+    nur Bestattungen mit Geläut gezählt sind. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0006
+    fundstelle: S. 169 (Scan 171)
+    aussage: 'Bestattungen mit Glockengeld 1710: 64; Kirchgeschworener Christ. Albrecht Woldsen.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

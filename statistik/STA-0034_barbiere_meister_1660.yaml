@@ -1,0 +1,27 @@
+statistik:
+  id: STA-0034
+  merkmal: Barbiermeister, zugelassene Höchstzahl (1660)
+  berufsgruppe: Barbiere
+  wert: 8
+  einheit: betriebe
+  bezugsjahr: 1660
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Nach dem Exzerpt begrenzen die Barbier-Privilegien von 1609/1660 das Amt auf höchstens
+    8 Meister. Es ist eine Höchstzahl, keine Zählung. Die genaue Fundstelle fehlt im Exzerpt; nach Regel
+    3 trägt der Eintrag deshalb höchstens wahrscheinlich. Nur OCR, am Bild zu prüfen; daher höchstens
+    wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich;
+    eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: ohne Seitenangabe im Exzerpt (Abschnitt „Stadtverfassung, Gewerbe, Märkte“, Aufzählung
+      der Ämter); Seite am Digitalisat nachzutragen
+    aussage: 'Barbiere (1609/1660): höchstens 8 Meister.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Obergrenze laut Privileg, keine Zählung.
+  widersprueche: []
+  historie: []

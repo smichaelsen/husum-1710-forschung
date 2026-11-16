@@ -1,0 +1,28 @@
+statistik:
+  id: STA-0042
+  merkmal: Steueranschlag der Stadt in Pflügen
+  wert: 75
+  einheit: anteil
+  bezugsjahr: 1659
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: '1658/59: „die Stadt Husum wird auf 75 Pflüge gerechnet“. Der Pflug ist eine Steuereinheit,
+    keine Zählung von Höfen oder Häusern. Die gleichbleibenden Pfluggelder 1713–1719 (Q0007) deuten auf
+    einen weiterhin festen Anschlag; eine Rechnung daraus ist nicht angestellt. Einheit: Das Schema kennt
+    nur personen, haushalte, betriebe, gebaeude, anteil; „anteil“ ist ein Notbehelf für Pflüge (Steuereinheit)
+    und der Projektleitung als Schemafrage gemeldet. Die Zählung selbst ist am Bild geprüft und direkt
+    belegt, für ihr Bezugsjahr wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr
+    aber höchstens wahrscheinlich zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten
+    1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre
+    eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0006
+    fundstelle: S. 121–122 (Scan 123–124)
+    aussage: '1658/59: „die Stadt Husum wird auf 75 Pflüge gerechnet“.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

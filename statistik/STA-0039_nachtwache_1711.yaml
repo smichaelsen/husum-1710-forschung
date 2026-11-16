@@ -1,0 +1,24 @@
+statistik:
+  id: STA-0039
+  merkmal: Nachtwächter (ordentliche Nachtwache 1711)
+  wert: 8
+  einheit: personen
+  bezugsjahr: 1711
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 1711 wird eine ordentliche Nachtwache eingerichtet, nach OCR 8 Personen mit „vier Morgensterns
+    und vier Picken“. Erst nach beiden Stichjahr-Kandidaten eingerichtet. Nur OCR, am Bild zu prüfen;
+    daher höchstens wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens
+    wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht
+    angestellt.
+  quellen:
+  - id: Q0007
+    fundstelle: S. 27–28 (Scan 35–36)
+    aussage: '1711: ordentliche Nachtwache, 8 Personen, Bewaffnung „vier Morgensterns und vier Picken“.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

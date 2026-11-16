@@ -1,0 +1,27 @@
+statistik:
+  id: STA-0033
+  merkmal: Glasermeister (Amtsartikel 1668)
+  berufsgruppe: Glaser
+  wert: 12
+  einheit: betriebe
+  bezugsjahr: 1668
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Nach dem Exzerpt nennen die Glaser-Artikel von 1668 zwölf Meister und eine Verringerung
+    auf eine Zahl, die in der OCR ausgefallen ist. Die genaue Fundstelle fehlt im Exzerpt; nach Regel
+    3 trägt der Eintrag deshalb höchstens wahrscheinlich. Nur OCR, am Bild zu prüfen; daher höchstens
+    wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich;
+    eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: ohne Seitenangabe im Exzerpt (Abschnitt „Stadtverfassung, Gewerbe, Märkte“, Aufzählung
+      der Ämter); Seite am Digitalisat nachzutragen
+    aussage: 'Glaser (1668): 12 Meister, Reduktion auf eine in der OCR ausgefallene Zahl.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Zielzahl der Reduktion unbekannt; die tatsächliche Zahl um 1700 kann niedriger liegen.
+  widersprueche: []
+  historie: []

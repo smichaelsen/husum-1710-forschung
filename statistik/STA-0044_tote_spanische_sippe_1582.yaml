@@ -1,0 +1,23 @@
+statistik:
+  id: STA-0044
+  merkmal: Tote an der „Spanischen Sippe“ 1582
+  wert: 617
+  einheit: personen
+  bezugsjahr: 1582
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 1582 starben 617 Menschen an der „Spanischen Sippe“. Nur OCR, am Bild zu prüfen; daher
+    höchstens wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens
+    wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht
+    angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: S. 164 (Scan 166)
+    aussage: '1582: 617 Tote an der „Spanischen Sippe“.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

@@ -1,0 +1,31 @@
+statistik:
+  id: STA-0047
+  merkmal: Schulkollegen der Stadtschule (Lateinschule)
+  wert: 5
+  einheit: personen
+  bezugsjahr: 1632
+  raum: Stadtschule Husum
+  belegstufe: wahrscheinlich
+  begruendung: Seit der Schulfundation Herzog Friedrichs vom 8. Okt. 1632 hat die Schule fünf Schulkollegen
+    und ebenso viele Klassen. Krafft führt für 1700 und 1710 je fünf Ämter mit Namen (Rektor, Konrektor,
+    Subrektor, Kantor, Schreib- und Rechenmeister); 1722 nennt Laß „5 Classen“ (Q0007, Scan 93, am Bild
+    geprüft). Betrifft GEB-0005. Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr
+    wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich
+    zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.
+  quellen:
+  - id: Q0005
+    fundstelle: S. 321–322 (Scan 357–358)
+    aussage: Schulfundation vom 8. Okt. 1632; seitdem fünf Schulkollegen und ebenso viele Klassen (Scan
+      357 am Bild geprüft).
+  - id: Q0007
+    fundstelle: S. 85 (Scan 93)
+    aussage: '1722: Schule mit „5 Classen“.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

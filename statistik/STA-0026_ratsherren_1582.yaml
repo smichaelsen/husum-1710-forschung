@@ -1,0 +1,35 @@
+statistik:
+  id: STA-0026
+  merkmal: Ratsherren (Ratsverwandte) nach der Ordnung von 1582
+  wert: 8
+  einheit: personen
+  bezugsjahr: 1582
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Mit dem Weichbildrecht 1582 erhält Husum 8 Ratsherren; ab 1603 kommen zwei Bürgermeister
+    hinzu. 1752 nennt Laß sechs Ratsverwandte. Wie viele Ratsverwandte um 1700/1710 amtierten, ist nicht
+    gezählt überliefert; Laß' Ratsliste (Q0006, S. 6–9) nennt die Namen. Nur OCR, am Bild zu prüfen; daher
+    höchstens wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens
+    wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht
+    angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: S. 66–67 (Scan 68–69)
+    aussage: '1582: Weichbild mit Gerichts- und Polizeiordnung, 8 Ratsherren.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche:
+  - quelle: Q0008
+    fundstelle: S. 26 (Scan 36)
+    aussage: '1752: „der 2te von denen 6 Rathsherren“ (nur OCR).'
+    wert: 6
+    bewertung: 'Kein echter Widerspruch, sondern eine spätere Zahl: 1582 acht, 1752 sechs Ratsherren.
+      Wann die Zahl sank, ist nicht belegt; für das Stichjahr bleibt sie offen.'
+    autor:
+      typ: ki
+      name: claude-fable-5-2
+    erfasst_am: '2026-11-16'
+  historie: []

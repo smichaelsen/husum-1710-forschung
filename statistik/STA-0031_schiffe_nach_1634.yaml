@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0031
+  merkmal: Große Schiffe der Husumer nach der Flut von 1634
+  wert: 20
+  einheit: betriebe
+  bezugsjahr: 1634
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Nach 1634 „kaum 20“ große Schiffe. Als Bezugsjahr ist 1634 gesetzt; Laß meint die Zeit
+    danach. Einheit: Das Schema kennt nur personen, haushalte, betriebe, gebaeude, anteil; „betriebe“
+    ist ein Notbehelf für Schiffe und der Projektleitung als Schemafrage gemeldet. Am Bild geprüft, der
+    Wert ist aber abgeleitet oder ungenau; daher wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und
+    1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene
+    Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0006
+    fundstelle: S. 101, Fußnote c (Scan 103)
+    aussage: Nach 1634 „kaum 20“ große Schiffe.
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Obergrenze („kaum 20“); Zeitangabe „nach 1634“.
+  widersprueche: []
+  historie: []

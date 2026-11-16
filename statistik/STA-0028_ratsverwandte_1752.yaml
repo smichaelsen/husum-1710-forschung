@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0028
+  merkmal: Ratsverwandte (Ratsherren)
+  wert: 6
+  einheit: personen
+  bezugsjahr: 1752
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 1752 spricht Laß von sechs Ratsherren neben zwei Bürgermeistern, Stadtsekretär und 12 Deputierten.
+    Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und
+    1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene
+    Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0008
+    fundstelle: S. 26 (Scan 36)
+    aussage: „der 2te von denen 6 Rathsherren“.
+  - id: Q0008
+    fundstelle: S. 226, Fußnote (Scan 254)
+    aussage: 12 Deputierte.
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

@@ -1,0 +1,27 @@
+statistik:
+  id: STA-0035
+  merkmal: Töpfermeister laut Privileg (1609)
+  berufsgruppe: Töpfer
+  wert: 8
+  einheit: betriebe
+  bezugsjahr: 1609
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Das Töpfer-Privileg von 1609 setzt fest, „daß 8 Meistere in dieser Stadt seyn“. 1752 ist
+    die Zunft „durch Absterben der Töpfer gänzlich erloschen“; wann sie erlosch, sagt Laß nicht. Für das
+    Stichjahr ist die Zahl deshalb besonders unsicher. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0008
+    fundstelle: S. 216 (Scan 244)
+    aussage: 'Töpfer: früher geschlossene Zunft, „durch Absterben der Töpfer gänzlich erloschen“; Privileg
+      1609, „daß 8 Meistere in dieser Stadt seyn“.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Sollzahl laut Privileg; Zunft vor 1752 erloschen.
+  widersprueche: []
+  historie: []

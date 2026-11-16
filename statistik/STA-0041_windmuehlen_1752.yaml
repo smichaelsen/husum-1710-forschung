@@ -1,0 +1,43 @@
+statistik:
+  id: STA-0041
+  merkmal: Herrschaftliche Windmühlen bei Husum (Pachtstücke)
+  wert: 4
+  einheit: gebaeude
+  bezugsjahr: 1752
+  raum: Husum, Osterhusum und Rödemis
+  belegstufe: wahrscheinlich
+  begruendung: 1752 nennt Laß als herrschaftliches Pachtstück „Die Wasser-Mühle in Oster-Husum nebst 4
+    Wind-Mühlen“. Laß 1701–1750 nennt 1717 und 1722 mit Namen die Norder, die Oster und die Rödemisser
+    Windmühle (Q0007, Scan 73, 93). 1534 ist von „beyden Windmühlen“ die Rede (Q0006, nur OCR). Betrifft
+    GEB-0294 bis GEB-0297. Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr
+    wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich
+    zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.
+  quellen:
+  - id: Q0008
+    fundstelle: S. 59, 63–64 (Scan 69, 73–74)
+    aussage: 'Pachtstücke 1752: „Die Wasser-Mühle in Oster-Husum nebst 4 Wind-Mühlen“.'
+  - id: Q0007
+    fundstelle: S. 65, 85 (Scan 73, 93)
+    aussage: '1717: Segel gestohlen „auf der Oster- und Norder-Wind-Mühle“; 1722: Sturm wirft „die Rödemisser
+      und Norder Wind-Mühle“ um.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche:
+  - quelle: Q0008
+    fundstelle: S. 240–242 (Scan 268–270)
+    aussage: Pachtvertrag vom 13. Dez. 1755 über „Osters Husumer Wasser- und 2 Wind-Mühlen, wie auch der
+      Rödemisser Wind-Mühle“, zusammen „4 Mühlen“ (nur OCR).
+    wert: 3
+    bewertung: Nicht aufgelöst. 1752 vier Windmühlen neben der Wassermühle, 1755 drei Windmühlen und die
+      Wassermühle (zusammen vier Mühlen). Entweder zählt Laß 1752 ungenau oder eine Windmühle fiel zwischen
+      1752 und 1755 aus der Pacht. Die Stelle von 1752 ist am Bild geprüft, die von 1755 nur OCR.
+    autor:
+      typ: ki
+      name: claude-fable-5-2
+    erfasst_am: '2026-11-16'
+  historie: []

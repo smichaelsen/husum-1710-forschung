@@ -1,0 +1,24 @@
+statistik:
+  id: STA-0037
+  merkmal: Arme im Kloster (Armenwohnungen im Grauen Kloster)
+  wert: 26
+  einheit: personen
+  bezugsjahr: 1528
+  raum: Graues Kloster, Husum
+  belegstufe: wahrscheinlich
+  begruendung: 1528 räumt Friedrich I. das Graue Kloster als Armenwohnungen ein, für etwa 26 Arme. Betrifft
+    die Vorgängereinrichtung des Gasthauses St. Jürgen. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: S. 46–48 (Scan 48–50)
+    aussage: '1528: Friedrich I. räumt das Graue Kloster als Armenwohnungen ein, etwa 26 Arme.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: „etwa 26“.
+  widersprueche: []
+  historie: []

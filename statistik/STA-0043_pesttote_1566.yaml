@@ -1,0 +1,25 @@
+statistik:
+  id: STA-0043
+  merkmal: Pesttote in Husum 1566
+  wert: 1500
+  einheit: personen
+  bezugsjahr: 1566
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 1566 sollen „1500 in Husum“ an der Pest gestorben sein (Laß nach Heimreich S. 223). Runde
+    Chronikzahl; als Hinweis auf die Größenordnung der Stadt im 16. Jahrhundert, nicht für das Stichjahr.
+    Am Bild geprüft, der Wert ist aber abgeleitet oder ungenau; daher wahrscheinlich. Für das Stichjahr
+    (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das
+    Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: S. 64 (Scan 66)
+    aussage: 'Pest 1566: „1500 in Husum“ gestorben (nach Heimreich S. 223).'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Runde Zahl aus zweiter Hand (Heimreich).
+  widersprueche: []
+  historie: []

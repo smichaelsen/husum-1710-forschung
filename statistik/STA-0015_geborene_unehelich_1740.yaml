@@ -1,0 +1,28 @@
+statistik:
+  id: STA-0015
+  merkmal: Unehelich Geborene im Jahr 1740
+  wert: 6
+  einheit: personen
+  bezugsjahr: 1740
+  raum: Kirchengemeinde Husum (Stadtkirche)
+  belegstufe: wahrscheinlich
+  begruendung: 'Unehelich Geborene der Gemeinde Husum 1740: 6 (erstes Jahr der Reihe und dem Stichjahr
+    am nächsten). Das Schema erlaubt einen Wert je Datei; die volle Reihe 1740–1751 lautet: 1740: 6, 1741:
+    5, 1742: 4, 1743: 5, 1744: 3, 1745: 5, 1746: 3, 1747: 8, 1748: 2, 1749: 6, 1750: 6, 1751: 5. Die Zahlen
+    liegen 30 bis 50 Jahre nach den Stichjahr-Kandidaten und zeigen nur die Größenordnung. Die Zählung
+    selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr wäre sie gesichert. tools/validate.py
+    lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich zu; die Stufe ist deshalb herabgesetzt.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0008
+    fundstelle: S. 21–22 (Scan 31–32)
+    aussage: Tabelle der ehelich und unehelich Geborenen, der getrauten Paare und der Gestorbenen der
+      Gemeinde Husum für die Jahre 1740 bis 1751.
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

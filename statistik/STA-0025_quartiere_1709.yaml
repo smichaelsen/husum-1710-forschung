@@ -1,0 +1,37 @@
+statistik:
+  id: STA-0025
+  merkmal: Quartiere der Stadt
+  wert: 6
+  einheit: anteil
+  bezugsjahr: 1709
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Im Januar 1709 werden die Bürger „aus denen 6 Quartieren“ geladen. Dieselbe Zahl 1559
+    (Q0006: „das Mittelste, Osterste, Süderste und die Neustadt“, das „reiche Quartier“ und das „Westerste
+    Quartier“) und 1754 (Q0008: „in denen 6 Quartiren“). Die Kontinuität 1559–1709–1754 macht sechs Quartiere
+    für beide Stichjahr-Kandidaten sehr plausibel. Einheit: Das Schema kennt nur personen, haushalte,
+    betriebe, gebaeude, anteil; „anteil“ ist ein Notbehelf für Stadtviertel und der Projektleitung als
+    Schemafrage gemeldet. Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr
+    wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich
+    zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.'
+  quellen:
+  - id: Q0007
+    fundstelle: S. 20 (Scan 28)
+    aussage: 'Januar 1709: „alle und jede Bürger aus denen 6 Quartieren so nur 2 Mk. an einfacher Schatzung
+      erlegten“.'
+  - id: Q0006
+    fundstelle: S. 58–59 (Scan 60–61)
+    aussage: '1559: sechs Quartiere, nämlich „das Mittelste, Osterste, Süderste und die Neustadt“, das
+      „reiche Quartier“ und das „Westerste Quartier“.'
+  - id: Q0008
+    fundstelle: S. „262“ (Scan 300)
+    aussage: '1754: „Die in denen 6 Quartiren sonsten wohnende Bürger“ in 3 Kompanien Infanterie.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

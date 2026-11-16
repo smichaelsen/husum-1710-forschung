@@ -1,0 +1,45 @@
+statistik:
+  id: STA-0029
+  merkmal: Deputierte der Bürgerschaft
+  wert: 12
+  einheit: personen
+  bezugsjahr: 1689
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 1689 bleibt „die Zahl der 12 Deputirten“; sechs davon auf Lebenszeit, sechs wechseln alle
+    vier Jahre. 1630 waren es 11 (nur OCR). Zwölf Deputierte nennen auch Kraffts Widmung von 1723 (zwölf
+    Namen, nur OCR) und Laß 1752. Die Regelung von 1689 liegt vor beiden Stichjahr-Kandidaten und ist
+    bis 1723 bezeugt. Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr wäre
+    sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich
+    zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: S. 140 (Scan 142)
+    aussage: '1689: „die Zahl der 12 Deputirten“ bleibt, sechs davon auf Lebenszeit, sechs wechseln alle
+      vier Jahre.'
+  - id: Q0006
+    fundstelle: S. 94 (Scan 96)
+    aussage: '1630: beständiger Ausschuss von 11 Bürgern (nur OCR).'
+  - id: Q0005
+    fundstelle: Widmung (Scan 7)
+    aussage: '1723: zwölf Deputierte der Bürgerschaft mit Namen (nur OCR).'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche:
+  - quelle: Q0007
+    fundstelle: S. 72 (Scan 80)
+    aussage: '1718: bisher 6 Stadtdeputierte, „aus jedem Quartiere 1“ (nur OCR).'
+    wert: 6
+    bewertung: 'Nicht aufgelöst. Möglicherweise sind 1718 nur die sechs wechselnden Deputierten gemeint
+      (1689: sechs auf Lebenszeit, sechs wechselnd); das sagt die Stelle nicht. Die Zahl 12 ist am Bild
+      geprüft und vor wie nach 1718 bezeugt.'
+    autor:
+      typ: ki
+      name: claude-fable-5-2
+    erfasst_am: '2026-11-16'
+  historie: []

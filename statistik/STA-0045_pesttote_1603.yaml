@@ -1,0 +1,24 @@
+statistik:
+  id: STA-0045
+  merkmal: Pesttote in Husum 1603
+  wert: 1000
+  einheit: personen
+  bezugsjahr: 1603
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 1603 starben in der Pest im Jahr „bey 1000 Menschen“. Nur OCR, am Bild zu prüfen; daher
+    höchstens wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens
+    wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht
+    angestellt.
+  quellen:
+  - id: Q0006
+    fundstelle: S. 78, Fußnote e (Scan 80)
+    aussage: 'Pest 1603: im Jahr „bey 1000 Menschen“.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: „bey 1000“.
+  widersprueche: []
+  historie: []

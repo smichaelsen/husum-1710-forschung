@@ -1,0 +1,30 @@
+statistik:
+  id: STA-0016
+  merkmal: Getraute Paare im Jahr 1740
+  wert: 28
+  einheit: haushalte
+  bezugsjahr: 1740
+  raum: Kirchengemeinde Husum (Stadtkirche)
+  belegstufe: wahrscheinlich
+  begruendung: 'Getraute Paare der Gemeinde Husum 1740: 28 (erstes Jahr der Reihe und dem Stichjahr am
+    nächsten). Das Schema erlaubt einen Wert je Datei; die volle Reihe 1740–1751 lautet: 1740: 28, 1741:
+    35, 1742: 29, 1743: 38, 1744: 33, 1745: 29, 1746: 36, 1747: 33, 1748: 31, 1749: 29, 1750: 20, 1751:
+    19. Die Zahlen liegen 30 bis 50 Jahre nach den Stichjahr-Kandidaten und zeigen nur die Größenordnung.
+    Einheit: Das Schema kennt nur personen, haushalte, betriebe, gebaeude, anteil; „haushalte“ ist ein
+    Notbehelf für Paare (ein Paar begründet einen Haushalt) und der Projektleitung als Schemafrage gemeldet.
+    Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr wäre sie gesichert. tools/validate.py
+    lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich zu; die Stufe ist deshalb herabgesetzt.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0008
+    fundstelle: S. 21–22 (Scan 31–32)
+    aussage: Tabelle der ehelich und unehelich Geborenen, der getrauten Paare und der Gestorbenen der
+      Gemeinde Husum für die Jahre 1740 bis 1751.
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

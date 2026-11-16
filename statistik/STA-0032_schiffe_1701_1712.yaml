@@ -1,0 +1,36 @@
+statistik:
+  id: STA-0032
+  merkmal: Namentlich genannte Schiffe Husumer Reeder 1701–1712
+  wert: 22
+  einheit: betriebe
+  bezugsjahr: 1712
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Laß zählt unter dem Jahr 1712 die Schiffe auf, von denen sich „Von Ao. 1701. biß hieher“
+    Husumer als Reeder angegeben haben: das Wapen von Husum, der Engel, die Hofnung, Glücksburg, der Herzog
+    von Schleswig, Salomonis erstes Gericht, Fortuna Lucia, der Engel Raphael, der junge Tobias, Maria,
+    Friderica Amalia, die Hand GOttes, la petite Esperance, der reisende Jacob, Oranienburg, Catharina,
+    Carl Friedrich, St. Johannes, St. Peter & Paul, Saluator, Jongfru Anna, die Freyheit „&c.“ Der Bearbeiter
+    zählt 22 Namen („Fortuna Lucia“ als ein Schiff gezählt); die Liste endet mit „&c.“, ist also unvollständig.
+    Bezugszeitraum 1701–1712; das Schema erlaubt nur ein Jahr, gesetzt ist das Jahr des Eintrags. Laß
+    fügt hinzu, danach sei „die Schiffart bey Husum je mehr und mehr eingeschräncket worden“. Die Zahl
+    deckt beide Stichjahr-Kandidaten nur ungefähr: 1700 liegt ein Jahr vor dem Zeitraum, 1710 darin. Einheit:
+    Das Schema kennt nur personen, haushalte, betriebe, gebaeude, anteil; „betriebe“ ist ein Notbehelf
+    für Schiffe und der Projektleitung als Schemafrage gemeldet. Am Bild geprüft, der Wert ist aber abgeleitet
+    oder ungenau; daher wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.'
+  quellen:
+  - id: Q0007
+    fundstelle: S. 34 (Scan 42)
+    aussage: „Von Ao. 1701. biß hieher haben unterschiedene Husumer sich als Rheders annoch von denen
+      Schiffen / als das Wapen von Husum, der Engel / die Hofnung / … die Freyheit &c. angegeben“.
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Mindestzahl (Aufzählung endet mit „&c.“); Zählung der Namen durch den Bearbeiter; nicht
+    alle Schiffe müssen gleichzeitig gefahren sein.
+  widersprueche: []
+  historie: []

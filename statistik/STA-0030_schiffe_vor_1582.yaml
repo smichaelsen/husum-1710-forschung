@@ -1,0 +1,31 @@
+statistik:
+  id: STA-0030
+  merkmal: Große eigene Schiffe der Husumer (vor 1582)
+  wert: 40
+  einheit: betriebe
+  bezugsjahr: null
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Laß nennt für die Blütezeit „mehr als 40“ große eigene Schiffe; die Zeit gibt er als vor
+    1582 an, an einer Stelle mit der Jahreszahl 1510. Ein einzelnes Bezugsjahr lässt sich nicht setzen,
+    daher bezugsjahr null. Einheit: Das Schema kennt nur personen, haushalte, betriebe, gebaeude, anteil;
+    „betriebe“ ist ein Notbehelf für Schiffe und der Projektleitung als Schemafrage gemeldet. Am Bild
+    geprüft, der Wert ist aber abgeleitet oder ungenau; daher wahrscheinlich. Für das Stichjahr (Kandidaten
+    1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre
+    eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0006
+    fundstelle: Vorrede (Scan 6); S. 101 (Scan 103)
+    aussage: 'Große eigene Schiffe: „mehr als 40“ bzw. 40; Zeit: vor 1582 bzw. „1510“. Das Exzerpt trennt
+      nicht, welche der beiden Stellen welche Formulierung hat.'
+  - id: Q0006
+    fundstelle: S. 66 (Scan 68)
+    aussage: Dieselbe Angabe unter dem Jahr 1582 (nur OCR).
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  unsicherheit: Untergrenze („mehr als 40“); Zeitangabe ungenau (vor 1582 bzw. „1510“).
+  widersprueche: []
+  historie: []

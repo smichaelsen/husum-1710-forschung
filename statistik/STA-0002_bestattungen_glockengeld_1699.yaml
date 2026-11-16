@@ -1,0 +1,28 @@
+statistik:
+  id: STA-0002
+  merkmal: Bestattungen mit Glockengeld im Jahr 1699
+  wert: 74
+  einheit: personen
+  bezugsjahr: 1699
+  raum: Kirchengemeinde Husum (Stadtkirche)
+  belegstufe: wahrscheinlich
+  begruendung: 'Laß gibt die Zahl der Bestattungen, für die Glockengeld gezahlt wurde, jahrweise an; 1699:
+    74. Volle Reihe: 1698: 103, 1699: 74, 1700: 76, 1701: 82, 1702: 132, 1703: 90, 1704: 116, 1705: 124,
+    1706: 140; 1710: 64 (nur OCR). Die Zahl erfasst nur Bestattungen mit Geläut, ist also eine Untergrenze
+    der Sterbefälle (1713 nennt Laß 227 Leichen „ohne Glocken“). Die Zählung selbst ist am Bild geprüft
+    und direkt belegt, für ihr Bezugsjahr wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich
+    Stichjahr aber höchstens wahrscheinlich zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr
+    (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das
+    Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0006
+    fundstelle: S. 168 (Scan 170)
+    aussage: 'Bestattungen mit Glockengeld je Jahr (1698: 103, 1699: 74, 1700: 76, 1701: 82, 1702: 132,
+      1703: 90, 1704: 116, 1705: 124, 1706: 140), mit dem Kirchgeschworenen des Jahres.'
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []

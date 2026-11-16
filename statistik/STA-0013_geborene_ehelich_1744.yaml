@@ -1,0 +1,28 @@
+statistik:
+  id: STA-0013
+  merkmal: Ehelich Geborene im Jahr 1744
+  wert: 135
+  einheit: personen
+  bezugsjahr: 1744
+  raum: Kirchengemeinde Husum (Stadtkirche)
+  belegstufe: wahrscheinlich
+  begruendung: 'Ehelich Geborene der Gemeinde Husum 1744: 135 (Höchstwert der Reihe). Das Schema erlaubt
+    einen Wert je Datei; die volle Reihe 1740–1751 lautet: 1740: 106, 1741: 129, 1742: 102, 1743: 111,
+    1744: 135, 1745: 113, 1746: 114, 1747: 107, 1748: 97, 1749: 88, 1750: 108, 1751: 84. Die Zahlen liegen
+    30 bis 50 Jahre nach den Stichjahr-Kandidaten und zeigen nur die Größenordnung. Die Zählung selbst
+    ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr wäre sie gesichert. tools/validate.py lässt
+    bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich zu; die Stufe ist deshalb herabgesetzt.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0008
+    fundstelle: S. 21–22 (Scan 31–32)
+    aussage: Tabelle der ehelich und unehelich Geborenen, der getrauten Paare und der Gestorbenen der
+      Gemeinde Husum für die Jahre 1740 bis 1751.
+  autor:
+    typ: ki
+    name: claude-fable-5-2
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-11-16'
+  widersprueche: []
+  historie: []
