@@ -304,6 +304,7 @@ quellen:
       - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0220_2400px.jpg
       - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0221_2400px.jpg
       - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0222_2400px.jpg
+    exzerpt: quellen/exzerpte/Q0009.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-16
 
