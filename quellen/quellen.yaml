@@ -346,6 +346,7 @@ quellen:
       - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n580.jpg
       - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n582.jpg
       - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n584.jpg
+    exzerpt: quellen/exzerpte/Q0010.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-16
 
