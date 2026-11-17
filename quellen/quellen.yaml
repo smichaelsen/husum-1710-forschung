@@ -415,5 +415,6 @@ quellen:
       - quellen/dateien/Q0011_haupt_1887_bd1_archive_n502.jpg
       - quellen/dateien/Q0011_haupt_1887_bd1_archive_n503.jpg
       - quellen/dateien/Q0011_haupt_1887_bd1_archive_n504.jpg
+    exzerpt: quellen/exzerpte/Q0011.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-16
