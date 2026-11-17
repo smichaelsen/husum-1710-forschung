@@ -80,6 +80,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-068 | Beccau, *Versuch einer urkundlichen Darstellung der Geschichte Husums*, 1854 (von Haupt zitiert, u. a. S. 31 zur Befestigung) | Stadtgeschichte aus Urkunden; bei archive.org 2026-11-16 nicht gefunden | Q0011 S. 454 | offen |
 | V-069 | Trap, *Statistisk-topographisk Beskrivelse af Hertugdømmet Slesvig* (von Haupt als Vorlage von Holzstichen genannt, z. B. Fig. 693) | Ansichten von Häusern der Großen Straße, Mitte 19. Jh. | Q0011 S. 469 | offen |
 | V-070 | Pontoppidan, *Den Danske Atlas*, Tomus VII (1781), Grundriss und Ansicht von Husum (von Haupt zitiert) | Stadtplan und Ansicht rund 70 Jahre nach dem Stichjahr; bei archive.org und Wien 2026-11-16 nicht gefunden, KB Kopenhagen nur im Browser | Q0011 S. 453 | offen |
+
 ## Vorschlag Registereintrag zu V-012 (erledigt)
 
 Registriert als Q0001 am 2026-11-15. Der Vorschlag bleibt zur Nachvollziehbarkeit stehen.
