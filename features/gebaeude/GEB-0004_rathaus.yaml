@@ -112,10 +112,13 @@ feature:
         Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern und Allerheiligen“: Baubeginn
         16. April, vollendet am Allerheiligenabend „von Peter Mastricht aus Tönningen“ (nach Lovedanz’
         Kämmereirechnung 1601). Ob Mastricht Baumeister im heutigen Sinn oder ausführender Meister war,
-        sagt die Quelle nicht.'
+        sagt die Quelle nicht. Haupt (1887) bestätigt: „1601 vom Baumeister Peter Mastricht aus Tönningen
+        gebaut (10 600 M.)“. Ob die 10 600 M. die in der OCR von Q0006 unleserliche Gesamtsumme der Baurechnung
+        sind, ist am Bild von Q0006 zu prüfen.'
       belegstufe: gesichert
       begruendung: Am Bild geprüft (Q0006 S. 72 und S. 74 mit Fußnote a). Der Bau von 1601 steht 1750
-        noch; die Baudaten gelten für beide Stichjahr-Kandidaten.
+        noch; die Baudaten gelten für beide Stichjahr-Kandidaten. Q0011 nennt keine Quelle und folgt vermutlich
+        Laß; kein unabhängiger Beleg.
       quellen:
       - id: Q0006
         fundstelle: S. 72 (Scan 74)
@@ -129,11 +132,48 @@ feature:
           Rath-Hause“ unter Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern und
           Allerheiligen bebauet“; Fußnote a: Baubeginn 16. April, vollendet am Allerheiligenabend „von
           Peter Mastricht aus Tönningen“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0011
+        fundstelle: S. 467 (n500)
+        aussage: „Das Rathaus (Fig. 689), 1601 vom Baumeister Peter Mastricht aus Tönningen gebaut (10
+          600 M.), ist aussen ganz neuartig gotisierend.“
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          baujahr: 1601
+          baubeginn: 16. April 1601
+          vollendet: Allerheiligenabend 1601
+          ausfuehrung: Peter Mastricht aus Tönningen
+          bauaufsicht: Eler Lobedanz, Ratsverwandter und Kämmerer
+        text: '1593 gab der Herzog den Husumern die dazu gekaufte Stelle am Markt, damit sie „alda ein
+          Rath-Hauß aufbauen“; die Gemeinde kaufte das nahe Haus eines Reifschlägers hinzu. Gebaut wurde
+          1601 unter Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern und Allerheiligen“:
+          Baubeginn 16. April, vollendet am Allerheiligenabend „von Peter Mastricht aus Tönningen“ (nach
+          Lovedanz’ Kämmereirechnung 1601). Ob Mastricht Baumeister im heutigen Sinn oder ausführender
+          Meister war, sagt die Quelle nicht.'
+        belegstufe: gesichert
+        begruendung: Am Bild geprüft (Q0006 S. 72 und S. 74 mit Fußnote a). Der Bau von 1601 steht 1750
+          noch; die Baudaten gelten für beide Stichjahr-Kandidaten.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 72 (Scan 74)
+          aussage: '29. Juli 1593: Der Herzog gibt den Husumern „die zu dem Ende erkaufte Stelle am Marckt
+            (auf welcher vormals ein Wirths-Hauß, der Engel genant, gestanden …)“, damit sie „alda ein
+            Rath-Hauß aufbauen, darunter einen freyen grosen Fahr-Weg vom Marckte nach dem Schlosse aber
+            lassen solten“; die Gemeinde kauft das nahe Haus eines Reifschlägers dazu (am Bild geprüft)'
+        - id: Q0006
+          fundstelle: S. 74 (Scan 76)
+          aussage: '1601: Die Stelle „zum Engel genant“ wird „mit dem jetzigen annoch vor Augen stehenden
+            Rath-Hause“ unter Aufsicht des Ratsverwandten und Kämmerers Eler Lobedanz „zwischen Ostern
+            und Allerheiligen bebauet“; Fußnote a: Baubeginn 16. April, vollendet am Allerheiligenabend
+            „von Peter Mastricht aus Tönningen“ (am Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     lagebeschreibung:
       wert:
         ort: am Markt
@@ -357,3 +397,65 @@ feature:
           aussage: '1702: „das Rathhause ziemlich ausgebessert“ (nur OCR)'
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
+    umbauten:
+      wert:
+      - jahr: null
+        art: Äußeres „ganz neuartig gotisierend“ überformt (Zustand 1887)
+      text: 'Haupt sah 1887 ein Rathaus, das „aussen ganz neuartig gotisierend“ ist (Fig. 689: zwei Geschosse,
+        rundbogige Durchfahrt, doppelläufige Freitreppe, Giebel mit Fialen oder Staffeln, Dachreiter).
+        Den Zeitpunkt der Überformung nennt er nicht (null); „neuartig gotisierend“ deutet auf das 19.
+        Jahrhundert (Schluss der KI). Innen fand er „Reste einer Ren.-Türeinrahmung mit korinthischen
+        Säulen“. Folge für das Modell: Fig. 689 zeigt nicht den Bau des Stichjahrs. Die Ausbesserung von
+        1702 steht in bauzustand.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0011 am Bild gelesen; Bezugszeit 1887. Dass die Überformung nach dem Stichjahr liegt,
+        folgt aus „neuartig“ und Laß’ „annoch vor Augen stehende[m] Rath-Hauß“ von 1750 (siehe existenz_stichjahr);
+        das Jahr ist nicht belegt.
+      quellen:
+      - id: Q0011
+        fundstelle: S. 467 (n500)
+        aussage: „Das Rathaus (Fig. 689), 1601 vom Baumeister Peter Mastricht aus Tönningen gebaut (10
+          600 M.), ist aussen ganz neuartig gotisierend.“
+      - id: Q0011
+        fundstelle: S. 467 (n500), Fig. 689 „Rathaus und Häuser.“
+        aussage: 'Zustand 1887: zwei Geschosse, im Erdgeschoss rechts eine große rundbogige Durchfahrt,
+          links eine doppelläufige Freitreppe, im Obergeschoss vier rundbogige Fenster, Giebel mit Fialen
+          oder Staffeln, Dachreiter mit Laterne'
+      - id: Q0011
+        fundstelle: S. 467 (n500)
+        aussage: '„Innen Reste einer Ren.-Türeinrahmung mit korinthischen Säulen, etliche Ren.-Möbel und
+          ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von eigentümlich düsterer Färbung.“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+    ausstattung:
+      wert:
+        bild_juengstes_gericht:
+          jahr: 1628
+          maler: null
+        renaissance_tuerrahmung: true
+      text: 'Im Rathaus hängt 1887 „ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von
+        eigentümlich düsterer Färbung“; 1623 hatte der Hofmaler Nic. Umbhöfer dem Rathaus ein großes Bild
+        „Gericht“ versprochen, als er Bürger wurde. Ob das Bild von 1628 Umbhöfers Werk ist, sagt Haupt
+        nicht ausdrücklich (maler null). Dazu Reste einer Renaissance-Türeinrahmung mit korinthischen
+        Säulen.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0011 am Bild gelesen. Datierung 1628 und Bestand 1887 stammen aus derselben Quelle;
+        dass Bild und Türrahmung im Stichjahr im Rathaus waren, ist wahrscheinlich, aber nicht belegt
+        (Regel 9).
+      quellen:
+      - id: Q0011
+        fundstelle: S. 467 (n500)
+        aussage: '„Innen Reste einer Ren.-Türeinrahmung mit korinthischen Säulen, etliche Ren.-Möbel und
+          ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von eigentümlich düsterer Färbung.“'
+      - id: Q0011
+        fundstelle: S. 468 (n501)
+        aussage: „Nic. Umbhöfer, aus Franken, F. Gn. Hofmaler, versprach 1623 ein grosses Bild »Gericht«
+          dem Rathaus, als er Bürger ward.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []

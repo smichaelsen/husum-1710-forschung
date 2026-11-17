@@ -3,17 +3,21 @@ feature:
   typ: deich
   name: Lagedeich (Lagetaich)
   schema_version: 0.1
-  beschreibung: Deich südöstlich von Rodemiß, in Q0001 (1651) beschriftet („Lagetaich“, Lesung unsicher).
-    Liegt am unteren Blattrand.
+  beschreibung: Deich zwischen Geest und Südermarsch südöstlich von Rodemiß, in Q0001/Q0009 (1651) „Lagetaich“
+    (Lesung sicher), auf Mejers Amtskarte von 1649 „Lagedick.“ beschriftet; hält nach Danckwerth das Geestwasser
+    aus der Marsch. Im Stadtplan am unteren Blattrand.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Der Deich besteht 1651; nach Laß wurde der Lagedeich 1584 aufgeführt und bestand 1752. Vermutlich
-        auch im Stichjahr.
+      text: 'Der Deich besteht 1651; nach Laß wurde der Lagedeich 1584 aufgeführt und bestand 1752. Vermutlich
+        auch im Stichjahr. Danckwerth (1652): „anitzo“ wird das Geestwasser „durch den Lagedeich ab oder
+        aus der Marsch gehalten“; Mejers Amtskarte von 1649 zeichnet den „Lagedick“.'
       belegstufe: wahrscheinlich
       begruendung: 'Q0001 zeigt den Deich 1651. Q0008 nennt 1752 den Lagedeich der Südermarsch und datiert
         seinen Bau auf 1584; diese Stelle ist nur OCR, am Bild zu prüfen. Ein am Bild geprüfter Beleg
-        nach dem Stichjahr fehlt damit: höchstens wahrscheinlich (Regel 9).'
+        nach dem Stichjahr fehlt damit: höchstens wahrscheinlich (Regel 9). Q0009 (Karte und Plan am Bild
+        gelesen) stärkt den Beleg vor dem Stichjahr; der Beleg danach (Q0008) ist weiter nur OCR, daher
+        bleibt es bei wahrscheinlich.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 1350–1512, y 2055–2170
@@ -26,9 +30,20 @@ feature:
         fundstelle: S. 60–64 (Scan 70–74)
         aussage: '1752: Lagedeich der Südermarsch, 1584 aufgeführt, 1867 Ruten 10 Fuß lang, von Rantrum
           an Mildstedt vorbei nach Rödemis (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, x 5400–5544, y 2448–2548
+        aussage: Beschriftung „Lagetaich“ an einem schraffierten Deichband, im unkolorierten Druck sicher
+          gelesen (mit t und ai)
+      - id: Q0009
+        fundstelle: Scan 211 (Amtskarte 1649), x 5390–5540, y 4100–4140, weiter bis etwa x 5770, y 4300
+        aussage: '„Lagedick.“: Deich zwischen Geest und Südermarsch, mit mehreren Querstrichen (Durchlässe?)'
+      - id: Q0009
+        fundstelle: S. 142, li. Sp. (Scan 218)
+        aussage: „anitzo wird geregtes fliessende Geestwasser durch den Lagedeich ab oder aus der Marsch
+          gehalten“ (aus Notizen der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie:
       - wert: true
@@ -50,6 +65,30 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: Der Deich besteht 1651; nach Laß wurde der Lagedeich 1584 aufgeführt und bestand 1752. Vermutlich
+          auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: 'Q0001 zeigt den Deich 1651. Q0008 nennt 1752 den Lagedeich der Südermarsch und datiert
+          seinen Bau auf 1584; diese Stelle ist nur OCR, am Bild zu prüfen. Ein am Bild geprüfter Beleg
+          nach dem Stichjahr fehlt damit: höchstens wahrscheinlich (Regel 9).'
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 1350–1512, y 2055–2170
+          aussage: schraffiertes Band mit Beschriftung „Lagetaich“ (?) südöstlich von Rodemiß bis zum
+            unteren Blattrand
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 1405–1550, y 2040–2140
+          aussage: Beschriftung „Lagetaich“ (Lesung unsicher, auch „Lagedeich“ möglich)
+        - id: Q0008
+          fundstelle: S. 60–64 (Scan 70–74)
+          aussage: '1752: Lagedeich der Südermarsch, 1584 aufgeführt, 1867 Ruten 10 Fuß lang, von Rantrum
+            an Mildstedt vorbei nach Rödemis (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     verlauf:
       wert:
         linien:
@@ -82,13 +121,13 @@ feature:
         Schätzung)
     name_stichjahr:
       wert: Lagetaich
-      text: Name in der Schreibung von Q0001 (Lesung unsicher). Laß nennt 1752 den „Lagedeich“ der Südermarsch;
-        das stützt die Lesung als Lagedeich.
+      text: 'Name in der Schreibung des Stadtplans (Q0001/Q0009): „Lagetaich“; im unkolorierten Druck
+        Q0009 ist die Lesung jetzt sicher (mit t und ai). Mejers Amtskarte von 1649 schreibt „Lagedick.“,
+        Danckwerths Text „Lagedeich“, Laß 1752 „Lagedeich“.'
       belegstufe: wahrscheinlich
-      begruendung: 'Q0001 zeigt den Deich 1651. Q0008 nennt 1752 den Lagedeich der Südermarsch und datiert
-        seinen Bau auf 1584; diese Stelle ist nur OCR, am Bild zu prüfen. Ein am Bild geprüfter Beleg
-        nach dem Stichjahr fehlt damit: höchstens wahrscheinlich (Regel 9). Die Gleichsetzung des bei
-        Mejer beschrifteten Stücks mit Laß'' Lagedeich beruht auf Namen und Lage bei Rödemis.'
+      begruendung: Q0009 Scan 113 und Scan 211 am Bild gelesen, Bezugszeit 1649–1652; Q0008 nur OCR. Beleg
+        nach dem Stichjahr nicht am Bild geprüft, daher wahrscheinlich (Regel 9). Die Gleichsetzung mit
+        Laß’ Lagedeich beruht auf Namen und Lage bei Rödemis.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 1405–1550, y 2040–2140
@@ -97,9 +136,20 @@ feature:
         fundstelle: S. 60–64 (Scan 70–74)
         aussage: '1752: Lagedeich der Südermarsch, 1584 aufgeführt, 1867 Ruten 10 Fuß lang, von Rantrum
           an Mildstedt vorbei nach Rödemis (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, x 5400–5544, y 2448–2548
+        aussage: Beschriftung „Lagetaich“ an einem schraffierten Deichband, im unkolorierten Druck sicher
+          gelesen (mit t und ai)
+      - id: Q0009
+        fundstelle: Scan 211 (Amtskarte 1649), x 5390–5540, y 4100–4140, weiter bis etwa x 5770, y 4300
+        aussage: '„Lagedick.“: Deich zwischen Geest und Südermarsch, mit mehreren Querstrichen (Durchlässe?)'
+      - id: Q0009
+        fundstelle: S. 142, li. Sp. (Scan 218)
+        aussage: „anitzo wird geregtes fliessende Geestwasser durch den Lagedeich ab oder aus der Marsch
+          gehalten“ (aus Notizen der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie:
       - wert: Lagetaich
@@ -115,3 +165,24 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: Lagetaich
+        text: Name in der Schreibung von Q0001 (Lesung unsicher). Laß nennt 1752 den „Lagedeich“ der Südermarsch;
+          das stützt die Lesung als Lagedeich.
+        belegstufe: wahrscheinlich
+        begruendung: 'Q0001 zeigt den Deich 1651. Q0008 nennt 1752 den Lagedeich der Südermarsch und datiert
+          seinen Bau auf 1584; diese Stelle ist nur OCR, am Bild zu prüfen. Ein am Bild geprüfter Beleg
+          nach dem Stichjahr fehlt damit: höchstens wahrscheinlich (Regel 9). Die Gleichsetzung des bei
+          Mejer beschrifteten Stücks mit Laß'' Lagedeich beruht auf Namen und Lage bei Rödemis.'
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 1405–1550, y 2040–2140
+          aussage: Beschriftung „Lagetaich“ (Lesung unsicher, auch „Lagedeich“ möglich)
+        - id: Q0008
+          fundstelle: S. 60–64 (Scan 70–74)
+          aussage: '1752: Lagedeich der Südermarsch, 1584 aufgeführt, 1867 Ruten 10 Fuß lang, von Rantrum
+            an Mildstedt vorbei nach Rödemis (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet

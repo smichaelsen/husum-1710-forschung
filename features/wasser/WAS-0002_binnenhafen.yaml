@@ -180,12 +180,15 @@ feature:
         muss mit Karren ausgebracht werden, und die Schiffe können nicht bei gewöhnlicher Flut ein- und
         auslaufen, sondern nur bei Wind aus Südwest, West oder Nord. Zwischen 1701 und 1712 fahren noch
         über zwanzig Husumer Schiffe; danach geht die Schifffahrt zurück. Wie groß die Schiffe im Stichjahr
-        sein konnten, ist nicht belegt.
+        sein konnten, ist nicht belegt. Um 1650 nennt Danckwerth die Au „ein kleines Wasser“, das „doch
+        einen ziemlichen Hafen“ mache, „der mittelmässige Schiffe ein und außlassen kan“; Mejers Plan
+        zeigt Masten im Becken.
       belegstufe: wahrscheinlich
       begruendung: Der Zustand im Stichjahr liegt zwischen den am Bild geprüften Angaben von 1643 (Q0006)
         und 1752 (Q0008) und ist selbst nicht beschrieben; die Einstufung ist eine Schlussfolgerung aus
         beiden und aus dem Rückgang der Schifffahrt nach 1712 (Q0007). Die Schiffsgröße von 1643 wird
-        nicht auf das Stichjahr übertragen (Regel 6).
+        nicht auf das Stichjahr übertragen (Regel 6). Q0009 (1652, am Bild gelesen) bestätigt eine begrenzte
+        Schiffbarkeit vor dem Stichjahr; die Schiffsgröße bleibt unbestimmt.
       quellen:
       - id: Q0006
         fundstelle: S. 110 (Scan 112)
@@ -202,8 +205,49 @@ feature:
           darin nicht durch das Wasser aus der Schleuse ausgespühlet, sondern mit Karren nur ausgebracht
           werden kan, 2) daß die Schiffe nicht bey der ordentlichen Fluth ein- oder auslauffen können,
           sondern warten müssen, biß der Wind aus Südwest, West oder nordlich wehet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: S. 138 re. Sp. unten – S. 139 li. Sp. oben (Scan 214/215), Marg. „Bequemer Hafen.“
+        aussage: Die Au, „ob es wol ein kleines Wasser“, „machet … doch einen ziemlichen Hafen/ der mittelmässige
+          Schiffe ein und außlassen kan.“ (am Bild gelesen)
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, x 4686–4778, y 1607–1668
+        aussage: Masten und Schiffsrümpfe im Hafenbecken; ein weiteres kleines Schiff in der Hever vor
+          der Kleykuhle
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
-      historie: []
+      historie:
+      - wert: tideabhängig, eingeschränkt durch Verschlammung
+        text: 1643 konnten Schiffe von 100, 120 und 130 Lasten an der Brücke anlegen; Laß' „damahls“ zeigt,
+          dass das um 1750 nicht mehr galt. 1752 wird der Schlamm nicht von der Schleuse ausgespült, sondern
+          muss mit Karren ausgebracht werden, und die Schiffe können nicht bei gewöhnlicher Flut ein-
+          und auslaufen, sondern nur bei Wind aus Südwest, West oder Nord. Zwischen 1701 und 1712 fahren
+          noch über zwanzig Husumer Schiffe; danach geht die Schifffahrt zurück. Wie groß die Schiffe
+          im Stichjahr sein konnten, ist nicht belegt.
+        belegstufe: wahrscheinlich
+        begruendung: Der Zustand im Stichjahr liegt zwischen den am Bild geprüften Angaben von 1643 (Q0006)
+          und 1752 (Q0008) und ist selbst nicht beschrieben; die Einstufung ist eine Schlussfolgerung
+          aus beiden und aus dem Rückgang der Schifffahrt nach 1712 (Q0007). Die Schiffsgröße von 1643
+          wird nicht auf das Stichjahr übertragen (Regel 6).
+        quellen:
+        - id: Q0006
+          fundstelle: S. 110 (Scan 112)
+          aussage: '1643: Der Hafen war „damahls so weit, daß Schiffe von 100. 120. 130 Lasten vollkommen
+            bey der Brücke anlegen konten“'
+        - id: Q0007
+          fundstelle: S. 34 (Scan 42)
+          aussage: '1712: „Von Ao. 1701. biß hieher haben unterschiedene Husumer sich als Rheders“ von
+            über zwanzig namentlich genannten Schiffen angegeben, „nach der Zeit aber ist die Schiffart
+            bey Husum je mehr und mehr eingeschräncket worden“'
+        - id: Q0008
+          fundstelle: S. 4 (Scan 6), Fußnote d
+          aussage: '1752: Die Au „machet an der Stadt einen ziemlichen Hafen aus“. Mängel: „1) daß der
+            Schlam darin nicht durch das Wasser aus der Schleuse ausgespühlet, sondern mit Karren nur
+            ausgebracht werden kan, 2) daß die Schiffe nicht bey der ordentlichen Fluth ein- oder auslauffen
+            können, sondern warten müssen, biß der Wind aus Südwest, West oder nordlich wehet“'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet

@@ -137,12 +137,14 @@ feature:
       wert: Mühlen Teich
       text: 'Teich: „Mühlen-Teich“ (1619), „Mühlen Teich“ (1752). Die Beschriftung „Muhlen dam“ in Q0001
         (1651) steht in der Wasserfläche und meint wohl den Damm, der bei Laß „Mühlen-Damm“ heißt (siehe
-        Attribut damm).'
+        Attribut damm). Danckwerth (1652) schreibt „Mühlenteich“, Mejers Amtskarte von 1649 „Mohlendick“
+        (Lesung sicher).'
       belegstufe: wahrscheinlich
       begruendung: Für den Teich ist der Name vor dem Stichjahr nur nach OCR belegt (1619; nur OCR, am
         Bild zu prüfen), danach 1752 am Bild geprüft. Daher wahrscheinlich. Der bisherige Wert „Muhlen
         dam“ war die Kartenbeschriftung, deren Bezug auf Teich oder Damm offen ist; die Textquellen trennen
-        beide Namen.
+        beide Namen. Q0009 am Bild gelesen (Text S. 139 und Karte Scan 211), Bezugszeit 1649–1652; stützt
+        den Namen vor dem Stichjahr.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
@@ -155,9 +157,18 @@ feature:
         aussage: '1752: Die Au nimmt ihren Lauf „durch den Mühlen Teich (eine See so ¼ Meile lang und
           am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat)“; Lesung des Bruchs ¼ nicht ganz
           sicher'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: S. 139, li. Sp. oben (Scan 215), Marg. „Bequemer Hafen.“
+        aussage: Die Au nimmt „durch den Mühlenteich einen See/ beynah 1. vierteil Meil lang seinen Lauff“,
+          „zu Ende desselben eine schöne Wassermühle lieget“ (am Bild gelesen)
+      - id: Q0009
+        fundstelle: Scan 211 (Amtskarte, datiert 1649), Schrift x 5609–5748, y 3962–3984; Wasserfläche
+          etwa x 5565–5928, y 3929–4028
+        aussage: Der Mühlenteich ist „Mohlendick“ beschriftet (Lesung sicher); Mühlrad-Symbol am Westende
+          des Teichs (x 5541–5579, y 3928–3953) bei „Oſterhuſum“
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie:
       - wert: Muhlen dam
@@ -173,6 +184,32 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: Mühlen Teich
+        text: 'Teich: „Mühlen-Teich“ (1619), „Mühlen Teich“ (1752). Die Beschriftung „Muhlen dam“ in Q0001
+          (1651) steht in der Wasserfläche und meint wohl den Damm, der bei Laß „Mühlen-Damm“ heißt (siehe
+          Attribut damm).'
+        belegstufe: wahrscheinlich
+        begruendung: Für den Teich ist der Name vor dem Stichjahr nur nach OCR belegt (1619; nur OCR,
+          am Bild zu prüfen), danach 1752 am Bild geprüft. Daher wahrscheinlich. Der bisherige Wert „Muhlen
+          dam“ war die Kartenbeschriftung, deren Bezug auf Teich oder Damm offen ist; die Textquellen
+          trennen beide Namen.
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
+          aussage: Beschriftung „Muhlen dam“
+        - id: Q0006
+          fundstelle: S. 88 (Scan 90)
+          aussage: '1619: ganze Au und „Mühlen-Teich“ samt Fischerei gehören zu Husum (nur OCR)'
+        - id: Q0008
+          fundstelle: S. 4 (Scan 6), Fußnote d
+          aussage: '1752: Die Au nimmt ihren Lauf „durch den Mühlen Teich (eine See so ¼ Meile lang und
+            am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat)“; Lesung des Bruchs ¼ nicht ganz
+            sicher'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     damm:
       wert:
         name: Mühlen-Damm
@@ -206,5 +243,33 @@ feature:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    abmessungen:
+      wert:
+        laenge: beynah 1. vierteil Meil
+        laenge_meilen: 0.25
+        meile_m: null
+      text: 'Danckwerth (1652): Die Au nimmt „durch den Mühlenteich einen See/ beynah 1. vierteil Meil
+        lang seinen Lauff“. Laß (1752) schreibt fast gleichlautend „eine See so ¼ Meile lang“. Welche
+        Meile gemeint ist, sagt keine der Stellen; nicht in Meter umgerechnet (meile_m null).'
+      belegstufe: wahrscheinlich
+      begruendung: Q0009 S. 139 am Bild gelesen. Laß’ Stelle (Q0008 S. 4, am Bild geprüft, Lesung des
+        Bruchs nicht ganz sicher) folgt in Wortlaut und Aufbau Danckwerth („am Ende … eine schöne Wasser-Mühle“)
+        und ist vermutlich abgeschrieben; sie ist daher kein unabhängiger Beleg für 1752. Eine runde Längenangabe,
+        kein Maß.
+      quellen:
+      - id: Q0009
+        fundstelle: S. 139, li. Sp. oben (Scan 215), Marg. „Bequemer Hafen.“
+        aussage: Die Au nimmt „durch den Mühlenteich einen See/ beynah 1. vierteil Meil lang seinen Lauff“,
+          „zu Ende desselben eine schöne Wassermühle lieget“ (am Bild gelesen)
+      - id: Q0008
+        fundstelle: S. 4 (Scan 6), Fußnote d
+        aussage: '1752: Die Au nimmt ihren Lauf „durch den Mühlen Teich (eine See so ¼ Meile lang und
+          am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat)“; Lesung des Bruchs ¼ nicht ganz
+          sicher'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie: []

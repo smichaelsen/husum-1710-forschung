@@ -77,9 +77,14 @@ feature:
           südlich der Stadt
       text: Keine Geometrie. Das „Fincken-Hauß“ steht nach Laß 1752 auf dem See- oder Haffdeich der Südermarsch
         (Abschnitt Finckendeich). Dass die Schanze von 1696–1700 dort lag, ist aus dem Namen gefolgert.
+        Mejers Amtskarte von 1649 nennt südwestlich der Stadt einen Deich „Fincke dick“, der von der Gabelung
+        südwestlich der Stadt nach Süden läuft; das passt zum Fincken-Teich bzw. Fincken-Haus und zu Danckwerths
+        Schanze von 1645 „auff einem hohen Teiche an der Aw“ (siehe ereignisse). Die Karte zeichnet keine
+        Schanze; der Maßstab taugt nicht für eine Geometrie.
       belegstufe: wahrscheinlich
       begruendung: Ortsangabe aus Q0006, Verortung des Fincken-Hauses aus Q0008; beides nur OCR, am Bild
         zu prüfen. Keine Koordinaten ohne Karte (Regel 6). Form und Größe der Schanze sind nicht überliefert.
+        Q0009 Scan 211 stützt den Namen, nicht die Stelle der Schanze von 1696–1700.
       quellen:
       - id: Q0006
         fundstelle: S. 143 (Scan 145)
@@ -93,8 +98,81 @@ feature:
         fundstelle: S. 60–64 (Scan 70–74)
         aussage: '1752: auf dem Seedeich der Südermarsch das „Fincken-Hauß“; der Seedeich besteht aus
           Neuem, Fincken- und Altem Deich (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: Scan 211 (Amtskarte 1649), x 5060–5140, y 4037–4203, senkrecht
+        aussage: '„Fincke dick“: Deich, der von der Gabelung südwestlich der Stadt nach Süden läuft; eine
+          Schanze ist dort nicht gezeichnet'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie:
+      - wert:
+          flaeche: null
+          beschreibung: beim Fincken-Teich bzw. Fincken-Haus; dieses stand 1752 auf dem Seedeich der Südermarsch
+            südlich der Stadt
+        text: Keine Geometrie. Das „Fincken-Hauß“ steht nach Laß 1752 auf dem See- oder Haffdeich der
+          Südermarsch (Abschnitt Finckendeich). Dass die Schanze von 1696–1700 dort lag, ist aus dem Namen
+          gefolgert.
+        belegstufe: wahrscheinlich
+        begruendung: Ortsangabe aus Q0006, Verortung des Fincken-Hauses aus Q0008; beides nur OCR, am
+          Bild zu prüfen. Keine Koordinaten ohne Karte (Regel 6). Form und Größe der Schanze sind nicht
+          überliefert.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 143 (Scan 145)
+          aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
+        - id: Q0006
+          fundstelle: S. 145 (Scan 147)
+          aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
+            und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
+            OCR)'
+        - id: Q0008
+          fundstelle: S. 60–64 (Scan 70–74)
+          aussage: '1752: auf dem Seedeich der Südermarsch das „Fincken-Hauß“; der Seedeich besteht aus
+            Neuem, Fincken- und Altem Deich (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
+    ereignisse:
+      wert:
+      - jahr: 1645
+        ereignis: Eine „damahls unbesetzte Schantze bey Husum“ auf einem hohen Deich an der Au, nur stellenweise
+          mit Palisaden, ohne Graben, wird von Königlichen besetzt, von Wrangel beschossen und gestürmt
+          und danach geschleift
+      text: 'Hinweis auf eine ältere Schanze: Danckwerth berichtet für 1645 von „der damahls unbesetzte[n]
+        Schantze bey Husum“; sie war „an etlichen Orten mit Pallisaden ohne Graben/ dieweil sie auff einem
+        hohen Teiche an der Aw lage/ nur verwahret“ („Teiche“ als Deich gedeutet) und wurde danach „geschleiffet“;
+        „die letzte Schantze sehr klein“ deutet auf mehr als eine Schanze (vgl. Q0006: „die 2 Husumer
+        Schanzen“ 1645). Mejers Amtskarte von 1649 nennt südwestlich der Stadt einen Deich „Fincke dick“,
+        zeichnet dort aber keine Schanze. Ob die Schanze von 1645 an derselben Stelle lag wie die 1696
+        begonnene beim Fincken-Teich, ist nicht belegt: Name und Lage auf einem Deich an der Au passen
+        zueinander, eine Gleichsetzung ist es nicht. Für das Stichjahr folgt daraus nichts; die Schanze
+        von 1645 war geschleift.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0009 ist zeitnah (Danckwerth war Husumer Bürgermeister). S. 141 stammt aus den Notizen
+        der ersten Sitzung und ist laut Exzerpt nicht erneut am Bild nachgelesen; S. 137 und die Karte
+        sind am Bild gelesen. Das Ereignis liegt vor dem Stichjahr; daher wahrscheinlich.
+      quellen:
+      - id: Q0009
+        fundstelle: S. 141, li. Sp. Mitte (Scan 217)
+        aussage: 1645 wird „die damahls unbesetzte Schantze bey Husum“ von Königlichen aus Glückstadt
+          besetzt, von Wrangel beschossen und gestürmt; sie war „an etlichen Orten mit Pallisaden ohne
+          Graben/ dieweil sie auff einem hohen Teiche an der Aw lage/ nur verwahret“; „die letzte Schantze
+          sehr klein“; danach „die Schantze geschleiffet“ (aus Notizen der ersten Sitzung, laut Exzerpt
+          nicht erneut am Bild nachgelesen)
+      - id: Q0009
+        fundstelle: S. 137, re. Sp. Mitte (Scan 213)
+        aussage: 'dasselbe Ereignis im vorigen Kapitel: „nachdem sie die Schantze bey Husum eingenommen
+          hatten“'
+      - id: Q0009
+        fundstelle: Scan 211 (Amtskarte 1649), x 5060–5140, y 4037–4203, senkrecht
+        aussage: '„Fincke dick“: Deich, der von der Gabelung südwestlich der Stadt nach Süden läuft; eine
+          Schanze ist dort nicht gezeichnet'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie: []

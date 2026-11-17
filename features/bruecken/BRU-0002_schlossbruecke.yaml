@@ -1,0 +1,116 @@
+feature:
+  id: BRU-0002
+  typ: bruecke
+  name: Schlossbrücke
+  schema_version: 0.1
+  beschreibung: Brücke über den Schlossgraben (WAS-0006) vor der Tordurchfahrt des Schlosses (GEB-0002).
+    Thurah (Q0010, 1740er) zeichnet sie als einzige Querung, mit zwei Brüstungsmauern; Mejer (1651) zeigt
+    mehrere Unterbrechungen des Grabens. Haupt nennt 1887 zwei Löwen „von der Brücke“. Lage im Gelände
+    offen.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Über den Schlossgraben führt im Stichjahr eine Brücke zur Tordurchfahrt des Schlosses: Thurah
+        zeichnet in den 1740er Jahren genau eine Brücke, Mejer 1651 Unterbrechungen des Grabens (Brücken
+        oder Dämme), Haupt erwähnt 1887 „Zwei Löwen, von der Brücke“.'
+      belegstufe: wahrscheinlich
+      begruendung: Thurah (Q0010) belegt die Brücke nach dem Stichjahr, Mejer (Q0001/Q0009) zeigt 1651
+        nur Querungen, ohne Brücke und Damm zu unterscheiden; ob eine davon diese Brücke ist, ist eine
+        Deutung. Haupt sagt nicht, wann die Brücke verschwand. Daher wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), x 1500–1595, y 1400–1478
+        aussage: Brücke vor der Tordurchfahrt nach rechts über den Graben, zwei Brüstungsmauern, Länge
+          ≈ 95 px ≈ 18 Einheiten, Breite außen ≈ 75 px ≈ 14 Einheiten, am rechten Ende kleine Mauerköpfe
+          (x 1580–1595); sonst keine Brücke
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, Schlossgraben x 4850–4952, y 1173–1272
+        aussage: Graben mit doppelten Uferlinien; Unterbrechungen in der Mitte der Nord-, West- und Südseite
+          (Dämme oder Brücken, die Zeichnung unterscheidet das nicht); auf der Insel ein Bau mit mehreren
+          Türmchen (dieselbe Platte wie Q0001)
+      - id: Q0011
+        fundstelle: S. 467 (n500)
+        aussage: „Zwei Löwen, von der Brücke, sind neben die Haustüre gesetzt.“ (Zustand 1887)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: über den Schlossgraben vor der Tordurchfahrt im Torflügel (bei Thurah Blatt rechts);
+          Himmelsrichtung offen, unter Hypothese H1 im Westen
+      text: Thurah setzt die Brücke vor die Tordurchfahrt in der Mitte des Torflügels. Weil das Blatt
+        keine Nordrichtung hat, bleibt die Himmelsrichtung offen; unter Hypothese H1 (Blatt um 180° gedreht,
+        siehe GEB-0002 lage) läge sie im Westen, zum Vorhof hin. Keine Geometrie.
+      belegstufe: wahrscheinlich
+      begruendung: Relative Lage nach Q0010 (1740er), daher höchstens wahrscheinlich. Die Himmelsrichtung
+        ist eine Schlussfolgerung der KI und nicht Teil des Werts.
+      quellen:
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), x 1500–1595, y 1400–1478
+        aussage: Brücke vor der Tordurchfahrt nach rechts über den Graben, zwei Brüstungsmauern, Länge
+          ≈ 95 px ≈ 18 Einheiten, Breite außen ≈ 75 px ≈ 14 Einheiten, am rechten Ende kleine Mauerköpfe
+          (x 1580–1595); sonst keine Brücke
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), Schlossbau x 470–1505, y 600–2300
+        aussage: 'Grundriss des untersten Stockwerks: vier Flügel umschließen einen Hof (x 690/770–1350,
+          y 1020/1050–2100), offen nur an der unteren linken Ecke; Tordurchfahrt im rechten Flügel (x
+          1350–1500, y 1405–1475); Treppentürme an der Hofseite des linken Flügels (achteckig x 705–775,
+          y 1020–1090; quadratisch x 657–773, y 1350–1463; achteckig x 653–717, y 1723–1800); unterer
+          Flügel gewölbt; keine Nordrichtung, Maßstab 5,26 px je „Fod/Fus“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+    abmessungen:
+      wert:
+        einheit: Maßstabsleiste Tab. CLI „Fod/Fus“; Länge in m offen
+        laenge_einheiten: 18
+        breite_aussen_einheiten: 14
+        meter: null
+      text: Länge ≈ 18, Breite außen ≈ 14 Einheiten der Maßstabsleiste (Thurah, Tab. CLI); ohne Meterwerte.
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild abgegriffen (Q0010, ±3 px), Bezugszeit 1740er; Einheit offen, nicht umgerechnet
+        (E-031).
+      quellen:
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), x 1500–1595, y 1400–1478
+        aussage: Brücke vor der Tordurchfahrt nach rechts über den Graben, zwei Brüstungsmauern, Länge
+          ≈ 95 px ≈ 18 Einheiten, Breite außen ≈ 75 px ≈ 14 Einheiten, am rechten Ende kleine Mauerköpfe
+          (x 1580–1595); sonst keine Brücke
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Einheit Ablesung; Einheit offen
+    bautyp:
+      wert:
+        art: Brücke mit zwei Brüstungsmauern
+        mauerkoepfe_am_ende: true
+        material: null
+        loewen: null
+      text: 'Thurah zeichnet zwei Brüstungsmauern und am äußeren Ende kleine Mauerköpfe. Haupt (1887):
+        „Zwei Löwen, von der Brücke, sind neben die Haustüre gesetzt“; seit wann die Löwen auf der Brücke
+        standen, sagt er nicht (null). Ob die Brücke gemauert oder aus Holz mit Mauerbrüstung war, zeigt
+        der Plan nicht (null).'
+      belegstufe: wahrscheinlich
+      begruendung: Q0010 (1740er) und Q0011 (1887), beide nach dem Stichjahr; daher höchstens wahrscheinlich
+        (Regel 9).
+      quellen:
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), x 1500–1595, y 1400–1478
+        aussage: Brücke vor der Tordurchfahrt nach rechts über den Graben, zwei Brüstungsmauern, Länge
+          ≈ 95 px ≈ 18 Einheiten, Breite außen ≈ 75 px ≈ 14 Einheiten, am rechten Ende kleine Mauerköpfe
+          (x 1580–1595); sonst keine Brücke
+      - id: Q0011
+        fundstelle: S. 467 (n500)
+        aussage: „Zwei Löwen, von der Brücke, sind neben die Haustüre gesetzt.“ (Zustand 1887)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []

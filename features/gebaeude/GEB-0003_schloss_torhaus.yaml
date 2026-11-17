@@ -4,19 +4,55 @@ feature:
   name: Torhaus des Schlosses
   modell: landmarke
   schema_version: 0.1
-  beschreibung: Torhaus als Zugang zum Schlossbezirk.
+  beschreibung: Torhaus des Schlosses am Vorhof, auf der Stadtseite; nach Haupt „von 1612“ (Q0011), 1887
+    noch stehend. Zweigeschossiger Bau mit zwei geschweiften Staffelgiebeln und rundbogiger Durchfahrt
+    (Fig. 684). Mejers Plan von 1651 zeigt an der vermuteten Stelle einen Bau mit Bogenöffnung (Q0001,
+    Q0009).
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Das Torhaus steht im Stichjahr. Errichtet im frühen 17. Jahrhundert.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend
-      quellen: []
+      text: 'Das Torhaus steht im Stichjahr: Haupt nennt 1887 „das wertvolle Torhaus von 1612“ auf der
+        linken (Stadt-)Seite des Vorhofs und bildet es ab (Fig. 684); Mejers Plan zeigt 1651 an der Zufahrt
+        zum Vorhof einen Bau mit Bogenöffnung, der das Torhaus sein kann. Thurah (1740er) zeigt nur die
+        Insel und sagt über ein Torhaus vor dem Graben nichts.'
+      belegstufe: wahrscheinlich
+      begruendung: Haupt (Q0011, am Bild gelesen) datiert das Torhaus auf 1612 und sah es 1887 stehen.
+        Das Baujahr nennt er ohne Beleg (vielleicht nach einer Inschrift; am Giebelfries in Fig. 684 sind
+        Zeichen zu sehen, aber nicht lesbar). Beleg vor und Beleg nach dem Stichjahr stammen damit aus
+        derselben Quelle von 1887; die Gleichsetzung mit Mejers Bogenbau ist eine Deutung. Daher wahrscheinlich,
+        nicht gesichert. Ersetzt KI-Weltwissen („frühes 17. Jahrhundert“).
+      quellen:
+      - id: Q0011
+        fundstelle: S. 463 (n494)
+        aussage: „Ein reichgegiebelter Torbau schloss mit einem niederen fensterreichen Gangbau den inneren
+          Hof gegen den Vorhof ab, wo grade gegenüber das noch grosse und stattliche gotisierende Cavalierhaus,
+          auf der linken (Stadt-)Seite das wertvolle Torhaus von 1612 (Fig. 684), auf der rechten der
+          auch gediegen gezierte Ausgang nach dem Schlossgarten und dem Lande hin liegt.“
+      - id: Q0011
+        fundstelle: S. 463 (n494), Fig. 684 „Torhaus des Schlosses (Trap).“
+        aussage: 'Holzstich nach Trap: zweigeschossiger Bau mit hohem Satteldach und zwei reich gestuften
+          und geschweiften Giebeln (einer zum Betrachter, einer an der Langseite), rundbogige Durchfahrt
+          mit Portalrahmung in der Langseite, links ein niedriger Anbau mit Bogenöffnung und Walmdach;
+          am Giebelfries Zeichen oder Ziffern, nicht lesbar'
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, x 4773–4786, y 1285–1300
+        aussage: in der südlichen Häuserzeile am Weg ein Bau mit Bogenöffnung; stützt den Torhaus-Kandidaten
+          von Q0001 (dieselbe Platte, im unkolorierten Druck deutlicher)
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-11-17
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Das Torhaus steht im Stichjahr. Errichtet im frühen 17. Jahrhundert.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     lage:
       wert:
         referenzpunkt: [503304.7, 6036815.0]
@@ -24,20 +60,35 @@ feature:
           des Graben-Quadrats'
       text: Mejer zeigt westlich des Graben-Quadrats einen Vorhof (x 800–850, y 800–870), nördlich und
         westlich davon Nebengebäude, südlich eine Gebäudezeile am Weg. In dieser Zeile steht ein kleiner
-        heller Giebelbau mit dunkler Öffnung; er ist der einzige Kandidat für ein Tor.
+        heller Giebelbau mit dunkler Öffnung; er ist der einzige Kandidat für ein Tor. Q0009 (derselbe
+        Druck unkoloriert) zeigt an dieser Stelle einen Bau mit Bogenöffnung (x 4773–4786, y 1285–1300)
+        und stützt den Kandidaten. Haupt setzt das Torhaus „auf der linken (Stadt-)Seite“ des Vorhofs,
+        vom Schloss aus gesehen; das passt zu einer Lage am Zugang von der Stadt, legt aber keine Koordinate
+        fest.
       belegstufe: historisch_erfunden
       begruendung: 'Herleitung: Der Zugang vom Weg (heute Schloßstraße/Asmussenstraße, Passpunkt K1 liegt
         100 px westlich) in den Vorhof muss durch die südliche Gebäudezeile führen; der Giebelbau mit
         Öffnung ist dort das einzige torartige Symbol. Dass er das Torhaus ist, zeigt Q0001 nicht. Koordinate
-        aus gis/mejer_abgriff.yaml (torhaus_kandidat), Thin-Plate-Spline nach gis/georef/Q0001_passpunkte.yaml.'
+        aus gis/mejer_abgriff.yaml (torhaus_kandidat), Thin-Plate-Spline nach gis/georef/Q0001_passpunkte.yaml.
+        Die Lageaussage Haupts ist relativ (Seite des Vorhofs) und ändert die Geometrie nicht.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel (785, 885)
         aussage: kleiner heller Giebelbau mit dunkler Öffnung in der Gebäudezeile am Weg südlich des Vorhofs
           (x 775–795, y 873–895)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, x 4773–4786, y 1285–1300
+        aussage: in der südlichen Häuserzeile am Weg ein Bau mit Bogenöffnung; stützt den Torhaus-Kandidaten
+          von Q0001 (dieselbe Platte, im unkolorierten Druck deutlicher)
+      - id: Q0011
+        fundstelle: S. 463 (n494)
+        aussage: „Ein reichgegiebelter Torbau schloss mit einem niederen fensterreichen Gangbau den inneren
+          Hof gegen den Vorhof ab, wo grade gegenüber das noch grosse und stattliche gotisierende Cavalierhaus,
+          auf der linken (Stadt-)Seite das wertvolle Torhaus von 1612 (Fig. 684), auf der rechten der
+          auch gediegen gezierte Ausgang nach dem Schlossgarten und dem Lande hin liegt.“
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche:
       - quelle: Q0003
         fundstelle: way 26216990 (Schwerpunkt)
@@ -54,6 +105,17 @@ feature:
           Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
+      - quelle: Q0010
+        fundstelle: Tab. CLI (n580), Tordurchfahrt x 1350–1500, y 1405–1475; Brücke x 1500–1595
+        aussage: Thurah zeigt die Zufahrt über eine Brücke vor der Tordurchfahrt des Torflügels, aber
+          nichts außerhalb des Grabens. Unter Hypothese H1 (Blatt um 180° gedreht) läge die Zufahrt im
+          Westen, also auf der Seite, wo heute das Torhaus südwestlich außerhalb des Grabens steht (Q0003,
+          way 30699776).
+        bewertung: Schlussfolgerung der KI (claude-opus-5-5) aus dem Formvergleich, keine Aussage der
+          Quelle. Stützt die Lage des Torhauses am heutigen Standort nur mittelbar (über den Schlossstandort,
+          siehe GEB-0002 lage) und entscheidet den Widerspruch zu Q0001 nicht. Wert unverändert.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
       historie:
       - wert:
           referenzpunkt: null
@@ -67,4 +129,81 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert:
+          referenzpunkt: [503304.7, 6036815.0]
+          beschreibung: 'Kandidat: kleiner Giebelbau in der Gebäudezeile am Weg südlich des Vorhofs, südwestlich
+            des Graben-Quadrats'
+        text: Mejer zeigt westlich des Graben-Quadrats einen Vorhof (x 800–850, y 800–870), nördlich und
+          westlich davon Nebengebäude, südlich eine Gebäudezeile am Weg. In dieser Zeile steht ein kleiner
+          heller Giebelbau mit dunkler Öffnung; er ist der einzige Kandidat für ein Tor.
+        belegstufe: historisch_erfunden
+        begruendung: 'Herleitung: Der Zugang vom Weg (heute Schloßstraße/Asmussenstraße, Passpunkt K1
+          liegt 100 px westlich) in den Vorhof muss durch die südliche Gebäudezeile führen; der Giebelbau
+          mit Öffnung ist dort das einzige torartige Symbol. Dass er das Torhaus ist, zeigt Q0001 nicht.
+          Koordinate aus gis/mejer_abgriff.yaml (torhaus_kandidat), Thin-Plate-Spline nach gis/georef/Q0001_passpunkte.yaml.'
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel (785, 885)
+          aussage: kleiner heller Giebelbau mit dunkler Öffnung in der Gebäudezeile am Weg südlich des
+            Vorhofs (x 775–795, y 873–895)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
       unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
+    bauzeit:
+      wert:
+        baujahr: 1612
+      text: 'Haupt: „das wertvolle Torhaus von 1612“. Woher die Jahreszahl stammt, sagt er nicht.'
+      belegstufe: wahrscheinlich
+      begruendung: Einzige Quelle ist Q0011 (1887, am Bild gelesen), ohne Beleg für das Jahr. Am Giebelfries
+        der Abbildung (Fig. 684) sind Zeichen oder Ziffern zu sehen, aber bei der Auflösung nicht lesbar;
+        an einem besseren Scan oder vor Ort zu prüfen.
+      quellen:
+      - id: Q0011
+        fundstelle: S. 463 (n494)
+        aussage: „Ein reichgegiebelter Torbau schloss mit einem niederen fensterreichen Gangbau den inneren
+          Hof gegen den Vorhof ab, wo grade gegenüber das noch grosse und stattliche gotisierende Cavalierhaus,
+          auf der linken (Stadt-)Seite das wertvolle Torhaus von 1612 (Fig. 684), auf der rechten der
+          auch gediegen gezierte Ausgang nach dem Schlossgarten und dem Lande hin liegt.“
+      - id: Q0011
+        fundstelle: S. 463 (n494), Fig. 684 „Torhaus des Schlosses (Trap).“
+        aussage: 'Holzstich nach Trap: zweigeschossiger Bau mit hohem Satteldach und zwei reich gestuften
+          und geschweiften Giebeln (einer zum Betrachter, einer an der Langseite), rundbogige Durchfahrt
+          mit Portalrahmung in der Langseite, links ein niedriger Anbau mit Bogenöffnung und Walmdach;
+          am Giebelfries Zeichen oder Ziffern, nicht lesbar'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert:
+        geschosse: 2
+        dach: hohes Satteldach
+        giebel: zwei reich gestufte und geschweifte Giebel, einer an der Schmalseite, einer an der Langseite
+        durchfahrt: rundbogig mit Portalrahmung, in der Langseite
+        anbau: niedriger Anbau mit Bogenöffnung und Walmdach
+        material: null
+      text: 'Nach Haupts Abbildung (Fig. 684, Holzstich nach Trap, vor 1887): zweigeschossiger Bau mit
+        hohem Satteldach und zwei reich gestuften und geschweiften Giebeln, einer zum Betrachter, einer
+        an der Langseite; in der Langseite eine rundbogige Durchfahrt mit Portalrahmung; links ein niedriger
+        Anbau mit Bogenöffnung und Walmdach. Ob Backstein oder Quader, ist bei der Auflösung nicht zu
+        erkennen (null).'
+      belegstufe: wahrscheinlich
+      begruendung: Abbildung des Zustands im 19. Jahrhundert (Q0011). Ist das Baujahr 1612 richtig, bestand
+        die Gestalt im Kern schon im Stichjahr; spätere Veränderungen sind nicht ausgeschlossen. Daher
+        höchstens wahrscheinlich (Regel 9). Fenster- und Staffelzahlen sind nicht sicher zählbar.
+      quellen:
+      - id: Q0011
+        fundstelle: S. 463 (n494), Fig. 684 „Torhaus des Schlosses (Trap).“
+        aussage: 'Holzstich nach Trap: zweigeschossiger Bau mit hohem Satteldach und zwei reich gestuften
+          und geschweiften Giebeln (einer zum Betrachter, einer an der Langseite), rundbogige Durchfahrt
+          mit Portalrahmung in der Langseite, links ein niedriger Anbau mit Bogenöffnung und Walmdach;
+          am Giebelfries Zeichen oder Ziffern, nicht lesbar'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []

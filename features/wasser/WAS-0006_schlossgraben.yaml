@@ -3,22 +3,43 @@ feature:
   typ: graben
   name: Schlossgraben
   schema_version: 0.1
-  beschreibung: Wassergraben um das Schloss. Q0001 (1651) zeigt ein geschlossenes Graben-Quadrat mit rechteckiger
-    Insel, darauf das Schloss.
+  beschreibung: Wassergraben um die Schlossinsel. Q0001/Q0009 (Mejer 1651) zeigen ein geschlossenes Graben-Quadrat
+    mit rechteckiger Insel; Thurah (Q0010, 1740er) einen geschlossenen Ring mit gerundeten Ecken um eine
+    trapezförmige Insel, viel schmaler im Verhältnis zur Insel, mit einer einzigen Brücke (BRU-0002).
+    Die Lage ist zwischen Mejer und dem heutigen Standort strittig.
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 1651 umgibt ein Graben-Quadrat das Schloss, vermutlich auch im Stichjahr.
+      text: 1651 umgibt ein Graben das Schloss (Mejer), in den 1740er Jahren ein geschlossener Graben
+        die ganze Insel (Thurah); Haupt bildet ihn 1887 nach (Fig. 683). Er besteht demnach auch im Stichjahr.
       belegstufe: wahrscheinlich
-      begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
-        höchstens wahrscheinlich (Regel 9).
+      begruendung: Belege vor (Q0001/Q0009, 1651) und nach dem Stichjahr (Q0010, 1740er), beide am Bild
+        gelesen; das spricht stark für Kontinuität. Keine registrierte Quelle mit Bezugszeit im Stichjahr
+        nennt den Graben (Q0005–Q0008 erwähnen ihn nicht), und Form und Breite weichen zwischen den Belegen
+        stark ab (siehe verlauf); daher vorerst wahrscheinlich. Ob die Klammerung für gesichert genügt,
+        entscheidet die Projektleitung.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 851–950, y 771–866
         aussage: Graben-Quadrat um das Schloss, Außenkante
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, Schlossgraben x 4850–4952, y 1173–1272
+        aussage: Graben mit doppelten Uferlinien; Unterbrechungen in der Mitte der Nord-, West- und Südseite
+          (Dämme oder Brücken, die Zeichnung unterscheidet das nicht); auf der Insel ein Bau mit mehreren
+          Türmchen (dieselbe Platte wie Q0001)
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), Graben x 165 (oben) / 45 (unten) – 1550/1600, y 467–2425
+        aussage: Graben ringsum geschlossen, Ecken gerundet, Insel trapezförmig (linke Seite schräg);
+          Breite oben ≈ 60, links ≈ 85 (mit Böschung), unten ≈ 65, rechts ≈ 50–80 px, also ≈ 10–16 Einheiten
+          der Maßstabsleiste; einzige Querung ist die Brücke rechts
+      - id: Q0011
+        fundstelle: S. 462 (n493), Fig. 683 „Grundriss des Schlosses mit den Hofbauten.“
+        aussage: 'Grundriss ohne Nordpfeil (Vorlage nicht genannt, vermutlich Thurah): breiter Graben
+          mit abgerundeten Ecken, Anlage um einen großen Hof, eine Brücke etwa in der Mitte einer Langseite,
+          Gartenparterres zwischen Bau und Graben'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie:
       - wert: true
@@ -31,6 +52,20 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: true
+        text: 1651 umgibt ein Graben-Quadrat das Schloss, vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
+          höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 851–950, y 771–866
+          aussage: Graben-Quadrat um das Schloss, Außenkante
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     verlauf:
       wert:
         linien:
@@ -86,6 +121,47 @@ feature:
           Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
+      - quelle: Q0010
+        fundstelle: Tab. CLI (n580), Graben x 165 (oben) / 45 (unten) – 1550/1600, y 467–2425
+        aussage: 'Thurah zeigt einen ringsum geschlossenen Graben mit gerundeten Ecken um eine trapezförmige
+          Insel; die Grabenbreite beträgt nur ≈ 4–6 % der Inselbreite (Mejer: ≈ 25–50 %), und es gibt
+          nur eine Querung (Brücke vor der Tordurchfahrt), während Mejer Unterbrechungen in der Mitte
+          von drei Seiten zeichnet. Auf der Insel liegen bei Thurah außer dem Schloss zwei Gärten und
+          ein Wirtschaftshof. Vergleich der Außenkanten mit Mejers georeferenziertem Graben: ≈ 0,25 m
+          je Einheit; Vergleich der Inseln: ≈ 0,13–0,18 m je Einheit; das passt nicht zusammen.'
+        wert:
+          form: geschlossener Ring mit gerundeten Ecken
+          querungen: 1
+        bewertung: 'Nicht aufgelöst. Mögliche Lesarten: Mejer zeichnet den Graben nicht maßstäblich (Schluss
+          der KI aus dem Proportionsvergleich), oder die Anlage wurde zwischen 1651 und den 1740er Jahren
+          verändert (Reparatur ab 1721). Die Geometrie bleibt bei Q0001, weil nur Mejers Plan georeferenziert
+          ist; Thurahs Plan wird nicht georeferenziert (Nordrichtung offen). Form und Maße nach Thurah
+          stehen im Attribut abmessungen.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+      - quelle: Q0010
+        fundstelle: Tab. CLI (n580), ganze Anlage; Vergleich im Exzerpt Q0010, Abschnitt 6
+        aussage: 'Thurah gibt weder eine Lage zur Stadt noch eine Nordrichtung. Formvergleich (Exzerpt
+          Q0010, Abschnitt 6, Hypothese H1): Dreht man Tab. CLI um 180° (oben = Süden), liegt die lange
+          Inselachse Nord–Süd wie bei Mejer und heute, Tordurchfahrt und Brücke liegen im Westen (wo Mejer
+          den Vorhof zeichnet und heute das Torhaus steht), und der linke, zweigeschossige Flügel (≈ 218
+          Einheiten mit Kopfbauten, quadratischer Treppenturm in der Mitte der Hofseite, breitere Kopfbauten)
+          entspricht in Länge, Gliederung und Lage auf der Insel dem heutigen Schloss im Osten der Insel
+          (≈ 65 m; daraus ≈ 0,30–0,38 m je Einheit, übereinstimmend mit dem Vergleich der Inseln). Die
+          Proportion von Thurahs Insel (Länge : Breite ≈ 1,3–1,45) liegt nahe der heutigen (≈ 1,23), Mejers
+          georeferenzierte Insel ist gestreckter (≈ 1,8).'
+        wert:
+          stuetzt: Lage am heutigen Graben (Q0003)
+        bewertung: 'Schlussfolgerung der KI (claude-opus-5-5) aus einem Formvergleich, keine Aussage der
+          Quelle. H1 ist nicht belegt, die Maßeinheit (Fuß oder Elle, Länge in m) ist offen, andere Drehungen
+          sind nicht ausgeschlossen. Das Argument stützt die Alternative „heutiger Standort“, entscheidet
+          den Lage-Widerspruch zu Q0001 aber nicht: Thurah zeigt rund 40 Jahre nach dem Stichjahr keine
+          Umgebung, und Mejers Zeugnis für 1651 wird durch ein Blatt der 1740er Jahre nicht widerlegt.
+          Keine registrierte Quelle nennt eine Verlegung des Schlosses zwischen 1651 und 1749; Thurah
+          (S. 254) setzt es an die Stelle des Klosters. Der gewählte Wert bleibt unverändert; Entscheidung
+          durch die Projektleitung.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
       historie:
       - wert:
           linie: null
@@ -100,3 +176,37 @@ feature:
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
       unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
+    abmessungen:
+      wert:
+        einheit: Maßstabsleiste Tab. CLI „Fod/Fus“ (5,26 px je Einheit); Länge in m offen
+        form: geschlossener Ring mit gerundeten Ecken um eine trapezförmige Insel
+        graben_aussen_einheiten:
+          quer: 263–296
+          laengs: 373
+        insel_einheiten:
+          quer: 241–263
+          laengs: 343–350
+        grabenbreite_einheiten: 10–16
+        querungen: 1
+        nordrichtung: null
+        koordinaten: null
+      text: 'Nach Thurah (Tab. CLI): Graben außen ≈ 263–296 × 373, Insel ≈ 241–263 × 343–350, Grabenbreite
+        ≈ 10–16 Einheiten (links mit Böschung breiter); die linke Inselseite läuft schräg, die Insel wird
+        dadurch an einem Ende breiter. Einzige Querung ist die Brücke vor der Tordurchfahrt (BRU-0002).
+        Die rechte Grabenkante stößt an den Blattrahmen; ob der Graben dort angeschnitten ist, ist offen.
+        Ohne Koordinaten und ohne Meterwerte.'
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild gelesene Maße aus Q0010 (±3 bis ±10 px), Bezugszeit 1740er, daher höchstens
+        wahrscheinlich (Regel 9). Einheit (Fuß oder Elle) und Nordrichtung offen; nicht umgerechnet (E-031).
+      quellen:
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), Graben x 165 (oben) / 45 (unten) – 1550/1600, y 467–2425
+        aussage: Graben ringsum geschlossen, Ecken gerundet, Insel trapezförmig (linke Seite schräg);
+          Breite oben ≈ 60, links ≈ 85 (mit Böschung), unten ≈ 65, rechts ≈ 50–80 px, also ≈ 10–16 Einheiten
+          der Maßstabsleiste; einzige Querung ist die Brücke rechts
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 Einheiten Ablesung; Einheit und Nordrichtung offen

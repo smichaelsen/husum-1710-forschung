@@ -137,7 +137,10 @@ feature:
       text: Q0001 zeigt etwa fünf mal vier rechteckige Quartiere zwischen geraden Wegen; in der Mitte
         ein Feld aus kleinen quadratischen Beeten (x 815–900, y 660–750); Baumsignaturen in den östlichen
         Quartieren und südlich des Grabens; ein Teich in der Nordwestecke (x 690–705, y 570–600); im Norden
-        ein Zaun oder eine Hecke mit einem Torbau (x 810–840, y 543–556) und Eckbauten.
+        ein Zaun oder eine Hecke mit einem Torbau (x 810–840, y 543–556) und Eckbauten. Q0009 (derselbe
+        Druck unkoloriert) bestätigt die Nordmauer mit einem Torbau mit Bögen und kleinen Aufsätzen und
+        zeigt an der Nordostecke einen hohen Mast auf einem Bockgestell (Deutung offen). Zu den Gärten
+        auf der Schlossinsel siehe inselgaerten.
       belegstufe: wahrscheinlich
       begruendung: Zeichnung in Q0001; schematisch, Zahl und Form der Quartiere nicht verlässlich. Q0001
         zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich
@@ -146,9 +149,13 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 690–1020, y 540–900
         aussage: Garten mit Quartieren, Beeten, Bäumen, Teich und Einfriedung
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: Scan 113, Grundriss, Torbau x 4817–4846, y 941–960; Mast x 4944–4959, y 907–961
+        aussage: Nordmauer des Gartens mit Torbau mit Bögen und kleinen Aufsätzen; an der Nordostecke
+          ein hoher Mast auf einem Bockgestell (Deutung offen)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie:
       - wert: null
@@ -161,6 +168,24 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
+      - wert: regelmäßig in rechteckige Quartiere geteilter Garten mit Wegekreuzen
+        text: Q0001 zeigt etwa fünf mal vier rechteckige Quartiere zwischen geraden Wegen; in der Mitte
+          ein Feld aus kleinen quadratischen Beeten (x 815–900, y 660–750); Baumsignaturen in den östlichen
+          Quartieren und südlich des Grabens; ein Teich in der Nordwestecke (x 690–705, y 570–600); im
+          Norden ein Zaun oder eine Hecke mit einem Torbau (x 810–840, y 543–556) und Eckbauten.
+        belegstufe: wahrscheinlich
+        begruendung: Zeichnung in Q0001; schematisch, Zahl und Form der Quartiere nicht verlässlich. Q0001
+          zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher höchstens wahrscheinlich
+          (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 690–1020, y 540–900
+          aussage: Garten mit Quartieren, Beeten, Bäumen, Teich und Einfriedung
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     einfriedung:
       wert:
         art: Plankwerk
@@ -236,3 +261,75 @@ feature:
             müssen ein Plankwerk von 8 Fuß Höhe zur Hälfte unterhalten'
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
+    inselgaerten:
+      wert:
+        vorhanden: true
+        oberer_garten: 'zwischen Schloss und Graben, ummauert, ≈ 196 × 42 Einheiten: Achteck-Pavillon
+          zwischen dreieckigen Beeten, Rondelle mit Kreuzbeeten, Rechteckbeete, vier Broderie-Felder in
+          der Mitte, Stufen zum Eckbau'
+        seitlicher_garten: 'zwischen Hauptflügel und Graben, ≈ 36–55 × 213 Einheiten: Broderie-Stücke
+          an beiden Enden, Vierpass-Parterre in der Mitte, Reihen schmaler Rechteckbeete'
+        einheit: Maßstabsleiste Tab. CLI; Länge in m offen
+      text: 'Thurah zeigt auf der Schlossinsel zwei ummauerte Parterregärten: einen langen Garten vor
+        dem oberen Flügel mit Achteck-Pavillon, Rondellen und Broderien und einen schmalen Garten vor
+        dem Hauptflügel mit Vierpass-Parterre; dazwischen eine Mauer mit Durchgang. Haupts Grundriss (Fig.
+        683) zeigt ebenfalls Parterres zwischen Bau und Graben. Mejer (1651) zeichnet auf der Insel nur
+        das Schloss, den großen Garten außerhalb des Grabens. Die Inselgärten sind kein Teil der Fläche
+        im Attribut lage.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0010 am Bild gelesen, Bezugszeit 1740er, daher höchstens wahrscheinlich (Regel 9).
+        Die Parterres sind streng symmetrisch; ob sie so angelegt waren oder einen Entwurf zeigen, sagt
+        das Blatt nicht. Mejers Plan widerspricht nicht, ist aber zu schematisch, um Gärten auf der Insel
+        zu zeigen oder auszuschließen. Haupts Fig. 683 ist vermutlich eine Wiedergabe Thurahs.
+      quellen:
+      - id: Q0010
+        fundstelle: Tab. CLI (n580), oberer Garten x 300–1330, y 580–800; linker Garten x 180/290–470,
+          y 820–1940
+        aussage: 'zwei ummauerte Parterregärten auf der Insel: oben Achteck-Pavillon (x 365–432, y 660–727),
+          Rondelle mit Kreuzbeeten, Rechteckbeete und vier Broderie-Felder in der Mitte (x 820–1000, y
+          600–760); links Broderie-Stücke, ein Vierpass-Parterre (x 283–443, y 1300–1460) und Reihen schmaler
+          Rechteckbeete; dazwischen eine Mauer mit Durchgang (x 190–550, y 800–820)'
+      - id: Q0011
+        fundstelle: S. 462 (n493), Fig. 683 „Grundriss des Schlosses mit den Hofbauten.“
+        aussage: 'Grundriss ohne Nordpfeil (Vorlage nicht genannt, vermutlich Thurah): breiter Graben
+          mit abgerundeten Ecken, Anlage um einen großen Hof, eine Brücke etwa in der Mitte einer Langseite,
+          Gartenparterres zwischen Bau und Graben'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+    zustand:
+      wert: null
+      text: 'Haupt (nach Vernon): „Der Schlossgarten war 1702 im Verfall …, aber noch lange sehenswert.“
+        1702 liegt zwischen den Stichjahr-Kandidaten. Für 1700 ist der Zustand nicht beschrieben (null);
+        für 1710 siehe alternativen. Welcher Garten (Insel oder großer Garten) gemeint ist, sagt die Stelle
+        nicht.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Q0011 S. 464 am Bild gelesen; Haupt zitiert Vernon (Reisen 342), der nicht im Register
+        steht. Unterschied 1700/1710 nach E-031: Wert für das Stichjahr aus projekt.yaml, der andere Zustand
+        unter alternativen.'
+      quellen:
+      - id: Q0011
+        fundstelle: S. 464 (n495)
+        aussage: „Der Schlossgarten war 1702 im Verfall (Vernon, Reisen 342), aber noch lange sehenswert.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert:
+          verfall: true
+          belegt_ab: 1702
+        text: 'Zustand bei Stichjahr 1710: Der Garten ist seit spätestens 1702 im Verfall, bleibt aber
+          sehenswert.'
+        belegstufe: wahrscheinlich
+        begruendung: Q0011 S. 464 nach Vernon; ob der Verfall 1710 andauerte, sagt die Stelle nicht („noch
+          lange sehenswert“).
+        quellen:
+        - id: Q0011
+          fundstelle: S. 464 (n495)
+          aussage: „Der Schlossgarten war 1702 im Verfall (Vernon, Reisen 342), aber noch lange sehenswert.“
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17

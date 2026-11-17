@@ -187,11 +187,16 @@ feature:
       text: Die Au läuft „durch den Mühlen Teich (eine See so ¼ Meile lang und am Ende nach der Stadt
         Husum eine schöne Wasser-Mühle hat) nach der Stadts Schleuse“. 1716 heißt sie „Wasser-Mühle in
         Osterhusum“. Zwischen ihr und „Rosendahl“ lag der befestigte „Immenhoff“. Das passt zur Lage bei
-        Mejer (Attribut lage, nicht geändert).
+        Mejer (Attribut lage, nicht geändert). Danckwerth (1652) setzt die Mühle ebenso an das Ende des
+        Mühlenteichs („zu Ende desselben eine schöne Wassermühle“) und nach Osterhusum („worin auch ein
+        Freyhauß und eine schöne grosse Wassermühle“); Mejers Amtskarte von 1649 zeigt das Mühlrad am
+        Westende des Teichs bei „Oſterhuſum“.
       belegstufe: gesichert
       begruendung: 1716 und 1752 am Bild geprüft (Q0007 S. 62; Q0008 S. 4), in Übereinstimmung mit Q0001
         (1651) und Q0006 S. 69; die Belege klammern beide Stichjahr-Kandidaten ein. Der Bruch „¼ Meile“
-        ist am Bild klein gedruckt (½ nicht ausgeschlossen) und betrifft den Teich, nicht die Mühle.
+        ist am Bild klein gedruckt (½ nicht ausgeschlossen) und betrifft den Teich, nicht die Mühle. Laß’
+        Formulierung von 1752 folgt Danckwerth fast wörtlich und ist insoweit kein unabhängiger Beleg;
+        unabhängig bleiben Q0007 (1716) und Q0001. Q0009 S. 142 stammt aus den Notizen der ersten Sitzung.
       quellen:
       - id: Q0008
         fundstelle: S. 4, Fußnote d (Scan 6)
@@ -204,8 +209,49 @@ feature:
         fundstelle: S. 69 (Scan 71)
         aussage: „Husumer Wasser-Mühle, welche 1587. durch den Hertzog Friedrich II. erbauet worden“ (nach
           Heimreich S. 149); zwischen ihr und „Rosendahl“ lag der befestigte „Immenhoff“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: S. 139, li. Sp. oben (Scan 215), Marg. „Bequemer Hafen.“
+        aussage: Die Au nimmt „durch den Mühlenteich einen See/ beynah 1. vierteil Meil lang seinen Lauff“,
+          „zu Ende desselben eine schöne Wassermühle lieget“ (am Bild gelesen)
+      - id: Q0009
+        fundstelle: S. 142, li. Sp., Kirchspiel Milstede (Scan 218)
+        aussage: „Osterhusum/ worin auch ein Freyhauß und eine schöne grosse Wassermühle“ (aus Notizen
+          der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
+      - id: Q0009
+        fundstelle: Scan 211 (Amtskarte, datiert 1649), Schrift x 5609–5748, y 3962–3984; Wasserfläche
+          etwa x 5565–5928, y 3929–4028
+        aussage: Der Mühlenteich ist „Mohlendick“ beschriftet (Lesung sicher); Mühlrad-Symbol am Westende
+          des Teichs (x 5541–5579, y 3928–3953) bei „Oſterhuſum“
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          ort: in Osterhusum, am stadtseitigen Ende des Mühlenteichs
+        text: Die Au läuft „durch den Mühlen Teich (eine See so ¼ Meile lang und am Ende nach der Stadt
+          Husum eine schöne Wasser-Mühle hat) nach der Stadts Schleuse“. 1716 heißt sie „Wasser-Mühle
+          in Osterhusum“. Zwischen ihr und „Rosendahl“ lag der befestigte „Immenhoff“. Das passt zur Lage
+          bei Mejer (Attribut lage, nicht geändert).
+        belegstufe: gesichert
+        begruendung: 1716 und 1752 am Bild geprüft (Q0007 S. 62; Q0008 S. 4), in Übereinstimmung mit Q0001
+          (1651) und Q0006 S. 69; die Belege klammern beide Stichjahr-Kandidaten ein. Der Bruch „¼ Meile“
+          ist am Bild klein gedruckt (½ nicht ausgeschlossen) und betrifft den Teich, nicht die Mühle.
+        quellen:
+        - id: Q0008
+          fundstelle: S. 4, Fußnote d (Scan 6)
+          aussage: '1752: Die Au läuft „durch den Mühlen Teich (eine See so ¼ Meile lang und am Ende nach
+            der Stadt Husum eine schöne Wasser-Mühle hat) nach der Stadts Schleuse“ (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 62 (Scan 70)
+          aussage: '1716: Kürassiere kampieren „bey der Wasser-Mühle in Osterhusum“ (am Bild geprüft)'
+        - id: Q0006
+          fundstelle: S. 69 (Scan 71)
+          aussage: „Husumer Wasser-Mühle, welche 1587. durch den Hertzog Friedrich II. erbauet worden“
+            (nach Heimreich S. 149); zwischen ihr und „Rosendahl“ lag der befestigte „Immenhoff“ (am Bild
+            geprüft)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet

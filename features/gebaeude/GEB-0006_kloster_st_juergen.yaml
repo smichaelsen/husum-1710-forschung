@@ -224,7 +224,34 @@ feature:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0011
+        fundstelle: S. 453 (n484) und S. 459 (n490)
+        aussage: 'Haupt: „das Gasthaus ward 1571 … gebaut“ (S. 453); „Herzog Adolf brach, wahrscheinlich
+          1571, das Kloster ab und liess ein neues Gasthaus auf dem St. Jürgenskirchhof an Stelle der
+          dortigen Gebäude des Jürgenshauses errichten“ (S. 459).'
+        wert:
+          baujahr: 1571
+        bewertung: 'Nicht aufgelöst. Q0005, Q0006 und Q0008 nennen 1531 (Bau aus dem Material des Grauen
+          Klosters); sie sind näher am Geschehen, Q0005 und Q0008 am Bild geprüft. Haupt ist sich selbst
+          nicht sicher („wahrscheinlich“) und verschmilzt möglicherweise das Gasthaus von 1531 mit dem
+          Armenhaus nach 1571 (GEB-0298). Für 1571 spricht Thurah (Q0010 S. 254): Das Hospital im Kloster
+          sei 1571 abgebrochen und „anderwärts hin verleget“ worden, französisch sogar „en fit rebâtir
+          un autre sur une autre place“. Das kann ein Neubau oder eine Erweiterung 1571 neben dem Bau
+          von 1531 sein. Gewählt bleibt 1531; in beiden Fällen steht das Gasthaus im Stichjahr.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+      - quelle: Q0010
+        fundstelle: S. 254 (n261), französische Spalte x 650–1220, y 650–1700
+        aussage: Das Hospital im früheren Kloster „fut entierement demoli en 1571 par le Duc Regnant d'alors,
+          ADOLPHE, qui en fit rebâtir un autre sur une autre place“ (deutsch und dänisch nur „verleget“)
+        wert:
+          verlegung_des_hospitals: 1571
+        bewertung: Stützt Haupts 1571 als Jahr einer Verlegung oder eines Neubaus des Hospitals, nennt
+          aber den Ort nicht. Thurah ist Sekundärquelle ohne Belege (Klostergründung bei ihm 1400). Nicht
+          aufgelöst, siehe den Eintrag zu Q0011.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
       historie: []
     kapelle:
       wert:
@@ -232,7 +259,8 @@ feature:
       text: 'Zum Gasthaus gehört eine Kapelle, 1531 mit ihm gebaut und 1723 noch stehend. In ihr predigt
         an Sonn- und Festtagen der Küster der Stadtkirche (1752: sonntags von 12 bis 1 Uhr); in der Passionszeit
         predigen Archidiakon und Diakon „im Kloster“, zweimal im Jahr ist Abendmahl. Laß vermutet eine
-        ältere St.-Jürgens-Kapelle in den „Querwohnungen“ an der Westseite des Kirchhofs.'
+        ältere St.-Jürgens-Kapelle in den „Querwohnungen“ an der Westseite des Kirchhofs. Danckwerth nennt
+        1652 „eine kleine Kirche im Kloster oder Gasthause“. Zur Raumform siehe kapelle_raum.'
       belegstufe: gesichert
       begruendung: Bau 1531 und Bestand 1723 („das noch stehende Gast-Haus und Capelle“) am Bild geprüft
         (Q0005 S. 293); damit ist die Kontinuität belegt (Regel 9). Die Predigten sind für 1752 am Bild
@@ -255,11 +283,49 @@ feature:
         fundstelle: S. 29 f. (Scan 31/32), Fußnote o
         aussage: Die „an der Westerseite bey St. Jürgens-Kirchhof in Brantmauer“ allein stehenden „Querwohnungen“
           müssten St. Jürgens Kapelle gewesen sein (Zustand 1750) (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: S. 141 re. Sp. unten – S. 142 li. Sp. oben (Scan 217/218), Marg. „Kirchen.“
+        aussage: „Die Stadt Husum hat eine ziemlich grosse PfarrKirche/ dann hat es auff dem Schlosse
+          eine Fürstliche Capell/ es hat auch eine kleine Kirche im Kloster oder Gasthause.“ (aus Notizen
+          der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          vorhanden: true
+        text: 'Zum Gasthaus gehört eine Kapelle, 1531 mit ihm gebaut und 1723 noch stehend. In ihr predigt
+          an Sonn- und Festtagen der Küster der Stadtkirche (1752: sonntags von 12 bis 1 Uhr); in der
+          Passionszeit predigen Archidiakon und Diakon „im Kloster“, zweimal im Jahr ist Abendmahl. Laß
+          vermutet eine ältere St.-Jürgens-Kapelle in den „Querwohnungen“ an der Westseite des Kirchhofs.'
+        belegstufe: gesichert
+        begruendung: Bau 1531 und Bestand 1723 („das noch stehende Gast-Haus und Capelle“) am Bild geprüft
+          (Q0005 S. 293); damit ist die Kontinuität belegt (Regel 9). Die Predigten sind für 1752 am Bild
+          geprüft (Q0008 S. 24–25), für die Zeit davor nur OCR (Q0005 S. 315).
+        quellen:
+        - id: Q0005
+          fundstelle: S. 293 (Scan 329)
+          aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein
+            Armen-Haus“ gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das
+            noch stehende Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
+        - id: Q0008
+          fundstelle: S. 24 (Scan 34)
+          aussage: '1752: „Anitzo sind 14 alte Personen im Kloster so täglich 2 mahl gespeiset werden“;
+            sonntags predigt der Küster von 12 bis 1 Uhr (am Bild geprüft)'
+        - id: Q0005
+          fundstelle: S. 315 (Scan 351)
+          aussage: Die Küster haben „an dem hiesigen Closter die Sonn- und Fest-Tags Predigten, obwohlen
+            ohne Ordination, verwaltet, und dafür vom Closter salariret“ (nur OCR)
+        - id: Q0006
+          fundstelle: S. 29 f. (Scan 31/32), Fußnote o
+          aussage: Die „an der Westerseite bey St. Jürgens-Kirchhof in Brantmauer“ allein stehenden „Querwohnungen“
+            müssten St. Jürgens Kapelle gewesen sein (Zustand 1750) (nur OCR)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     name_stichjahr:
       wert:
       - Gast-Hauß
@@ -268,7 +334,8 @@ feature:
         oder die Armen-Kiste“; 1713 „Gast-Hause“) und „Kloster“ (1637 „Kloster-Kirchhof“, 1715 „Kloster
         Kirchhoffe“, 1720 „auf dem Kloster“). Der Bezug auf St. Jürgen steht im Namen des Kirchhofs („S.
         Georgii-Kirchhof“, „St. Jürgens Kirchhof“). Der Arbeitsname „Kloster zum Ritter St. Jürgen“ ist
-        in den ausgewerteten Teilen von Q0005–Q0008 nicht im Wortlaut belegt.'
+        in den ausgewerteten Teilen von Q0005–Q0008 nicht im Wortlaut belegt. Danckwerth (1652) setzt
+        beide Namen gleich: „eine kleine Kirche im Kloster oder Gasthause“.'
       belegstufe: gesichert
       begruendung: Beide Namen sind vor und nach dem Stichjahr am Bild geprüft (Q0006 S. 106 für 1637;
         Q0007 S. 11 für 1705, S. 44 für 1713, S. 53 für 1715, S. 75 für 1720) und klammern 1700 und 1710
@@ -293,11 +360,53 @@ feature:
       - id: Q0007
         fundstelle: S. 75 (Scan 83)
         aussage: '8. Jan. 1720: Cantor Froebus „auf dem Kloster erwählet“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0009
+        fundstelle: S. 141 re. Sp. unten – S. 142 li. Sp. oben (Scan 217/218), Marg. „Kirchen.“
+        aussage: „Die Stadt Husum hat eine ziemlich grosse PfarrKirche/ dann hat es auff dem Schlosse
+          eine Fürstliche Capell/ es hat auch eine kleine Kirche im Kloster oder Gasthause.“ (aus Notizen
+          der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-11-17
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+        - Gast-Hauß
+        - Kloster
+        text: 'Die Quellen nennen die Einrichtung abwechselnd „Gast-Hauß“ (1705: „die Kirche / das Gast-Hauß
+          oder die Armen-Kiste“; 1713 „Gast-Hause“) und „Kloster“ (1637 „Kloster-Kirchhof“, 1715 „Kloster
+          Kirchhoffe“, 1720 „auf dem Kloster“). Der Bezug auf St. Jürgen steht im Namen des Kirchhofs
+          („S. Georgii-Kirchhof“, „St. Jürgens Kirchhof“). Der Arbeitsname „Kloster zum Ritter St. Jürgen“
+          ist in den ausgewerteten Teilen von Q0005–Q0008 nicht im Wortlaut belegt.'
+        belegstufe: gesichert
+        begruendung: Beide Namen sind vor und nach dem Stichjahr am Bild geprüft (Q0006 S. 106 für 1637;
+          Q0007 S. 11 für 1705, S. 44 für 1713, S. 53 für 1715, S. 75 für 1720) und klammern 1700 und
+          1710 ein (Regel 9).
+        quellen:
+        - id: Q0006
+          fundstelle: S. 106 (Scan 108)
+          aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
+            der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“ (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 11 (Scan 19)
+          aussage: 'Ordre vom 17. Juli 1705: Vorsteherwahl für „die Kirche / das Gast-Hauß oder die Armen-Kiste“
+            (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 44 (Scan 52)
+          aussage: '1713: „Speise-Meister im hiesigen Gast-Hause“ schafft am 6. März die Speisung der
+            alten Leute ab (16 ß wöchentlich), ab 1. Okt. wieder wie zuvor (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 53 (Scan 61)
+          aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
+            begraben“ (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 75 (Scan 83)
+          aussage: '8. Jan. 1720: Cantor Froebus „auf dem Kloster erwählet“ (am Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-11-17
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     insassen:
       wert:
         anzahl: null
@@ -420,5 +529,69 @@ feature:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    kapelle_raum:
+      wert:
+        form: rechteckiger Raum
+        altar: an der nordwestlichen Schmalseite
+        emporen: null
+        emporen_nach_haupt: gegenüber dem Altar und an der Fensterwand; an der anderen Langseite blind,
+          dahinter Zimmer
+      text: 'Haupt (1887): „Die Kapelle ist ein nicht kleiner, doch unbedeutender rechteckiger Raum. Altar
+        an der nordwestlichen Schmalseite. Gegenüber und an der Fensterwand Emporen. An der anderen Langseite
+        ist die Empore blind, und an ihrer Stelle befinden sich Zimmer.“ Danckwerth nennt sie 1652 „eine
+        kleine Kirche“. Ob die Emporen schon im Stichjahr bestanden, ist nicht belegt (emporen null);
+        die Beschreibung von 1887 steht in emporen_nach_haupt.'
+      belegstufe: wahrscheinlich
+      begruendung: Raumform und Altarstellung 1887 (Q0011, am Bild gelesen). Dass der Raum seit dem Bau
+        im 16. Jahrhundert rechteckig war, ist wahrscheinlich, aber nicht belegt (Regel 9); 1878 wurde
+        die Front erneuert. Die Emporen können später eingebaut sein.
+      quellen:
+      - id: Q0011
+        fundstelle: S. 460 (n491)
+        aussage: „Die Kapelle ist ein nicht kleiner, doch unbedeutender rechteckiger Raum. Altar an der
+          nordwestlichen Schmalseite. Gegenüber und an der Fensterwand Emporen. An der anderen Langseite
+          ist die Empore blind, und an ihrer Stelle befinden sich Zimmer.“ (Zustand 1887)
+      - id: Q0009
+        fundstelle: S. 141 re. Sp. unten – S. 142 li. Sp. oben (Scan 217/218), Marg. „Kirchen.“
+        aussage: „Die Stadt Husum hat eine ziemlich grosse PfarrKirche/ dann hat es auff dem Schlosse
+          eine Fürstliche Capell/ es hat auch eine kleine Kirche im Kloster oder Gasthause.“ (aus Notizen
+          der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
+      widersprueche: []
+      historie: []
+    fassade_details:
+      wert:
+        art: Renaissance-Doppelschauseite
+        giebel: zwei gleich große Staffelgiebel nebeneinander mit Lisenen und turmartigen Aufsätzen mit
+          Haube
+        geschosse_front: 2
+        portal: in der Mitte
+        seitenfluegel: lang, mit Schornsteinen
+        ersetzt: 1878
+      text: 'Haupt: Das Gasthaus „hat eine schöne Ren.-Doppelschauseite gehabt (Fig. 681), welche 1878
+        durch eine gotische ersetzt ist.“ Fig. 681 (nach Trap, vor 1878) zeigt zwei gleich große Staffelgiebel
+        nebeneinander mit Lisenen, Fenstern oder Blenden und turmartigen Aufsätzen mit Haube (auf einem
+        eine Wetterfahne), dazwischen eine Dachkehle; eine zweigeschossige Front mit regelmäßigen Fensterreihen
+        und einem Portal in der Mitte; rechts einen langen Seitenflügel mit Schornsteinen. Staffel- und
+        Achsenzahlen sind nicht sicher zählbar. Ein Baujahr der Schauseite nennt Haupt nicht.'
+      belegstufe: wahrscheinlich
+      begruendung: Zustand vor 1878 nach Q0011 (am Bild gelesen). Haupt nennt die Front „Ren.“; eine Renaissance-Front
+        ist mit einem Bau von 1531 oder 1571 vereinbar und bestand dann im Stichjahr. Das ist eine stilistische
+        Herleitung, kein Beleg; daher höchstens wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0011
+        fundstelle: S. 460 (n491), Text und Fig. 681 „* Alte Schauseite des Gasthauses (Trap).“
+        aussage: 'Das Gasthaus „hat eine schöne Ren.-Doppelschauseite gehabt (Fig. 681), welche 1878 durch
+          eine gotische ersetzt ist.“ Fig. 681: zwei gleich große Staffelgiebel nebeneinander mit Lisenen
+          und turmartigen Aufsätzen mit Haube (auf einem eine Wetterfahne), dazwischen eine Dachkehle;
+          zweigeschossige Front mit regelmäßigen Fensterreihen, Portal in der Mitte unten, rechts ein
+          langer Seitenflügel mit Schornsteinen'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-11-17
       widersprueche: []
       historie: []
