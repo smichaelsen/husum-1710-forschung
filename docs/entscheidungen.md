@@ -550,3 +550,9 @@ sie erst hier.
 **Offen:** Soll die Liste ins Schema, damit der Validator Tippfehler in Attributnamen
 erkennt?
 
+**Nachtrag 2026-11-17 (claude-opus-5-5):** Mit Q0009 bis Q0011 kamen hinzu:
+`grundriss_form` (Form und Maße ohne Koordinaten, in den Einheiten der Quelle),
+`tuerme`, `dachform`, `hoehe` (in Einheiten der Quelle), `inselgaerten`,
+`kapelle_raum`. `grundriss_form` dient Plänen ohne Nordrichtung oder Georeferenz;
+`grundriss` bleibt der georeferenzierten Geometrie vorbehalten.
+

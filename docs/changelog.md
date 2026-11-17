@@ -3,6 +3,37 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-11-17 – Q0009 bis Q0011 registriert und eingearbeitet
+
+Autoren: claude-fable-5-2 (Registrierung, Beginn der Exzerpte), claude-opus-5-5
+(Abschluss der Exzerpte, Einarbeitung) im Auftrag der Projektleitung.
+
+- **Registriert** (Freigabe 2026-11-16): Q0009 Danckwerth/Mejer 1652 (ULB Halle),
+  Q0010 Thurah, *Den danske Vitruvius* II 1749, Q0011 Haupt 1887. Exzerpte angelegt.
+- **GEB-0002 Schloss:** Gestalt nach Thurah (vier Flügel um einen Hof, Mittelturm,
+  Treppentürme), Maße nur in Thurahs Einheiten; Schiefer und Kapelle nach Danckwerth;
+  Rückbau erst 1752. `schlosskirche` → `gesichert` (Danckwerth 1652, am Bild nachgeprüft,
+  und Laß 1712/1714).
+- **GEB-0003 Torhaus:** Existenz → `wahrscheinlich` (Haupt: „von 1612“).
+- **WAS-0006, GEL-0001:** Graben als geschlossener Ring mit einer Brücke, Inselgärten;
+  neuer Widerspruch Mejer gegen Thurah. Neu: BRU-0002 Schlossbrücke.
+- **Lage des Schlosses:** Thurahs Formvergleich (Blatt um 180° gedreht) stützt den
+  heutigen Standort, ist aber eine Schlussfolgerung der KI; der Widerspruch bleibt offen.
+- **GEB-0001, GEB-0004, GEB-0006, Mühlen, Deiche, Tore:** Belege ergänzt; neue
+  Widersprüche Langhaus (Halle?), Orgel (1573/1580/„1180“), Gasthaus (1531/1571).
+- Haupt gibt oft Laß wieder und zählt dann nicht als unabhängiger Beleg.
+
+Belegstufen (`report.py --vergleich c009089`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 264 (8 %) | 265 (8 %) | +1 |
+| `wahrscheinlich` | 431 (13 %) | 459 (13 %) | +28 |
+| `historisch_erfunden` | 749 (22 %) | 749 (22 %) | +0 |
+| `erfunden` | 1953 (57 %) | 1945 (57 %) | −8 |
+| **gesamt** | 3397 | 3418 | +21 |
+| gewichtet | 0,23 | 0,24 | +0,01 |
+
 ## 2026-11-16 – Q0005 bis Q0008 (Krafft, Laß) eingearbeitet: Features, Personen, Statistik
 
 Autor: claude-fable-5-2 im Auftrag der Projektleitung.

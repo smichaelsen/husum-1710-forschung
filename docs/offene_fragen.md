@@ -284,3 +284,37 @@ Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerp
       Blatt wie Q0001, unkoloriert und mit Signatur: Soll es Q0001 als Grundlage der
       Georeferenzierung ablösen? Q0010 Tab. CLI gegen Mejers Schlosslage prüfen.
 
+## 7. Rückfragen aus Q0009 bis Q0011 (2026-11-17)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Klammerregel für `gesichert`:** Der Schlossgraben (WAS-0006) ist 1651 (Q0001,
+      Q0009) und in den 1740er Jahren (Q0010) belegt, aber von keiner Quelle mit
+      Bezugszeit im Stichjahr. Der Validator lässt dann nur `wahrscheinlich` zu. Soll
+      eine Klammer aus Belegen davor und danach für `gesichert` genügen? Das betrifft die
+      Regel allgemein (bisher bei Straßen und Ratslisten großzügiger gehandhabt, siehe
+      Abschnitt 6).
+- [ ] **Thurahs Maßeinheit:** Tab. CLI ist mit „Fod/Fus“, Tab. CLII mit „alen/ellen“
+      beschriftet, die Leisten sind gleich lang. Meterlänge offen. Haupts „125 m“
+      entsprächen rechnerisch etwa 0,39 m je Einheit (Schluss der KI).
+- [ ] **Nordrichtung bei Thurah:** fehlt. Die Lesung „Blatt um 180° gedreht“ (Q0010,
+      Abschnitt 6) ist eine Hypothese und stützt den heutigen Schlossstandort.
+- [ ] **Torhaus 1612:** Woher hat Haupt das Jahr? Die Ziffern am Giebelfries (Fig. 684)
+      sind im Scan unlesbar; vor Ort oder an einem besseren Scan prüfen.
+- [ ] **Laß S. 62 (Q0006, Scan 64) am Bild:** Ist „1180“ das Baujahr der Orgel oder die
+      Reparatursumme (Haupt: 5180 M.)? Sind Haupts 10 600 M. die Gesamtsumme der
+      Rathaus-Baurechnung?
+- [ ] **Hausnummern:** Haupt datiert Große Str. 9 (1582) und „Nr. 24“ (1582). Die
+      Haus-Features tragen keine Hausnummer, deshalb ist keine Zuordnung möglich. Eine
+      Zuordnung über heutige Adressen bräuchte eine Umnummerierungsliste 1887 → heute.
+- [ ] **Haustyp `buergerhaus_giebel`:** Vorschlag zur Ergänzung von `schema/haustypen.yaml`
+      nach Haupt S. 468–471 und Danckwerth S. 139: „in lübscher Art, nicht breit, sehr
+      tief“; Staffelgiebel mit Rundbogenblenden, daneben glatte Dreiecksgiebel; Dielenportal,
+      Beischläge, Erker neben dem Eingang, Kellerhals; Variante „Steingiebel auf
+      Eichenschwelle“ (Neustadt). Belegstufe des Typs `historisch_erfunden` →
+      `wahrscheinlich`. Bitte freigeben.
+- [ ] **Gartenzustand 1700/1710:** GEL-0001 `zustand` ist für 1700 null, für 1710
+      „Verfall seit 1702“ (Haupt nach Vernon). Bei einem Wechsel des Stichjahrs umstellen.
+- [ ] **Q0009, Scan 113:** soll das unkolorierte, schärfere Exemplar Q0001 als Grundlage
+      der Georeferenzierung ablösen? (Platte identisch, Versatz etwa x + 4000, y + 400.)
+

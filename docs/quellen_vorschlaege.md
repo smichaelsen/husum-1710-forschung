@@ -76,7 +76,10 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-064 | Stadt-Reglement vom 11.7.1712; „Rotulus auf dem Schlosse de Anno 1719“ und Sägens-Artikel 1739 (Feldmark, Grenzsteine) | Stadtverfassung nahe 1710; Stadtgrenze | Q0007 | offen |
 | V-065 | Schriften des Stadtsekretärs Augustus Giese (u. a. „Vindiciæ eines freyen Marckts-Ganges“ 1689, „Der Weh-schreyende Stein“ 1685/87, „Brodt-Rolle“); vgl. V-026 | Stadtverfassung, Markt im späten 17. Jh. | Q0005, Q0006 | offen |
 | V-066 | Petrus Richardi: „Antiquitates Nordstrandicas“ (Handschrift); Diarium Jacob Sax; „Kern-Chronic“ (zu 1713, 1714, 1721); Lackmann, Schleswig-Holsteinische Historie | weitere von Laß und Krafft benutzte Chroniken | Q0005, Q0006, Q0007 | offen, nachrangig |
-
+| V-067 | Vernon, Reisen, S. 342 (von Haupt zitiert; Autor, Titel und Jahr ungeprüft) | Zustand des Schlossgartens 1702 („im Verfall“), nahe am Stichjahr | Q0011 S. 463–464 | offen |
+| V-068 | Beccau, *Versuch einer urkundlichen Darstellung der Geschichte Husums*, 1854 (von Haupt zitiert, u. a. S. 31 zur Befestigung) | Stadtgeschichte aus Urkunden; bei archive.org 2026-11-16 nicht gefunden | Q0011 S. 454 | offen |
+| V-069 | Trap, *Statistisk-topographisk Beskrivelse af Hertugdømmet Slesvig* (von Haupt als Vorlage von Holzstichen genannt, z. B. Fig. 693) | Ansichten von Häusern der Großen Straße, Mitte 19. Jh. | Q0011 S. 469 | offen |
+| V-070 | Pontoppidan, *Den Danske Atlas*, Tomus VII (1781), Grundriss und Ansicht von Husum (von Haupt zitiert) | Stadtplan und Ansicht rund 70 Jahre nach dem Stichjahr; bei archive.org und Wien 2026-11-16 nicht gefunden, KB Kopenhagen nur im Browser | Q0011 S. 453 | offen |
 ## Vorschlag Registereintrag zu V-012 (erledigt)
 
 Registriert als Q0001 am 2026-11-15. Der Vorschlag bleibt zur Nachvollziehbarkeit stehen.
@@ -188,7 +191,7 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
 
 ## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
 
-Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-067**.
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-071**.
 
 **Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen; (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
 
