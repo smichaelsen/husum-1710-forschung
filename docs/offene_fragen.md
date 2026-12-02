@@ -65,8 +65,8 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   - **Q0004:** Die Laterne stammt nach Q0007/Q0008 von 1731. Bezugszeit von Q0004 auf
     „1731-1807“ geändert (Freigabe 2026-11-16).
 - [x] PDFs: Von Q0005 bis Q0008 liegen nur Auszüge der zitierten Bildbereiche unter
-  `quellen/dateien/` (Entscheidung 2026-11-16, zusammen 51 MB). Weitere Seiten bei
-  Bedarf als Auszug nachladen.
+  `quellen/dateien/` (Entscheidung 2026-11-16, zusammen 51 MB). Weitere MDZ-Seiten
+  werden nicht abgelegt (Entscheidung 2026-12-02); Fundstelle mit Scan-Nummer genügt.
 - Kirchenbücher (Nr. 6) sind bei Archion digitalisiert und kostenpflichtig (V-004).
 - Bibliotheksliteratur zu Nr. 4, 7 und zu Hafen, Schule und Kloster: V-018, V-020,
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto

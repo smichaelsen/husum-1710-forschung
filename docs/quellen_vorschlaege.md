@@ -195,7 +195,7 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
 
 Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-072**.
 
-**Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen; (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
+**Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) ~~PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen~~ entfällt (Entscheidung 2026-12-02, siehe unten); (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
 
 ### Nächste Schritte, nach Nutzen geordnet
 
@@ -205,7 +205,7 @@ Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nu
    1706), Schloss- und Hofprediger (S. 293 ff.), Küster und Organisten (S. 315 ff.),
    Rektoren, Konrektoren, Subrektoren um 1700/1710 (S. 324–363). Hinweise auf ein
    Schulgebäude, Pastorat oder Diakonatshaus. Lage der Beilagen bestimmen. Ergebnis ins
-   Exzerpt, neu zitierte Seiten als Auszug nachladen (siehe unten).
+   Exzerpt. **Erledigt 2026-12-02** (claude-opus-5-5); Rest siehe Exzerpt, Abschnitt „Offen“.
 2. **Laß 1701–1750 (Q0007) weiter auswerten:** Scans 30–42 (1710–1712) sind noch nicht
    gelesen; ebenso der Rest des Hauptbands Q0006 (z. B. Rathaus, Schule, Straßen,
    Hafen) und die Beschreibung der Stadt in Q0008 (S. 1–14, 16–70).
@@ -247,7 +247,12 @@ Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nu
   OCR einer Seite `https://api.digitale-sammlungen.de/ocr/<bsbID>/<Scan>` (hOCR),
   Bild `https://api.digitale-sammlungen.de/iiif/image/v2/<bsbID>_<Scan, 5-stellig>/full/1400,/0/default.jpg`.
   Zahlen und Namen aus der OCR immer am Bild prüfen (Fraktur, z. B. „1713“ statt 1723).
-- **MDZ-PDF-Auszug:** GET
+- **Entscheidung 2026-12-02:** Von MDZ-Digitalisaten werden keine weiteren PDF-Auszüge
+  abgelegt. Fundstellen mit Seite, Scan-Nummer und MDZ-Link/URN reichen; das MDZ ist
+  dauerhaft erreichbar. Die bereits abgelegten Auszüge von Q0005–Q0008 bleiben. Dateien
+  werden weiter abgelegt, wenn eine Quelle online verschwinden könnte (Internetfunde,
+  Fotos und Scans der Projektleitung).
+- **MDZ-PDF-Auszug** (nur noch bei Bedarf): GET
   `https://download.digitale-sammlungen.de/BOOKS/download.pl?id=<Nummer ohne bsb>&ersteseite=<a>&letzteseite=<b>&vers=d&nr=1&abschicken=ja&captcha_zeit=<Nummer>&xdfz=2&submitbutton=WEITER`
   (xdfz=2 = Rechtehinweis NoC-NC bestätigt). Die Antwort ist HTML mit einem Link
   `/pdf/<…>.pdf`, nach etwa einer Minute. **Nur nacheinander anfragen:** Parallele
