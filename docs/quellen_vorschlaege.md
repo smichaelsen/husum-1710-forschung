@@ -253,5 +253,11 @@ Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nu
   `/pdf/<…>.pdf`, nach etwa einer Minute. **Nur nacheinander anfragen:** Parallele
   Anfragen bekommen vertauschte Dateien. Jedes PDF hat ein Deckblatt, also b−a+2 Seiten.
   Ablage als `quellen/dateien/<Q>_<kurz>_mdz_scanAAAA-BBBB.pdf`, SHA-256 in die
-  `anmerkung`, Inhalt per Bildvergleich mit dem IIIF-Bild prüfen.
+  `anmerkung`. **Inhalt prüfen:** `pdfimages -list <pdf>` liefert die Pixelmaße jeder
+  Bildseite; sie müssen mit `width`/`height` des Scans im IIIF-Manifest übereinstimmen
+  (jeder Scan hat eigene Maße). Bei Abweichungen von wenigen Pixeln (anderer Beschnitt,
+  bei Q0007 vorgekommen) die Kopfzeile mit der Seitenzahl mit dem IIIF-Bild vergleichen.
+  Ein bloßer Bildvergleich in niedriger Auflösung taugt bei reinen Textseiten nicht: er
+  verwechselt Seiten im Abstand von zwei Scans. Nachprüfung aller Auszüge Q0005–Q0008
+  nach dieser Methode am 2026-12-02: alle richtig.
 - Heidelberg (digi.ub.uni-heidelberg.de) und DDB haben Bot-Schutz; im Orca-Browser öffnen.
