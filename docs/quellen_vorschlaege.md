@@ -80,6 +80,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-068 | Beccau, *Versuch einer urkundlichen Darstellung der Geschichte Husums*, 1854 (von Haupt zitiert, u. a. S. 31 zur Befestigung) | Stadtgeschichte aus Urkunden; bei archive.org 2026-11-16 nicht gefunden | Q0011 S. 454 | offen |
 | V-069 | Trap, *Statistisk-topographisk Beskrivelse af Hertugdømmet Slesvig* (von Haupt als Vorlage von Holzstichen genannt, z. B. Fig. 693) | Ansichten von Häusern der Großen Straße, Mitte 19. Jh. | Q0011 S. 469 | offen |
 | V-070 | Pontoppidan, *Den Danske Atlas*, Tomus VII (1781), Grundriss und Ansicht von Husum (von Haupt zitiert) | Stadtplan und Ansicht rund 70 Jahre nach dem Stichjahr; bei archive.org und Wien 2026-11-16 nicht gefunden, KB Kopenhagen nur im Browser | Q0011 S. 453 | offen |
+| V-071 | *Allgemeine Deutsche Biographie*, Bd. 17, Leipzig 1883, S. 13–14: „Kraft, Johann Melchior“ (Autor Carstens). Online: [Wikisource](https://de.wikisource.org/wiki/ADB:Kraft,_Johann_Melchior) | Geburtstag Kraffts (11. Juni 1673; im Druck Q0005 unsicher lesbar), Lebenslauf; Sekundärquelle | Recherche 2026-12-02 (claude-opus-5-5) | offen |
 
 ## Vorschlag Registereintrag zu V-012 (erledigt)
 
@@ -192,7 +193,7 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
 
 ## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
 
-Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-071**.
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-072**.
 
 **Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen; (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
 
