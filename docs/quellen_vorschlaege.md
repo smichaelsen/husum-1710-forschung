@@ -50,7 +50,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-038 | Thomas Friedrichsen: *Husumer Geschichten*, Erfurt: Sutton 2005, 95 S., ISBN 3-89702-887-5. SH 119 HUS | Bildband, ggf. alte Ansichten | Katalog Stadtbibliothek Husum 2026-11-15; Vorgänger-Session | offen (auf Merkliste) |
 | V-039 | Felix Schmeißer: *Alt-Husumer Bilderbuch. Häuser, Straßen und Stätten aus dem Husum Theodor Storms*, Husum: Petersen 1939, 120 S. MAGAZIN SH 119 HUS (Sachbuch-Exemplar beschädigt) | Häuser und Straßen vor den Umbauten des 19./20. Jh. | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
 | V-040 | August Schulz: *Mitteilungen aus der Vergangenheit der Stadt Husum und Umgebung*, hg. von Jürgen Dietrich und Konrad Grunsky, Bredstedt: Nordfriisk Instituut 2003, 82 S. SH 119 HUS | Einzelnachrichten zur Stadtgeschichte | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
-| V-041 | Ulf von Hielmcrone: „Das Husumer Rathaus von 1601“, PDF auf husumer-stadtgeschichte.de (URL und Erscheinungsort ungeprüft) | Rathaus: Bau, Gestalt, Lage | Vorgänger-Session | offen |
+| V-041 | Ulf von Hielmcrone: „Das Husumer Rathaus von 1601“, PDF auf husumer-stadtgeschichte.de (URL und Erscheinungsort ungeprüft) | Rathaus: Bau, Gestalt, Lage | Vorgänger-Session | offen (husumer-stadtgeschichte.de antwortet am 2026-12-02 auch im Browser mit 403) |
 | V-042 | „Das alte Amtshaus aus dem 17. Jahrhundert“ (Autor und Erscheinungsort ungeprüft) | Amtshaus, Sitz des Amtmanns | Vorgänger-Session | offen |
 | V-043 | Ulf von Hielmcrone: Kunstführer zur Marienkirche Husum, DKV-Kunstführer Nr. 586, 2002 (ungeprüft; nicht im Bestand der Stadtbibliothek) | Kurzfassung Baugeschichte | Vorgänger-Session | offen |
 | V-044 | Ulrich Anton Christiansen: *Die Geschichte Husums im Rahmen der Geschichte Schleswig-Holsteins*, Husum: Petersen 1903 (178 S.) und 1905 (144 S.). SH-Bestand Stadtbibliothek; Gemeinfreiheit ungeprüft, Digitalisat nicht gefunden | ältere Gesamtdarstellung | Katalog Stadtbibliothek Husum 2026-11-15 | offen |
@@ -79,8 +79,11 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-067 | Vernon, Reisen, S. 342 (von Haupt zitiert; Autor, Titel und Jahr ungeprüft) | Zustand des Schlossgartens 1702 („im Verfall“), nahe am Stichjahr | Q0011 S. 463–464 | offen |
 | V-068 | Beccau, *Versuch einer urkundlichen Darstellung der Geschichte Husums*, 1854 (von Haupt zitiert, u. a. S. 31 zur Befestigung) | Stadtgeschichte aus Urkunden; bei archive.org 2026-11-16 nicht gefunden | Q0011 S. 454 | offen |
 | V-069 | Trap, *Statistisk-topographisk Beskrivelse af Hertugdømmet Slesvig* (von Haupt als Vorlage von Holzstichen genannt, z. B. Fig. 693) | Ansichten von Häusern der Großen Straße, Mitte 19. Jh. | Q0011 S. 469 | offen |
-| V-070 | Pontoppidan, *Den Danske Atlas*, Tomus VII (1781), Grundriss und Ansicht von Husum (von Haupt zitiert) | Stadtplan und Ansicht rund 70 Jahre nach dem Stichjahr; bei archive.org und Wien 2026-11-16 nicht gefunden, KB Kopenhagen nur im Browser | Q0011 S. 453 | offen |
+| V-070 | Erik Pontoppidan (Hg. Hans de Hofman): *Den Danske Atlas*, Tomus VII, Kiøbenhavn: Godiche 1781; Kap. XIX „Om Husum og Svabsted Amter“, Stadt Husum ab S. 774, mit zwei Kupfertafeln „HUSUM“ (Grundplan mit Legende 1–19; Ansicht mit 1 Kirken, 2 Klosteret, 3 Slottet, 4 Latinsk Skole). **Digitalisat gefunden 2026-12-02:** Faksimile Rosenkilde og Bagger 1972 (Tomus VII, 2. Bind) als PDF bei [Slægtsforskernes Bibliotek 908194](https://slaegtsbibliotek.dk/2025/908194.pdf) (486 S., 21 MB, OCR; Husum PDF-S. 290–325, Tafeln PDF-S. 292–293; laut Bibliothek bei geschützten Werken nur persönlicher Gebrauch). Zusätzlich moderne Abschrift mit Tafelbildern auf [chr4.dk](https://chr4.dk/den-danske-atlas) (Del 7, dda98.pdf; privat, nicht als Quelle). Exemplare im Kartenkatalog der KB Kopenhagen (KBK 8-775) | Stadt um 1767: etwa 735 Häuser, „alle opførte af Grundmuur“; etwa 2540 Einwohner über 12 Jahre (1767); Geburten, Tote, Trauungen 1757–1767; Zahl der Kaufleute, Krämer, Brauer und Handwerker je Amt (1767); sechs Stadtquartiere mit Straßen; Rathaus 1601 mit Durchfahrt Markt–Schloss; Lateinschule (Bau um 1531) in der Ansicht markiert. **Tafeln vermutlich nach Mejer 1651 (Q0001/Q0009) gestochen** (gleiche Flurnamen, Ansicht mit der 1669 abgehauenen Spitze); Vergleich offen | Q0011 S. 453; Recherche 2026-12-02 (claude-opus-5-5) | Registereintrag vorgeschlagen, siehe unten |
 | V-071 | *Allgemeine Deutsche Biographie*, Bd. 17, Leipzig 1883, S. 13–14: „Kraft, Johann Melchior“ (Autor Carstens). Online: [Wikisource](https://de.wikisource.org/wiki/ADB:Kraft,_Johann_Melchior) | Geburtstag Kraffts (11. Juni 1673; im Druck Q0005 unsicher lesbar), Lebenslauf; Sekundärquelle | Recherche 2026-12-02 (claude-opus-5-5) | offen |
+| V-072 | Ingwer Ernst Momsen: *Die Bevölkerung der Stadt Husum von 1769 bis 1860. Versuch einer historischen Sozialgeographie*, Kiel: Selbstverlag 1969, 420 S. Stadtbibliothek Husum MAGAZIN SH 600 M (verfügbar, 2026-12-02) | Einwohner, Haushalte, Berufe, Wohnverteilung ab der Zählung 1769; nächste wissenschaftliche Auswertung nach dem Stichjahr; vermutlich Angaben zu älteren Zählungen | Websuche und Katalog Stadtbibliothek 2026-12-02 | offen; für den Bibliotheksbesuch, noch nicht auf der Merkliste (kein Login) |
+| V-073 | Deutsche Fotothek (SLUB): Messtischblatt 298 „Husum“ (Ausgaben 1910 und 1931; df_dk_0010001_1520_1910, df_dk_0010001_1520) und Fotos älterer Bauten (z. B. „Altes Patrizierhaus Husum“ und „Schlossportal Husum“, Rudolf Zimmermann 1913, df_hauptkatalog_0090680 und _0090681; Hermann-Krone-Sammlung ab 1886). Suche: [deutschefotothek.de/list/freitext/husum](https://www.deutschefotothek.de/list/freitext/husum) (378 Treffer) | Messtischblätter: Lagebasis um 1900 (weit nach dem Stichjahr). Fotos: Fassaden erhaltener Altbauten vor späteren Umbauten, für Haustypen | Recherche 2026-12-02 (Orca-Browser; Kartenforum zu Husum vor 1800 nur Mejer) | offen |
+| V-074 | Volkszählungen: Originallisten 1803 vermutlich Landesarchiv Schleswig-Holstein Abt. 412 (nach der Abschrift VZ1803 Wedel; für Husum ungeprüft); Zählung 1769 nur im königlichen Anteil, Urmaterial „vor allem in den Lokalarchiven“ (LASH); Nordfriesland-Lexikon nennt für 1769 3384 Einwohner (Sekundär) | Einwohnerzahl und Haushalte nach dem Stichjahr, Grundlage für eine Rückrechnung | Websuche 2026-12-02 | offen; zuerst Momsen (V-072) auswerten |
 
 ## Vorschlag Registereintrag zu V-012 (erledigt)
 
@@ -191,11 +194,43 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
     erfasst_am: 2026-11-15
 ```
 
+## Vorschlag Registereintrag zu V-070 (2026-12-02)
+
+Wartet auf die Freigabe durch die Projektleitung. Vorschlag: das Faksimile-PDF unverändert
+ablegen (21 MB), weil die Bereitstellung durch einen Verein nicht dauerhaft gesichert ist.
+Alternative: nur Link und Prüfsumme.
+
+```yaml
+  - id: Q0012
+    typ: text
+    titel: "Den Danske Atlas Eller Konge-Riget Dannemark … Tomus VII (Hertugdømmet Slesvig), Kap. XIX Om Husum og Svabsted Amter, mit Kupfertafeln „HUSUM“ (Grundplan, Ansicht)"
+    kurztitel: "Pontoppidan, Danske Atlas VII (1781)"
+    urheber: "Erik Pontoppidan; hg. Hans de Hofman; Kupferstecher der Tafeln unbekannt"
+    datierung: "1781"
+    bezugszeit: "1757-1781"
+    standort: "Faksimile Rosenkilde og Bagger, København 1972 (Tomus VII, 2. Bind); PDF Slægtsforskernes Bibliotek https://slaegtsbibliotek.dk/2025/908194.pdf (Husum PDF-S. 290–325, Tafeln S. 292–293); Original KB København, KBK 8-775"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Text: Zahlen für 1757–1767 (Häuser, Einwohner über 12 Jahre, Geburten und Tote,
+      Gewerbe), Stadtquartiere, Rathaus, Schulen. Für das Stichjahr höchstens
+      wahrscheinlich (Regel 9). Tafeln: vermutlich nach Mejer 1651 (Q0001/Q0009)
+      gestochen, also keine unabhängige Quelle für 1781 oder das Stichjahr; Vergleich
+      offen. Lichtdruck-Faksimile 1972, laut Bibliothek bei geschützten Werken nur zum
+      persönlichen Gebrauch; nur intern. Registriert auf Vorschlag V-070.
+      SHA-256 der Datei: cea2a113ac53172b704b958cecbf868ff480581db7b36627efceb81b9338ca48
+    dateien: [quellen/dateien/Q0012_pontoppidan_danske_atlas_VII_faksimile1972.pdf]
+    exzerpt: quellen/exzerpte/Q0012.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-02
+```
+
 ## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
 
-Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-072**.
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-075**.
 
 **Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) ~~PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen~~ entfällt (Entscheidung 2026-12-02, siehe unten); (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
+
+**Stand 2026-12-02 (claude-opus-5-5) zu (c):** Pontoppidan gefunden (V-070, Registervorschlag Q0012). Fotothek durchsucht (V-073; Karten vor 1800 nur Mejer). Volkszählungen online nicht gefunden; Momsen 1969 in der Stadtbibliothek (V-072, V-074). husumer-stadtgeschichte.de antwortet mit 403, DDB mit Serverfehler des Bot-Schutzes: beides später erneut versuchen. KB-Kartenkatalog (www5.kb.dk) ist abgeschaltet; neue Adresse nicht gefunden.
 
 ### Nächste Schritte, nach Nutzen geordnet
 
