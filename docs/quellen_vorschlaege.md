@@ -219,8 +219,11 @@ Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nu
    (Torhaus, Kupferstecher von Q0001) und Heft 17 (V-028), Schloss vor Husum 1990 (V-029).
    Giese 1998 und Iben 2013 sind seit 15.10.2024 ausgeliehen (vermutlich verschollen).
    Für gelieferte Scans/Fotos: Registereintrag vorschlagen, nach Freigabe Exzerpt.
-   Bei urheberrechtlich geschützter Literatur nur Exzerpte und Fakten mit Fundstelle;
-   Scans nur ablegen, solange das Repo privat bleibt (Rückfrage offen).
+   Urheberrechtlich geschützte Literatur: Scans und Fotos dürfen unter `quellen/dateien/`
+   abgelegt werden, weil das Repo privat bleibt (Entscheidung Projektleitung 2026-12-02).
+   Wird das Repo je veröffentlicht, müssen diese Dateien vorher heraus (auch aus der
+   Git-Historie). Im Register in `anmerkung` vermerken: „urheberrechtlich geschützt,
+   nur intern“.
 5. **Nicht gefunden, weiter suchen:** Iben, *Häuser und Plätze in Husum* (V-019, Georadar
    2006), Hielmcrone-Aufsätze zum Rathaus und Amtshaus (V-041, V-042), DKV-Kunstführer
    (V-043). Verbundkatalog (GBV/K10plus) und Fernleihe prüfen.
