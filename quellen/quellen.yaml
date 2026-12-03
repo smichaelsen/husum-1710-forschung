@@ -433,9 +433,10 @@ quellen:
     anmerkung: >
       Text: Zahlen für 1757–1767 (Häuser, Einwohner über 12 Jahre, Geburten, Tote,
       Trauungen, Gewerbe), Stadtquartiere, Rathaus, Schulen. Für das Stichjahr höchstens
-      wahrscheinlich (Regel 9). Tafeln: vermutlich nach Mejer 1651 (Q0001/Q0009)
-      gestochen, also keine unabhängige Quelle für 1781 oder das Stichjahr; Vergleich
-      offen. Lichtdruck-Faksimile 1972; laut Bibliothek bei urheberrechtlich geschützten
+      wahrscheinlich (Regel 9). Tafeln: freie Neuzeichnungen nach Mejer 1651
+      (Q0001/Q0009), also keine unabhängige Quelle für 1781 oder das Stichjahr; nur die
+      Legendenzuordnungen sind eigenständig (Bildvergleich 2026-12-03, siehe Exzerpt;
+      Anmerkung nachgeführt mit Freigabe der Projektleitung). Lichtdruck-Faksimile 1972; laut Bibliothek bei urheberrechtlich geschützten
       Werken nur zum persönlichen Gebrauch: urheberrechtlich geschützt (Faksimile), nur
       intern. Die moderne Abschrift auf chr4.dk enthält Lesefehler (z. B. 2540 statt 2640
       Einwohner) und ist keine Quelle. Registriert auf Vorschlag V-070, Freigabe
@@ -443,5 +444,32 @@ quellen:
       SHA-256 der Datei: cea2a113ac53172b704b958cecbf868ff480581db7b36627efceb81b9338ca48
     dateien: [quellen/dateien/Q0012_pontoppidan_danske_atlas_VII_faksimile1972.pdf]
     exzerpt: quellen/exzerpte/Q0012.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
+
+  - id: Q0013
+    typ: bild
+    titel: "Husemum Ducatus Slesvicensis ad sinum Heveram opp. (Vogelschau, mit Haderslebia auf einem Blatt), in: Civitates orbis terrarum, Bd. 4, Tafel 33"
+    kurztitel: "Braun/Hogenberg, Husum (Bd. 4, 1594)"
+    urheber: "Georg Braun, Franz Hogenberg (Hg.); Vorlage über Heinrich Rantzau („Ilustris viri Henrici Ranzovii Regii gubernatoris etc. conatibus“); Zeichner unbekannt"
+    datierung: "1594"
+    bezugszeit: "1582-1594"
+    standort: "UB Heidelberg, A 330 A Folio RES::3-4; Digitalisat https://digi.ub.uni-heidelberg.de/diglit/braun1594bd4/0077, DOI 10.11588/diglit.16955, Public Domain Mark"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Vogelschau von Süden über das Gewässer „Hevera“ auf Stadt, Marienkirche mit
+      Spitzhelm, Schloss („Arx“), Markt („Forum“) westlich der Kirche, zwei Ladeplätze,
+      Friedhof („Coemiterium“) im Nordwesten, Plankenzaun am Südrand. Gestaltet, nicht
+      vermessen. Bezugszeit erschlossen: Schloss fertig (1577–1582), Hadersleben-Ansicht
+      auf demselben Blatt 1585 datiert, Exemplar 1594; der Band erschien laut
+      Händlerangaben zuerst 1588. Für das Stichjahr höchstens wahrscheinlich und nur bei
+      belegter Kontinuität (Regel 9). Datei: Viewer-Export der UB Heidelberg mit Fußleiste,
+      5088 × 4175 px, heruntergeladen von der Projektleitung am 2026-12-03 (Bot-Schutz).
+      Zweite Husum-Tafel in Bd. 5 (braun1599bd5, Bild 0128–0130) ist nicht Teil dieser
+      Quelle. Registriert auf Vorschlag V-085 (vgl. V-003, V-014), Freigabe Projektleitung
+      2026-12-03.
+      SHA-256 der Datei: 3e42d073eb18da1f8f54ea33e70ebd41914e336ed89d475c7128b6b427df6165
+    dateien: [quellen/dateien/Q0013_braun_hogenberg_bd4_heidelberg_0077.jpg]
+    exzerpt: quellen/exzerpte/Q0013.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
