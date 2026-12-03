@@ -1,0 +1,27 @@
+statistik:
+  id: STA-0050
+  merkmal: Geborene im Jahr 1757
+  wert: 95
+  einheit: personen
+  bezugsjahr: 1757
+  raum: Stadt Husum (Kirchengemeinde?)
+  belegstufe: wahrscheinlich
+  begruendung: 'Erstes Jahr der Reihe und dem Stichjahr am nächsten. Tabelle 1757–1767 (Geborene, Tote,
+    Getraute): 1757: 95, 116, 29; 1758: 93, 150, 21; 1759: 91, 158, 25; 1760: 95, 140, 26; 1761: 97, 125,
+    20; 1762: 80, 179, 30; 1763: 100, 160, 43; 1764: 97, 147, 34; 1765: 92, 97, 37; 1766: 111, 134, 24;
+    1767: 97, 130, 15. Ob Totgeborene und Uneheliche enthalten sind, sagt die Quelle nicht. Am Bild geprüft
+    und für ihr Bezugsjahr direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens
+    wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich;
+    eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0012
+    fundstelle: S. 786 (PDF 307)
+    aussage: Tabelle der Geborenen („Fødde“), Toten („Døde“) und Getrauten („Copulerede“) 1757–1767 (am
+      Bild geprüft)
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  widersprueche: []
+  historie: []

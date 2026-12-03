@@ -9,13 +9,14 @@ feature:
     existenz_stichjahr:
       wert: true
       text: Ein Stadtteil bzw. Straßenzug „Oster-Ende“ ist 1609, 1697 und 1725 genannt; dort lag das Norder
-        Thor.
+        Thor. Pontoppidan nennt die Straße 1781 in der Quartierliste (3. Quartier „Østerende med Klosteret“).
       belegstufe: wahrscheinlich
       begruendung: Vor dem Stichjahr ist „Oster-Ende“ nur nach OCR belegt (1609, 1697; nur OCR, am Bild
         zu prüfen), danach 1725 am Bild geprüft. Daher wahrscheinlich. In den Quellen bezeichnet „Oster-Ende“
         das östliche Ende bzw. den östlichen Teil der Stadt („in der Oster-Ende“), in dem das Norder Thor
         lag; dass es zugleich der Name eines Straßenzugs war, ist nicht gesagt. Die Gleichsetzung mit
-        der heutigen Straße Osterende beruht auf dem Namen.
+        der heutigen Straße Osterende beruht auf dem Namen. Q0012 (Bezugszeit 1757–1781) ist ein weiterer
+        Beleg nach dem Stichjahr und ändert die Stufe nicht.
       quellen:
       - id: Q0006
         fundstelle: S. 83 (Scan 85)
@@ -28,9 +29,16 @@ feature:
         fundstelle: S. 91 (Scan 99)
         aussage: '4. Okt. 1725: Brand in der Oster-Ende, er „fing … bey dem Norder Thor (1696 brannten
           9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -43,6 +51,32 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: Ein Stadtteil bzw. Straßenzug „Oster-Ende“ ist 1609, 1697 und 1725 genannt; dort lag das
+          Norder Thor.
+        belegstufe: wahrscheinlich
+        begruendung: Vor dem Stichjahr ist „Oster-Ende“ nur nach OCR belegt (1609, 1697; nur OCR, am Bild
+          zu prüfen), danach 1725 am Bild geprüft. Daher wahrscheinlich. In den Quellen bezeichnet „Oster-Ende“
+          das östliche Ende bzw. den östlichen Teil der Stadt („in der Oster-Ende“), in dem das Norder
+          Thor lag; dass es zugleich der Name eines Straßenzugs war, ist nicht gesagt. Die Gleichsetzung
+          mit der heutigen Straße Osterende beruht auf dem Namen.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 83 (Scan 85)
+          aussage: 'Grenzbeschreibung 1609: „nach dem Stecken-Hause und Oster-Ende der Stadt“ (nur OCR)'
+        - id: Q0008
+          fundstelle: S. 379–386 (Scan 433–440)
+          aussage: Tischler-Amtsrolle, bestätigt 11. März 1697, Art. 26 nennt das „Oster Ende“ der Stadt
+            (nur OCR)
+        - id: Q0007
+          fundstelle: S. 91 (Scan 99)
+          aussage: '4. Okt. 1725: Brand in der Oster-Ende, er „fing … bey dem Norder Thor (1696 brannten
+            9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Oster-Ende
       text: „Oster-Ende“ (1609, 1725), „Oster Ende“ (1697).

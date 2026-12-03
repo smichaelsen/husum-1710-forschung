@@ -11,16 +11,42 @@ statistik:
     ist ein Notbehelf für Schiffe und der Projektleitung als Schemafrage gemeldet. Am Bild geprüft, der
     Wert ist aber abgeleitet oder ungenau; daher wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und
     1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene
-    Statistik und ist hier nicht angestellt.'
+    Statistik und ist hier nicht angestellt. Pontoppidan (1781) wiederholt „efter Oversvømmelsen 1634
+    neppe 20“ (Q0012), vermutlich nach Laß; kein unabhängiger Beleg.'
   quellen:
   - id: Q0006
     fundstelle: S. 101, Fußnote c (Scan 103)
     aussage: Nach 1634 „kaum 20“ große Schiffe.
+  - id: Q0012
+    fundstelle: S. 786–787 (PDF 307–308)
+    aussage: 1510 „40 store Skibe“, nach der Flut 1634 „neppe 20“, jetzt etwa 12 Schiffe und Schuten (am
+      Bild geprüft)
   autor:
     typ: ki
-    name: claude-fable-5-2
+    name: claude-opus-5-5
   pruefstatus: ungeprueft
-  erfasst_am: '2026-11-16'
+  erfasst_am: '2026-12-03'
   unsicherheit: Obergrenze („kaum 20“); Zeitangabe „nach 1634“.
   widersprueche: []
-  historie: []
+  historie:
+  - wert: 20
+    belegstufe: wahrscheinlich
+    begruendung: 'Nach 1634 „kaum 20“ große Schiffe. Als Bezugsjahr ist 1634 gesetzt; Laß meint die Zeit
+      danach. Einheit: Das Schema kennt nur personen, haushalte, betriebe, gebaeude, anteil; „betriebe“
+      ist ein Notbehelf für Schiffe und der Projektleitung als Schemafrage gemeldet. Am Bild geprüft,
+      der Wert ist aber abgeleitet oder ungenau; daher wahrscheinlich. Für das Stichjahr (Kandidaten 1700
+      und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre
+      eine eigene Statistik und ist hier nicht angestellt.'
+    quellen:
+    - id: Q0006
+      fundstelle: S. 101, Fußnote c (Scan 103)
+      aussage: Nach 1634 „kaum 20“ große Schiffe.
+    autor:
+      typ: ki
+      name: claude-fable-5-2
+    erfasst_am: '2026-11-16'
+    ersetzt_am: '2026-12-03'
+    ersetzt_von:
+      typ: ki
+      name: claude-opus-5-5
+    grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet

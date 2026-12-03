@@ -9,13 +9,15 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 'Die Norderstraße besteht im Stichjahr: genannt 1629, 1651 (Q0001), 1696, 1713, 1726 und 1754.'
+      text: 'Die Norderstraße besteht im Stichjahr: genannt 1629, 1651 (Q0001), 1696, 1713, 1726 und 1754.
+        Pontoppidan nennt die Straße 1781 in der Quartierliste (2. Quartier „Nørregade“).'
       belegstufe: gesichert
       begruendung: Am Bild geprüft sind die Belege von 1629 (Q0006) sowie 1713 und 1726 (Q0007) und 1754
         (Q0008); Q0001 zeigt und beschriftet die Straße 1651. Belege vor und nach beiden Stichjahr-Kandidaten
         sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Die Zuordnung
         zum Feature stützt sich auf die Beschriftung im georeferenzierten Plan Q0001, nicht nur auf den
-        heutigen Namen.
+        heutigen Namen. Q0012 (Bezugszeit 1757–1781) ist ein weiterer Beleg nach dem Stichjahr und ändert
+        die Stufe nicht.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel (1270–1490, 950–985)
@@ -36,9 +38,16 @@ feature:
         fundstelle: S. „262“ (Scan 300)
         aussage: '20. Juni 1754: Einzug des Königs „durch die Norder-Strasse nach dem hiesigen Schloß
           hinauf“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -70,6 +79,41 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: 'Die Norderstraße besteht im Stichjahr: genannt 1629, 1651 (Q0001), 1696, 1713, 1726 und
+          1754.'
+        belegstufe: gesichert
+        begruendung: Am Bild geprüft sind die Belege von 1629 (Q0006) sowie 1713 und 1726 (Q0007) und
+          1754 (Q0008); Q0001 zeigt und beschriftet die Straße 1651. Belege vor und nach beiden Stichjahr-Kandidaten
+          sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Die
+          Zuordnung zum Feature stützt sich auf die Beschriftung im georeferenzierten Plan Q0001, nicht
+          nur auf den heutigen Namen.
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel (1270–1490, 950–985)
+          aussage: Beschriftung „Norderſtraße“
+        - id: Q0001
+          fundstelle: Grundriss, Straßenband von Pixel (920, 1080) über (1215, 1040) bis (1880, 1000)
+          aussage: beidseitig bebaute Straße von der Kirche nach Ostnordost
+        - id: Q0006
+          fundstelle: S. 94 (Scan 96)
+          aussage: '1629: Pest „am meisten in der Norderstrasse“'
+        - id: Q0007
+          fundstelle: S. 46 (Scan 54)
+          aussage: '21. Mai 1713: schwedische Gefangene ziehen „durch die Norderstrasse in Husum“ zum
+            Markt'
+        - id: Q0007
+          fundstelle: S. 93 (Scan 101)
+          aussage: '29./30. März 1726: Feuer „in der Norder Strasse“, ein Stall mit zwei Reiterpferden'
+        - id: Q0008
+          fundstelle: S. „262“ (Scan 300)
+          aussage: '20. Juni 1754: Einzug des Königs „durch die Norder-Strasse nach dem hiesigen Schloß
+            hinauf“'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Norderstrasse
       text: „Norderstrasse“ (1629, 1713), „Norderſtraße“ (Q0001, 1651), „Norder Strasse“ (1726), „Norder-Strasse“

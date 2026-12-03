@@ -10,13 +10,14 @@ feature:
     existenz_stichjahr:
       wert: true
       text: 'Die Süderstraße besteht im Stichjahr: genannt 1477, 1610, 1651 (Q0001), für 1705 bei Krafft
-        und 1720.'
+        und 1720. Pontoppidan nennt die Straße 1781 in der Quartierliste (4. Quartier „Syndergade“).'
       belegstufe: gesichert
       begruendung: Am Bild geprüft sind die Belege von 1610 (Q0006), 1720 (Q0007) und Kraffts Angabe zu
         1705 (Q0005); Q0001 zeigt und beschriftet die Straße 1651. Belege vor und nach beiden Stichjahr-Kandidaten
         sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Der Beleg
         von 1477 ist nur OCR, am Bild zu prüfen. Die Zuordnung zum Feature stützt sich auf die Beschriftung
-        im georeferenzierten Plan Q0001, nicht nur auf den heutigen Namen.
+        im georeferenzierten Plan Q0001, nicht nur auf den heutigen Namen. Q0012 (Bezugszeit 1757–1781)
+        ist ein weiterer Beleg nach dem Stichjahr und ändert die Stufe nicht.
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel (955–1100, 1200–1225)
@@ -39,9 +40,16 @@ feature:
         fundstelle: S. 79 (Scan 87)
         aussage: '31. Dez. 1720: Wasser „mitten in der Strasse bey Süden der Kirchen“; „Das Wasser lief
           durch die Häuser in der Süder Strasse biß auf den Plan.“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -73,6 +81,42 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: 'Die Süderstraße besteht im Stichjahr: genannt 1477, 1610, 1651 (Q0001), für 1705 bei Krafft
+          und 1720.'
+        belegstufe: gesichert
+        begruendung: Am Bild geprüft sind die Belege von 1610 (Q0006), 1720 (Q0007) und Kraffts Angabe
+          zu 1705 (Q0005); Q0001 zeigt und beschriftet die Straße 1651. Belege vor und nach beiden Stichjahr-Kandidaten
+          sind am Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Der
+          Beleg von 1477 ist nur OCR, am Bild zu prüfen. Die Zuordnung zum Feature stützt sich auf die
+          Beschriftung im georeferenzierten Plan Q0001, nicht nur auf den heutigen Namen.
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel (955–1100, 1200–1225)
+          aussage: Beschriftung „Suderſtraße“
+        - id: Q0001
+          fundstelle: Grundriss, Straßenband von Pixel (950, 1150) bis (1300, 1165) und weiter nach Osten
+          aussage: beidseitig bebaute Straße südlich des Klosters
+        - id: Q0006
+          fundstelle: S. 27 (Scan 29)
+          aussage: 'Urkunde 1477: Haus „in der Süder Straten bi der Wedeme“ (nur OCR)'
+        - id: Q0006
+          fundstelle: S. 84 (Scan 86)
+          aussage: '4. März 1610: Nach dem Bruch von Mühlendamm und Rödemisser Damm muss das Vieh in der
+            „Süder-Strasse“ aus den Ställen'
+        - id: Q0005
+          fundstelle: S. 103–104 (Scan 139–140)
+          aussage: Hinterhaus im Haus des Matthias Knutzen in der Süderstraße, als frühere Kapelle „noch
+            bis 1705. in dem Stande zu sehen gewesen“
+        - id: Q0007
+          fundstelle: S. 79 (Scan 87)
+          aussage: '31. Dez. 1720: Wasser „mitten in der Strasse bey Süden der Kirchen“; „Das Wasser lief
+            durch die Häuser in der Süder Strasse biß auf den Plan.“'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Süder Strasse
       text: „Süder Strasse“ (1720), „Süder-Strasse“ (Laß zu 1610), „Suderſtraße“ (Q0001, 1651), niederdeutsch

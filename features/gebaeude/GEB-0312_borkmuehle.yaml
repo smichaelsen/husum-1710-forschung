@@ -36,8 +36,11 @@ feature:
       wert:
         referenzpunkt: null
         beschreibung: „vor dem Husumer Norder-Thor“
-      text: Vor dem Norder Tor (GEB-0305), also außerhalb der Stadt bei der Osterende. Möglich ist, dass
-        Mejers Windmühle nordöstlich der Stadt (GEB-0294) diese Mühle ist; belegt ist das nicht.
+      text: 'Vor dem Norder Tor (GEB-0305), also außerhalb der Stadt bei der Osterende. Möglich ist, dass
+        Mejers Windmühle nordöstlich der Stadt (GEB-0294) diese Mühle ist; belegt ist das nicht. Pontoppidans
+        Grundplan setzt „10. Bark-Møllen“ an die Wegekreuzung nordöstlich der Stadt, dorthin, wo Mejer
+        1651 Windmühlen zeichnet. Das stützt die Gleichsetzung mit GEB-0294, belegt sie aber nicht: Das
+        Kartenbild folgt Mejer, nur die Legende stammt von Pontoppidan (Bezugszeit 1781).'
       belegstufe: wahrscheinlich
       begruendung: Am Bild geprüft, aber Zustand 1752 (Regel 9).
       quellen:
@@ -45,11 +48,33 @@ feature:
         fundstelle: S. 63–64 (Scan 73–74)
         aussage: '1752: „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (am
           Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: Tafel „HUSUM“, Grundplan bei S. 772 (PDF 292), Ziffer 10 bei px x ≈ 2600, y ≈ 1190
+          (300 dpi)
+        aussage: Legende „10. Bark-Møllen“ an der Wegekreuzung nordöstlich der Stadt; Kartenbild nach
+          Mejer 1651
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          referenzpunkt: null
+          beschreibung: „vor dem Husumer Norder-Thor“
+        text: Vor dem Norder Tor (GEB-0305), also außerhalb der Stadt bei der Osterende. Möglich ist,
+          dass Mejers Windmühle nordöstlich der Stadt (GEB-0294) diese Mühle ist; belegt ist das nicht.
+        belegstufe: wahrscheinlich
+        begruendung: Am Bild geprüft, aber Zustand 1752 (Regel 9).
+        quellen:
+        - id: Q0008
+          fundstelle: S. 63–64 (Scan 73–74)
+          aussage: '1752: „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (am
+            Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     bautyp:
       wert: null
       text: Antrieb (Wind, Wasser oder Pferd) und Gestalt sind nicht belegt.

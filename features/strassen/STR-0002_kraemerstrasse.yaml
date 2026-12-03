@@ -10,7 +10,8 @@ feature:
     existenz_stichjahr:
       wert: true
       text: 'Die Krämerstraße besteht im Stichjahr: Sie ist 1549 (Brand beider Seiten), 1585, Ende 1701,
-        1718 und 1756 genannt. Ende 1701 und 1718 stand bei Sturmfluten das Wasser bis in die Straße.'
+        1718 und 1756 genannt. Ende 1701 und 1718 stand bei Sturmfluten das Wasser bis in die Straße.
+        Pontoppidan nennt die Straße 1781 in der Quartierliste (4. Quartier „Kræmmergade (tilforn Vandgade)“).'
       belegstufe: gesichert
       begruendung: 'Am Bild geprüft sind die Belege von 1549 und 1585 (Q0006) sowie 1718 (Q0007) und 1756
         (Q0008). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die
@@ -19,7 +20,8 @@ feature:
         Sie stützt sich auf den heutigen Namen und auf die in den Quellen genannte Lage an Brücke und
         Schleuse (1549, 1585) und im Flutbereich des Hafens (1701, 1718, 1756). Die Gleichsetzung mit
         dem heutigen Straßenzug gleichen Namens ist eine eigene Schlussfolgerung und wird im Attribut
-        verlauf bewertet, nicht hier.'
+        verlauf bewertet, nicht hier. Q0012 (Bezugszeit 1757–1781) ist ein weiterer Beleg nach dem Stichjahr
+        und ändert die Stufe nicht.'
       quellen:
       - id: Q0006
         fundstelle: S. 52 f. (Scan 54/55)
@@ -40,9 +42,16 @@ feature:
         fundstelle: S. 310 (Scan 352)
         aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
           völlig unter Wasser gesetzet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -55,6 +64,43 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: 'Die Krämerstraße besteht im Stichjahr: Sie ist 1549 (Brand beider Seiten), 1585, Ende 1701,
+          1718 und 1756 genannt. Ende 1701 und 1718 stand bei Sturmfluten das Wasser bis in die Straße.'
+        belegstufe: gesichert
+        begruendung: 'Am Bild geprüft sind die Belege von 1549 und 1585 (Q0006) sowie 1718 (Q0007) und
+          1756 (Q0008). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit
+          ist die Kontinuität über das Stichjahr belegt (Regel 9). Der Beleg von Ende 1701 ist nur OCR,
+          am Bild zu prüfen. Dass die „Krämer-Strasse“ der Quellen dieses Feature ist, ist eine Schlussfolgerung:
+          Sie stützt sich auf den heutigen Namen und auf die in den Quellen genannte Lage an Brücke und
+          Schleuse (1549, 1585) und im Flutbereich des Hafens (1701, 1718, 1756). Die Gleichsetzung mit
+          dem heutigen Straßenzug gleichen Namens ist eine eigene Schlussfolgerung und wird im Attribut
+          verlauf bewertet, nicht hier.'
+        quellen:
+        - id: Q0006
+          fundstelle: S. 52 f. (Scan 54/55)
+          aussage: 'Brand 1549: beide Seiten der Krämerstraße brennen ab; „in der Krämer-Strasse langst
+            der Brücken“. „Die Krämerstrasse hat vormals die Waterstrasse … geheissen“'
+        - id: Q0006
+          fundstelle: S. 68 (Scan 70)
+          aussage: '1585: Verkauf der Stelle samt Bollwerk „vom Schleussen-Flügel ins Osten“; Fußnote
+            k (um 1750): die Häuser liegen „in der Kramerstrasse“'
+        - id: Q0007
+          fundstelle: S. 6 (Scan 14)
+          aussage: 'Ende 1701: Südwestwinde trieben das Salzwasser „dann und wann bis in die Kramer Strasse“
+            (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 68 (Scan 76)
+          aussage: '25. Febr. 1718: Wasser „biß zu Ende der Krämer-Strasse“'
+        - id: Q0008
+          fundstelle: S. 310 (Scan 352)
+          aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+            völlig unter Wasser gesetzet“'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Kramer Strasse
       text: „Kramer Strasse“ (Ende 1701), daneben „Krämer-Strasse“ (1718) und „Krämer Strasse“ (1756).

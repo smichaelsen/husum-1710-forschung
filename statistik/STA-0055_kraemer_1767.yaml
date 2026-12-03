@@ -1,0 +1,27 @@
+statistik:
+  id: STA-0055
+  merkmal: „Kræmmere“ (Krämer) um 1767
+  berufsgruppe: Krämer
+  wert: 16
+  einheit: betriebe
+  bezugsjahr: 1767
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Pontoppidan nennt die Zahl im Präsens („nu“); der Satz steht vor der Liste der Amtsmeister
+    von 1767, daher Bezugsjahr 1767 (Annahme; Druck 1781). Am Bild geprüft und für ihr Bezugsjahr direkt
+    belegt; tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für
+    das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0012
+    fundstelle: S. 787 (PDF 308)
+    aussage: „Her ere nu i Byen 32 Kiøb= og Handels=Mænd, 16 Kræmmere, samt 27 Bryggere og Brændeviinsbrændere“
+      (am Bild geprüft)
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: Bezugsjahr zwischen 1767 und 1781.
+  widersprueche: []
+  historie: []

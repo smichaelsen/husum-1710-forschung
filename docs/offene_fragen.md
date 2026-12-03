@@ -68,7 +68,7 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   `quellen/dateien/` (Entscheidung 2026-11-16, zusammen 51 MB). Weitere MDZ-Seiten
   werden nicht abgelegt (Entscheidung 2026-12-02); Fundstelle mit Scan-Nummer genügt.
 - Kirchenbücher (Nr. 6) sind bei Archion digitalisiert und kostenpflichtig (V-004).
-- **Q0012 Pontoppidan 1781 (registriert 2026-12-03)**, zur Einarbeitung bereit: 1767 etwa
+- **Q0012 Pontoppidan 1781 (registriert und eingearbeitet 2026-12-03)**: 1767 etwa
   735 Häuser, „alle opførte af Grundmuur“; 2640 Einwohner über 12 Jahre; Geborene, Tote,
   Getraute 1757–1767; Gewerbetreibende je Gewerbe; sechs Stadtquartiere mit Straßen;
   Rathaus 1601 mit Durchfahrt Markt–Schloss; Lateinschule (Bau um 1531) in der Ansicht
@@ -348,4 +348,26 @@ Eingetragen von claude-opus-5-5.
       „Verfall seit 1702“ (Haupt nach Vernon). Bei einem Wechsel des Stichjahrs umstellen.
 - [ ] **Q0009, Scan 113:** soll das unkolorierte, schärfere Exemplar Q0001 als Grundlage
       der Georeferenzierung ablösen? (Platte identisch, Versatz etwa x + 4000, y + 400.)
+
+## 8. Rückfragen aus Q0012 und Q0013 (2026-12-03)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Einwohnerzahl, Widerspruch:** Pontoppidan nennt für 1767 etwa 2640 Einwohner über
+      12 Jahre und 735 Häuser (STA-0048, STA-0049); 1769 sollen es 3384 Einwohner gewesen
+      sein (V-074, unregistriert). Panten (V-086, unregistriert) schätzt dagegen für das 16.
+      Jahrhundert 5000–6000 Einwohner nach dem Steuerregister von 1543 (1168 Wohnungen, die
+      Hälfte Keller und Buden, 609 Hausbesitzer) und meint, die Zahl sei in der frühen
+      Neuzeit in dieser Größenordnung geblieben. Soll V-086 registriert werden, damit der
+      Widerspruch in der Statistik stehen kann? Für eine Hochrechnung auf das Stichjahr
+      fehlt eine Zahl um 1700; Kandidaten sind die Steuerrolle 1710 (V-079) und die
+      Bürger-Schatzungen 1702 und 1713 (V-075).
+- [ ] **Klammerregel, neue Fälle:** STR-0001 Großstraße (1549/1651 und 1781) und STR-0017
+      Fischerstraße (1561 und 1752, beide am Bild) wären nach der bei STR-0002 bis STR-0008
+      angewandten Praxis `gesichert`. Sie stehen bis zur Entscheidung (Abschnitt 7) auf
+      `wahrscheinlich`.
+- [ ] **Massivbau:** Pontoppidan: 1767 „alle Husene opførte af Grundmuur“; Danckwerth 1652:
+      „viele grosse steinern Häuser“; Braun/Hogenberg um 1585: hell gefasste Giebelhäuser,
+      am Rand dunklere Bauten. Soll das Material der Haustypen danach angepasst werden
+      (Vorschlag zu `buergerhaus_giebel` in Abschnitt 7)?
 

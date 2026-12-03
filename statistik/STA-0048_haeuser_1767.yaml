@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0048
+  merkmal: Häuser der Stadt 1767
+  wert: 735
+  einheit: gebaeude
+  bezugsjahr: 1767
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: „omtrent 735“ Häuser im Jahr 1767, nach Pontoppidan „alle opførte af Grundmuur“ (alle gemauert).
+    Was als Haus gezählt ist (Buden, Keller, Hinterhäuser?), sagt die Quelle nicht. Am Bild geprüft und
+    für ihr Bezugsjahr direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens
+    wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich;
+    eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0012
+    fundstelle: S. 786 (PDF 307)
+    aussage: „dog ere alle Husene opførte af Grundmuur og udgiorde et Tal af omtrent 735, i Aaret 1767“
+      (am Bild geprüft)
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: „omtrent“ (ungefähr); Zählweise unbekannt.
+  widersprueche: []
+  historie: []

@@ -12,11 +12,13 @@ feature:
       text: 'Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends
         verschlossen, Schlüssel bei Magistratspersonen) belegt. Mit Namen erscheint das Zingel-Tor 1713:
         Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ feuern; im März 1713 wird „bey dem Zingel-Thor
-        eine Battarie angeleget“. 1718 wird Fleisch „ausserhalb dem Zingel“ verscharrt.'
+        eine Battarie angeleget“. 1718 wird Fleisch „ausserhalb dem Zingel“ verscharrt. 1781 grenzt Pontoppidan
+        das 4. Quartier „uden for Zingel-Porten“ ab.'
       belegstufe: wahrscheinlich
       begruendung: Tore allgemein sind für 1700 (nur OCR) und 1711 (am Bild geprüft) belegt. Das Zingel-Tor
         ist mit Namen erst 1713 belegt (am Bild geprüft), drei Jahre nach dem späteren Stichjahr-Kandidaten.
-        Dass es 1700 und 1710 schon stand, ist sehr plausibel, aber nicht direkt belegt.
+        Dass es 1700 und 1710 schon stand, ist sehr plausibel, aber nicht direkt belegt. Q0012 belegt
+        das Tor nach dem Stichjahr (1781) und ändert die Stufe nicht.
       quellen:
       - id: Q0006
         fundstelle: S. 146 (Scan 148)
@@ -39,11 +41,55 @@ feature:
       - id: Q0007
         fundstelle: S. 71 (Scan 79)
         aussage: '1718: verdorbenes Fleisch „ausserhalb dem Zingel“ verscharrt (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: 'Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends
+          verschlossen, Schlüssel bei Magistratspersonen) belegt. Mit Namen erscheint das Zingel-Tor 1713:
+          Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ feuern; im März 1713 wird „bey dem Zingel-Thor
+          eine Battarie angeleget“. 1718 wird Fleisch „ausserhalb dem Zingel“ verscharrt.'
+        belegstufe: wahrscheinlich
+        begruendung: Tore allgemein sind für 1700 (nur OCR) und 1711 (am Bild geprüft) belegt. Das Zingel-Tor
+          ist mit Namen erst 1713 belegt (am Bild geprüft), drei Jahre nach dem späteren Stichjahr-Kandidaten.
+          Dass es 1700 und 1710 schon stand, ist sehr plausibel, aber nicht direkt belegt.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 146 (Scan 148)
+          aussage: '1700: „Ein jeder Bürger muste in Person die Wachen bey den Thoren abwarten.“ (nur
+            OCR)'
+        - id: Q0007
+          fundstelle: S. 26 (Scan 34)
+          aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+            Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+            Magistrats-Personen überliefert“ (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 41 (Scan 49)
+          aussage: 'Jan.–Febr. 1713: Schweden beim „Zingel-Thor“ wollen „durch dasselbe“ auf die Russen
+            feuern; Gefecht „bey dem Rödemisser Siehl“; die Alliierten besetzen „jedes Thor mit 90 Mann“
+            (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 44 (Scan 52)
+          aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an
+            der Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“
+            (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 71 (Scan 79)
+          aussage: '1718: verdorbenes Fleisch „ausserhalb dem Zingel“ verscharrt (am Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     lage:
       wert:
         referenzpunkt: null

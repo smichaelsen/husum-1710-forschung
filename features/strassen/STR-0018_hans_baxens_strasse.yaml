@@ -1,0 +1,71 @@
+feature:
+  id: STR-0018
+  typ: strasse
+  name: Hans Baxens Straße
+  schema_version: 0.1
+  beschreibung: Straße mit Eckhaus zur Hohlen Gasse (1540), 1545 „Hans Marschers Strasse“, 1781 „Hans
+    Backsens Gade“ im 5. Quartier bei Hafen und Wasserreihe (Q0006, Q0012). Lage in der heutigen Stadt
+    nicht bestimmt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Straße ist 1540, 1545 und 1781 genannt und bestand vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Belege vor (1540 nur OCR; 1545 über die Fußnote, am Bild geprüft) und nach dem Stichjahr
+        (1781). Pontoppidan nennt selbst den Namen von 1545, die Identität ist also in der Quelle hergestellt.
+        Kein Beleg aus dem Stichjahr selbst; daher wahrscheinlich.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 51 (Scan 53); S. 53 (Scan 55), Fußnote
+        aussage: Brand 1540 ab dem Eckhaus der Hohlen Gasse zur „Hans Baxens Strasse“ (S. 51 nur OCR);
+          die Straße hieß 1545 „Hans Marschers Strasse“ (Fußnote, am Bild geprüft)
+      - &id001
+        id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Hans Baxens Strasse
+      text: 1540 „Hans Baxens Strasse“, 1545 „Hans Marschers Strasse“, 1781 dänisch „Hans Backsens Gade“.
+        Für das Stichjahr ist die Form von 1540 angesetzt, weil 1781 wieder dieser Name gilt.
+      belegstufe: wahrscheinlich
+      begruendung: Der Name ist vor und nach dem Stichjahr belegt, aber mit einem Wechsel 1545; dass um
+        1700 wieder der Name Baxen/Backsen galt, ist ein Schluss aus 1781. Schreibung nach Laß (1540),
+        nur OCR.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 51 (Scan 53); S. 53 (Scan 55), Fußnote
+        aussage: „Hans Baxens Strasse“ (1540, nur OCR), 1545 „Hans Marschers Strasse“
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien: null
+        beschreibung: stößt an die Hohle Gasse (Eckhaus 1540); 5. Quartier bei Hafen und Wasserreihe (1781)
+      text: Verlauf unbekannt; die Straße trifft auf die Hohle Gasse (STR-0005) und liegt nahe Hafen und
+        Wasserreihe.
+      belegstufe: wahrscheinlich
+      begruendung: Ecklage zur Hohlen Gasse nach Q0006 (1540, nur OCR), Zuordnung zum 5. Quartier nach
+        Q0012 (1781). Keine Geometrie (linien null).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 51 (Scan 53)
+        aussage: Brand 1540 ab dem Eckhaus der Hohlen Gasse zur „Hans Baxens Strasse“ (nur OCR)
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

@@ -57,17 +57,57 @@ feature:
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 eingearbeitet
     lage:
-      wert: null
-      text: Lage unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe ohne Quelle. Kraffts Kirchen- und Schulhistorie (1723) dürfte Auskunft
-        geben.
-      quellen: []
+      wert:
+        referenzpunkt: null
+        beschreibung: am Markt, im 4. Stadtquartier (Süderstraße, Krämerstraße, einige Häuser am Markt)
+      text: Pontoppidan zählt 1781 „begge Skolerne“ (die Lateinschule und die Freischule) zum 4. Quartier,
+        zu dem auch „nogle Huse ved Torvet“ gehören. Das Schulgebäude ist nach ihm dasselbe, das um 1531
+        errichtet wurde; also stand die Schule im Stichjahr an derselben Stelle. In der Ansicht (Tafel
+        bei S. 772) bezeichnet er mit „4. Latinsk Skole“ ein Haus zwischen Schloss und Kirche; die Tafel
+        ist aber nach Mejer 1651 gezeichnet, die Zuordnung stammt von Pontoppidan. Ein genauer Standort
+        ist nicht belegt.
+      belegstufe: wahrscheinlich
+      begruendung: Q0012 S. 774 (Quartierliste, am Bild geprüft) belegt die Lage 1781 im 4. Quartier;
+        S. 782 (am Bild geprüft) nennt das Gebäude von 1531, was zusammen mit Q0006 S. 95 (um 1531, am
+        Bild geprüft) Kontinuität des Gebäudes vom 16. Jahrhundert bis 1781 ergibt. Dass „begge Skolerne“
+        die Lateinschule einschließt, ist eine Deutung (Pontoppidan beschreibt S. 782 Lateinschule und
+        Freischule). Der Punkt innerhalb des Quartiers ist unbekannt (referenzpunkt null). Daher wahrscheinlich,
+        nicht gesichert.
+      quellen:
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      - id: Q0012
+        fundstelle: S. 782 (PDF 303)
+        aussage: „Den latinske Skoles Bygning blev opført ved Aaret 1531“ (am Bild geprüft)
+      - id: Q0012
+        fundstelle: Tafel „HUSUM“, Ansicht bei S. 772 (PDF 293), Ziffer 4 bei px x 1962, y 1062 (300 dpi)
+        aussage: '„4. Latinsk Skole“: Giebelhaus zwischen Schloss (3) und Kirche (1); Bildvorlage nach
+          Mejer 1651'
+      - id: Q0006
+        fundstelle: S. 95 (Scan 97)
+        aussage: „Circa 1531 wurde das hiesige Schul-Gebäude aufgeführet“ (am Bild geprüft)
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: Lage unbekannt.
+        belegstufe: erfunden
+        begruendung: Keine Angabe ohne Quelle. Kraffts Kirchen- und Schulhistorie (1723) dürfte Auskunft
+          geben.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
+      unsicherheit: Lage nur auf das 4. Quartier genau; Standort am Markt oder an der Süderstraße offen.
     bauzeit:
       wert:
         baujahr_circa: 1531

@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0053
+  merkmal: Schiffe und Schuten der Stadt um 1781
+  wert: 12
+  einheit: betriebe
+  bezugsjahr: 1781
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: „Nu ere her kun omtrent 12 Skibe og Skoyter i Byen“, die meisten fahren nach Nordstrand
+    und Pellworm. Bezugsjahr ist das Druckjahr; Pontoppidans Zahlen sonst meist für 1767. Einheit betriebe
+    als Notbehelf wie bei STA-0031. Am Bild geprüft und für ihr Bezugsjahr direkt belegt; tools/validate.py
+    lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr (Kandidaten
+    1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre
+    eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0012
+    fundstelle: S. 787 (PDF 308)
+    aussage: „Nu ere her kun omtrent 12 Skibe og Skoyter i Byen“ (am Bild geprüft)
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: „omtrent“; Bezugsjahr zwischen 1767 und 1781.
+  widersprueche: []
+  historie: []

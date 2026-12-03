@@ -1,0 +1,30 @@
+statistik:
+  id: STA-0073
+  merkmal: „Garvere“ (Gerber) ohne Amt 1767
+  berufsgruppe: Gerber
+  wert: 4
+  einheit: betriebe
+  bezugsjahr: 1767
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Gewerbetreibende ohne Zunft („som ey vare i noget Laug“), nach dem Zusammenhang ebenfalls
+    Stand 1767. Die übrigen Einwohner sind nach Pontoppidan „Høekere og Daglønnere“ (Höker und Tagelöhner);
+    ihre Zahl nennt er nicht. Am Bild geprüft und für ihr Bezugsjahr direkt belegt; tools/validate.py
+    lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr (Kandidaten
+    1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre
+    eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0012
+    fundstelle: S. 787–788 (PDF 308–309)
+    aussage: '„Herforuden fandtes i Staden, som ey vare i noget Laug“: Apothekere 3, Blikkenslager 1,
+      Bogbindere 4, Dreyere 4, Farver 1, Vognmænd 6, Garvere 4, Handskemagere 4, Hattemagere 2, Knapmagere
+      2, Kobbersmede 2, Maler 1, Muurmestere 4, Hiulmænd 9, Parykmagere 2, Sadelmagere 4, Slagtere 10,
+      Uhrmager 1, Kandestøbere 2, Tømmermestere 4 (am Bild geprüft)'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: Bezugsjahr aus dem Zusammenhang (1767) erschlossen.
+  widersprueche: []
+  historie: []

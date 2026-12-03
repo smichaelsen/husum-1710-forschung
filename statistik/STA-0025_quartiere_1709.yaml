@@ -15,7 +15,8 @@ statistik:
     wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich
     zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
     höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
-    nicht angestellt.'
+    nicht angestellt. 1781 nennt Pontoppidan ebenfalls sechs Quartiere mit ihren Straßen und ordnet sie
+    drei Bürgerkompanien zu (Q0012); das stützt die Kontinuität nach dem Stichjahr.'
   quellen:
   - id: Q0007
     fundstelle: S. 20 (Scan 28)
@@ -28,10 +29,54 @@ statistik:
   - id: Q0008
     fundstelle: S. „262“ (Scan 300)
     aussage: '1754: „Die in denen 6 Quartiren sonsten wohnende Bürger“ in 3 Kompanien Infanterie.'
+  - id: Q0012
+    fundstelle: S. 774 (PDF 295)
+    aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3. „Østerende
+      med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen til uden for
+      Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved Havnen, Vandrekken,
+      Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6. „nogle Huse ved Broen,
+      Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+  - id: Q0012
+    fundstelle: S. 788 (PDF 309)
+    aussage: 'Drei Bürgerkompanien: 1. Ratskompanie aus dem 1. und 6. Quartier, 2. Ratskompanie aus dem
+      4. und 5., Bürgerkompanie aus dem 2. und 3. Quartier (am Bild geprüft)'
   autor:
     typ: ki
-    name: claude-fable-5-2
+    name: claude-opus-5-5
   pruefstatus: ungeprueft
-  erfasst_am: '2026-11-16'
+  erfasst_am: '2026-12-03'
   widersprueche: []
-  historie: []
+  historie:
+  - wert: 6
+    belegstufe: wahrscheinlich
+    begruendung: 'Im Januar 1709 werden die Bürger „aus denen 6 Quartieren“ geladen. Dieselbe Zahl 1559
+      (Q0006: „das Mittelste, Osterste, Süderste und die Neustadt“, das „reiche Quartier“ und das „Westerste
+      Quartier“) und 1754 (Q0008: „in denen 6 Quartiren“). Die Kontinuität 1559–1709–1754 macht sechs
+      Quartiere für beide Stichjahr-Kandidaten sehr plausibel. Einheit: Das Schema kennt nur personen,
+      haushalte, betriebe, gebaeude, anteil; „anteil“ ist ein Notbehelf für Stadtviertel und der Projektleitung
+      als Schemafrage gemeldet. Die Zählung selbst ist am Bild geprüft und direkt belegt, für ihr Bezugsjahr
+      wäre sie gesichert. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr aber höchstens wahrscheinlich
+      zu; die Stufe ist deshalb herabgesetzt. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die
+      Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik
+      und ist hier nicht angestellt.'
+    quellen:
+    - id: Q0007
+      fundstelle: S. 20 (Scan 28)
+      aussage: 'Januar 1709: „alle und jede Bürger aus denen 6 Quartieren so nur 2 Mk. an einfacher Schatzung
+        erlegten“.'
+    - id: Q0006
+      fundstelle: S. 58–59 (Scan 60–61)
+      aussage: '1559: sechs Quartiere, nämlich „das Mittelste, Osterste, Süderste und die Neustadt“, das
+        „reiche Quartier“ und das „Westerste Quartier“.'
+    - id: Q0008
+      fundstelle: S. „262“ (Scan 300)
+      aussage: '1754: „Die in denen 6 Quartiren sonsten wohnende Bürger“ in 3 Kompanien Infanterie.'
+    autor:
+      typ: ki
+      name: claude-fable-5-2
+    erfasst_am: '2026-11-16'
+    ersetzt_am: '2026-12-03'
+    ersetzt_von:
+      typ: ki
+      name: claude-opus-5-5
+    grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet

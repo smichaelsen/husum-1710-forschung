@@ -9,7 +9,8 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 'Die Wasser-Reihe besteht im Stichjahr: genannt 1652 (Salzbude), 1724 und 1756.'
+      text: 'Die Wasser-Reihe besteht im Stichjahr: genannt 1652 (Salzbude), 1724 und 1756. Pontoppidan
+        nennt die Straße 1781 in der Quartierliste (5. Quartier „Vandrekken“).'
       belegstufe: gesichert
       begruendung: Der Name ist 1652 (Q0006) und 1756 (Q0008) am Bild geprüft belegt, dazwischen 1724
         (nur OCR, am Bild zu prüfen). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
@@ -17,7 +18,8 @@ feature:
         es im Stichjahr eine Häuserreihe bzw. Straße dieses Namens gab; das Feature hat keine Geometrie.
         Für die Lage am Hafen spricht, dass die Wasser-Reihe 1756 zusammen mit der Krämerstraße und der
         Gasse bei der Brücke überflutet wurde. Die Gleichsetzung mit dem heutigen Straßenzug gleichen
-        Namens ist eine eigene Schlussfolgerung und wird im Attribut verlauf bewertet, nicht hier.
+        Namens ist eine eigene Schlussfolgerung und wird im Attribut verlauf bewertet, nicht hier. Q0012
+        (Bezugszeit 1757–1781) ist ein weiterer Beleg nach dem Stichjahr und ändert die Stufe nicht.
       quellen:
       - id: Q0006
         fundstelle: S. 115 (Scan 117), Fußnote
@@ -29,9 +31,16 @@ feature:
         fundstelle: S. 310 (Scan 352)
         aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
           völlig unter Wasser gesetzet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -44,6 +53,32 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: 'Die Wasser-Reihe besteht im Stichjahr: genannt 1652 (Salzbude), 1724 und 1756.'
+        belegstufe: gesichert
+        begruendung: Der Name ist 1652 (Q0006) und 1756 (Q0008) am Bild geprüft belegt, dazwischen 1724
+          (nur OCR, am Bild zu prüfen). Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild
+          geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Behauptet ist nur, dass
+          es im Stichjahr eine Häuserreihe bzw. Straße dieses Namens gab; das Feature hat keine Geometrie.
+          Für die Lage am Hafen spricht, dass die Wasser-Reihe 1756 zusammen mit der Krämerstraße und
+          der Gasse bei der Brücke überflutet wurde. Die Gleichsetzung mit dem heutigen Straßenzug gleichen
+          Namens ist eine eigene Schlussfolgerung und wird im Attribut verlauf bewertet, nicht hier.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 115 (Scan 117), Fußnote
+          aussage: '6. April 1652: „die Salz-Bude in der Wasser-Reihe“ brennt ab, Schaden 10000 Rthlr.'
+        - id: Q0007
+          fundstelle: S. 87 (Scan 95)
+          aussage: '2. Juni 1724: Brand „in der Wasser-Reihe“, bald gelöscht (nur OCR)'
+        - id: Q0008
+          fundstelle: S. 310 (Scan 352)
+          aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
+            völlig unter Wasser gesetzet“'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Wasser-Reihe
       text: „Wasser-Reihe“ (1652, 1724, 1756).

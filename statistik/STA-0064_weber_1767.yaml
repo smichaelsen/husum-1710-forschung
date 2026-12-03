@@ -1,0 +1,27 @@
+statistik:
+  id: STA-0064
+  merkmal: Amtsmeister im „Væverlavet“ (Weber) 1767
+  berufsgruppe: Weber
+  wert: 10
+  einheit: betriebe
+  bezugsjahr: 1767
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Zahl der Amtsmeister des Amtes (der Zunft) 1767; Gesellen und Lehrlinge sind nicht gezählt.
+    Am Bild geprüft und für ihr Bezugsjahr direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich
+    Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.
+  quellen:
+  - id: Q0012
+    fundstelle: S. 787 (PDF 308)
+    aussage: '„Af Amtsmestere fandtes 1767 i“: Bagerlavet 15, Bødkerlavet 12, Smedelavet 12, Skræderlavet
+      22, Skomagerlavet 43, Glarmesterlavet 3, Snedkerlavet 9, Væverlavet 10, Rebslagerlavet 4, Barbeerlavet
+      7 (am Bild geprüft)'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  widersprueche: []
+  historie: []

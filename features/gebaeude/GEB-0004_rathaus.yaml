@@ -220,12 +220,13 @@ feature:
         vorhanden: true
         verbindung: vom Markt nach dem Schloss
         form: Schwibbogen
-      text: 1593 machte der Herzog zur Auflage, unter dem Rathaus „einen freyen grosen Fahr-Weg vom Marckte
+      text: '1593 machte der Herzog zur Auflage, unter dem Rathaus „einen freyen grosen Fahr-Weg vom Marckte
         nach dem Schlosse“ zu lassen. 1722 empfangen Bürgermeister und Rat den Präsidenten „unter dem
-        Rathhause bey dem Schwiebogen“. Breite und Höhe der Durchfahrt sind nicht belegt.
+        Rathhause bey dem Schwiebogen“. Breite und Höhe der Durchfahrt sind nicht belegt. Pontoppidan
+        bestätigt 1781: „derunder gaaer en stor Kiørevey fra Torvet op til Slottet“.'
       belegstufe: gesichert
       begruendung: Auflage 1593 und Schwibbogen 1722 sind am Bild geprüft und klammern mit dem Bau von
-        1601 beide Stichjahr-Kandidaten ein (Regel 9).
+        1601 beide Stichjahr-Kandidaten ein (Regel 9). Q0012 ist ein weiterer Beleg nach dem Stichjahr.
       quellen:
       - id: Q0006
         fundstelle: S. 72 (Scan 74)
@@ -237,11 +238,41 @@ feature:
         fundstelle: S. 85 (Scan 93)
         aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten
           „unter dem Rathhause bey dem Schwiebogen“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 785 (PDF 306)
+        aussage: Rathaus 1601 „paa et af Hertugen dertil skienket Sted, kaldet zum Engel“; „derunder gaaer
+          en stor Kiørevey fra Torvet op til Slottet“ (am Bild geprüft)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          vorhanden: true
+          verbindung: vom Markt nach dem Schloss
+          form: Schwibbogen
+        text: 1593 machte der Herzog zur Auflage, unter dem Rathaus „einen freyen grosen Fahr-Weg vom
+          Marckte nach dem Schlosse“ zu lassen. 1722 empfangen Bürgermeister und Rat den Präsidenten „unter
+          dem Rathhause bey dem Schwiebogen“. Breite und Höhe der Durchfahrt sind nicht belegt.
+        belegstufe: gesichert
+        begruendung: Auflage 1593 und Schwibbogen 1722 sind am Bild geprüft und klammern mit dem Bau von
+          1601 beide Stichjahr-Kandidaten ein (Regel 9).
+        quellen:
+        - id: Q0006
+          fundstelle: S. 72 (Scan 74)
+          aussage: '29. Juli 1593: Der Herzog gibt den Husumern „die zu dem Ende erkaufte Stelle am Marckt
+            (auf welcher vormals ein Wirths-Hauß, der Engel genant, gestanden …)“, damit sie „alda ein
+            Rath-Hauß aufbauen, darunter einen freyen grosen Fahr-Weg vom Marckte nach dem Schlosse aber
+            lassen solten“; die Gemeinde kauft das nahe Haus eines Reifschlägers dazu (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 85 (Scan 93)
+          aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten
+            „unter dem Rathhause bey dem Schwiebogen“ (am Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     nebenbogen:
       wert:
         vorhanden: true
@@ -285,20 +316,65 @@ feature:
         gesamtsumme: null
       text: Posten der Kämmereirechnung von Eler Lovedanz 1601. Dazu kommen Material aus den Jahren 1593
         und 1594 und eine Gesamtsumme, die in der OCR unleserlich und am Bild nachzulesen sind (daher
-        null). „Mk“ steht für das Zeichen der Mark lübisch.
+        null). „Mk“ steht für das Zeichen der Mark lübisch. Pontoppidan nennt als Kosten des Baus von
+        1601 „8836 Mark 9 Schilling 5 Pfennig“. Die Summe der oben stehenden Posten ergibt 6662 Mk 1 ß
+        5 ₰ (Rechnung der KI, 1 Mk = 16 ß, 1 ß = 12 ₰); der Unterschied kann auf das Material von 1593/1594
+        entfallen. Die gesamtsumme bleibt null, bis die Summe bei Laß am Bild gelesen ist.
       belegstufe: gesichert
       begruendung: Einzelposten am Bild geprüft; es sind Angaben zum Bau von 1601, der im Stichjahr steht.
+        Die Gesamtsumme nach Pontoppidan (1781, Sekundärangabe) ist nicht als Wert übernommen, damit die
+        Stufe gesichert für die Einzelposten gilt.
       quellen:
       - id: Q0006
         fundstelle: S. 74 (Scan 76), Fußnote a
         aussage: 'Kämmereirechnung 1601: Arbeitsleute 1523 Mk 11 ß; Bretter und Holz 829 Mk 5 ß 9 ₰; Mauersteine
           1335 Mk 11 ß 6 ₰; gehauene Steine 149 Mk 6 ß; Pfannen und Ziegeln 319 Mk 14 ß 8 ₰; Kalk 1016
           Mk 10 ß 6 ₰; Eichenbretter 308 Mk 7 ß; außerordentliche Ausgaben 1178 Mk 15 ß (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 785 (PDF 306)
+        aussage: Bau 16. April bis 30. Oktober 1601, Kosten 8836 Mark 9 Schilling 5 Pfennig (am Bild geprüft)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          posten:
+          - posten: Arbeitsleute
+            betrag: 1523 Mk 11 ß
+          - posten: Bretter und Holz
+            betrag: 829 Mk 5 ß 9 ₰
+          - posten: Mauersteine
+            betrag: 1335 Mk 11 ß 6 ₰
+          - posten: gehauene Steine
+            betrag: 149 Mk 6 ß
+          - posten: Pfannen und Ziegeln
+            betrag: 319 Mk 14 ß 8 ₰
+          - posten: Kalk
+            betrag: 1016 Mk 10 ß 6 ₰
+          - posten: Eichenbretter
+            betrag: 308 Mk 7 ß
+          - posten: außerordentliche Ausgaben
+            betrag: 1178 Mk 15 ß
+          gesamtsumme: null
+        text: Posten der Kämmereirechnung von Eler Lovedanz 1601. Dazu kommen Material aus den Jahren
+          1593 und 1594 und eine Gesamtsumme, die in der OCR unleserlich und am Bild nachzulesen sind
+          (daher null). „Mk“ steht für das Zeichen der Mark lübisch.
+        belegstufe: gesichert
+        begruendung: Einzelposten am Bild geprüft; es sind Angaben zum Bau von 1601, der im Stichjahr
+          steht.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 74 (Scan 76), Fußnote a
+          aussage: 'Kämmereirechnung 1601: Arbeitsleute 1523 Mk 11 ß; Bretter und Holz 829 Mk 5 ß 9 ₰;
+            Mauersteine 1335 Mk 11 ß 6 ₰; gehauene Steine 149 Mk 6 ß; Pfannen und Ziegeln 319 Mk 14 ß
+            8 ₰; Kalk 1016 Mk 10 ß 6 ₰; Eichenbretter 308 Mk 7 ß; außerordentliche Ausgaben 1178 Mk 15
+            ß (am Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     nutzung:
       wert: Sitz von Bürgermeister und Rat; Versammlungs- und Wahlort der Bürgerschaft
       text: Auf dem Rathaus tagt der Rat (1661 Huldigung des Magistrats „auf dem Rathhause“; 1664 „oberste

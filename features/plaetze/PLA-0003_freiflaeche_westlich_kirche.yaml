@@ -4,7 +4,8 @@ feature:
   name: Freifläche westlich der Kirche
   schema_version: 0.1
   beschreibung: Unbebaute Fläche zwischen der Kirche und dem Häuserblock westlich davon, nach Q0001 (1651).
-    Mejer beschriftet sie nicht; ob sie der Markt ist (PLA-0001), ist offen.
+    Mejer beschriftet sie nicht. Pontoppidan (Q0012, Legende „2. Torvet“) bezeichnet die Fläche westlich
+    der Kirche als Markt; Verhältnis zu PLA-0001 siehe Attribut nutzung.
   attribute:
     existenz_stichjahr:
       wert: true
@@ -49,3 +50,23 @@ feature:
       widersprueche: []
       historie: []
       unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
+    nutzung:
+      wert: Markt (Teil des Marktplatzes westlich der Kirche)
+      text: Pontoppidans Grundplan setzt „2. Torvet“ (Markt) westlich der Kirche, an diese Fläche. Damit
+        ist sie vermutlich Teil des Marktes (PLA-0001); ob PLA-0001 und PLA-0003 dieselbe Fläche meinen,
+        ist offen.
+      belegstufe: wahrscheinlich
+      begruendung: Zuordnung nach der Legende von Q0012 (1781, eigene Angabe Pontoppidans auf einem Kartenbild
+        nach Mejer). Die Lage des Marktes bei der Kirche ist auch durch PLA-0001 (1588, 1593) belegt.
+        Bezugszeit nach dem Stichjahr, daher höchstens wahrscheinlich.
+      quellen:
+      - id: Q0012
+        fundstelle: Tafel „HUSUM“, Grundplan bei S. 772 (PDF 292), Ziffer 2 bei px x 1275, y 1400 (300
+          dpi)
+        aussage: Legende „2. Torvet“ westlich der Kirche („1. Kirken“, Kreuz im Kirchhof bei x 1359, y
+          1419); Rathaus „3. Raadhuset“ an der Nordseite (x 1290, y 1315)
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

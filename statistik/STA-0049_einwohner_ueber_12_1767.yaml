@@ -1,0 +1,29 @@
+statistik:
+  id: STA-0049
+  merkmal: Einwohner über 12 Jahre 1767
+  wert: 2640
+  einheit: personen
+  bezugsjahr: 1767
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: '„omtrent 2640 Mennesker over 12 Aar“ im Jahr 1767. Kinder unter 12 Jahren sind nicht enthalten;
+    die Gesamtzahl liegt höher. Die moderne Abschrift auf chr4.dk liest falsch 2540. Unregistrierte Hinweise:
+    1769 3384 Einwohner (Nordfriesland-Lexikon, V-074) und eine Schätzung von 5000–6000 Einwohnern für
+    das 16. Jahrhundert, angeblich bis in die frühe Neuzeit gleichbleibend (Panten, V-086); beide stehen
+    nicht im Register und sind hier nicht als Quelle verwendet (Widerspruch siehe docs/offene_fragen.md).
+    Am Bild geprüft und für ihr Bezugsjahr direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich
+    Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.'
+  quellen:
+  - id: Q0012
+    fundstelle: S. 786 (PDF 307)
+    aussage: „I Aaret 1767 vare her omtrent 2640 Mennesker over 12 Aar“ (am Bild geprüft)
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: „omtrent“ (ungefähr); ohne Kinder unter 12 Jahren.
+  widersprueche: []
+  historie: []

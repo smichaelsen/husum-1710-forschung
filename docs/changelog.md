@@ -3,6 +3,43 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 (Q0012);
+Bildvergleich der Tafeln mit Mejer siehe Exzerpt (freie Neuzeichnungen, kein unabhängiger
+Beleg für das Stadtbild).
+
+- **Statistik, neu STA-0048 bis STA-0086:** Häuser 1767 (735, „alle opførte af
+  Grundmuur“), Einwohner über 12 Jahre 1767 (2640), Geborene, Gestorbene und getraute
+  Paare 1757 (volle Reihe 1757–1767 in der Begründung), Schiffe um 1781 (12), Kaufleute
+  (32), Krämer (16), Brauer und Branntweinbrenner (27), Amtsmeister von zehn Ämtern und
+  20 Gewerbe ohne Amt, Stand 1767. Alle `wahrscheinlich` (Bezugsjahr ≠ Stichjahr), keine
+  Hochrechnung. STA-0025 (sechs Quartiere), STA-0031 (Schiffe nach 1634) und STA-0046
+  (Einwohner 1372) um Q0012 ergänzt.
+- **GEB-0005 Lateinschule:** `lage` von `erfunden` (null) auf `wahrscheinlich`: im 4.
+  Quartier am Markt (1781), Gebäude von 1531 bis 1781 dasselbe; Punkt weiter unbekannt.
+- **Straßen:** Quartierliste S. 774 als Beleg nach dem Stichjahr bei STR-0001 bis STR-0006,
+  STR-0008, STR-0009 und GEB-0308 (Zingel-Tor); keine Stufe geändert. Neu ohne Geometrie:
+  STR-0017 Fischerstraße und STR-0018 Hans Baxens Straße (`wahrscheinlich`, Belege 1540/1561
+  und 1752/1781), STR-0019 Lange Harmens Gasse (`historisch_erfunden`, nur 1781).
+- **PLA-0003:** neues Attribut `nutzung`: Fläche westlich der Kirche ist der Markt
+  („2. Torvet“). **GEB-0004:** Durchfahrt und Baukosten (8836 Mk 9 ß 5 ₰ nach Pontoppidan,
+  Summe der Posten bei Laß 6662 Mk 1 ß 5 ₰; gesamtsumme bleibt null). **GEB-0312
+  Borkmühle:** „10. Bark-Møllen“ nordöstlich der Stadt.
+- STR-0001 und STR-0017 wären bei Anerkennung der Klammerregel (Belege vor und nach dem
+  Stichjahr) `gesichert`; siehe `docs/offene_fragen.md`, Abschnitt 7.
+
+Belegstufen (`report.py --vergleich a857220`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 265 (8 %) | 265 (8 %) | +0 |
+| `wahrscheinlich` | 459 (13 %) | 507 (15 %) | +48 |
+| `historisch_erfunden` | 749 (22 %) | 750 (22 %) | +1 |
+| `erfunden` | 1945 (57 %) | 1945 (56 %) | +0 |
+| **gesamt** | 3418 | 3467 | +49 |
+| gewichtet | 0,24 | 0,24 | +0,01 |
+
 ## 2026-11-17 – Q0009 bis Q0011 registriert und eingearbeitet
 
 Autoren: claude-fable-5-2 (Registrierung, Beginn der Exzerpte), claude-opus-5-5

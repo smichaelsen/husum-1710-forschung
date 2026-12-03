@@ -1,0 +1,77 @@
+feature:
+  id: STR-0017
+  typ: strasse
+  name: Fischerstraße
+  schema_version: 0.1
+  beschreibung: Straße in der Westerende mit Ausgang zum Porrenkoog (1561). 1752 stehen dort drei Wohnungen
+    auf Arlewatter Grund und das Jouersche Haus (Q0008); 1781 im 6. Quartier (Q0012). Lage in der heutigen
+    Stadt nicht bestimmt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Fischerstraße ist 1561, 1752 und 1781 genannt und bestand vermutlich auch im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Belege vor (1561, am Bild geprüft) und nach dem Stichjahr (1752 am Bild geprüft; 1781).
+        Kein Beleg aus dem Stichjahr selbst; ob die Klammer für 'gesichert' reicht, ist eine offene Grundsatzfrage
+        (docs/offene_fragen.md, Abschnitt 7). Daher wahrscheinlich.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 61 f. (Scan 63/64)
+        aussage: '1561: Wester-Ziegelhof „in der Wester-Ende zu Ausgang der Fischer- König- oder Pracher-Strasse,
+          nahe am Porrenkoog“ (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 65, Fußnote (Scan 75)
+        aussage: '1752: „In der Fischer-Strasse zu Husum sind 3 Wohnungen verhanden, welche nach Arlewatt
+          gehören“ (am Bild geprüft)'
+      - &id001
+        id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Fischer-Strasse
+      text: 1561 „Fischer- König- oder Pracher-Strasse“, 1752 „Fischer-Strasse“, 1781 dänisch „Fisker-Gaden“.
+        Für das Stichjahr ist die Form von 1752 angesetzt.
+      belegstufe: wahrscheinlich
+      begruendung: Name vor und nach dem Stichjahr am Bild belegt; 1561 noch mit zwei weiteren Namen.
+        Welcher Name um 1700/1710 üblich war, ist nicht direkt belegt; die Form von 1752 liegt am nächsten.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 61 f. (Scan 63/64)
+        aussage: '1561: „Fischer- König- oder Pracher-Strasse“ (am Bild geprüft)'
+      - id: Q0008
+        fundstelle: S. 65, Fußnote (Scan 75)
+        aussage: '1752: „In der Fischer-Strasse zu Husum“ (am Bild geprüft)'
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    verlauf:
+      wert:
+        linien: null
+        beschreibung: in der Westerende, Ausgang zum Porrenkoog (1561); 6. Quartier (1781)
+      text: Nur die Lage im Westen der Stadt mit Ausgang zum Porrenkoog ist belegt; der Verlauf ist unbekannt.
+      belegstufe: wahrscheinlich
+      begruendung: Die Beschreibung stützt sich auf Q0006 (1561, am Bild geprüft) und Q0012 (1781). Eine
+        Geometrie fehlt (linien null); eine Gleichsetzung mit einer heutigen Straße ist nicht belegt.
+      quellen:
+      - id: Q0006
+        fundstelle: S. 61 f. (Scan 63/64)
+        aussage: '1561: „in der Wester-Ende zu Ausgang der Fischer- König- oder Pracher-Strasse, nahe
+          am Porrenkoog“'
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

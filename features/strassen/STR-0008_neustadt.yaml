@@ -11,14 +11,16 @@ feature:
     existenz_stichjahr:
       wert: true
       text: 'Die Neustadt besteht im Stichjahr als bebauter Straßenzug westlich von Schloss und Schlossgarten:
-        1526 dem Flecken einverleibt, genannt 1594, 1606, 1651 (Q0001), 1713 (Durchzug) und 1753.'
+        1526 dem Flecken einverleibt, genannt 1594, 1606, 1651 (Q0001), 1713 (Durchzug) und 1753. Pontoppidan
+        nennt die Straße 1781 in der Quartierliste (6. Quartier „Nyestaden“).'
       belegstufe: gesichert
       begruendung: Am Bild geprüft sind die Belege von 1594 und 1606 (Q0006), Kraffts Angabe zu 1572 (Q0005),
         1713 (Q0007) und 1753 (Q0008); Q0001 beschriftet 1651 die Häuserzeile westlich des Schlosses.
         Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist die Kontinuität
         über das Stichjahr belegt (Regel 9). Der Beleg von 1526 ist nur OCR, am Bild zu prüfen. Die Lage
         westlich des Schlossgartens ergibt sich aus Q0001 und aus den angrenzenden Gärten (1753), nicht
-        nur aus dem heutigen Namen.
+        nur aus dem heutigen Namen. Q0012 (Bezugszeit 1757–1781) ist ein weiterer Beleg nach dem Stichjahr
+        und ändert die Stufe nicht.
       quellen:
       - id: Q0006
         fundstelle: S. 42 (Scan 44)
@@ -43,9 +45,16 @@ feature:
         fundstelle: S. 265 (Scan 293)
         aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen,
           mithin von dem Neustätter Thor bis an des Autoris dieser Samlung Haus“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -58,6 +67,46 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: 'Die Neustadt besteht im Stichjahr als bebauter Straßenzug westlich von Schloss und Schlossgarten:
+          1526 dem Flecken einverleibt, genannt 1594, 1606, 1651 (Q0001), 1713 (Durchzug) und 1753.'
+        belegstufe: gesichert
+        begruendung: Am Bild geprüft sind die Belege von 1594 und 1606 (Q0006), Kraffts Angabe zu 1572
+          (Q0005), 1713 (Q0007) und 1753 (Q0008); Q0001 beschriftet 1651 die Häuserzeile westlich des
+          Schlosses. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit ist
+          die Kontinuität über das Stichjahr belegt (Regel 9). Der Beleg von 1526 ist nur OCR, am Bild
+          zu prüfen. Die Lage westlich des Schlossgartens ergibt sich aus Q0001 und aus den angrenzenden
+          Gärten (1753), nicht nur aus dem heutigen Namen.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 42 (Scan 44)
+          aussage: '1526: die „Neu-Stadt bey dem Grauen-Kloster“ wird dem Flecken einverleibt (nur OCR)'
+        - id: Q0006
+          fundstelle: S. 72 (Scan 74)
+          aussage: '1594: Schmied Hans Pauelsen „auf der Neustadt … auf der südersten Seite des Sothes“;
+            die „Sothseule“ darf nicht verrückt werden'
+        - id: Q0006
+          fundstelle: S. 80 (Scan 82)
+          aussage: '1606: Hoyersches Freihaus mit „14 Buden auf der Neustadt mit Hof und Garten“'
+        - id: Q0001
+          fundstelle: Grundriss, Beschriftung bei Pixel x 430–585, y 755–790
+          aussage: Beschriftung „Nweſtadt“ (Lesung unsicher) westlich des Schlossbezirks
+        - id: Q0005
+          fundstelle: S. 293 (Scan 329)
+          aussage: 1572 werden die Gebeine vom Klosterkirchhof „an einen andern Ort auf der Neustadt“
+            gebracht
+        - id: Q0007
+          fundstelle: S. 46 (Scan 54)
+          aussage: '21. Mai 1713: die zweite Brigade der Gefangenen wird „die Neustadt hindurch geführet“'
+        - id: Q0008
+          fundstelle: S. 265 (Scan 293)
+          aussage: '1753: „die Bürger auf der Neustatt, deren Gärten an den Herrschaftlichen Garten stossen,
+            mithin von dem Neustätter Thor bis an des Autoris dieser Samlung Haus“'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Neustadt
       text: „Neustadt“ (1594, 1606, 1713), „Nweſtadt“ (Q0001, 1651, Lesung unsicher), „Neustatt“ (1753);

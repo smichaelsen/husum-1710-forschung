@@ -9,14 +9,17 @@ feature:
     existenz_stichjahr:
       wert: true
       text: Die Straße westlich der Kirche besteht 1651 (Q0001). Eine „grosse Strasse“ nennt Laß für 1549
-        und 1642; aus der Zeit nach 1700 gibt es in Q0006–Q0008 keinen Beleg mit diesem Namen.
+        und 1642; aus der Zeit nach 1700 gibt es in Q0006–Q0008 keinen Beleg mit diesem Namen. Pontoppidan
+        nennt die Straße 1781 in der Quartierliste (1. Quartier „den store Gade med Raadhuset“).
       belegstufe: wahrscheinlich
       begruendung: 'Q0001 zeigt den Zustand 1651. Q0006 nennt die „grosse Strasse“ zu 1549 (am Bild geprüft)
-        und 1642 (nur OCR, am Bild zu prüfen). Ein Beleg nach dem Stichjahr fehlt, die Kontinuität ist
-        also nicht belegt: höchstens wahrscheinlich (Regel 9). Dass die „grosse Strasse“ dieses Feature
-        ist, ist eine Schlussfolgerung: Sie stützt sich auf den heutigen Namen Großstraße und darauf,
-        dass der Brand 1549 an ihrer Südseite „biß an die Kley-Kuhle“ lief, die Straße also von der Stadtmitte
-        nach Westen zum Hafen hin führte.'
+        und 1642 (nur OCR, am Bild zu prüfen). Nach dem Stichjahr belegt erst Pontoppidan 1781 die Straße
+        (Q0012, am Bild geprüft). Dass die „grosse Strasse“ dieses Feature ist, ist eine Schlussfolgerung:
+        Sie stützt sich auf den heutigen Namen Großstraße und darauf, dass der Brand 1549 an ihrer Südseite
+        „biß an die Kley-Kuhle“ lief, die Straße also von der Stadtmitte nach Westen zum Hafen hin führte.
+        Belege liegen damit vor und nach dem Stichjahr; ob eine solche Klammer für gesichert genügt, ist
+        eine offene Grundsatzfrage (docs/offene_fragen.md, Abschnitt 7). Bei anderen Straßen (z. B. STR-0002)
+        wurde sie so angewandt; hier bleibt es vorerst bei wahrscheinlich.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Straßenband von Pixel (300, 1090) über die Kreuzung (686, 1086) bis zum
@@ -29,9 +32,16 @@ feature:
       - id: Q0006
         fundstelle: S. 110 (Scan 112)
         aussage: '1642: Danckwarths Haus „in der grossen Straße“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+          „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+          til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
+          Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
+          „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -63,6 +73,33 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
+      - wert: true
+        text: Die Straße westlich der Kirche besteht 1651 (Q0001). Eine „grosse Strasse“ nennt Laß für
+          1549 und 1642; aus der Zeit nach 1700 gibt es in Q0006–Q0008 keinen Beleg mit diesem Namen.
+        belegstufe: wahrscheinlich
+        begruendung: 'Q0001 zeigt den Zustand 1651. Q0006 nennt die „grosse Strasse“ zu 1549 (am Bild
+          geprüft) und 1642 (nur OCR, am Bild zu prüfen). Ein Beleg nach dem Stichjahr fehlt, die Kontinuität
+          ist also nicht belegt: höchstens wahrscheinlich (Regel 9). Dass die „grosse Strasse“ dieses
+          Feature ist, ist eine Schlussfolgerung: Sie stützt sich auf den heutigen Namen Großstraße und
+          darauf, dass der Brand 1549 an ihrer Südseite „biß an die Kley-Kuhle“ lief, die Straße also
+          von der Stadtmitte nach Westen zum Hafen hin führte.'
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Straßenband von Pixel (300, 1090) über die Kreuzung (686, 1086) bis zum
+            Kirchplatz (900, 1090)
+          aussage: beidseitig bebaute, unbeschriftete Straße westlich der Kirche
+        - id: Q0006
+          fundstelle: S. 52 f. (Scan 54/55)
+          aussage: 'Brand 1549 (Sonntag Jubilate): beide Seiten der Krämerstraße und die Südseite der
+            „grossen Strasse“ „biß an die Kley-Kuhle“ brennen ab'
+        - id: Q0006
+          fundstelle: S. 110 (Scan 112)
+          aussage: '1642: Danckwarths Haus „in der grossen Straße“ (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: grosse Strasse
       text: „grosse Strasse“ (Laß zu 1549), „in der grossen Straße“ (1642). Heute Großstraße.

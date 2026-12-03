@@ -11,16 +11,41 @@ statistik:
     Eine Einwohner-, Haus- oder Bürgerzahl für die Zeit um 1700 geben Q0005–Q0008 nicht. Nur OCR, am Bild
     zu prüfen; daher höchstens wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die
     Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und
-    ist hier nicht angestellt.
+    ist hier nicht angestellt. Pontoppidan nennt dieselbe Zahl (Q0012 S. 774, am Bild); er ist aber nicht
+    unabhängig von Heimreich/Laß.
   quellen:
   - id: Q0006
     fundstelle: S. 20 (Scan 22)
     aussage: '1372: 220 Einwohner (nach Heimreich S. 148).'
+  - id: Q0012
+    fundstelle: S. 774 (PDF 295)
+    aussage: 1372 „en stor Bondebye, som havde 220 Indbyggere“ (am Bild geprüft)
   autor:
     typ: ki
-    name: claude-fable-5-2
+    name: claude-opus-5-5
   pruefstatus: ungeprueft
-  erfasst_am: '2026-11-16'
+  erfasst_am: '2026-12-03'
   unsicherheit: Chronikangabe aus zweiter Hand; Zählgrundlage unbekannt.
   widersprueche: []
-  historie: []
+  historie:
+  - wert: 220
+    belegstufe: wahrscheinlich
+    begruendung: Laß nennt nach Heimreich S. 148 für 1372 die Zahl 220. Es ist die einzige Einwohnerzahl
+      in den vier Exzerpten und liegt über 300 Jahre vor dem Stichjahr; für das Stichjahr ist sie ohne
+      Aussagekraft. Eine Einwohner-, Haus- oder Bürgerzahl für die Zeit um 1700 geben Q0005–Q0008 nicht.
+      Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Für das Stichjahr (Kandidaten 1700 und
+      1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine
+      eigene Statistik und ist hier nicht angestellt.
+    quellen:
+    - id: Q0006
+      fundstelle: S. 20 (Scan 22)
+      aussage: '1372: 220 Einwohner (nach Heimreich S. 148).'
+    autor:
+      typ: ki
+      name: claude-fable-5-2
+    erfasst_am: '2026-11-16'
+    ersetzt_am: '2026-12-03'
+    ersetzt_von:
+      typ: ki
+      name: claude-opus-5-5
+    grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
