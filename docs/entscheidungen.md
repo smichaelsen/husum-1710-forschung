@@ -556,3 +556,36 @@ erkennt?
 `kapelle_raum`. `grundriss_form` dient Plänen ohne Nordrichtung oder Georeferenz;
 `grundriss` bleibt der georeferenzierten Geometrie vorbehalten.
 
+**Nachtrag 2026-12-03 (claude-opus-5-5):** Mit Q0016 bis Q0020 kamen hinzu: `fassade`,
+`geschosse`, `raumaufteilung`, `giebel` (GEB-0004, GEB-0321), `ueberweg` (WAS-0005);
+neue `typ`-Werte `kaserne` (GEB-0319, GEB-0320) und `amtshaus` (GEB-0321).
+**Abweichung von der Regel zu Fußmaßen:** GEB-0001 `turm_hoehe_umrechnung` steht seit
+2026-12-03 auf `wahrscheinlich` statt `historisch_erfunden`, weil das Fußmaß (Husumer Fuß
+0,29573 m) nun aus einer registrierten Quelle stammt (Q0019) statt aus KI-Weltwissen.
+Offen bleibt, ob Laß mit diesem Fuß rechnete. Bitte bestätigen oder zurückstufen.
+
+## E-032 – BRU-0001 (Aubrücke) und WAS-0005 (Stadtschleuse) zusammengelegt
+
+Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die
+Projektleitung (2026-12-03, im Chat: „gebäude zusammenlegen“).
+
+**Anlass:** Iben (Q0018) schreibt, die Brücke im Damm nach Rödemis sei 1582 durch eine
+Spülschleuse ersetzt worden; die Karte von 1692 nennt die „Husumer große Schleuße“. Mejer
+(Q0001) zeigt 1651 an der Stelle ein einziges Bauwerk mit Bogenöffnung. Brücke und
+Schleuse waren im Stichjahr demnach ein Bauwerk: die Schleuse im Damm, über die der Weg
+nach Rödemis führt.
+
+**Umsetzung:**
+- WAS-0005 heißt jetzt „Stadtschleuse im Damm nach Rödemis (mit Überweg)“ und führt das
+  Bauwerk allein. Neu: `ueberweg` (früher BRU-0001 `existenz_stichjahr`, gesichert),
+  `bautyp` (Spülschleuse, wahrscheinlich), `material` (Holz/Eiche, historisch_erfunden,
+  mit den Widersprüchen aus BRU-0001). `lage` übernimmt die Lage aus BRU-0001
+  (historisch_erfunden → wahrscheinlich). Die Historien beider Features sind mitgenommen.
+- BRU-0001 bleibt als Datei bestehen (IDs werden nicht wiederverwendet, Attribute nicht
+  entfernt, Regel 7): `existenz_stichjahr` false, `lage` und `material` mit Wert null und
+  Verweis auf WAS-0005. Export und Blender lassen BRU-0001 dadurch aus.
+- `gis/mejer_abgriff.yaml`: Punkt `bauwerk_au` verweist jetzt auf WAS-0005.
+
+**Folge für das Modell:** An der Au steht ein Schleusenbauwerk mit Überweg statt einer
+offenen Holzbrücke. Eine Form für Blender gibt es dafür noch nicht.
+

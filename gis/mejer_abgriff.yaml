@@ -64,7 +64,7 @@ abgriffe:
     aussage: "schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg; unbeschriftet, Deutung als Deich unsicher"
     pixel: [[0, 1660], [340, 1622], [400, 1615], [500, 1568], [525, 1545], [600, 1540], [700, 1535], [800, 1540], [876, 1540]]
   bauwerk_au:
-    feature: BRU-0001
+    feature: WAS-0005   # bis 2026-12-03 BRU-0001 (zusammengelegt, E-032)
     art: punkt
     aussage: "Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich eine Häuserzeile und der Weg nach Rodemiß"
     pixel: [805, 1280]

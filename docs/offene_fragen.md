@@ -387,7 +387,7 @@ Eingetragen von claude-opus-5-5.
       „viele grosse steinern Häuser“; Braun/Hogenberg um 1585: hell gefasste Giebelhäuser,
       am Rand dunklere Bauten. Soll das Material der Haustypen danach angepasst werden
       (Vorschlag zu `buergerhaus_giebel` in Abschnitt 7)?
-- [ ] **Brücke und Schleuse an der Au:** Braun/Hogenberg Bd. 5 (Q0014, um 1590) zeigt eine
+- [x] **Brücke und Schleuse an der Au:** Braun/Hogenberg Bd. 5 (Q0014, um 1590) zeigt eine
       lange Holzbrücke mit Damm nach Rödemis, Mejer (1651) an derselben Stelle ein Bauwerk
       mit Bogenöffnung und Dach. Ist das die Schleuse (WAS-0005), ein Tor oder die Brücke?
       Eine Quelle zu Brücke und Schleuse um 1700 fehlt.
@@ -397,6 +397,7 @@ Eingetragen von claude-opus-5-5.
       Schleuse. **Vorschlag:** BRU-0001 und WAS-0005 als ein Bauwerk führen (Schleuse im Damm
       mit Überweg), BRU-0001 `material` dann auf das Schleusenbauwerk umstellen. Bitte
       entscheiden.
+      **Entschieden 2026-12-03:** zusammengelegt, siehe `docs/entscheidungen.md` E-032.
 - [ ] **Kapelle mit Glockenstuhl bei Rödemis** (Q0014, unten links): welche? Als Feature
       erst anlegen, wenn geklärt.
 

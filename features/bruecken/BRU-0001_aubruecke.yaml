@@ -1,60 +1,36 @@
 feature:
   id: BRU-0001
   typ: bruecke
-  name: Brücke über die Au
+  name: Brücke über die Au (aufgegangen in WAS-0005)
   schema_version: 0.1
-  beschreibung: Querung der Au im Zug des Damms nach Rödemis (STR-0015), nach Laß 1484 „samt der Brücken
-    oder Schleusse“ angelegt (Q0006, S. 33 f.). Q0001 (1651) zeigt am Ostende des Hafenbeckens ein Bauwerk
-    mit Bogenöffnung quer über dem Wasserlauf, an dem der Weg nach Rodemiß ansetzt. Vorgänger war eine
-    Brücke südlich der Hohlen Gasse (bis 1483/84). Zur Schleuse siehe WAS-0005.
+  beschreibung: Aufgegangen in WAS-0005 (Entscheidung Projektleitung 2026-12-03, E-032). Die Querung der
+    Au im Damm nach Rödemis war im Stichjahr das Schleusenbauwerk mit Überweg, keine eigene Brücke. Die
+    früheren Attribute lage und material stehen samt Historie in WAS-0005 (lage, material); der frühere
+    Inhalt von existenz_stichjahr steht dort als ueberweg. Die ID bleibt bestehen und wird nicht wiederverwendet.
   attribute:
     existenz_stichjahr:
-      wert: true
-      text: 'Über die Au führt im Stichjahr der Damm nach Rödemis mit einer Brücke bzw. Schleuse: nach
-        Laß 1484 angelegt und um 1750 an derselben Stelle „jetzo noch verhanden“. Die ältere Brücke südlich
-        der Hohlen Gasse wurde 1483/84 aufgegeben und besteht im Stichjahr nicht mehr. Das Bauwerk von
-        1484 wurde 1610 weggerissen und danach erneuert (Schleusenbau 1624–1626, siehe WAS-0005). Q0001
-        zeigt 1651 am Ostende des Hafenbeckens ein Bauwerk über der Au mit dem Weg nach Rodemiß. Braun/Hogenberg
-        zeigt um 1582–1599 eine lange Brücke über die Au mit anschließendem Damm nach Rödemis.'
-      belegstufe: gesichert
-      begruendung: 'Laß (Q0006, am Bild geprüft) datiert die Querung auf 1484 und nennt sie 1750 als noch
-        am selben Ort vorhanden; der Damm ist außerdem 1713 und 1720 in Q0007 am Bild geprüft belegt,
-        das Bauwerk 1651 in Q0001 gezeichnet. Belege vor und nach beiden Stichjahr-Kandidaten sind am
-        Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Laß schreibt
-        „Brücken oder Schleusse“: Ob Brücke und Schleuse ein Bauwerk oder zwei waren, bleibt offen; gesichert
-        ist die Querung als solche. Dass das Bauwerk in Q0001 diese Querung ist, ist eine Schlussfolgerung
-        aus seiner Lage am Weg nach Rodemiß. Achtung: „die Brücke“, an der nach Laß Schiffe anlegen und
-        Brückengeld gezahlt wird (1643, 1671, 1717, 1721, 1756), ist vermutlich die Schiffbrücke (STR-0007)
-        und kein Beleg für dieses Feature; auch das ist eine Deutung des Bearbeiters. Q0014 zeigt den
-        Zustand um 1582–1599, lange vor dem Stichjahr; die Ansicht ist gestaltet und ändert die Stufe
-        nicht.'
+      wert: false
+      text: 'Keine eigene Brücke über die Au im Stichjahr: Die Querung im Damm nach Rödemis ist das Schleusenbauwerk
+        WAS-0005 mit Überweg (Attribut ueberweg dort). Die ältere Brücke südlich der Hohlen Gasse bestand
+        nur bis 1483/84, die Holzbrücke bei Braun/Hogenberg nach Iben nur bis 1582.'
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0018 wurde die Brücke im Damm 1582 durch eine Spülschleuse ersetzt (Fischer,
+        ohne Beleg); Mejer zeigt 1651 an der Stelle ein einziges Bauwerk (Q0001). Zusammenlegung auf Entscheidung
+        der Projektleitung (E-032). Die Angaben zur Querung, Lage und Material stehen samt Historie in
+        WAS-0005.
       quellen:
-      - id: Q0001
+      - &id002
+        id: Q0018
+        fundstelle: S. 2 und Anm. 3.8
+        aussage: Bei Braun/Hogenberg „führt eine Brücke über die Au“; 1582 „wurde die Brücke durch eine
+          Spülschleuse ersetzt“ (nach Otto Fischer, ohne Quellenangabe); die Marsch zwischen Husum und
+          Rödemis diente fortan als Spülbecken
+      - &id001
+        id: Q0001
         fundstelle: Grundriss, Pixel (805, 1280)
         aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
           (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
           eine Häuserzeile und der Weg nach Rodemiß
-      - id: Q0006
-        fundstelle: S. 33 f. (Scan 35/36)
-        aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
-          da sie jetzo noch verhanden, geleget worden.“ Vorher lag eine Brücke über die Au „recht Süden
-          mittagwerts von der Hohlen-Gasse nach Rödemis“; nach dem Deichbruch 1483 wurde die „Auwer-Brücke
-          gegen Osten nach der Rödemisser Vor-Geest verleget“
-      - id: Q0006
-        fundstelle: S. 84 (Scan 86)
-        aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
-          und Brückengerüst „auf Poggenberg“ werden weggerissen'
-      - id: Q0007
-        fundstelle: S. 44 (Scan 52)
-        aussage: 'März 1713: Batterie am Zingel-Thor, „der Stein-Damm … bis an Köpkens Haus“ befestigt'
-      - id: Q0007
-        fundstelle: S. 77 (Scan 85)
-        aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
-      - &id001
-        id: Q0014
-        fundstelle: Husum-Ansicht, Brücke um x 2700–2830, y 2570–2750 px; Damm bis x ≈ 3060, y ≈ 3150
-        aussage: lange hölzerne Brücke mit Geländern schräg über die Au, südlich ein Damm zu den Häusern
-          von Rödemis (Zustand um 1582–1599)
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
@@ -134,27 +110,67 @@ feature:
         ersetzt_am: 2026-12-03
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
+      - wert: true
+        text: 'Über die Au führt im Stichjahr der Damm nach Rödemis mit einer Brücke bzw. Schleuse: nach
+          Laß 1484 angelegt und um 1750 an derselben Stelle „jetzo noch verhanden“. Die ältere Brücke
+          südlich der Hohlen Gasse wurde 1483/84 aufgegeben und besteht im Stichjahr nicht mehr. Das Bauwerk
+          von 1484 wurde 1610 weggerissen und danach erneuert (Schleusenbau 1624–1626, siehe WAS-0005).
+          Q0001 zeigt 1651 am Ostende des Hafenbeckens ein Bauwerk über der Au mit dem Weg nach Rodemiß.
+          Braun/Hogenberg zeigt um 1582–1599 eine lange Brücke über die Au mit anschließendem Damm nach
+          Rödemis.'
+        belegstufe: gesichert
+        begruendung: 'Laß (Q0006, am Bild geprüft) datiert die Querung auf 1484 und nennt sie 1750 als
+          noch am selben Ort vorhanden; der Damm ist außerdem 1713 und 1720 in Q0007 am Bild geprüft belegt,
+          das Bauwerk 1651 in Q0001 gezeichnet. Belege vor und nach beiden Stichjahr-Kandidaten sind am
+          Scanbild geprüft; damit ist die Kontinuität über das Stichjahr belegt (Regel 9). Laß schreibt
+          „Brücken oder Schleusse“: Ob Brücke und Schleuse ein Bauwerk oder zwei waren, bleibt offen;
+          gesichert ist die Querung als solche. Dass das Bauwerk in Q0001 diese Querung ist, ist eine
+          Schlussfolgerung aus seiner Lage am Weg nach Rodemiß. Achtung: „die Brücke“, an der nach Laß
+          Schiffe anlegen und Brückengeld gezahlt wird (1643, 1671, 1717, 1721, 1756), ist vermutlich
+          die Schiffbrücke (STR-0007) und kein Beleg für dieses Feature; auch das ist eine Deutung des
+          Bearbeiters. Q0014 zeigt den Zustand um 1582–1599, lange vor dem Stichjahr; die Ansicht ist
+          gestaltet und ändert die Stufe nicht.'
+        quellen:
+        - *id001
+        - id: Q0006
+          fundstelle: S. 33 f. (Scan 35/36)
+          aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+            da sie jetzo noch verhanden, geleget worden.“ Vorher lag eine Brücke über die Au „recht Süden
+            mittagwerts von der Hohlen-Gasse nach Rödemis“; nach dem Deichbruch 1483 wurde die „Auwer-Brücke
+            gegen Osten nach der Rödemisser Vor-Geest verleget“
+        - id: Q0006
+          fundstelle: S. 84 (Scan 86)
+          aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
+            und Brückengerüst „auf Poggenberg“ werden weggerissen'
+        - id: Q0007
+          fundstelle: S. 44 (Scan 52)
+          aussage: 'März 1713: Batterie am Zingel-Thor, „der Stein-Damm … bis an Köpkens Haus“ befestigt'
+        - id: Q0007
+          fundstelle: S. 77 (Scan 85)
+          aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
+        - &id003
+          id: Q0014
+          fundstelle: Husum-Ansicht, Brücke um x 2700–2830, y 2570–2750 px; Damm bis x ≈ 3060, y ≈ 3150
+          aussage: lange hölzerne Brücke mit Geländern schräg über die Au, südlich ein Damm zu den Häusern
+            von Rödemis (Zustand um 1582–1599)
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: BRU-0001 und WAS-0005 zusammengelegt (Entscheidung Projektleitung 2026-12-03, E-032)
     lage:
-      wert:
-        referenzpunkt: [503332.0, 6036487.8]
-        beschreibung: am Ostende des Hafenbeckens, wo die Au einmündet; in der Verlängerung einer Gasse
-          südlich der Suderſtraße
-      text: Lage des Bauwerks nach Q0001.
+      wert: null
+      text: Verschoben nach WAS-0005 (lage). Wert, Quellen, Widersprüche und Historie stehen dort.
       belegstufe: wahrscheinlich
-      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: bauwerk_au) und mit der Georeferenzierung
-        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
-        nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht
-        belegt, daher höchstens wahrscheinlich (Regel 9).'
+      begruendung: 'Zusammenlegung (E-032): Das Bauwerk wird nur noch in WAS-0005 geführt; die Belegstufe
+        entspricht dem Attribut lage dort. BRU-0001 ist im Stichjahr nicht vorhanden (existenz_stichjahr
+        false) und wird nicht exportiert.'
       quellen:
-      - id: Q0001
-        fundstelle: Grundriss, Pixel (805, 1280)
-        aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
-          (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
-          eine Häuserzeile und der Weg nach Rodemiß
-      autor: {typ: ki, name: claude-fable-5-2}
+      - *id001
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
+      erfasst_am: 2026-12-03
       historie:
       - wert: null
         text: Lage unbekannt.
@@ -166,41 +182,39 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Q0001 (Mejer 1651) eingearbeitet
-      unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
+      - wert:
+          referenzpunkt: [503332.0, 6036487.8]
+          beschreibung: am Ostende des Hafenbeckens, wo die Au einmündet; in der Verlängerung einer Gasse
+            südlich der Suderſtraße
+        text: Lage des Bauwerks nach Q0001.
+        belegstufe: wahrscheinlich
+        begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: bauwerk_au) und mit der Georeferenzierung
+          gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70
+          m) nach EPSG:25832 umgerechnet. Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr
+          ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).'
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel (805, 1280)
+          aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
+            (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
+            eine Häuserzeile und der Weg nach Rodemiß
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: BRU-0001 und WAS-0005 zusammengelegt (Entscheidung Projektleitung 2026-12-03, E-032)
+      widersprueche: []
     material:
-      wert: Holz
-      text: Holz. Braun/Hogenberg zeigt um 1582–1599 eine hölzerne Brücke mit Geländern; Mejer zeigt 1651
-        ein Bauwerk mit Bogenöffnung, dessen Material nicht erkennbar ist.
+      wert: null
+      text: Verschoben nach WAS-0005 (material). Wert, Quellen, Widersprüche und Historie stehen dort.
       belegstufe: historisch_erfunden
-      begruendung: Q0014 zeigt eine Holzbrücke rund 100 Jahre vor dem Stichjahr. Ob sie bis 1700/1710
-        so blieb, ist nicht belegt; Mejers Bogen könnte auch einen Steinbau oder die Schleuse meinen.
-        Holz ist damit eine plausible Ableitung, kein Beleg für das Stichjahr.
-      quellen:
-      - *id001
+      begruendung: 'Zusammenlegung (E-032): Das Bauwerk wird nur noch in WAS-0005 geführt; die Belegstufe
+        entspricht dem Attribut material dort. BRU-0001 ist im Stichjahr nicht vorhanden (existenz_stichjahr
+        false) und wird nicht exportiert.'
+      quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche:
-      - quelle: Q0001
-        fundstelle: Grundriss, Pixel x 795–815, y 1262–1292
-        aussage: 1651 ein Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf
-        bewertung: Ein Bogen mit Dach passt eher zu Schleuse oder Torbau als zu einer offenen Holzbrücke;
-          das Verhältnis von Brücke und Schleuse (WAS-0005) ist offen. Holz bleibt gewählt, weil die einzige
-          Darstellung der Brücke selbst eine Holzbrücke zeigt.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-      - quelle: Q0018
-        fundstelle: S. 2 und Anm. 3.8
-        aussage: 1582 wurde die Brücke über die Au im Damm „durch eine Spülschleuse ersetzt“; Braun/Hogenberg
-          zeige den älteren Zustand.
-        wert: Schleusenbauwerk statt Holzbrücke
-        bewertung: Stützt die Lesung, dass Mejers Bogenbau von 1651 die Schleuse ist und im Stichjahr
-          keine offene Holzbrücke über die Au führte, sondern der Weg über das Schleusenbauwerk im Damm
-          (WAS-0005). Iben folgt Fischer ohne Quellenangabe. Wert vorerst nicht geändert; Vorschlag an
-          die Projektleitung, BRU-0001 und WAS-0005 als ein Bauwerk zu behandeln (docs/offene_fragen.md,
-          Abschnitt 8).
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
       historie:
       - wert: Holz
         text: Holzbrücke.
@@ -212,3 +226,18 @@ feature:
         ersetzt_am: 2026-12-03
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
+      - wert: Holz
+        text: Holz. Braun/Hogenberg zeigt um 1582–1599 eine hölzerne Brücke mit Geländern; Mejer zeigt
+          1651 ein Bauwerk mit Bogenöffnung, dessen Material nicht erkennbar ist.
+        belegstufe: historisch_erfunden
+        begruendung: Q0014 zeigt eine Holzbrücke rund 100 Jahre vor dem Stichjahr. Ob sie bis 1700/1710
+          so blieb, ist nicht belegt; Mejers Bogen könnte auch einen Steinbau oder die Schleuse meinen.
+          Holz ist damit eine plausible Ableitung, kein Beleg für das Stichjahr.
+        quellen:
+        - *id003
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: BRU-0001 und WAS-0005 zusammengelegt (Entscheidung Projektleitung 2026-12-03, E-032)
+      widersprueche: []

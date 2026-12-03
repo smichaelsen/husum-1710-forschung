@@ -3,6 +3,29 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – BRU-0001 und WAS-0005 zusammengelegt (E-032)
+
+Autor: claude-opus-5-5, Entscheidung der Projektleitung im Chat.
+
+- **WAS-0005** „Stadtschleuse im Damm nach Rödemis (mit Überweg)“ führt das Bauwerk allein:
+  neu `ueberweg` (aus BRU-0001, gesichert), `bautyp` Spülschleuse (wahrscheinlich),
+  `material` Holz/Eiche (historisch_erfunden, Q0006 S. 91); `lage` aus BRU-0001
+  übernommen (historisch_erfunden → wahrscheinlich). Historien beider Features mitgenommen.
+- **BRU-0001** bleibt bestehen: `existenz_stichjahr` gesichert true → wahrscheinlich false;
+  `lage` und `material` als Verweise auf WAS-0005 (Wert null). Die Verweise zählen im
+  Report mit (je ein Attribut `wahrscheinlich` und `historisch_erfunden`).
+- `gis/mejer_abgriff.yaml`: `bauwerk_au` → WAS-0005. Export getestet.
+- E-031 Nachtrag: neue Attributnamen und Abweichung bei `turm_hoehe_umrechnung` (zur Bestätigung).
+
+| Belegstufe | vorher (cb8848e) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 265 (8 %) | 265 (8 %) | +0 |
+| `wahrscheinlich` | 536 (15 %) | 539 (15 %) | +3 |
+| `historisch_erfunden` | 751 (21 %) | 751 (21 %) | +0 |
+| `erfunden` | 1943 (56 %) | 1943 (56 %) | +0 |
+| **gesamt** | 3495 | 3498 | +3 |
+| gewichtet | 0.25 | 0.25 | +0.00 |
+
 ## 2026-12-03 – Q0016 bis Q0020 (Artikel aus dem Webarchiv husumer-stadtgeschichte.de) eingearbeitet
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 auf
