@@ -68,6 +68,13 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   `quellen/dateien/` (Entscheidung 2026-11-16, zusammen 51 MB). Weitere MDZ-Seiten
   werden nicht abgelegt (Entscheidung 2026-12-02); Fundstelle mit Scan-Nummer genügt.
 - Kirchenbücher (Nr. 6) sind bei Archion digitalisiert und kostenpflichtig (V-004).
+- **Q0012 Pontoppidan 1781 (registriert 2026-12-03)**, zur Einarbeitung bereit: 1767 etwa
+  735 Häuser, „alle opførte af Grundmuur“; 2640 Einwohner über 12 Jahre; Geborene, Tote,
+  Getraute 1757–1767; Gewerbetreibende je Gewerbe; sechs Stadtquartiere mit Straßen;
+  Rathaus 1601 mit Durchfahrt Markt–Schloss; Lateinschule (Bau um 1531) in der Ansicht
+  markiert. Bezugszeit 1757–1767, für das Stichjahr höchstens `wahrscheinlich`. Die
+  Tafeln sind vermutlich nach Mejer 1651 gestochen (Vergleich offen, siehe Exzerpt).
+  Für Nr. 5 (Einwohner, Berufe) außerdem Momsen 1969 (V-072) am Samstag holen.
 - Bibliotheksliteratur zu Nr. 4, 7 und zu Hafen, Schule und Kloster: V-018, V-020,
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
   der Projektleitung bei der Stadtbibliothek Husum.

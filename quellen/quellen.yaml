@@ -420,3 +420,28 @@ quellen:
     exzerpt: quellen/exzerpte/Q0011.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-16
+
+  - id: Q0012
+    typ: text
+    titel: "Den Danske Atlas Eller Konge-Riget Dannemark … Tomus VII (Hertugdømmet Slesvig), Kap. XIX Om Husum og Svabsted Amter, mit Kupfertafeln „HUSUM“ (Grundplan, Ansicht)"
+    kurztitel: "Pontoppidan, Danske Atlas VII (1781)"
+    urheber: "Erik Pontoppidan; hg. Hans de Hofman; Kupferstecher der Tafeln unbekannt"
+    datierung: "1781"
+    bezugszeit: "1757-1781"
+    standort: "Faksimile Rosenkilde og Bagger, København 1972 (Tomus VII, 2. Bind), PDF Slægtsforskernes Bibliotek https://slaegtsbibliotek.dk/2025/908194.pdf (abgerufen 2026-12-02; Husum PDF-S. 290–325 = Druck-S. 771–803, Tafeln PDF-S. 292–293 bei S. 772); Original u. a. KB København, KBK 8-775"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Text: Zahlen für 1757–1767 (Häuser, Einwohner über 12 Jahre, Geburten, Tote,
+      Trauungen, Gewerbe), Stadtquartiere, Rathaus, Schulen. Für das Stichjahr höchstens
+      wahrscheinlich (Regel 9). Tafeln: vermutlich nach Mejer 1651 (Q0001/Q0009)
+      gestochen, also keine unabhängige Quelle für 1781 oder das Stichjahr; Vergleich
+      offen. Lichtdruck-Faksimile 1972; laut Bibliothek bei urheberrechtlich geschützten
+      Werken nur zum persönlichen Gebrauch: urheberrechtlich geschützt (Faksimile), nur
+      intern. Die moderne Abschrift auf chr4.dk enthält Lesefehler (z. B. 2540 statt 2640
+      Einwohner) und ist keine Quelle. Registriert auf Vorschlag V-070, Freigabe
+      Projektleitung 2026-12-03.
+      SHA-256 der Datei: cea2a113ac53172b704b958cecbf868ff480581db7b36627efceb81b9338ca48
+    dateien: [quellen/dateien/Q0012_pontoppidan_danske_atlas_VII_faksimile1972.pdf]
+    exzerpt: quellen/exzerpte/Q0012.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
