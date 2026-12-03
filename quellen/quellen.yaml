@@ -679,3 +679,48 @@ quellen:
     exzerpt: quellen/exzerpte/Q0022.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+  - id: Q0023
+    typ: sekundaerliteratur
+    titel: "Ulf v. Hielmcrone: „Bracken“ oder „Baraquen“. Schon kurz nach 1700 entstanden Kasernenanlagen in Husum und Rödemis (Reihe „Häuser und Plätze in Husum“)"
+    kurztitel: "Hielmcrone, Bracken oder Baraquen"
+    urheber: "Ulf v. Hielmcrone"
+    datierung: "[vor 2010]"
+    bezugszeit: "1704-1969"
+    standort: "PDF der Website husumer-stadtgeschichte.de (seit 2026 offline), archiviert https://web.archive.org/web/20200922120232/https://www.husumer-stadtgeschichte.de/files/Bracken-Umbruch-2.pdf (abgerufen 2026-12-03); Erscheinungsort ungeprüft"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kurzer Aufsatz (2 S.) ohne Anmerkungen; beruft sich auf „Quellenmaterial im
+      Landesarchiv“ und zitiert Knüppel 1972 zur Baracke in Rödemis. Nennt nur eine Baracke
+      in Husum (Pracherstraße) mit 148 × 34 Fuß und Pelli als vermutlichen Bauunternehmer.
+      Die Maße 50–60 × 10 m schreibt er Rödemis zu, Q0017 (S. 2) der Friedrichstädter
+      Baracke. PDF-Metadaten Dezember 2009. Für das Stichjahr höchstens wahrscheinlich
+      (Regel 9). Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline
+      ist. Registriert auf Vorschlag V-091, Freigabe Projektleitung 2026-12-03.
+      SHA-256 der Datei: c944bec2573a3cf354d4a75d7b025eb432523b8372ec315dd57e3ed46281084c
+    dateien: [quellen/dateien/Q0023_hielmcrone_bracken_baraquen.pdf]
+    exzerpt: quellen/exzerpte/Q0023.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
+  - id: Q0024
+    typ: sekundaerliteratur
+    titel: "Klaus Schumacher: Krach im Quartier. Konflikte zwischen Militär- und Zivilpersonen in Husum im 18. Jahrhundert"
+    kurztitel: "Schumacher, Krach im Quartier"
+    urheber: "Klaus Schumacher"
+    datierung: "[vor 2010]"
+    bezugszeit: "1704-1762"
+    standort: "PDF der Website husumer-stadtgeschichte.de (seit 2026 offline), archiviert https://web.archive.org/web/20200922115408/https://www.husumer-stadtgeschichte.de/files/Krach_im_Quartier.pdf (abgerufen 2026-12-03); Erscheinungsort ungeprüft (der Text spricht von einer „Kapitelüberschrift“, also vermutlich Kapitel einer größeren Arbeit)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Aufsatz (6 S.) ohne Anmerkungen, nach Akten des Kreisarchivs Husum (ohne Signaturen),
+      Laß und August Schulz. Zitiert wörtlich aus Schreiben von Bürgermeister und Rat an
+      den Gottorfer Hof 1706 und aus Gottorfer Stellungnahmen zum Barackenbau 1704. Bezug
+      der Baracken „im Sommer 1706“ (Q0017: vermutlich Ende 1705); Pellis Angebot über
+      15 000 Rtlr. verworfen (Q0023: Bau wahrscheinlich durch Pelli). Mehrere Episoden ohne
+      Jahr. PDF-Metadaten Januar 2010. Für das Stichjahr höchstens wahrscheinlich
+      (Regel 9). Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline
+      ist. Registriert auf Vorschlag V-093, Freigabe Projektleitung 2026-12-03.
+      SHA-256 der Datei: 988698bf857c901ee72b23626597c8b8de4a2337e2dcc65f6baed3fe034e25f9
+    dateien: [quellen/dateien/Q0024_schumacher_krach_im_quartier.pdf]
+    exzerpt: quellen/exzerpte/Q0024.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
