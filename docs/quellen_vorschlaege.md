@@ -264,6 +264,12 @@ Projektleitung: Reproduktionen von V-079 und V-082 beim Landesarchiv bestellen. 
 lässt sich per Skript abfragen (siehe Arbeitstechnik). Braun-Hogenberg (V-085) im
 Orca-Browser ansehen.
 
+**Entscheidung Projektleitung 2026-12-03:** Kostenpflichtige Bestellungen (Reproduktionen)
+und Archivbesuche außerhalb Husums werden zurückgestellt und später gebündelt angegangen
+(betrifft u. a. V-079 bis V-084 im Landesarchiv Schleswig). Bis dahin: Online-Quellen und
+Husumer Einrichtungen (Stadtbibliothek, Kreisarchiv Nordfriesland). Bei Bot-Schutz hilft
+die Projektleitung im Browser aus.
+
 ### Nächste Schritte, nach Nutzen geordnet
 
 1. **Krafft (Q0005) für das Stichjahr auswerten.** Bisher sind nur Gliederung und
