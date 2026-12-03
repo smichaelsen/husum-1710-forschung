@@ -63,14 +63,36 @@ feature:
       wert: buergerhaus_giebel
       text: Haustyp Giebelständiges Bürgerhaus.
       belegstufe: historisch_erfunden
-      begruendung: An Hauptstraßen und Markt standen in norddeutschen Kleinstädten typischerweise giebelständige
-        Bürgerhäuser; für Husum unbelegt.
-      quellen: []
+      begruendung: 'Herleitung: Giebelständige Bürgerhäuser in lübscher Art sind für die Hauptstraßen
+        und den Markt von Husum belegt (Typ wahrscheinlich, E-034); dass gerade dieses erfundene Haus
+        der Reihe einer ist, ist nicht belegt.'
+      quellen:
+      - id: Q0011
+        fundstelle: S. 468 (n501)
+        aussage: Häuser „in lübscher Art, nicht breit, sehr tief“, mit durchgebildeten Giebeln (Bestand
+          1887)
+      - id: Q0013
+        fundstelle: Husum-Ansicht, Häuserzeilen
+        aussage: Häuser in den Hauptzeilen giebelständig, viele mit Treppengiebeln (um 1582–1594)
+      - id: Q0015
+        fundstelle: S. 276
+        aussage: zahlreiche steinerne Bürgerhäuser mit Treppengiebeln um Markt und Kirche
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: buergerhaus_giebel
+        text: Haustyp Giebelständiges Bürgerhaus.
+        belegstufe: historisch_erfunden
+        begruendung: An Hauptstraßen und Markt standen in norddeutschen Kleinstädten typischerweise giebelständige
+          Bürgerhäuser; für Husum unbelegt.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Typ buergerhaus_giebel belegt (E-034): Begründung und Quellen ergänzt, Stufe unverändert'
     stellung:
       wert: giebel
       text: Giebelständig.
@@ -127,12 +149,38 @@ feature:
     material:
       wert:
         mauer: backstein
-      text: 'Mauerwerk: backstein.'
-      belegstufe: erfunden
-      begruendung: Aus der Darstellungsvorgabe des Haustyps.
-      quellen: []
+      text: Massiv gemauert (Backstein).
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung nach E-035: 1767 waren alle Häuser Husums gemauert (Q0012), 1652 schon
+        viele (Q0009); der Haustyp ist als Massivbau beschrieben (Material des Typs wahrscheinlich). Für
+        das einzelne Haus und das Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern
+        möglich.'
+      quellen:
+      - id: Q0009
+        fundstelle: S. 139, re. Sp. unten
+        aussage: nach dem Brand von 1547 „viele grosse steinern Häuser von newen wiederumb auffgeführet“
+      - id: Q0011
+        fundstelle: S. 468/469 (n501, n502)
+        aussage: massive Giebel, Stromschichten, Blenden, Sandstein für Zierteile (Bestand 1887)
+      - id: Q0012
+        fundstelle: S. 786 (PDF 307)
+        aussage: „alle Husene opførte af Grundmuur“, etwa 735 Häuser im Jahr 1767
+      - id: Q0015
+        fundstelle: S. 276
+        aussage: zahlreiche steinerne Bürgerhäuser um Markt und Kirche
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          mauer: backstein
+        text: 'Mauerwerk: backstein.'
+        belegstufe: erfunden
+        begruendung: Aus der Darstellungsvorgabe des Haustyps.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Massivbau nach E-035 (Entscheidung Projektleitung 2026-12-03): erfunden → historisch_erfunden'

@@ -124,12 +124,38 @@ feature:
     material:
       wert:
         mauer: backstein
-      text: 'Mauerwerk: backstein.'
-      belegstufe: erfunden
-      begruendung: Aus der Darstellungsvorgabe des Haustyps.
-      quellen: []
+      text: Massiv gemauert (Backstein).
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung nach E-035: 1767 waren alle Häuser Husums gemauert (Q0012), 1652 schon
+        viele (Q0009); der Haustyp ist als Massivbau beschrieben (Material des Typs wahrscheinlich). Für
+        das einzelne Haus und das Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern
+        möglich.'
+      quellen:
+      - id: Q0009
+        fundstelle: S. 139, re. Sp. unten
+        aussage: nach dem Brand von 1547 „viele grosse steinern Häuser von newen wiederumb auffgeführet“
+      - id: Q0011
+        fundstelle: S. 468/469 (n501, n502)
+        aussage: massive Giebel, Stromschichten, Blenden, Sandstein für Zierteile (Bestand 1887)
+      - id: Q0012
+        fundstelle: S. 786 (PDF 307)
+        aussage: „alle Husene opførte af Grundmuur“, etwa 735 Häuser im Jahr 1767
+      - id: Q0015
+        fundstelle: S. 276
+        aussage: zahlreiche steinerne Bürgerhäuser um Markt und Kirche
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          mauer: backstein
+        text: 'Mauerwerk: backstein.'
+        belegstufe: erfunden
+        begruendung: Aus der Darstellungsvorgabe des Haustyps.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Massivbau nach E-035 (Entscheidung Projektleitung 2026-12-03): erfunden → historisch_erfunden'

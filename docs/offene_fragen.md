@@ -269,12 +269,14 @@ Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerp
 
 ### Rückfragen zur Einstufung
 
-- [ ] **`gesichert` aus Namensbelegen:** STR-0002 Krämerstraße, STR-0006 Wasserreihe,
+- [x] **`gesichert` aus Namensbelegen:** STR-0002 Krämerstraße, STR-0006 Wasserreihe,
       STR-0008 Neustadt sind als existent `gesichert`, weil der Name vor und nach dem
       Stichjahr am Bild geprüft belegt ist; bei der Wasserreihe hängt die spätere Seite
       allein an der Flut von 1756. Zu großzügig?
-- [ ] **`gesichert` aus Ratslisten:** PER-0024, -0025, -0026, -0027, -0030, -0031 gelten
+      **Entschieden 2026-12-03:** zulässig nach der Klammerregel (E-033).
+- [x] **`gesichert` aus Ratslisten:** PER-0024, -0025, -0026, -0027, -0030, -0031 gelten
       1700 als anwesend, weil Eintritt davor und Tod danach in der Liste stehen.
+      **Entschieden 2026-12-03:** zulässig nach der Klammerregel (E-033).
 - [ ] **`gesichert` bei Lage in Worten:** GEB-0298 Armenhaus und GEB-0318 Hinterhaus
       haben `lage` `gesichert` ohne Koordinate. GEB-0001 `turm` ist `gesichert` trotz
       des Widerspruchs zum „Verdeck“ (betrifft nur den Abschluss).
@@ -335,12 +337,14 @@ Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerp
 
 Eingetragen von claude-opus-5-5.
 
-- [ ] **Klammerregel für `gesichert`:** Der Schlossgraben (WAS-0006) ist 1651 (Q0001,
+- [x] **Klammerregel für `gesichert`:** Der Schlossgraben (WAS-0006) ist 1651 (Q0001,
       Q0009) und in den 1740er Jahren (Q0010) belegt, aber von keiner Quelle mit
       Bezugszeit im Stichjahr. Der Validator lässt dann nur `wahrscheinlich` zu. Soll
       eine Klammer aus Belegen davor und danach für `gesichert` genügen? Das betrifft die
       Regel allgemein (bisher bei Straßen und Ratslisten großzügiger gehandhabt, siehe
       Abschnitt 6).
+      **Entschieden 2026-12-03 (E-033):** ja, mit Bedingungen; WAS-0006 `existenz_stichjahr`
+      ist jetzt `gesichert`, der Validator akzeptiert die Klammer.
 - [ ] **Thurahs Maßeinheit:** Tab. CLI ist mit „Fod/Fus“, Tab. CLII mit „alen/ellen“
       beschriftet, die Leisten sind gleich lang. Meterlänge offen. Haupts „125 m“
       entsprächen rechnerisch etwa 0,39 m je Einheit (Schluss der KI).
@@ -354,12 +358,13 @@ Eingetragen von claude-opus-5-5.
 - [ ] **Hausnummern:** Haupt datiert Große Str. 9 (1582) und „Nr. 24“ (1582). Die
       Haus-Features tragen keine Hausnummer, deshalb ist keine Zuordnung möglich. Eine
       Zuordnung über heutige Adressen bräuchte eine Umnummerierungsliste 1887 → heute.
-- [ ] **Haustyp `buergerhaus_giebel`:** Vorschlag zur Ergänzung von `schema/haustypen.yaml`
+- [x] **Haustyp `buergerhaus_giebel`:** Vorschlag zur Ergänzung von `schema/haustypen.yaml`
       nach Haupt S. 468–471 und Danckwerth S. 139: „in lübscher Art, nicht breit, sehr
       tief“; Staffelgiebel mit Rundbogenblenden, daneben glatte Dreiecksgiebel; Dielenportal,
       Beischläge, Erker neben dem Eingang, Kellerhals; Variante „Steingiebel auf
       Eichenschwelle“ (Neustadt). Belegstufe des Typs `historisch_erfunden` →
       `wahrscheinlich`. Bitte freigeben.
+      **Entschieden 2026-12-03 (E-034):** freigegeben, ohne „Kellerhals“ (keine Fundstelle).
 - [ ] **Gartenzustand 1700/1710:** GEL-0001 `zustand` ist für 1700 null, für 1710
       „Verfall seit 1702“ (Haupt nach Vernon). Bei einem Wechsel des Stichjahrs umstellen.
 - [ ] **Q0009, Scan 113:** soll das unkolorierte, schärfere Exemplar Q0001 als Grundlage
@@ -379,14 +384,16 @@ Eingetragen von claude-opus-5-5.
       1543 als STA-0087 bis STA-0091. Offen bleibt: Für eine Hochrechnung auf das Stichjahr
       fehlt eine Zahl um 1700; Kandidaten sind die Steuerrolle 1710 (V-079) und die
       Bürger-Schatzungen 1702 und 1713 (V-075).
-- [ ] **Klammerregel, neue Fälle:** STR-0001 Großstraße (1549/1651 und 1781) und STR-0017
+- [x] **Klammerregel, neue Fälle:** STR-0001 Großstraße (1549/1651 und 1781) und STR-0017
       Fischerstraße (1561 und 1752, beide am Bild) wären nach der bei STR-0002 bis STR-0008
       angewandten Praxis `gesichert`. Sie stehen bis zur Entscheidung (Abschnitt 7) auf
       `wahrscheinlich`.
-- [ ] **Massivbau:** Pontoppidan: 1767 „alle Husene opførte af Grundmuur“; Danckwerth 1652:
+      **Erledigt 2026-12-03 (E-033):** beide `gesichert`.
+- [x] **Massivbau:** Pontoppidan: 1767 „alle Husene opførte af Grundmuur“; Danckwerth 1652:
       „viele grosse steinern Häuser“; Braun/Hogenberg um 1585: hell gefasste Giebelhäuser,
       am Rand dunklere Bauten. Soll das Material der Haustypen danach angepasst werden
       (Vorschlag zu `buergerhaus_giebel` in Abschnitt 7)?
+      **Entschieden 2026-12-03 (E-035):** ja; 216 Häuser `material` → `historisch_erfunden`.
 - [x] **Brücke und Schleuse an der Au:** Braun/Hogenberg Bd. 5 (Q0014, um 1590) zeigt eine
       lange Holzbrücke mit Damm nach Rödemis, Mejer (1651) an derselben Stelle ein Bauwerk
       mit Bogenöffnung und Dach. Ist das die Schleuse (WAS-0005), ein Tor oder die Brücke?

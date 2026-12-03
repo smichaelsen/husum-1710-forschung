@@ -37,6 +37,9 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-028 | 2026-11-15 | Zwei Darstellungsmodi: immersiv und lehrreich (Abweichung von der London Charter) | freigegeben (Projektleitung 2026-11-15); Ausgestaltung vorgelegt |
 | E-029 | 2026-11-15 | Fassadenbausteine des parametrischen Hauses (Fenster, Tür, Sockel, Gesims) | vorgelegt |
 | E-030 | 2026-11-15 | Darstellung des Bodens: Straßenränder, Erdstreifen, Rinnsteine, Horizont | vorgelegt |
+| E-033 | 2026-12-03 | Klammerregel: Belege davor und danach genügen für `gesichert` | entschieden (Projektleitung 2026-12-03) |
+| E-034 | 2026-12-03 | Haustyp `buergerhaus_giebel` belegt | entschieden (Projektleitung 2026-12-03) |
+| E-035 | 2026-12-03 | Massivbau: Material der Haustypen | entschieden (Projektleitung 2026-12-03) |
 
 ---
 
@@ -597,3 +600,78 @@ nach Rödemis führt.
 **Folge für das Modell:** An der Au steht ein Schleusenbauwerk mit Überweg statt einer
 offenen Holzbrücke. Eine Form für Blender gibt es dafür noch nicht.
 
+## E-033 – Klammerregel: Belege davor und danach genügen für `gesichert`
+
+Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die
+Projektleitung (2026-12-03, im Chat: „Klammerregel: ja“; Frage aus
+`docs/offene_fragen.md` §7).
+
+**Regel:** Ein Zustand gilt im Stichjahr als `gesichert`, wenn Quellen ihn **vor und
+nach** dem Stichjahr direkt belegen (Klammer), auch wenn keine Quelle das Stichjahr selbst
+zeigt. Das ergänzt Regel 9 aus CLAUDE.md. Bedingungen, die der Mensch beim Einstufen prüft
+(der Validator kann sie nicht prüfen):
+- Beide Belege stützen **dieselbe Aussage** (z. B. „der Graben besteht“), nicht nur
+  ähnliche. Für Form, Maß oder Ausstattung genügt die Klammer nur, wenn beide Belege
+  übereinstimmen und keine Quelle einen Umbau oder eine Reparatur dazwischen nennt.
+- Beide Stellen sind **am Bild gelesen** (keine reine OCR).
+- Keine Quelle nennt oder legt eine Unterbrechung nahe (Abriss, Brand, Neuanlage).
+- Die Gleichsetzung der Belege mit dem Feature ist nicht allein eine Deutung.
+
+**Validator:** Regel 9 warnt bei `gesichert` nicht mehr, wenn unter den Quellen eine mit
+Bezugszeit vor und eine mit Bezugszeit nach dem Stichjahr ist (`tools/validate.py`).
+
+**Angewandt (2026-12-03):** WAS-0006 Schlossgraben, STR-0001 Großstraße und STR-0017
+Fischerstraße, jeweils `existenz_stichjahr` `wahrscheinlich` → `gesichert`. Geprüft und
+nicht hochgestuft, weil eine Bedingung fehlt: GEB-0001 `dachreiter` (Form, Deutung, OCR),
+GEB-0002 `dachdeckung` (nicht am Bild) und `tuerme` (Reparatur 1721), GEB-0003
+`existenz_stichjahr` (beide Belege aus 1887, Mejer nur Deutung), GEB-0004 `fassade` (zweite
+Hand, Umbau 1702) und `ratsweinkeller` (OCR), GEB-0297 (Gleichsetzung über Name und Lage),
+GEB-0304 und GEB-0316 (OCR), PLA-0003 `nutzung` (Zuordnung der Fläche), STR-0017 und STR-0018
+`name_stichjahr` (Namenswechsel). Die bisher schon so behandelten Fälle (STR-0002, STR-0006,
+STR-0008; Ratslisten bei PER-0024 bis PER-0027, PER-0030, PER-0031) sind damit bestätigt.
+
+**Folge bei Wechsel des Stichjahrs:** Die Klammer hängt am Stichjahr. Bei 1710 verschieben
+sich die Grenzen (z. B. liegt Q0006, Bezugszeit 1089–1700, dann davor).
+
+## E-034 – Haustyp `buergerhaus_giebel` belegt
+
+Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die
+Projektleitung (2026-12-03, im Chat: „Haustyp: ja“; Vorschlag aus `docs/offene_fragen.md` §7).
+
+**Entscheidung:** Die Beschreibung des Typs in `schema/haustypen.yaml` folgt Haupt (Q0011
+S. 468–471), Danckwerth (Q0009 S. 139), Braun/Hogenberg (Q0013) und Panten (Q0015 S. 276):
+lübsche Art, schmal und sehr tief; Staffelgiebel mit Rundbogenblenden, daneben glatte
+Dreiecksgiebel; Gesimse, Maueranker, Blenden, Stromschichten, Sandstein für Zierteile;
+hohe Diele, Dielenportal mit Rundbogen, Erker neben dem Eingang (Utlucht), Beischläge;
+Variante „massiver Giebel auf Eichenschwelle“ (Westseite der Neustadt). Die Typbeschreibung
+ist `wahrscheinlich` (Block `beleg`). Der „Kellerhals“ aus dem Vorschlag ist nicht
+übernommen, weil er keine Fundstelle hat.
+
+**Abgrenzung:** Belegt ist der Typ als verbreitete Bauform, nicht die Zuweisung einzelner
+Häuser. Die 137 Häuser an Hauptstraßen behalten `haustyp` `historisch_erfunden`, haben aber
+jetzt eine Herleitung mit Quellen statt „für Husum unbelegt“
+(`tools/haeuser_nach_mejer.py`, `haustyp_attr`).
+
+**Offen für die Darstellung:** Die Giebelformen `staffelgiebel_rundbogenblenden` und
+`dreiecksgiebel_glatt` fehlen noch im Teilebaukasten (`blender/bauteile/`).
+
+## E-035 – Massivbau: Material der Haustypen
+
+Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die
+Projektleitung (2026-12-03, im Chat: „Massivbau: ja“; Frage aus `docs/offene_fragen.md` §8).
+
+**Grundlage:** Pontoppidan: 1767 „alle Husene opførte af Grundmuur“ (Q0012 S. 786);
+Danckwerth: nach 1547 „viele grosse steinern Häuser“ (Q0009 S. 139); Haupt: massive Giebel,
+Ziegelmauerwerk mit Ankern (Q0011); Braun/Hogenberg: am Stadtrand teils dunklere Häuser,
+vielleicht Holz oder Fachwerk (Q0013, Deutung unsicher).
+
+**Entscheidung:**
+- `buergerhaus_giebel`: Backstein, Material des Typs `wahrscheinlich`.
+- `kleinhaus_trauf`, `bude`, `speicher`: Backstein, `historisch_erfunden` (Herleitung aus
+  1767 und 1652). `bude` wird nicht mehr als Fachwerk, sondern hell gemauert dargestellt.
+- `laendlich_wohnwirtschaft` und `nebengebaeude` bleiben unverändert: Pontoppidan zählt
+  Häuser, und ob Stadtrandhöfe und Wirtschaftsbauten dazugehören, ist offen.
+- Bei den Häusern: `material` `erfunden` → `historisch_erfunden` mit Quellen (216 bestehende
+  Häuser, künftig über `material_attr` in `tools/haeuser_nach_mejer.py`). Für das einzelne
+  Haus und das Stichjahr bleibt es eine Herleitung; die helle Fassung der Kleinhäuser ist
+  erfunden.

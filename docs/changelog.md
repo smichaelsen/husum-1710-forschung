@@ -3,6 +3,33 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – E-033 bis E-035: Klammerregel, Haustyp Bürgerhaus, Massivbau
+
+Entscheidungen der Projektleitung im Chat, umgesetzt von claude-opus-5-5.
+
+- **E-033 Klammerregel:** Belege vor und nach dem Stichjahr genügen für `gesichert`
+  (mit Bedingungen, siehe Entscheidung). `tools/validate.py` Regel 9 erkennt die Klammer.
+  `existenz_stichjahr` `wahrscheinlich` → `gesichert`: WAS-0006 Schlossgraben, STR-0001
+  Großstraße, STR-0017 Fischerstraße. 13 weitere Kandidaten geprüft und nicht hochgestuft
+  (Gründe in E-033).
+- **E-034 Haustyp `buergerhaus_giebel`:** Typbeschreibung in `schema/haustypen.yaml` nach
+  Q0011, Q0009, Q0013, Q0015 (`beleg`, `merkmale`, Typ `wahrscheinlich`). 137 Häuser an
+  Hauptstraßen: `haustyp` bleibt `historisch_erfunden`, Begründung „für Husum unbelegt“
+  durch Herleitung mit Quellen ersetzt.
+- **E-035 Massivbau:** `material_beleg` je Haustyp; `bude` jetzt gemauert statt Fachwerk.
+  216 Häuser `material` `erfunden` → `historisch_erfunden` mit Quellen (Q0012, Q0009, u. a.).
+  `tools/haeuser_nach_mejer.py` erzeugt künftige Häuser genauso (`haustyp_attr`,
+  `material_attr`). Export getestet.
+
+| Belegstufe | vorher (a409506) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 265 (8 %) | 268 (8 %) | +3 |
+| `wahrscheinlich` | 539 (15 %) | 536 (15 %) | -3 |
+| `historisch_erfunden` | 751 (21 %) | 967 (28 %) | +216 |
+| `erfunden` | 1943 (56 %) | 1727 (49 %) | -216 |
+| **gesamt** | 3498 | 3498 | +0 |
+| gewichtet | 0.25 | 0.27 | +0.02 |
+
 ## 2026-12-03 – E-031: Regel zur Umrechnung von Fußmaßen abgestuft
 
 Entscheidung der Projektleitung im Chat. Umrechnungen sind `historisch_erfunden` (Fußmaß aus

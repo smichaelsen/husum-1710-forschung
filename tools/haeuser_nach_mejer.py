@@ -263,6 +263,48 @@ def main() -> int:
     return 0
 
 
+# E-034: Typ buergerhaus_giebel ist für Husum belegt; die Zuweisung des einzelnen Hauses bleibt
+# eine Herleitung aus der Lage an einer Hauptstraße.
+HAUSTYP_QUELLEN = [
+    q("Q0011", "S. 468 (n501)", "Häuser „in lübscher Art, nicht breit, sehr tief“, mit durchgebildeten Giebeln (Bestand 1887)"),
+    q("Q0013", "Husum-Ansicht, Häuserzeilen", "Häuser in den Hauptzeilen giebelständig, viele mit Treppengiebeln (um 1582–1594)"),
+    q("Q0015", "S. 276", "zahlreiche steinerne Bürgerhäuser mit Treppengiebeln um Markt und Kirche"),
+]
+
+
+def haustyp_attr(typ, ht, haupt):
+    if haupt:
+        return attr(typ, f"Haustyp {ht['bezeichnung']}.", "historisch_erfunden",
+                    "Herleitung: Giebelständige Bürgerhäuser in lübscher Art sind für die Hauptstraßen und den Markt "
+                    "von Husum belegt (Typ wahrscheinlich, E-034); dass gerade dieses erfundene Haus der Reihe einer "
+                    "ist, ist nicht belegt.", list(HAUSTYP_QUELLEN))
+    return attr(typ, f"Haustyp {ht['bezeichnung']}.", "erfunden", "An Nebenstraßen per Seed gemischt; unbelegt.")
+
+
+# E-035: Massivbau. Pontoppidan 1767: alle Häuser gemauert; Danckwerth 1652: viele steinerne Häuser.
+MATERIAL_QUELLEN = {
+    "Q0012": q("Q0012", "S. 786 (PDF 307)", "„alle Husene opførte af Grundmuur“, etwa 735 Häuser im Jahr 1767"),
+    "Q0009": q("Q0009", "S. 139, re. Sp. unten", "nach dem Brand von 1547 „viele grosse steinern Häuser von newen wiederumb auffgeführet“"),
+    "Q0011": q("Q0011", "S. 468/469 (n501, n502)", "massive Giebel, Stromschichten, Blenden, Sandstein für Zierteile (Bestand 1887)"),
+    "Q0015": q("Q0015", "S. 276", "zahlreiche steinerne Bürgerhäuser um Markt und Kirche"),
+    "Q0013": q("Q0013", "Husum-Ansicht, Stadtrand", "am Rand und an der Südseite kleinere, teils dunklere Häuser (Holz oder Fachwerk?)"),
+}
+
+
+def material_attr(ht):
+    mb = ht.get("material_beleg")
+    mauer = ht["darstellung_lowfi"]["mauer"]
+    if not mb:
+        return attr({"mauer": mauer}, f"Mauerwerk: {mauer}.", "erfunden", "Aus der Darstellungsvorgabe des Haustyps.")
+    quellen = [MATERIAL_QUELLEN[i] for i in mb["quellen"] if i in MATERIAL_QUELLEN]
+    hell = " Die helle Fassung ist erfunden (Darstellung)." if mauer.endswith("_hell") else ""
+    return attr({"mauer": mauer}, "Massiv gemauert (Backstein)." + hell, "historisch_erfunden",
+                f"Herleitung nach E-035: 1767 waren alle Häuser Husums gemauert (Q0012), 1652 schon viele "
+                f"(Q0009); der Haustyp ist als Massivbau beschrieben (Material des Typs {mb['belegstufe']}). Für "
+                f"das einzelne Haus und das Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern "
+                f"möglich.{hell}", quellen)
+
+
 def haus(nr, reihe, typ, poly, tang, n, seed, ht, strassenname):
     rng = random.Random(seed)
     fid = f"GEB-{nr:04d}"
@@ -290,10 +332,7 @@ def haus(nr, reihe, typ, poly, tang, n, seed, ht, strassenname):
         "grundriss": attr({"polygon": polygon}, f"Rechteckiger Grundriss, Front an der Straßenkante.", "erfunden",
                           "Breite und Tiefe per Seed innerhalb der Haustyp-Grenzen gezogen; Lage in der Reihe nach Q0001.",
                           [qr], "Lage entlang der Reihe ±10 m; Breite und Tiefe erfunden"),
-        "haustyp": attr(typ, f"Haustyp {ht['bezeichnung']}.",
-                        "historisch_erfunden" if haupt else "erfunden",
-                        ("An Hauptstraßen und Markt standen in norddeutschen Kleinstädten typischerweise giebelständige "
-                         "Bürgerhäuser; für Husum unbelegt." if haupt else "An Nebenstraßen per Seed gemischt; unbelegt.")),
+        "haustyp": haustyp_attr(typ, ht, haupt),
         "stellung": attr(stellung, "Giebelständig." if stellung == "giebel" else "Traufständig.",
                          "historisch_erfunden" if haupt else "erfunden",
                          ("Q0001 zeichnet die Häuserreihen der Hauptstraßen als Folge von Giebeln; ob das eine Zeichen"
@@ -306,8 +345,7 @@ def haus(nr, reihe, typ, poly, tang, n, seed, ht, strassenname):
         "dach": attr({"form": "satteldach", "neigung_grad": neigung, "firstrichtung_grad": round(first, 1),
                       "deckung": dl["dach"]}, f"Satteldach, {neigung}° Neigung, {dl['dach']}.", "erfunden",
                      "Neigung per Seed; Firstrichtung aus der Stellung zur Straße.", unsicherheit="Neigung ±10°"),
-        "material": attr({"mauer": dl["mauer"]}, f"Mauerwerk: {dl['mauer']}.", "erfunden",
-                         "Aus der Darstellungsvorgabe des Haustyps."),
+        "material": material_attr(ht),
     }
     daten = {"feature": {
         "id": fid, "typ": "wohnhaus",

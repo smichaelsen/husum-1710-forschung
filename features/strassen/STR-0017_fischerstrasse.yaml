@@ -9,11 +9,12 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: Die Fischerstraße ist 1561, 1752 und 1781 genannt und bestand vermutlich auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Belege vor (1561, am Bild geprüft) und nach dem Stichjahr (1752 am Bild geprüft; 1781).
-        Kein Beleg aus dem Stichjahr selbst; ob die Klammer für 'gesichert' reicht, ist eine offene Grundsatzfrage
-        (docs/offene_fragen.md, Abschnitt 7). Daher wahrscheinlich.
+      text: Die Fischerstraße ist 1561, 1752 und 1781 genannt und bestand demnach auch im Stichjahr.
+      belegstufe: gesichert
+      begruendung: 'Klammer nach E-033: Belege vor (1561, Q0006 S. 61 f., am Bild geprüft) und nach dem
+        Stichjahr (1752, Q0008 S. 65, am Bild geprüft; 1781, Q0012). Keine Quelle nennt eine Aufgabe der
+        Straße dazwischen. Die Klammer gilt für das Bestehen der Straße; welcher Name um 1700/1710 üblich
+        war, bleibt bei name_stichjahr offen.'
       quellen:
       - id: Q0006
         fundstelle: S. 61 f. (Scan 63/64)
@@ -23,8 +24,7 @@ feature:
         fundstelle: S. 65, Fußnote (Scan 75)
         aussage: '1752: „In der Fischer-Strasse zu Husum sind 3 Wohnungen verhanden, welche nach Arlewatt
           gehören“ (am Bild geprüft)'
-      - &id001
-        id: Q0012
+      - id: Q0012
         fundstelle: S. 774 (PDF 295)
         aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
           „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
@@ -35,7 +35,35 @@ feature:
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Die Fischerstraße ist 1561, 1752 und 1781 genannt und bestand vermutlich auch im Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Belege vor (1561, am Bild geprüft) und nach dem Stichjahr (1752 am Bild geprüft;
+          1781). Kein Beleg aus dem Stichjahr selbst; ob die Klammer für 'gesichert' reicht, ist eine
+          offene Grundsatzfrage (docs/offene_fragen.md, Abschnitt 7). Daher wahrscheinlich.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 61 f. (Scan 63/64)
+          aussage: '1561: Wester-Ziegelhof „in der Wester-Ende zu Ausgang der Fischer- König- oder Pracher-Strasse,
+            nahe am Porrenkoog“ (am Bild geprüft)'
+        - id: Q0008
+          fundstelle: S. 65, Fußnote (Scan 75)
+          aussage: '1752: „In der Fischer-Strasse zu Husum sind 3 Wohnungen verhanden, welche nach Arlewatt
+            gehören“ (am Bild geprüft)'
+        - &id001
+          id: Q0012
+          fundstelle: S. 774 (PDF 295)
+          aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
+            „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
+            til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse
+            ved Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“;
+            6. „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Klammerregel E-033 (Entscheidung Projektleitung 2026-12-03)
     name_stichjahr:
       wert: Fischer-Strasse
       text: 1561 „Fischer- König- oder Pracher-Strasse“, 1752 „Fischer-Strasse“, 1781 dänisch „Fisker-Gaden“.

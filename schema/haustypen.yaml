@@ -1,7 +1,9 @@
 # Haustypen und ihre Parameter.
 # Die Liste selbst ist noch unbelegt und deshalb historisch_erfunden
-# (Urheber: Projektleitung, CLAUDE.md). Neue Haustypen werden hier angelegt
-# und in docs/entscheidungen.md begründet.
+# (Urheber: Projektleitung, CLAUDE.md). Ausnahme: buergerhaus_giebel ist seit E-034
+# belegt (Block `beleg`). Das Material der Typen folgt E-035 (Block `material_beleg`;
+# ländliche Häuser und Nebengebäude sind davon ausgenommen, Pontoppidan zählt „Huse“).
+# Neue Haustypen werden hier angelegt und in docs/entscheidungen.md begründet.
 #
 # Parametergrenzen sind bewusst null, solange keine Quelle sie trägt (Regel 6).
 # Für die Darstellung gesetzte Zufallswerte innerhalb der Grenzen sind erfunden;
@@ -68,9 +70,58 @@ darstellung_lowfi_meta:
 haustypen:
   - id: buergerhaus_giebel
     bezeichnung: "Giebelständiges Bürgerhaus"
-    kennzeichen: "schmal, 2–3 Geschosse, Backstein, Giebel zur Straße, Brandmauern"
+    kennzeichen: >
+      In lübscher Art: schmal, sehr tief, Giebel zur Straße, massiv aus Backstein,
+      2–3 Geschosse, Brandmauern. Durchgebildete Giebel, meist Staffelgiebel mit
+      Rundbogenblenden, daneben glatte Dreiecksgiebel; hohe Diele hinter dem Eingang.
     typische_lage: "Hauptstraßen, Markt"
     stellung: giebel
+    # E-034: Typbeschreibung belegt (Freigabe Projektleitung 2026-12-03). Belegt ist der
+    # Typ als in Husum verbreitete Bauform, nicht die Zuweisung einzelner Häuser.
+    beleg:
+      belegstufe: wahrscheinlich
+      begruendung: >
+        Danckwerth (1652) nennt nach dem Brand von 1547 „viele grosse steinern Häuser“,
+        Braun/Hogenberg (um 1585) und Mejer (1651) zeigen giebelständige Häuser mit
+        Treppengiebeln in den Hauptzeilen und am Hafen, Haupt beschreibt 1887 die erhaltenen
+        Häuser (u. a. Große Str. 9 von 1582) in lübscher Art, schmal und tief, mit
+        durchgebildeten Giebeln; Panten nennt zahlreiche steinerne Bürgerhäuser mit
+        Treppengiebeln um Markt und Kirche. Belege vor und nach dem Stichjahr stimmen
+        überein (Klammer, E-033), aber Haupts Beschreibung ist eine Zusammenfassung des
+        Bestands von 1887 und nennt nicht, wie viele Häuser um 1700 so aussahen; daher
+        wahrscheinlich. Der in offene_fragen.md §7 genannte „Kellerhals“ hat keine Fundstelle
+        und ist nicht übernommen.
+      quellen:
+        - id: Q0011
+          fundstelle: "S. 468 (n501)"
+          aussage: "„Die Häuser in lübscher Art, nicht breit, sehr tief, zeigen Vorliebe für durchgebildete Giebel, die selbst im 18. J. noch oft durch Gesimse gegliedert werden“"
+        - id: Q0011
+          fundstelle: "S. 468/469 (n501, n502), Fig. 692"
+          aussage: "„Schöne Gesimse, Anker, Blenden, Muscheln, Stromschichten, Taustäbe beleben die Bauten“; Sandstein für Schlussstein und Konsolen"
+        - id: Q0011
+          fundstelle: "S. 469 (n502)"
+          aussage: "„Der Rundbogen überwiegt überall. Erkerausbauten neben dem Eingang sind hergebracht, auch Beischläge“; Große Str. 9 (1582) „mit hoher Diele, Staffelgiebel“"
+        - id: Q0011
+          fundstelle: "S. 469/471 (n502, n504)"
+          aussage: "massive Giebel auf Eichenschwelle („Ditmarsische Gepflogenheit“), Beispiel an der Westseite der Neustadt, Giebel mit Reihen blinder Rundbogen"
+        - id: Q0009
+          fundstelle: "S. 139, re. Sp. unten"
+          aussage: "„Gleichwol seynd nach der letzten Fewrsbrunst noch viele grosse steinern Häuser von newen wiederumb auffgeführet“"
+        - id: Q0013
+          fundstelle: "Husum-Ansicht, Häuserzeilen"
+          aussage: "Häuser fast durchweg giebelständig, in den Hauptzeilen hell gefasst mit roten Dächern, viele mit Treppengiebeln, meist zwei bis drei Geschosse (Zustand um 1582–1594)"
+        - id: Q0015
+          fundstelle: "S. 276"
+          aussage: "„Zahlreiche steinerne Bürgerhäuser im Umkreis des Marktes und der Kirche zeugen mit ihren Treppengiebeln im Renaissancestil (z. T. bis heute erhalten) von einem Repräsentationsbedürfnis der Oberschicht.“"
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+    merkmale:                                 # belegt nach Q0011 S. 468–471, Stufe wie beleg
+      giebel: [staffelgiebel_rundbogenblenden, dreiecksgiebel_glatt]
+      gliederung: [gesimse, maueranker, blenden, stromschichten]
+      zierteile: "Sandstein (Schlussstein, Konsolen)"
+      eingang: "Dielenportal, Rundbogen; Erker neben dem Eingang (Utlucht) und Beischläge verbreitet"
+      variante_neustadt: "massiver Giebel auf Eichenschwelle mit Reihen blinder Rundbogen"
     parameter:
       geschosse: {min: 2, max: 3}
       breite_m: {min: null, max: null}       # ergibt sich in der Innenstadt aus der Parzelle
@@ -78,7 +129,11 @@ haustypen:
       traufhoehe_m: {min: null, max: null}
       dachneigung_grad: {min: null, max: null}
       material: [backstein]
-      giebelformen: []                        # aus Teilebaukasten, durch Quellen zu klären
+      giebelformen: [staffelgiebel_rundbogenblenden, dreiecksgiebel_glatt]   # noch nicht im Teilebaukasten
+    # E-035 Massivbau: Material des Typs belegt (wahrscheinlich, Quellen wie beleg plus Q0012).
+    material_beleg:
+      belegstufe: wahrscheinlich
+      quellen: [Q0009, Q0011, Q0012, Q0015]
     darstellung_lowfi:
       geschosse: [2, 3]
       geschosshoehe_m: [3.0, 3.4]
@@ -97,7 +152,13 @@ haustypen:
       tiefe_m: {min: null, max: null}
       traufhoehe_m: {min: null, max: null}
       dachneigung_grad: {min: null, max: null}
-      material: []
+      material: [backstein]
+    # E-035 Massivbau: hergeleitet aus Pontoppidan 1767 („alle Husene opførte af Grundmuur“)
+    # und Danckwerth 1652 („viele grosse steinern Häuser“, also nicht alle). Alternative
+    # Fachwerk/Holz: Braun/Hogenberg zeigt am Stadtrand dunklere Häuser (Deutung unsicher).
+    material_beleg:
+      belegstufe: historisch_erfunden
+      quellen: [Q0009, Q0012, Q0013]
     darstellung_lowfi:
       geschosse: [1, 1.5]
       geschosshoehe_m: [2.8, 3.2]
@@ -114,12 +175,17 @@ haustypen:
       geschosse: {min: 1, max: null}
       breite_m: {min: null, max: null}
       tiefe_m: {min: null, max: null}
-      material: []
+      material: [backstein]
+    # E-035 Massivbau: wie kleinhaus_trauf hergeleitet. Ob Pontoppidans 735 „Huse“ die Buden
+    # mitzählen, ist offen (1543: 1168 Wohnungen, die Hälfte Keller und Buden, Q0015).
+    material_beleg:
+      belegstufe: historisch_erfunden
+      quellen: [Q0012, Q0015]
     darstellung_lowfi:
       geschosse: [1, 1]
       geschosshoehe_m: [2.5, 2.9]
       dachneigung_grad: [40, 50]
-      mauer: fachwerk
+      mauer: backstein_hell             # bis 2026-12-03 fachwerk (E-035)
       dach: ziegel
 
   - id: speicher
@@ -133,7 +199,11 @@ haustypen:
       tiefe_m: {min: null, max: null}
       ladeluken: true
       aufzugsbalken: true
-      material: []
+      material: [backstein]
+    # E-035 Massivbau: hergeleitet wie kleinhaus_trauf; Mejer zeigt Treppengiebel am Hafen.
+    material_beleg:
+      belegstufe: historisch_erfunden
+      quellen: [Q0009, Q0012]
     darstellung_lowfi:
       geschosse: [3, 4]
       geschosshoehe_m: [2.8, 3.2]

@@ -12,12 +12,12 @@ feature:
       wert: true
       text: 1651 umgibt ein Graben das Schloss (Mejer), in den 1740er Jahren ein geschlossener Graben
         die ganze Insel (Thurah); Haupt bildet ihn 1887 nach (Fig. 683). Er besteht demnach auch im Stichjahr.
-      belegstufe: wahrscheinlich
-      begruendung: Belege vor (Q0001/Q0009, 1651) und nach dem Stichjahr (Q0010, 1740er), beide am Bild
-        gelesen; das spricht stark für Kontinuität. Keine registrierte Quelle mit Bezugszeit im Stichjahr
-        nennt den Graben (Q0005–Q0008 erwähnen ihn nicht), und Form und Breite weichen zwischen den Belegen
-        stark ab (siehe verlauf); daher vorerst wahrscheinlich. Ob die Klammerung für gesichert genügt,
-        entscheidet die Projektleitung.
+      belegstufe: gesichert
+      begruendung: 'Klammer nach E-033: Belege vor (Q0001/Q0009, 1651) und nach dem Stichjahr (Q0010,
+        1740er; Q0011, 1887), beide am Bild gelesen, zeigen übereinstimmend einen Graben um das Schloss;
+        keine Quelle nennt eine Zuschüttung oder Neuanlage dazwischen. Die Klammer gilt nur für das Bestehen
+        des Grabens; Form und Breite weichen zwischen den Belegen stark ab (siehe verlauf) und bleiben
+        dort niedriger eingestuft.'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 851–950, y 771–866
@@ -39,7 +39,7 @@ feature:
           Gartenparterres zwischen Bau und Graben'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert: true
@@ -66,6 +66,40 @@ feature:
         ersetzt_am: 2026-11-17
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
+      - wert: true
+        text: 1651 umgibt ein Graben das Schloss (Mejer), in den 1740er Jahren ein geschlossener Graben
+          die ganze Insel (Thurah); Haupt bildet ihn 1887 nach (Fig. 683). Er besteht demnach auch im
+          Stichjahr.
+        belegstufe: wahrscheinlich
+        begruendung: Belege vor (Q0001/Q0009, 1651) und nach dem Stichjahr (Q0010, 1740er), beide am Bild
+          gelesen; das spricht stark für Kontinuität. Keine registrierte Quelle mit Bezugszeit im Stichjahr
+          nennt den Graben (Q0005–Q0008 erwähnen ihn nicht), und Form und Breite weichen zwischen den
+          Belegen stark ab (siehe verlauf); daher vorerst wahrscheinlich. Ob die Klammerung für gesichert
+          genügt, entscheidet die Projektleitung.
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 851–950, y 771–866
+          aussage: Graben-Quadrat um das Schloss, Außenkante
+        - id: Q0009
+          fundstelle: Scan 113, Grundriss, Schlossgraben x 4850–4952, y 1173–1272
+          aussage: Graben mit doppelten Uferlinien; Unterbrechungen in der Mitte der Nord-, West- und
+            Südseite (Dämme oder Brücken, die Zeichnung unterscheidet das nicht); auf der Insel ein Bau
+            mit mehreren Türmchen (dieselbe Platte wie Q0001)
+        - id: Q0010
+          fundstelle: Tab. CLI (n580), Graben x 165 (oben) / 45 (unten) – 1550/1600, y 467–2425
+          aussage: Graben ringsum geschlossen, Ecken gerundet, Insel trapezförmig (linke Seite schräg);
+            Breite oben ≈ 60, links ≈ 85 (mit Böschung), unten ≈ 65, rechts ≈ 50–80 px, also ≈ 10–16 Einheiten
+            der Maßstabsleiste; einzige Querung ist die Brücke rechts
+        - id: Q0011
+          fundstelle: S. 462 (n493), Fig. 683 „Grundriss des Schlosses mit den Hofbauten.“
+          aussage: 'Grundriss ohne Nordpfeil (Vorlage nicht genannt, vermutlich Thurah): breiter Graben
+            mit abgerundeten Ecken, Anlage um einen großen Hof, eine Brücke etwa in der Mitte einer Langseite,
+            Gartenparterres zwischen Bau und Graben'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Klammerregel E-033 (Entscheidung Projektleitung 2026-12-03)
     verlauf:
       wert:
         linien:

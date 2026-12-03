@@ -221,16 +221,21 @@ def pruefe_attribut(a: AttributRef, register, stufen: common.Belegstufen, jahr: 
         if stufe and stufe not in stufen.erfindungsstufen:
             b.f(ort, f"Zahlenwert(e) {', '.join(zahlen)} ohne Quelle, aber Stufe '{stufe}' (Regel 6)")
 
-    # Regel 9: Bezugszeit der Quellen
+    # Regel 9: Bezugszeit der Quellen. Klammerregel (E-033): Belege davor und danach
+    # genügen für 'gesichert'; ob sie dieselbe Aussage stützen, prüft der Mensch.
     if stufe == "gesichert" and quellen:
-        passend = []
+        zeiten = []
         for ref in quellen:
             q = register.get(ref.get("id"))
             z = zeitraum(q.get("bezugszeit")) if q else None
-            passend.append(z is not None and z[0] <= jahr <= z[1])
-        if not any(passend):
-            b.w(ort, f"'gesichert', aber keine Quelle hat das Stichjahr {jahr} in ihrer bezugszeit; "
-                     "ist die Kontinuität belegt? Sonst höchstens 'wahrscheinlich' (Regel 9)")
+            if z is not None:
+                zeiten.append(z)
+        im_jahr = any(z[0] <= jahr <= z[1] for z in zeiten)
+        klammer = any(z[1] < jahr for z in zeiten) and any(z[0] > jahr for z in zeiten)
+        if not (im_jahr or klammer):
+            b.w(ort, f"'gesichert', aber keine Quelle hat das Stichjahr {jahr} in ihrer bezugszeit und "
+                     "keine Klammer aus Belegen davor und danach (E-033); ist die Kontinuität belegt? "
+                     "Sonst höchstens 'wahrscheinlich' (Regel 9)")
 
     # Widersprüche, Alternativen, Historie
     for w in attr.get("widersprueche") or []:
