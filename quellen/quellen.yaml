@@ -473,3 +473,30 @@ quellen:
     exzerpt: quellen/exzerpte/Q0013.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+
+  - id: Q0014
+    typ: bild
+    titel: "Husum (Ansicht von Süden über die Au, mit Toninga Eiderstadiae auf einem Blatt), in: Civitates orbis terrarum, Bd. 5, Tafel 35"
+    kurztitel: "Braun/Hogenberg, Husum (Bd. 5, [1599?])"
+    urheber: "Georg Braun, Franz Hogenberg (Hg.); Zeichner unbekannt"
+    datierung: "[1599?]"
+    bezugszeit: "1582-1599"
+    standort: "UB Heidelberg, A 330 A Gross RES::5; Digitalisat https://digi.ub.uni-heidelberg.de/diglit/braun1599bd5/0129, DOI 10.11588/diglit.16956, Public Domain Mark"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Schrägansicht von Süden: vorn Rödemis mit Häusern und einer Kapelle mit
+      freistehendem Glockenstuhl, ein langer Damm mit hölzerner Brücke über die Au, im
+      Fluss Schiffe; dahinter die Stadt mit giebelständigen Häusern (viele Treppengiebel),
+      Schloss (Mittelturm mit Laterne, Treppengiebel, kein Graben sichtbar) und
+      Marienkirche (Westturm mit Uhr und hohem Spitzhelm, Dachreiter mit schlanker Spitze,
+      Chor mit Giebel). Kein Plankenzaun am Ufer. Eigene Zeichnung, nicht nach Q0013.
+      Bezugszeit erschlossen: Schloss fertig (1582), Band [1599?]. Für das Stichjahr
+      höchstens wahrscheinlich, nur bei Kontinuität (Regel 9). Datei: Viewer-Export der
+      UB Heidelberg mit Fußleiste, 4363 × 3767 px, von der Projektleitung am 2026-12-03
+      geladen (Bot-Schutz). Registriert auf Vorschlag V-085 (Bd. 5), Freigabe
+      Projektleitung 2026-12-03.
+      SHA-256 der Datei: 0468d4af024939af945ab82d0500a5e6dc42d27f7f8374ea01b43d763c6ccc66
+    dateien: [quellen/dateien/Q0014_braun_hogenberg_bd5_heidelberg_0129.jpg]
+    exzerpt: quellen/exzerpte/Q0014.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
