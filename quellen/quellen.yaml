@@ -527,3 +527,116 @@ quellen:
     exzerpt: quellen/exzerpte/Q0015.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+
+  - id: Q0016
+    typ: sekundaerliteratur
+    titel: "Ulf Dietrich v. Hielmcrone: Das Husumer Rathaus von 1601, in: Beiträge zur Husumer Stadtgeschichte, Heft 1 (1988)"
+    kurztitel: "Hielmcrone, Rathaus von 1601 (1988)"
+    urheber: "Ulf Dietrich v. Hielmcrone"
+    datierung: "1988"
+    bezugszeit: "1593-1988"
+    standort: "Gesellschaft für Husumer Stadtgeschichte; PDF der Website husumer-stadtgeschichte.de (seit 2026 offline), archiviert https://web.archive.org/web/20241219172730/https://www.husumer-stadtgeschichte.de/files/Hus.-Rathaus.pdf (abgerufen 2026-12-03)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Bauhistorischer Aufsatz mit Anmerkungen. Fassade von 1601 nach vier Ansichten
+      (Uechtritz-Becher 1650, Mejer 1652, Hopp 1756, Federzeichnung 1768 im Rigsarkivet),
+      Urkunden 1593 und 1601 (Husumer Urkundenbuch), Kämmereirechnung 1702 und
+      Bauuntersuchung 1988. Die Deutung des Umbaus von 1702 (Gewölbe, Freitreppe) ist
+      eine Hypothese des Autors. Front 1809–1812 abgetragen. Für das Stichjahr höchstens
+      wahrscheinlich (Regel 9). Urheberrechtlich geschützt, nur intern. Abgelegt, weil
+      die Website offline ist. Registriert auf Vorschlag V-041, Freigabe Projektleitung
+      2026-12-03.
+      SHA-256 der Datei: a580fb500ed564228cdc3a30ecb159517cc1db14ad8f53f10efb062f495ad76b
+    dateien: [quellen/dateien/Q0016_hielmcrone_rathaus_1601_beitraege1988.pdf]
+    exzerpt: quellen/exzerpte/Q0016.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
+
+  - id: Q0017
+    typ: sekundaerliteratur
+    titel: "Henning Sehnert nach Günter Knüppel: Husum wird Garnison (nach: Das Heerwesen des Fürstentums Schleswig-Holstein-Gottorf 1600–1715, Neumünster 1972)"
+    kurztitel: "Sehnert/Knüppel, Husum wird Garnison"
+    urheber: "Henning Sehnert, nach Günter Knüppel; Wortlaut der Bauverfügung 1704 gelesen von Albert Panten"
+    datierung: "2010"
+    bezugszeit: "1641-1711"
+    standort: "Gesellschaft für Husumer Stadtgeschichte; PDF der Website husumer-stadtgeschichte.de (seit 2026 offline), archiviert https://web.archive.org/web/20200922100038/https://www.husumer-stadtgeschichte.de/files/Husum-wird-Umbruch-4.pdf (abgerufen 2026-12-03); Erscheinungsort der Druckfassung ungeprüft"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Zusammenfassung nach Knüppel 1972 (Quellen im Landesarchiv), ohne Einzelnachweise;
+      Datierung nach den PDF-Metadaten (Januar 2010). Enthält den Wortlaut der
+      Bauverfügung Gottorf 31. Mai 1704 über je eine „Baraque auff 200 Mann“ in
+      Friedrichstadt und Husum. Baracken: Langenharmstraße ab 1704 (fertig vermutlich
+      Ende 1705), Pracherstraße (fertig 1707). Belegt einen Unterschied zwischen 1700 und
+      1710. Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline ist.
+      Registriert auf Vorschlag V-092, Freigabe Projektleitung 2026-12-03.
+      SHA-256 der Datei: 964af192016d33f3e2b617768a7e18afa15e512353786a73b90d4cecdd511693
+    dateien: [quellen/dateien/Q0017_knueppel_sehnert_husum_wird_garnison.pdf]
+    exzerpt: quellen/exzerpte/Q0017.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
+
+  - id: Q0018
+    typ: sekundaerliteratur
+    titel: "Uwe Iben: Erste Nachrichten vom Hafen- und Deichbau bei Husum (Abschnitt aus: Der Husumer Hafen, Husum 2004), mit Abbildung der Karte „Husum 1692“"
+    kurztitel: "Iben, Erste Nachrichten vom Hafen- und Deichbau (2004)"
+    urheber: "Uwe Iben; Karte 1692 unbekannter Zeichner (LASH Abt. 402 A 20 Nr. 11)"
+    datierung: "2004"
+    bezugszeit: "1432-1846"
+    standort: "Uwe Iben, Der Husumer Hafen, Husum Druck- und Verlagsgesellschaft 2004; PDF der Website husumer-stadtgeschichte.de (seit 2026 offline), archiviert https://web.archive.org/web/20260412092620/https://www.husumer-stadtgeschichte.de/files/Erste-Nachrichten-Umbruch.pdf (abgerufen 2026-12-03)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Hafen-, Damm- und Schleusengeschichte bis ins 17. Jh. mit Anmerkungen (Urkunden,
+      Laß, Heimreich, Sax, Boetius, Kämmereirechnungen). Abb. 9 gibt die Karte „Husum
+      1692“ (Original 32 × 84 cm, LASH Abt. 402 A 20 Nr. 11, = V-082) nur mit 520 × 210 px
+      wieder; zum Georeferenzieren zu klein. Iben zitiert zwei Vermerke der Karte. Kartenliste
+      mit Signaturen im Kreisarchiv (u. a. Jakobsen 1775). Urheberrechtlich geschützt, nur
+      intern. Abgelegt, weil die Website offline ist. Registriert auf Vorschlag V-095,
+      Freigabe Projektleitung 2026-12-03.
+      SHA-256 der Datei: f103907a20b437222d28622b6218576e37794ca8019b1bab105b9ba715387cb2
+    dateien: [quellen/dateien/Q0018_iben_erste_nachrichten_hafen_deichbau.pdf]
+    exzerpt: quellen/exzerpte/Q0018.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
+
+  - id: Q0019
+    typ: sekundaerliteratur
+    titel: "Uwe Iben: Hafeneinrichtungen (Abschnitt 7 aus: Der Husumer Hafen, Husum 2004)"
+    kurztitel: "Iben, Hafeneinrichtungen (2004)"
+    urheber: "Uwe Iben"
+    datierung: "2004"
+    bezugszeit: "1526-2003"
+    standort: "Uwe Iben, Der Husumer Hafen, Husum Druck- und Verlagsgesellschaft 2004; PDF der Website husumer-stadtgeschichte.de (seit 2026 offline), archiviert https://web.archive.org/web/20260412091806/https://www.husumer-stadtgeschichte.de/files/Hafeneinrichtungen.pdf (abgerufen 2026-12-03)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Hafenverwaltung, Werft, Kran und Waage, Börse, Seegericht. Für das Stichjahr: Husumer
+      Fuß = 0,29573 m (Umrechnungsmaß des Autors, ohne Beleg), Kran nach dem Bollwerksriss
+      1784 rekonstruiert, „Inventarium“ des Krans vom 26. Juni 1710 (Stadtarchiv Husum
+      CM 2100) zitiert. Legende des Plans von Ingwer Jakobsen 1775 (KANF 4 W1/1).
+      Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline ist.
+      Registriert auf Vorschlag V-096, Freigabe Projektleitung 2026-12-03.
+      SHA-256 der Datei: 4403b465da6c4eced73e691b6d930473e4e560adef3fb1781db0ac5da19f92a4
+    dateien: [quellen/dateien/Q0019_iben_hafeneinrichtungen.pdf]
+    exzerpt: quellen/exzerpte/Q0019.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
+
+  - id: Q0020
+    typ: sekundaerliteratur
+    titel: "Ulf v. Hielmcrone: Das alte Amtshaus aus dem 17. Jahrhundert. Bis 1752 diente es dem Amtmann des Amtes Husum als Dienstsitz (Reihe „Häuser und Plätze in Husum“)"
+    kurztitel: "Hielmcrone, Das alte Amtshaus"
+    urheber: "Ulf v. Hielmcrone"
+    datierung: "[vor 2010]"
+    bezugszeit: "1639-1753"
+    standort: "PDF der Website husumer-stadtgeschichte.de (seit 2026 offline), archiviert https://web.archive.org/web/20241219173439/https://www.husumer-stadtgeschichte.de/files/Amtshaus-Umbruch-1.pdf (abgerufen 2026-12-03); Erscheinungsort ungeprüft"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kurzer Aufsatz nach einem Inventar von 1735 (Fundort nicht genannt) und Laß. Lage,
+      Geschosse, Giebel und Material des Amtshauses (heute Kavalierhaus); Datierung des Baus
+      nach 1639/1659 ist ein Schluss des Autors. PDF-Metadaten Dezember 2009. Urheberrechtlich
+      geschützt, nur intern. Abgelegt, weil die Website offline ist. Registriert auf
+      Vorschlag V-042, Freigabe Projektleitung 2026-12-03.
+      SHA-256 der Datei: 7440b36f4829d9dd01a6b273531d8927f69f7dc5ad1cc51bc4c05ad7e5576226
+    dateien: [quellen/dateien/Q0020_hielmcrone_altes_amtshaus.pdf]
+    exzerpt: quellen/exzerpte/Q0020.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
