@@ -7,22 +7,60 @@ statistik:
   raum: Stadt Husum
   belegstufe: wahrscheinlich
   begruendung: 'Mit der Erhebung zur Stadt am 20. April 1603 erhält Husum zwei abwechselnd regierende
-    Bürgermeister und Ratspersonen auf Lebenszeit. Zwei Bürgermeister sind auch 1700 vorausgesetzt (Q0007,
-    S. 2: „Zwei Bürgermeister und der älteste Ratsverwandte“ im Unterkonsistorium, nur OCR) und 1751–1757
-    genannt (ab 1757 drei). Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Für das Stichjahr
-    (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das
-    Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+    Bürgermeister und Ratspersonen auf Lebenszeit (Q0006, nur OCR); Beccau (Q0027 S. 44, am Bild) bestätigt:
+    Magistrat von 8 Mitgliedern, aus dessen Mitte zwei Bürgermeister, die jährlich das Wort führen. Zwei
+    Bürgermeister sind 1700 am Bild belegt (Q0007 S. 2: Verordnung April 1700, „die 2 Bürger-Meistere
+    und der älteste Raths-Verwandter“ als Beisitzer im Unterkonsistorium) und 1751–1757 genannt (ab 1757
+    drei; nach Beccau ein dritter 1742, bald wieder eingegangen). Das Reglement von 1712 änderte an der
+    Zweizahl nach Beccau nichts. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich
+    zu; für das Stichjahr 1710 spricht die Klammer 1700/1712 für zwei Bürgermeister, eine eigene Statistik
+    ist nicht angelegt.'
   quellen:
   - id: Q0006
     fundstelle: S. 76–77 (Scan 78–79)
     aussage: '20. April 1603: zwei abwechselnd regierende Bürgermeister und Ratspersonen auf Lebenszeit.'
   - id: Q0007
     fundstelle: S. 2 (Scan 10)
-    aussage: '1700: zwei Bürgermeister und der älteste Ratsverwandte sitzen im Unterkonsistorium.'
-  autor:
-    typ: ki
-    name: claude-fable-5-2
+    aussage: 'Verordnung April 1700: „die 2 Bürger-Meistere und der älteste Raths-Verwandter“ sind „in
+      Consistorio Assessores“ und geben ihre Vota (am Bild geprüft 2026-12-03).'
+  - id: Q0027
+    fundstelle: S. 44–46 (n58–n60), am Bild
+    aussage: Magistrat von 8 Mitgliedern auf Lebenszeit, aus seiner Mitte „zwei Bürgermeister, die abwechselnd
+      Jahr um Jahr das Wort führen“; bis 1840 zwei Bürgermeister trotz Reglement 1712; dritter Bürgermeister
+      1742, ging bald ein.
+  autor: {typ: ki, name: claude-opus-5-5}
   pruefstatus: ungeprueft
-  erfasst_am: '2026-11-16'
-  widersprueche: []
-  historie: []
+  erfasst_am: 2026-12-03
+  widersprueche:
+  - quelle: Q0027
+    fundstelle: S. 46 (n60), am Bild
+    aussage: 'Das städtische Unterkonsistorium „bestand aus den drei Stadtpredigern ohne Einmischung weltlicher
+      Behörden“ (Beleg: Laß S. 67 und Zweite Fortsetzung S. 2, Note 86).'
+    bewertung: 'Beccau zitiert dieselbe Laß-Stelle, die nach dem Bild das Gegenteil sagt: seit der Verordnung
+      vom April 1700 sitzen die zwei Bürgermeister und der älteste Ratsverwandte als Beisitzer mit Stimme
+      im Unterkonsistorium. Beccau beschreibt vermutlich den späteren Zustand oder liest Laß ungenau.
+      Für 1700 und 1710 gilt Laß.'
+    autor: {typ: ki, name: claude-opus-5-5}
+    erfasst_am: 2026-12-03
+  historie:
+  - wert: 2
+    belegstufe: wahrscheinlich
+    begruendung: 'Mit der Erhebung zur Stadt am 20. April 1603 erhält Husum zwei abwechselnd regierende
+      Bürgermeister und Ratspersonen auf Lebenszeit. Zwei Bürgermeister sind auch 1700 vorausgesetzt (Q0007,
+      S. 2: „Zwei Bürgermeister und der älteste Ratsverwandte“ im Unterkonsistorium, nur OCR) und 1751–1757
+      genannt (ab 1757 drei). Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Für das Stichjahr
+      (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung auf das
+      Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+    quellen:
+    - id: Q0006
+      fundstelle: S. 76–77 (Scan 78–79)
+      aussage: '20. April 1603: zwei abwechselnd regierende Bürgermeister und Ratspersonen auf Lebenszeit.'
+    - id: Q0007
+      fundstelle: S. 2 (Scan 10)
+      aussage: '1700: zwei Bürgermeister und der älteste Ratsverwandte sitzen im Unterkonsistorium.'
+    autor: {typ: ki, name: claude-fable-5-2}
+    erfasst_am: 2026-11-16
+    ersetzt_am: 2026-12-03
+    ersetzt_von: {typ: ki, name: claude-opus-5-5}
+    grund: Q0007 S. 2 am Bild geprüft; Q0027 (Beccau) ergänzt, Widerspruch zum Unterkonsistorium eingetragen;
+      Wert unverändert

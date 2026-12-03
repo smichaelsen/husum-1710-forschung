@@ -17,10 +17,19 @@ statistik:
   - id: Q0008
     fundstelle: S. 226, Fußnote (Scan 254)
     aussage: 12 Deputierte.
-  autor:
-    typ: ki
-    name: claude-fable-5-2
+  autor: {typ: ki, name: claude-fable-5-2}
   pruefstatus: ungeprueft
-  erfasst_am: '2026-11-16'
-  widersprueche: []
+  erfasst_am: 2026-11-16
+  widersprueche:
+  - quelle: Q0027
+    fundstelle: S. 45 (n59), am Bild
+    aussage: Das Stadtreglement von 1712 setzte „die Zahl der Senatoren auf vier“ herab (Corp. Stat. Slesv.
+      II p. 744, §34).
+    bewertung: 'Laß nennt für 1752 sechs Ratsherren (nur OCR). Entweder wurde die Vierzahl von 1712 nicht
+      durchgesetzt (Beccau sagt selbst, bei den Bürgermeistern sei es „trotz der gegentheiligen Anordnung“
+      beim Alten geblieben), oder Laß zählt anders. Für das Stichjahr 1710 unerheblich: vor dem Reglement
+      galt die Ordnung von 1603 mit 8 Mitgliedern (2 Bürgermeister, 6 Ratsverwandte, Q0027 S. 44). Klären
+      würde das Reglement selbst im Corp. Stat. Slesv.'
+    autor: {typ: ki, name: claude-opus-5-5}
+    erfasst_am: 2026-12-03
   historie: []

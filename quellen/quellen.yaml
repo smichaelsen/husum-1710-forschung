@@ -762,3 +762,23 @@ quellen:
     exzerpt: quellen/exzerpte/Q0026.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+  - id: Q0027
+    typ: sekundaerliteratur
+    titel: "Beccau: Geschichte der Stadtverfassung von Husum nebst einer Charakteristik des dortigen Stadtrechtes, in: Archiv für Staats- und Kirchengeschichte der Herzogthümer Schleswig, Holstein, Lauenburg, hg. A. L. J. Michelsen, Bd. 4, Altona: Hammerich 1840, S. 1–59"
+    kurztitel: "Beccau, Stadtverfassung (1840)"
+    urheber: "Beccau, Advokat in Husum (Vornamen nach einer Bibliographie C. U., ungeprüft)"
+    datierung: "1840"
+    bezugszeit: "1372-1840"
+    standort: "Digitalisat archive.org (Google-Scan, Exemplar BSB), https://archive.org/details/bub_gb_bNdCAAAAcAAJ (abgerufen 2026-12-03); Seitenbilder https://archive.org/download/bub_gb_bNdCAAAAcAAJ/page/n<N>_w1100.jpg, n = Druckseite + 14 (geprüft für S. 44–46, 49). Zweiter Scan (Harvard): archivfrstaatsu01gescgoog"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Rechtsgeschichtliche Darstellung, Belege fast durchweg aus Laß, dem Corpus
+      Statutorum Slesvicensium und dem Neuen Staatsbürgerlichen Magazin. Für das Stichjahr
+      verwertbar: Magistrat nach 1603, Stadtreglement 1712 (Rat auf vier Senatoren
+      verkleinert), städtisches Unterkonsistorium, Seegericht, Deputierte. Bezugszeit nach
+      dem Stichjahr, höchstens wahrscheinlich (Regel 9). Gemeinfrei (Public Domain Mark);
+      keine Datei abgelegt. Registriert auf Vorschlag V-107, Freigabe Projektleitung
+      2026-12-03.
+    exzerpt: quellen/exzerpte/Q0027.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03

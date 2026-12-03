@@ -3,6 +3,21 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0027 Beccau, Geschichte der Stadtverfassung von Husum (1840)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-107 mit Freigabe der Projektleitung;
+Digitalisat bei archive.org (Michelsens *Archiv* Bd. 4), keine Datei abgelegt.
+
+- **Exzerpt** `quellen/exzerpte/Q0027.md` (S. 44–46, 49 am Bild).
+- **STA-0027** Bürgermeister: Q0007 S. 2 am Bild geprüft (Verordnung April 1700: zwei
+  Bürgermeister und ältester Ratsverwandter als Beisitzer im Unterkonsistorium), Q0027 als
+  Quelle; Widerspruch Beccau („drei Stadtprediger ohne weltliche Behörden“) mit Bewertung
+  zugunsten von Laß. Wert und Stufe unverändert, alter Stand in `historie`.
+- **STA-0028** Ratsverwandte 1752: Widerspruch aus dem Reglement 1712 (vier Senatoren);
+  für 1710 unerheblich, da vorher die Ordnung von 1603 galt (8 Mitglieder).
+- Exzerpt Q0007, S. 2: Eintrag nach dem Bild präzisiert.
+- Keine Änderung der Belegstufen-Statistik (nur Statistik-Begründungen und Widersprüche).
+
 ## 2026-12-03 – Q0025 Jensen, Kirchliche Statistik (1840); Q0026 Petersen, Wanderungen (1839)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-050 und V-051 mit Freigabe der
