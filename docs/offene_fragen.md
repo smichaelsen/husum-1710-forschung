@@ -86,6 +86,14 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   zuerst das Hauptbuch der Wohnplätze 1733 (D2-1294) und die Schatzungen 1702 (D2-1303) und
   1713 (D2-1189), Aufnahmen fotografieren. Momsen 1969 vorher lesen: Er dürfte diese
   Bestände kennen.
+- **Arcinsys-Recherche 2026-12-03** (V-079 bis V-085): Im Landesarchiv Schleswig liegt die
+  **Steuerrolle der Professionen mit Namenlisten aller Kaufleute, Handwerker, Schiffer,
+  Höker, Tagelöhner, Veranlagung 1710** (LASH Abt. 7 Nr. 5672), dazu eine **Karte von Husum
+  und Osterhusum von 1692** (Abt. 402 A 20 Nr. 11), die Generalvisitation von Amt und Stadt
+  1709–1712, Schlossakten 1689–1712 und ein Katasterplan 1:500 von 1897. Betrifft Nr. 1, 3,
+  5 und 7 dieser Tabelle. **Frage an die Projektleitung:** Reproduktionen von Abt. 7 Nr. 5672
+  und Abt. 402 A 20 Nr. 11 beim Landesarchiv bestellen (kostenpflichtig) oder vor Ort
+  einsehen?
 - Bibliotheksliteratur zu Nr. 4, 7 und zu Hafen, Schule und Kloster: V-018, V-020,
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
   der Projektleitung bei der Stadtbibliothek Husum.
