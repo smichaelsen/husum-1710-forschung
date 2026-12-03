@@ -13,11 +13,9 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -33,11 +31,9 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -49,11 +45,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -73,11 +67,9 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -91,11 +83,9 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -112,11 +102,9 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -135,10 +123,34 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: GEB-0321
+        von: '1702'
+        bis: null
+      text: Als Amtsschreiber ab 1702 wohnte Loseck nach dem Inventar von 1735 im Amtshaus („dem Amtsschreiber
+        Loßeck … zu wohnen gnädigt vergönnet“). Ob Vater oder Sohn gemeint ist, sagt das Inventar nicht;
+        eingetragen beim Vater, der 1702–1708 im Amt war.
+      belegstufe: wahrscheinlich
+      begruendung: Schluss aus dem Inventar 1735 (zweite Hand, Q0020) und den Amtszeiten bei Laß (Q0008,
+        am Bild geprüft). Zuordnung zum Vater ist unsicher.
+      quellen:
+      - id: Q0020
+        fundstelle: S. 1
+        aussage: 'Inventar 1735: „Inventarium von dem sogenannten neuen Gebäude, woselbsten vor diesen,
+          in fürstl. Zeiten dem Amtsschreiber Loßeck gleichwie seinen Vorwesern, zu wohnen gnädigt vergönnet
+          worde, und worin ihre Exellence H. Geheimber Rath und Amtmann Logieret“'
+      - id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber: „Iuarus Geritz 1690 † 1701. Georg Loseck 1702 bis 1708. da dessen Sohn
+          gleiches Nahmens ihm adjungiret worden. Hinrich Iessen † 1713.“ (am Bild geprüft)'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie: []

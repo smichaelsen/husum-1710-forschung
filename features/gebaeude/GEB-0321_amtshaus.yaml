@@ -1,0 +1,131 @@
+feature:
+  id: GEB-0321
+  typ: amtshaus
+  name: Amtshaus (heute Kavalierhaus)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Zweigeschossiger Backsteinbau mit drei Stufengiebeln am unteren Schlossplatz, westlich
+    gegenüber dem Schloss; Wohnung der Amtsschreiber „in fürstl. Zeiten“, 1735 Sitz des Amtmanns, 1753
+    verkauft (Q0020, Q0008). Heute Kavalierhaus.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Das Amtshaus steht im Stichjahr: Das Inventar von 1735 nennt es das Gebäude, in dem „in fürstl.
+        Zeiten“ (also vor 1713) der Amtsschreiber Loßeck „gleichwie seine Vorweser“ wohnte. Loseck war
+        von 1702 an Amtsschreiber, sein Vorgänger Iuarus Geritz von 1690 bis 1701. Hielmcrone vermutet
+        einen Bau nach 1639 oder 1659.'
+      belegstufe: wahrscheinlich
+      begruendung: Für 1710 durch Loßecks Wohnung gestützt, für 1700 durch die „Vorweser“; das Inventar
+        ist nur aus zweiter Hand bekannt (Q0020, Fundort nicht genannt). Die Bauzeit ist ein Schluss des
+        Autors. Der heutige Bau (Kavalierhaus) besteht noch.
+      quellen:
+      - &id003
+        id: Q0020
+        fundstelle: S. 1
+        aussage: 'Inventar 1735: „Inventarium von dem sogenannten neuen Gebäude, woselbsten vor diesen,
+          in fürstl. Zeiten dem Amtsschreiber Loßeck gleichwie seinen Vorwesern, zu wohnen gnädigt vergönnet
+          worde, und worin ihre Exellence H. Geheimber Rath und Amtmann Logieret“'
+      - &id004
+        id: Q0008
+        fundstelle: S. 54 (Scan 64)
+        aussage: 'Amtsschreiber: „Iuarus Geritz 1690 † 1701. Georg Loseck 1702 bis 1708. da dessen Sohn
+          gleiches Nahmens ihm adjungiret worden. Hinrich Iessen † 1713.“ (am Bild geprüft)'
+      - &id002
+        id: Q0020
+        fundstelle: S. 3
+        aussage: „Es ist deswegen anzunehmen, dass damals [nach 1639/1659] dieses Gebäude für die Amtsverwaltung
+          neu errichtet wurde“; Stufengiebel, „der Gotik verpflichtet“; Nordgiebel ähnlich den Stufengiebeln
+          des Gasthauses St. Jürgen von 1644
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: am unteren Schlossplatz, westlich gegenüber dem Schloss (PLA-0006, GEB-0002)
+      text: '„auf dem untersten Schloß-Platz im Westen gegen das Schloß über“: Das Haus steht an der Westseite
+        des Schlossplatzes, dem Schloss gegenüber, mit einem Giebel zum Schlossplatz (Osten). Es ist das
+        heutige Kavalierhaus; Koordinaten trägt die Quelle nicht.'
+      belegstufe: wahrscheinlich
+      begruendung: Lage nach dem Inventar von 1735 (zweite Hand). Für das Stichjahr wahrscheinlich, weil
+        das Haus schon vor 1713 bestand (siehe existenz_stichjahr) und nicht versetzt wurde.
+      quellen:
+      - &id001
+        id: Q0020
+        fundstelle: S. 1–2
+        aussage: 'Inventar 1735: „Dieses Gebäude stehet auf dem untersten Schloß-Platz im Westen gegen
+          das Schloß über, mit dem einen Giebel ins Süden und mit dem anderen ins Norden, und dann mit
+          dem dritten mitten am Gebäude gegen Osten nach dem Schloß Platz, welche Giebel insgesamt von
+          Mauersteinen aufgeführt. Dasselbe Gebäude ist … von guten Mauersteinen 2 Etagen hoch aufgemauert.“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 2
+      text: „2 Etagen hoch aufgemauert“.
+      belegstufe: wahrscheinlich
+      begruendung: Inventar 1735 (zweite Hand).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    material:
+      wert:
+        mauerwerk: Mauersteine (Backstein)
+        giebel: Mauersteine
+      text: Wände und Giebel „von guten Mauersteinen“.
+      belegstufe: wahrscheinlich
+      begruendung: Inventar 1735 (zweite Hand); „Mauersteine“ als Backstein gedeutet (Schluss des Bearbeiters,
+        wie bei GEB-0004).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    giebel:
+      wert:
+        anzahl: 3
+        lage:
+        - Süden
+        - Norden
+        - Mitte der Ostseite zum Schlossplatz
+        form: Stufengiebel
+      text: 'Drei gemauerte Giebel: je einer nach Süden und Norden, der dritte mitten an der Ostseite
+        zum Schlossplatz. Hielmcrone beschreibt sie als Stufengiebel, „der Gotik verpflichtet“, altertümlicher
+        als das Schloss.'
+      belegstufe: wahrscheinlich
+      begruendung: Anzahl und Richtung nach dem Inventar 1735, die Stufenform nach dem heutigen Bau (Hielmcrone).
+        Dass die Giebel 1700/1710 so aussahen, ist wahrscheinlich, aber nicht eigens belegt.
+      quellen:
+      - *id001
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Wohnung des Amtsschreibers (fürstliche Zeit); 1735 Wohnung des Amtmanns
+      text: 'In fürstlicher Zeit wohnten hier die Amtsschreiber: 1700 Iuarus Geritz, 1710 Georg Loseck
+        (Vater oder Sohn; das Inventar unterscheidet nicht). 1735 wohnte der Amtmann darin, bis 1752;
+        danach zog er ins umgebaute Schloss.'
+      belegstufe: wahrscheinlich
+      begruendung: Nach dem Inventar 1735; Namen und Amtszeiten nach Laß (Q0008, am Bild geprüft). Ob
+        auch der Amtmann schon 1700/1710 hier wohnte, sagt keine Quelle.
+      quellen:
+      - *id003
+      - *id004
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

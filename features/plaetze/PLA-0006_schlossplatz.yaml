@@ -65,13 +65,35 @@ feature:
     lage:
       wert:
         flaeche: null
-        beschreibung: beim Schloss (GEB-0002); genaue Lage und Ausdehnung nicht belegt
-      text: Keine Geometrie. Die Quellen sagen nicht, auf welcher Seite des Schlosses der Platz lag.
-      belegstufe: erfunden
-      begruendung: Keine Angabe ohne Quelle (Regel 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
+        beschreibung: westlich vor dem Schloss (GEB-0002); an seiner Westseite das Amtshaus (GEB-0321);
+          ein „unterster“ Teil lässt weitere Teile vermuten
+      text: 'Der Schlossplatz liegt (mindestens zum Teil) westlich vor dem Schloss: Das Amtshaus steht
+        1735 „auf dem untersten Schloß-Platz im Westen gegen das Schloß über“. „Unterster“ deutet auf
+        mehrere Teile oder Höhenstufen des Platzes; Ausdehnung und Geometrie sind nicht belegt.'
+      belegstufe: wahrscheinlich
+      begruendung: Nach dem Inventar 1735 (zweite Hand, Q0020). Für das Stichjahr wahrscheinlich, weil
+        das Amtshaus schon vor 1713 bestand.
+      quellen:
+      - id: Q0020
+        fundstelle: S. 1–2
+        aussage: 'Inventar 1735: „Dieses Gebäude stehet auf dem untersten Schloß-Platz im Westen gegen
+          das Schloß über, mit dem einen Giebel ins Süden und mit dem anderen ins Norden, und dann mit
+          dem dritten mitten am Gebäude gegen Osten nach dem Schloß Platz, welche Giebel insgesamt von
+          Mauersteinen aufgeführt. Dasselbe Gebäude ist … von guten Mauersteinen 2 Etagen hoch aufgemauert.“'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          flaeche: null
+          beschreibung: beim Schloss (GEB-0002); genaue Lage und Ausdehnung nicht belegt
+        text: Keine Geometrie. Die Quellen sagen nicht, auf welcher Seite des Schlosses der Platz lag.
+        belegstufe: erfunden
+        begruendung: Keine Angabe ohne Quelle (Regel 6).
+        quellen: []
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0020 (Hielmcrone, Das alte Amtshaus) eingearbeitet
