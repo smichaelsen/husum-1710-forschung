@@ -467,6 +467,11 @@ Eingetragen von claude-opus-5-5.
       „weich“ gedeckt je Haus) und die Haustaxierung 1710 (Q0007 S. 24, Mandat; Register
       selbst nicht bekannt). Bis dahin: Ziegel `historisch_erfunden` mit Widerspruch (E-037);
       denkbar wäre, Kleinhäuser am Stadtrand und ländliche Häuser mit Reet darzustellen.
+      **Nachtrag 2026-12-03 (claude-opus-5-5):** Momsen 1969 (V-072, S. 124, am Bild) bestätigt
+      königliche Reskripte von **1754 und 1758**, „daß in Husum möglichst alle Wohnhäuser mit
+      Ziegeln gedeckt würden“ (LAS Abt. 10 Nr. 299, V-112). Um 1754 gab es also noch weiche Dächer;
+      1860 hatten nur noch 4 von 1418 Gebäuden Stroh. Der Anteil um 1710 bleibt offen. Nächster
+      Schritt: Wortlaut der Reskripte in der gedruckten Verordnungssammlung suchen.
 
 ## 11. Rückfragen aus Q0023 und Q0024 (Baracken, 2026-12-03)
 

@@ -81,7 +81,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-069 | Trap, *Statistisk-topographisk Beskrivelse af Hertugdømmet Slesvig* (von Haupt als Vorlage von Holzstichen genannt, z. B. Fig. 693) | Ansichten von Häusern der Großen Straße, Mitte 19. Jh. | Q0011 S. 469 | offen |
 | V-070 | Erik Pontoppidan (Hg. Hans de Hofman): *Den Danske Atlas*, Tomus VII, Kiøbenhavn: Godiche 1781; Kap. XIX „Om Husum og Svabsted Amter“, Stadt Husum ab S. 774, mit zwei Kupfertafeln „HUSUM“ (Grundplan mit Legende 1–19; Ansicht mit 1 Kirken, 2 Klosteret, 3 Slottet, 4 Latinsk Skole). **Digitalisat gefunden 2026-12-02:** Faksimile Rosenkilde og Bagger 1972 (Tomus VII, 2. Bind) als PDF bei [Slægtsforskernes Bibliotek 908194](https://slaegtsbibliotek.dk/2025/908194.pdf) (486 S., 21 MB, OCR; Husum PDF-S. 290–325, Tafeln PDF-S. 292–293; laut Bibliothek bei geschützten Werken nur persönlicher Gebrauch). Zusätzlich moderne Abschrift mit Tafelbildern auf [chr4.dk](https://chr4.dk/den-danske-atlas) (Del 7, dda98.pdf; privat, nicht als Quelle). Exemplare im Kartenkatalog der KB Kopenhagen (KBK 8-775) | Stadt um 1767: etwa 735 Häuser, „alle opførte af Grundmuur“; etwa 2640 Einwohner über 12 Jahre (1767; die Abschrift chr4.dk liest falsch 2540); Geburten, Tote, Trauungen 1757–1767; Zahl der Kaufleute, Krämer, Brauer und Handwerker je Amt (1767); sechs Stadtquartiere mit Straßen; Rathaus 1601 mit Durchfahrt Markt–Schloss; Lateinschule (Bau um 1531) in der Ansicht markiert. **Tafeln vermutlich nach Mejer 1651 (Q0001/Q0009) gestochen** (gleiche Flurnamen, Ansicht mit der 1669 abgehauenen Spitze); Bildvergleich 2026-12-03: freie Neuzeichnungen nach Mejer, kein unabhängiger Beleg (Exzerpt Q0012) | Q0011 S. 453; Recherche 2026-12-02 (claude-opus-5-5) | registriert als Q0012 (2026-12-03) |
 | V-071 | *Allgemeine Deutsche Biographie*, Bd. 17, Leipzig 1883, S. 13–14: „Kraft, Johann Melchior“ (Autor Carstens). Online: [Wikisource](https://de.wikisource.org/wiki/ADB:Kraft,_Johann_Melchior) | Geburtstag Kraffts (11. Juni 1673; im Druck Q0005 unsicher lesbar), Lebenslauf; Sekundärquelle | Recherche 2026-12-02 (claude-opus-5-5) | offen |
-| V-072 | Ingwer Ernst Momsen: *Die Bevölkerung der Stadt Husum von 1769 bis 1860. Versuch einer historischen Sozialgeographie*, Kiel: Selbstverlag 1969, 420 S. Stadtbibliothek Husum MAGAZIN SH 600 M (verfügbar, 2026-12-02) | Einwohner, Haushalte, Berufe, Wohnverteilung ab der Zählung 1769; nächste wissenschaftliche Auswertung nach dem Stichjahr; vermutlich Angaben zu älteren Zählungen | Websuche und Katalog Stadtbibliothek 2026-12-02 | offen; für den Bibliotheksbesuch, noch nicht auf der Merkliste (kein Login) |
+| V-072 | Ingwer Ernst Momsen: *Die Bevölkerung der Stadt Husum von 1769 bis 1860. Versuch einer historischen Sozialgeographie*, Kiel: Selbstverlag 1969 (Schriften des Geographischen Instituts der Universität Kiel, Bd. 31), 420 S. Stadtbibliothek Husum MAGAZIN SH 600 M. **Volldigitalisat** (Hinweis der Projektleitung 2026-12-03): [slaegtsbibliotek.dk 2024/945015.pdf](https://slaegtsbibliotek.dk/2024/945015.pdf), 422 S., OCR, PDF-Seite = Druckseite | Einwohner, Haushalte, Berufe, Wohnverteilung ab der Zählung 1769; außerdem einzelne Zahlen für **1710** und 1743 aus Archivalien (siehe Registervorschlag unten) | Websuche und Katalog Stadtbibliothek 2026-12-02; Digitalisat Projektleitung 2026-12-03 | gesichtet 2026-12-03, Registervorschlag unten |
 | V-073 | Deutsche Fotothek (SLUB): Messtischblatt 298 „Husum“ (Ausgaben 1910 und 1931; df_dk_0010001_1520_1910, df_dk_0010001_1520) und Fotos älterer Bauten (z. B. „Altes Patrizierhaus Husum“ und „Schlossportal Husum“, Rudolf Zimmermann 1913, df_hauptkatalog_0090680 und _0090681; Hermann-Krone-Sammlung ab 1886). Suche: [deutschefotothek.de/list/freitext/husum](https://www.deutschefotothek.de/list/freitext/husum) (378 Treffer) | Messtischblätter: Lagebasis um 1900 (weit nach dem Stichjahr). Fotos: Fassaden erhaltener Altbauten vor späteren Umbauten, für Haustypen | Recherche 2026-12-02 (Orca-Browser; Kartenforum zu Husum vor 1800 nur Mejer) | offen |
 | V-074 | Volkszählungen: Originallisten 1803 vermutlich Landesarchiv Schleswig-Holstein Abt. 412 (nach der Abschrift VZ1803 Wedel; für Husum ungeprüft); Zählung 1769 nur im königlichen Anteil, Urmaterial „vor allem in den Lokalarchiven“ (LASH); Nordfriesland-Lexikon nennt für 1769 3384 Einwohner (Sekundär) | Einwohnerzahl und Haushalte nach dem Stichjahr, Grundlage für eine Rückrechnung | Websuche 2026-12-02 | offen; zuerst Momsen (V-072) auswerten |
 | V-075 | **Steuer- und Bürgerbücher der Stadt Husum um 1700**, Kreisarchiv Nordfriesland (Asmussenstraße 19, Husum), Bestand D2 (städtisches Schriftgut). Nach dem Verzeichnis des Index Librorum Civitatum ([stadtbuecher.de, Husum](https://www.stadtbuecher.de/de/stadtbuecher/deutschland/schleswig-holstein/husum/)): **Bürger-Schatzung** 1688 (D2-1311), 1693 (D2-1312), 1696 (D2-1313), **1702 (D2-1303)**, **1713 (D2-1189)**, ältere Jahrgänge 1647–1673 ([160147](https://www.stadtbuecher.de/stadtbuecher/160147)); **Kontributionsbuch** 1698–1699 (D2-1300), 1702 (D2-1299) ([160169](https://www.stadtbuecher.de/stadtbuecher/160169)); **Restantenbuch** 1700–1773 (D2-622, [160191](https://www.stadtbuecher.de/stadtbuecher/160191)); **Bürgerbuch** 1691–1713 (D2-2152, [160200](https://www.stadtbuecher.de/stadtbuecher/160200)); **Erneuerte Rottmeister-Rolle** 1693 (D2-2465, [160032](https://www.stadtbuecher.de/stadtbuecher/160032)); Denkelbuch 1702–1714 (D2-1770, [160235](https://www.stadtbuecher.de/stadtbuecher/160235)); Kämmereirechnungen 1582–1868, 324 Bände, für 1700 und 1710 nicht als fehlend vermerkt ([160039](https://www.stadtbuecher.de/stadtbuecher/160039)) | Zahl und Namen der steuerpflichtigen Bürger 1696, 1702 und 1713, also beiderseits beider Stichjahr-Kandidaten; Neubürger 1691–1713 mit (vermutlich) Beruf; Bürgerwehr nach Rotten 1693; Grundlage für `/statistik/` (Haushalte, Berufe) und für belegte Personen. Ob die Schatzung je Haus oder je Bürger angesetzt ist, zeigt erst die Einsicht (Q0006: 1559 Schatzung je Giebelhaus bzw. kleinem Haus) | Recherche 2026-12-03 (claude-opus-5-5), ausgelöst durch Q0007 S. 24 (Haustaxierung 1710); Signaturen nur aus dem ILC-Verzeichnis, am Findbuch des Kreisarchivs ungeprüft | offen; für einen Archivbesuch der Projektleitung |
@@ -118,6 +118,85 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-106 | *300 Jahre Garnisonsstadt Husum. 50 Jahre Bundeswehrstandort*, Festschrift, Hg. Heino Hünken, Zusammenstellung Henning Sehnert, Druck Zentraldruckerei Wahn [2006] (PDF-Metadaten März 2006), 74 S.; PDF: [static.yooco.de garnisonsstadt_husum.pdf](https://static.yooco.de/s2/images/website/2514523/image/garnisonsstadt_husum.pdf) (abgerufen 2026-12-03). Enthält Jürgen Dietrich, „Husums frühe Militärgeschichte“ (S. 4), **Sehnert, „Husum wird Garnison“ (S. 5) = Druckfassung von Q0017**, **Schumacher, „Krach im Quartier“ (S. 6) = Druckfassung von Q0024**, Sörensen, „Drei Dörfer zu Husum“ (S. 9, Eingemeindung von Rödemis 1938) | Klärt Erscheinungsort von Q0017 und Q0024. Dietrich S. 4: 1704 „in Friedrichstadt, Husum und Rödemis je eine ‚Baraque‘ genannte feste Kasernenanlage“; „Das Husumer Kasernengebäude war zwei Stockwerke hoch und enthielt 20 Stuben, in denen 200 Mann untergebracht werden konnten“ (Widerspruch zu Q0017: 20 Stuben = Pracherstraße, 200 Mann = Langenharmstraße); Schanze am Ostermontag „12. April“ 1700 geschleift (Laß: 11. April) | Websuche nach dem Rödemishof, 2026-12-03 (claude-opus-5-5) | offen; Kopie nur im Scratchpad |
 | V-107 | C. U. Beccau: „Geschichte der Stadtverfassung von Husum“, in: Michelsen (Hg.), *Archiv für Staats- und Kirchengeschichte der Herzogthümer Schleswig, Holstein und Lauenburg*, Bd. 4, S. 1–59 (am Bild gelesen in V-050, S. 574, Fußnote) | Stadtverfassung, Rat und Ämter bis ins 18. Jh.; anders als V-068 nicht auf die Zeit vor 1603 beschränkt (ungeprüft) | V-050 (Jensen 1840) S. 574, Fußnote | **registriert als Q0027** (2026-12-03), eingearbeitet |
 | V-108 | Fritz Jürgensen West: „De kgl. Amtmænd i Hertugdømmet Slesvig 1660–1864“, *Personalhistorisk Tidsskrift* 1921, S. 1–26, [tidsskrift.dk 80007](https://tidsskrift.dk/personalhistorisk_tidsskrift/article/view/80007) (PDF frei) | Nur königliche Amtmänner: Husum 1684–89 und ab 1713. Für 1710 (gottorfisch) **keine** Angabe. Belegt aber: Amt Schwabstedt 1701 aufgelöst, Vogtei Rödemis zum Amt Husum (Hansen V-048: 1702); Sehested ab 4.3.1713 Amtmann, darf „Am. Bassewitz“ als Vertreter einsetzen | Internetrecherche 2026-12-03 zur Frage Amtmann 1710 | offen; nachrangig, für 1710 nicht ergiebig |
+| V-109 | **„Steuersetzungsregister der Generalvisitation von 1710“**, LAS Abt. 7 Nr. 338 (Signatur nach Momsen 1969, V-072, S. 124 Anm. 3 und S. 129 Anm. 1; Stand der 1960er Jahre). Ob identisch mit der „Steuerrolle der Professionen“, Veranlagung 1710 (V-079, Abt. 7 Nr. 5672), oder Teil der Generalvisitation 1709–1712 (V-080, Abt. 7 Nr. 1740), ist ungeprüft; Abt. 7 kann seither umsigniert worden sein | **Berufe und Meisterzahlen der Stadt im Stichjahr selbst**; Momsen nennt daraus 8 Glasermeister und keinen Klempner für 1710 | Momsen 1969 (V-072), am Bild | offen; mit V-079/V-080 im Arcinsys abgleichen (Signatur Nr. 338 suchen) |
+| V-110 | **Register der außerordentlichen Steuer („Extrasteuer“) 1743**, LAS Abt. 163 (Amtsrechnungen Amt Husum), 1744, Beilagen Nr. 176, 179, 182, 185, 188, 190 (nach Momsen S. 124 Anm. 2 und S. 129 Anm. 2) | Berufsgliederung 1743 mit Gehilfen und Dienstboten, 33 Jahre näher am Stichjahr als die Zählung 1769; Momsen nennt daraus u. a. 5 Glaser mit 4 Gehilfen, 1 Klempner, 8 Vieh- und Pferdehändler, 44 Gastwirte mit 24 Dienstboten | Momsen 1969 (V-072), S. 48, 124, 129, 133 Anm. 3, 139 Anm. 1, 228 | offen; Landesarchiv, zurückgestellt (Entscheidung 2026-12-03) |
+| V-111 | **Berichte des Magistrats über den „Zustand der Stadt“** 1735 (Rigsarkivet Kopenhagen, Kommercekollegiet, tyske journalsager 1735–39, Nr. 15 h) und 1770 (StA Husum Nr. 1596, S. 125, heute vermutlich Kreisarchiv Nordfriesland, D2); dazu Bericht über die Zünfte 1771 (StA Husum Nr. 1596, S. 347–350) | Bericht 1735: Siedlungsbild, Gilden (zwei Totengilden, zugleich Brandgilden), Sturmflutschäden; Bericht 1770: **723 bebaute Grundstücke**; Zünfte 1771: Glaseramt mit 8 Meisterstellen | Momsen 1969 (V-072), S. 32, 48, 124, 200 Anm. 3, 228 | offen; Bericht 1770 und Zünfte 1771 beim Kreisarchiv-Besuch mitprüfen |
+| V-112 | Königliche Reskripte von 1754 und 1758, dass in Husum „möglichst alle Wohnhäuser mit Ziegeln gedeckt“ werden, LAS Abt. 10 Nr. 299 (nach Momsen S. 124 Anm. 5); vielleicht gedruckt in der *Chronologischen Sammlung der … Verordnungen und Verfügungen für die Herzogthümer Schleswig und Holstein* (ab 1748, Kiel 1791 ff.) | **Dachdeckung**: bestätigt, dass um 1754 in Husum noch weiche Dächer bestanden; zusammen mit Q0008 S. 281 (Reskript 1754) Beleg gegen „alle Dächer Ziegel“ (Voss, Q0022). 1860 nur noch 4 von 1418 Gebäuden mit Strohdach (StA Husum Nr. 158) | Momsen 1969 (V-072), S. 124, am Bild | offen; gedruckte Sammlung online suchen |
+| V-113 | E. Hoffmann: *Die Herkunft des Bürgertums in den Städten des Herzogtums Schleswig*, Neumünster 1953 (Quellen und Forschungen zur Geschichte Schleswig-Holsteins, 27), bes. S. 63 zur Quellenlage vor 1750 | Bürgerbücher und Neubürger der schleswigschen Städte vor 1750, vermutlich auch Husum um 1700/1710 (ungeprüft) | Momsen 1969 (V-072), S. 47 Anm. 2 | offen; Katalog Stadtbibliothek und Digitalisat prüfen |
+
+## Vorschlag Registereintrag zu V-072 (Momsen, Bevölkerung der Stadt Husum 1769–1860, 1969)
+
+Gesichtet von claude-opus-5-5 am 2026-12-03 (Digitalisat von der Projektleitung). Volltext per
+OCR (ABBYY, sauberer Schreibmaschinensatz); PDF-Seite = Druckseite (geprüft für S. 31, 47, 123,
+128, 272). Am Bild geprüft: S. 31, 123, 124. Tabellen im Anhang sind in der OCR verstümmelt und
+müssen am Bild gelesen werden.
+
+**Fundort:** Slægtsforskernes Bibliotek (Danske Slægtsforskere),
+https://slaegtsbibliotek.dk/2024/945015.pdf (17,7 MB, SHA-256
+`23ea9452ecb71867357093ae3bb244f2aacefb3e756034edae92abc1d4549821`). Hinweis der Bibliothek:
+urheberrechtlich geschützte Werke nur für den persönlichen Gebrauch.
+
+**Für 1710 verwertbar:**
+- S. 124 (am Bild): „Steuersetzungsregister der Generalvisitation von 1710“ nennt **8 Glasermeister**
+  (LAS Abt. 7 Nr. 338 → V-109); Extrasteuer 1743: 5 Glaser mit 4 Gehilfen (→ V-110); Zählung 1769:
+  3 Glaser mit 1 Gehilfen. Zünftebericht 1771: Glaseramt eigentlich geschlossen, 8 Meisterstellen.
+- S. 128 f.: **1710 kein Klempner** (LAS Abt. 7 Nr. 338), 1743 einer, 1769 zwei.
+- S. 124 (am Bild), **Dachdeckung:** In den Zähllisten 1769–1860 keine eigenen Dachdecker; das
+  Decken „wird eine Arbeit der Maurer gewesen sein, da es mit Ziegeln zu geschehen hatte“.
+  Königliche Reskripte **1754 und 1758** verlangten, „daß in Husum möglichst alle Wohnhäuser mit
+  Ziegeln gedeckt würden“ (LAS Abt. 10 Nr. 299 → V-112); 1853 Befehl, die letzten Strohdächer zu
+  ersetzen; **1860 nur noch 4 von 1418 Gebäuden mit Strohdach**. Ein Strohdachdecker 1803 in der
+  Stadt, 1840/1860 in Rödemis, Nordhusum, Osterhusum. Betrifft E-037 und offene Frage 10: Um 1754
+  gab es weiche Dächer, ihr Anteil bleibt offen.
+- S. 32: 1770 **723 bebaute Grundstücke** (Bericht über den Zustand der Stadt, StA Husum Nr. 1596,
+  S. 125), 1860 740 Anwesen. Die bebaute Fläche war 1769 dieselbe wie 1860; „Die Bebauung Husums,
+  das niemals befestigt war, ist so locker gewesen …“. Mit Pontoppidan (Q0012: 1767 etwa 735 Häuser)
+  stimmig.
+- S. 31: „Das 17. und das frühe 18. Jahrhundert waren eine Zeit des wirtschaftlichen und
+  vermutlich auch bevölkerungsmäßigen Rückgangs“ (Wertung des Autors, für eine Hochrechnung 1710
+  wichtig: die Zahl 1769 ist eher Ober- als Untergrenze; ungeprüft).
+- S. 32–35 mit Abb. 2 (Plan der Stadt 1862) und Abb. 3 (Schema der Straßennamen 1862): Straßen,
+  Gänge und Plätze mit Namen, Lage von Rathaus, Waage, Wache, Schulen, Pastorat, Archidiakonat,
+  Diakonat, Scharfrichterhaus und Fronerei. Bezugszeit 1769–1860; für `name_stichjahr` und `lage`
+  nur bei Kontinuität.
+- S. 52, 58: Zählung 1769 offiziell 3342 Einwohner, bereinigt 3384 Zivil- und [184] Militärpersonen.
+- S. 272–275: Stadtbild; Gebäudewerte 1803 je Quartier (Tab. 61, Haussteuermeßprotokoll StA Husum
+  Nr. 1479 b): teure Häuser an Markt, Großstraße, Hohler Gasse, Schiffbrücke, billige am West- und
+  Ostrand; Nebenstraßen westlich der Neustadt „nicht geschlossen“ bebaut. Reiseberichte 1840er/1855
+  (Backsteinhäuser mit Giebeln, getünchte Häuser in Nebengassen). Bezugszeit 1803–1855.
+- Anlage 3 (S. 388 ff.): Berufe und Stellung im Haushalt 1769, vollständige Tabelle (am Bild zu
+  lesen). Nächste vollständige Berufsstatistik nach dem Stichjahr; Grundlage für den NPC-Generator,
+  für 1710 höchstens `wahrscheinlich` bzw. als Hochrechnung `historisch_erfunden`.
+- S. 47 f.: Quellenüberblick; Steuerregister 1743 und 1789, Brandkataster, Berichte zum Zustand der
+  Stadt 1735/1770/1811/1859; Pontoppidans Husum-Abschnitt beruht auf Mitteilungen von 1768,
+  „wahrscheinlich“ von Johann Laß (stützt die Bewertung von Q0012).
+
+**Bewertung:** Wissenschaftliche Dissertation aus Zähllisten und Archivalien mit genauen
+Signaturen. Für 1769–1860 zuverlässig; für 1710 nur die wenigen ausdrücklich aus Akten von 1710
+zitierten Zahlen. Die Archivsignaturen (V-109 bis V-111) sind der eigentliche Gewinn für das
+Stichjahr. Vorschlag: PDF unter `quellen/dateien/` ablegen (Vermerk „nur intern“), weil der
+Download auf persönlichen Gebrauch beschränkt ist und das Angebot sich ändern kann.
+
+```yaml
+  - id: Q00??                      # Vergabe durch die Projektleitung
+    typ: sekundaerliteratur
+    titel: "Ingwer Ernst Momsen: Die Bevölkerung der Stadt Husum von 1769 bis 1860. Versuch einer historischen Sozialgeographie, Kiel: Selbstverlag des Geographischen Instituts der Universität Kiel 1969 (Schriften des Geographischen Instituts der Universität Kiel, Bd. 31)"
+    kurztitel: "Momsen, Bevölkerung Husum (1969)"
+    urheber: "Ingwer Ernst Momsen"
+    datierung: "1969"
+    bezugszeit: "1769-1860"
+    standort: "Digitalisat Slægtsforskernes Bibliotek, https://slaegtsbibliotek.dk/2024/945015.pdf (abgerufen 2026-12-03); PDF-Seite = Druckseite. Druck: Stadtbibliothek Husum MAGAZIN SH 600 M"
+    zuverlaessigkeit: hoch
+    anmerkung: >
+      Sozialgeographische Dissertation auf Grundlage der Volkszählungslisten 1769–1860,
+      Kirchenbücher, Neubürgerlisten und städtischer Akten. Für das Stichjahr: einzelne Zahlen
+      aus dem Steuersetzungsregister der Generalvisitation 1710 (LAS Abt. 7 Nr. 338) und der
+      Extrasteuer 1743; Reskripte 1754/1758 zu Ziegeldächern; 723 bebaute Grundstücke 1770.
+      Fundstellen mit eigener Bezugszeit angeben (E-036). Urheberrechtlich geschützt, nur intern.
+    dateien: [quellen/dateien/Q00??_momsen_1969.pdf]
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: null
+```
 
 ## Vorschlag Registereintrag zu V-107 (Beccau, Stadtverfassung von Husum, 1840) (erledigt)
 
@@ -618,7 +697,7 @@ Q0013, weil anderer Blickpunkt und andere Zeichnung. Vorschlag: unverändert abl
 
 ## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
 
-Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-109**.
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-114**.
 
 **Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) ~~PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen~~ entfällt (Entscheidung 2026-12-02, siehe unten); (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
 
@@ -683,6 +762,13 @@ Amtleute oder die Schlossakten 1689–1712 (V-081). Abrufmuster archive.org: Vol
 `/download/<id>/<id>_djvu.txt`, Suche im Buch `https://<server>/fulltext/inside.php?item_id=<id>&doc=<id>&path=<dir>&q=<Wort>`
 (server/dir aus `/metadata/<id>`), Seitenbild `/download/<id>/page/n<N>_w1100.jpg`; die
 Trefferseite der Suche ist nicht immer gleich `n<N>`, Seitenzahl am Bild prüfen.
+
+**Stand 2026-12-03, Momsen (claude-opus-5-5):** Die Projektleitung hat Momsen 1969 (V-072) als
+Volldigitalisat gefunden (slaegtsbibliotek.dk). Gesichtet, Registervorschlag oben. Daraus neue
+Archivspuren V-109 bis V-113, vor allem das **Steuersetzungsregister der Generalvisitation 1710**
+(LAS Abt. 7 Nr. 338; mit V-079 und V-080 abgleichen) und die **Reskripte 1754/1758 zu Ziegeldächern**
+(V-112; gedruckte Verordnungssammlung online suchen). Slægtsforskernes Bibliotek ist für weitere
+Husum-Literatur zu durchsuchen (dänische Lokal- und Personalgeschichte).
 
 ### Nächste Schritte, nach Nutzen geordnet
 
