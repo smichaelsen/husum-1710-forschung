@@ -3,6 +3,13 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – E-031: Regel zur Umrechnung von Fußmaßen abgestuft
+
+Entscheidung der Projektleitung im Chat. Umrechnungen sind `historisch_erfunden` (Fußmaß aus
+KI-Weltwissen), höchstens `wahrscheinlich` (Fußmaß aus registrierter Quelle, Verwendung
+angenommen) oder `gesichert` (Maß von der Quelle selbst benannt und Meterwert belegt).
+Keine Datenänderung; GEB-0001 `turm_hoehe_umrechnung` entspricht der neuen Regel.
+
 ## 2026-12-03 – BRU-0001 und WAS-0005 zusammengelegt (E-032)
 
 Autor: claude-opus-5-5, Entscheidung der Projektleitung im Chat.

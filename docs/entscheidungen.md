@@ -541,7 +541,13 @@ sie erst hier.
 - `ereignisse` hält datierte Ereignisse fest, keinen Zustand im Stichjahr.
 - Fußmaße der Quellen stehen in eigenen Schlüsseln (`breite_fuss`, `hoehe_fuss`) und
   werden nicht umgerechnet. Eine Umrechnung ist ein eigenes Attribut mit
-  `historisch_erfunden`, weil das Fußmaß offen ist.
+  Unsicherheitsangabe. Ihre Belegstufe richtet sich nach dem Umrechnungsmaß
+  (geändert 2026-12-03, siehe Nachtrag):
+  - `historisch_erfunden`, wenn der Meterwert des Fußes nur aus KI-Weltwissen stammt;
+  - höchstens `wahrscheinlich`, wenn der Meterwert aus einer registrierten Quelle stammt,
+    aber nur angenommen ist, dass die umgerechnete Quelle dieses Maß verwendet;
+  - `gesichert` nur, wenn die Quelle ihr Maß selbst benennt (z. B. „Husumer Fuß“) und
+    dessen Meterwert ebenfalls belegt ist.
 - Unterscheidet sich ein Attribut zwischen 1700 und 1710, steht der Wert für das
   Stichjahr aus `projekt.yaml` im Feld `wert`, der andere Zustand unter `alternativen`
   und im Text. Bei einem Wechsel des Stichjahrs sind diese Attribute umzustellen
@@ -559,10 +565,12 @@ erkennt?
 **Nachtrag 2026-12-03 (claude-opus-5-5):** Mit Q0016 bis Q0020 kamen hinzu: `fassade`,
 `geschosse`, `raumaufteilung`, `giebel` (GEB-0004, GEB-0321), `ueberweg` (WAS-0005);
 neue `typ`-Werte `kaserne` (GEB-0319, GEB-0320) und `amtshaus` (GEB-0321).
-**Abweichung von der Regel zu Fußmaßen:** GEB-0001 `turm_hoehe_umrechnung` steht seit
+**Regel zu Fußmaßen geändert:** GEB-0001 `turm_hoehe_umrechnung` steht seit
 2026-12-03 auf `wahrscheinlich` statt `historisch_erfunden`, weil das Fußmaß (Husumer Fuß
 0,29573 m) nun aus einer registrierten Quelle stammt (Q0019) statt aus KI-Weltwissen.
-Offen bleibt, ob Laß mit diesem Fuß rechnete. Bitte bestätigen oder zurückstufen.
+Offen bleibt, ob Laß mit diesem Fuß rechnete. Die Regel oben ist entsprechend abgestuft;
+**entschieden** durch die Projektleitung am 2026-12-03 (im Chat). Weitere Umrechnungen
+sind davon derzeit nicht betroffen.
 
 ## E-032 – BRU-0001 (Aubrücke) und WAS-0005 (Stadtschleuse) zusammengelegt
 
