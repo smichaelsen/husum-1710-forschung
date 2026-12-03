@@ -76,7 +76,7 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   Tafeln sind freie Neuzeichnungen nach Mejer 1651 (Bildvergleich 2026-12-03, siehe
   Exzerpt) und kein unabhängiger Beleg für Stadtgrundriss oder Silhouette; verwendbar sind
   nur die Legendenzuordnungen (Markt, Rathaus, Lohmühle, Lateinschule; Bezugszeit 1781).
-- **Q0013 Braun/Hogenberg (registriert 2026-12-03)**, zur Einarbeitung bereit: Vogelschau
+- **Q0013 Braun/Hogenberg (registriert und eingearbeitet 2026-12-03)**: Vogelschau
   um 1582–1594. Stützt zusammen mit Mejer die Gestalt von Kirche (Westturm mit Spitzhelm,
   ummauerter Kirchhof) und Schloss vor 1650, den Markt westlich der Kirche, giebelständige
   Häuser mit Treppengiebeln und den Plankenzaun am Südrand. Für das Stichjahr höchstens

@@ -666,12 +666,16 @@ feature:
         Stadt (1637). Er ist eingefriedet und hat Durchgänge („Steigel“) an der Süder- und an der Norderseite;
         am nördlichen steht eine große Linde (siehe kirchhof_linde). Der Küster hält ihn sauber (1701).
         Beim Steigel steht 1714 eine „Kirchen-Wohnung“. Woraus die Einfriedung besteht, sagt keine Quelle.
-        Fläche siehe PLA-0002.
+        Fläche siehe PLA-0002. Braun/Hogenberg zeigt um 1582–1594 eine Mauer um den Kirchhof mit einem
+        Torbau, an der Südseite einen langen niedrigen Bau und am Ostrand einen kleinen Bau mit Walmdach
+        (beide unbezeichnet). Ob die Mauer im Stichjahr noch stand, ist nicht belegt.
       belegstufe: wahrscheinlich
       begruendung: Die Steigel sind für 1723 am Bild geprüft (Q0005 S. 104), die Einfriedung zeigt Q0001
         für 1651. Begräbnisplatz und Pflege stehen nur in der OCR (Q0006 S. 104–106, S. 130; Q0007 S.
         3–4) und sind am Bild zu prüfen. Die bisherige Angabe „Backsteinmauer“ war eine typologische Annahme
-        ohne Beleg und entfällt.
+        ohne Beleg und entfällt. Q0013 zeigt den Zustand um 1582–1594, also lange vor dem Stichjahr; die
+        Ansicht ist gestaltet. Sie ändert die Stufe nicht. Die Bauart der Einfriedung bleibt für das Stichjahr
+        unbelegt.
       quellen:
       - id: Q0005
         fundstelle: S. 104 (Scan 140)
@@ -696,9 +700,13 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
         aussage: Einfriedung (Linie) um das Kirchensymbol (Zustand 1651)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0013
+        fundstelle: Husum-Ansicht, Kirchhof um x 2190–2720, y 1080–1260 px
+        aussage: ummauerter Kirchhof mit Torbau, langer niedriger Bau an der Südseite, kleiner Walmdachbau
+          am Ostrand (Zustand um 1582–1594)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert:
@@ -713,6 +721,51 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 eingearbeitet
+      - wert:
+          einfriedung: vorhanden, Bauart unbelegt
+          zugaenge:
+          - Steigel an der Süderseite
+          - Steigel an der Norderseite
+          nutzung: Begräbnisplatz („grosser Kirchhof“)
+        text: Der Kirchhof an der Kirche ist der „grosse Kirchhof“, einer von drei Begräbnisplätzen der
+          Stadt (1637). Er ist eingefriedet und hat Durchgänge („Steigel“) an der Süder- und an der Norderseite;
+          am nördlichen steht eine große Linde (siehe kirchhof_linde). Der Küster hält ihn sauber (1701).
+          Beim Steigel steht 1714 eine „Kirchen-Wohnung“. Woraus die Einfriedung besteht, sagt keine Quelle.
+          Fläche siehe PLA-0002.
+        belegstufe: wahrscheinlich
+        begruendung: Die Steigel sind für 1723 am Bild geprüft (Q0005 S. 104), die Einfriedung zeigt Q0001
+          für 1651. Begräbnisplatz und Pflege stehen nur in der OCR (Q0006 S. 104–106, S. 130; Q0007 S.
+          3–4) und sind am Bild zu prüfen. Die bisherige Angabe „Backsteinmauer“ war eine typologische
+          Annahme ohne Beleg und entfällt.
+        quellen:
+        - id: Q0005
+          fundstelle: S. 104 (Scan 140)
+          aussage: Linde „an dem Steigel der Süder Seiten“, „etwa vor 50. Jahren umgefallen“, genannt
+            „die Tochter“; „die an der Norder-Seite am Steigel noch jetzt stehende“ heißt „die Mutter“
+            (am Bild geprüft)
+        - id: Q0006
+          fundstelle: S. 104–106 (Scan 106–108)
+          aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
+            „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+        - id: Q0006
+          fundstelle: S. 130 (Scan 132)
+          aussage: '1670: Der Kuhlengräber hält „Kirchhof und Kirche sauber“ (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 3–4 (Scan 11–12)
+          aussage: 'Bestallung des Küsters Albert Carstensen vom 2. Nov. 1701: „freye Behausung an der
+            Kirche“; er steigt auf „Kirchbohnen und Gewölben samt dem Glocken-Thurm“ und hält den Kirchhof
+            sauber (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 50 (Scan 58)
+          aussage: '1714: „Kirchen-Wohnung beym Stegel“, vermietet für 6 Rthlr. Heuer (am Bild geprüft)'
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
+          aussage: Einfriedung (Linie) um das Kirchensymbol (Zustand 1651)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
     fassade_details:
       wert:
         fenster: Spitzbogenfenster, Bleiverglasung
@@ -778,7 +831,7 @@ feature:
           mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: 2026-12-03
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 71 (Scan 73)
@@ -790,6 +843,19 @@ feature:
           Nur OCR.
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
+      - quelle: Q0013
+        fundstelle: Husum-Ansicht, Kirche x 2230–2720, Dachreiter über dem Ostteil um x 2485, y 720–850
+          px
+        aussage: Um 1582–1594 trägt das Kirchendach über dem Ostteil einen schlanken Dachreiter mit Spitze,
+          keine Zwiebelhaube.
+        wert:
+          form: schlanke Spitze
+        bewertung: Braun/Hogenberg ist älter und schematischer als Mejer 1651 (Q0001, Q0009). Laß setzt
+          die Errichtung des Schüler-Glockenturms auf 1591 (nach Heimreich 1588); die Vorlage von Q0013
+          kann davor entstanden sein und einen Vorgänger zeigen. Für das Stichjahr gilt Mejers Form, die
+          näher liegt und von Q0004 (nach 1731) gestützt wird.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
       historie:
       - wert:
           vorhanden: true
@@ -848,6 +914,60 @@ feature:
         ersetzt_am: 2026-11-17
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
+      - wert:
+          vorhanden: true
+          form: Laterne mit doppelter Zwiebelhaube (zwei übereinanderliegende Zwiebeln oder Knäufe), Spitze
+            und Wetterfahne
+          lage: auf dem First über dem Chorbogen, am Übergang von Langhaus zu Chor
+          name: Schüler-Glockethurm
+          baujahr: 1591
+          deckung: Kupfer
+        text: Dachreiter auf dem First über dem Chorbogen. Mejers Ansicht von 1651 zeigt im unkolorierten
+          Druck (Q0009) zwei übereinanderliegende Zwiebeln oder Knäufe mit Spitze und Wetterfahne, der
+          Grundriss eine zweite, kleinere Spitze östlich des Turms; Q0004 (nach 1731) eine Laterne mit
+          Zwiebelhaube; Haupt nennt ihn „Kupfergedeckt“ und „über dem Chorbogen“. Vermutlich ist er der
+          „Schüler-Glockethurm auf der Husumischen Kirche“, der am 22. Mai 1591 gerichtet (nach Heimreich
+          schon 1588) und 1592 mit Kupfer gedeckt wurde; in ihm hinge dann die 1717 genannte Schülerglocke.
+        belegstufe: wahrscheinlich
+        begruendung: Q0009 (1651) und Q0004 (nach 1731) zeigen den Dachreiter vor und nach dem Stichjahr,
+          Haupt (Q0011) bestätigt Lage und Kupferdeckung für die Zeit vor 1807 (nicht unabhängig von Laß).
+          Die Form „doppelte Zwiebel“ beruht auf Mejers kleiner Ansicht; Q0001 (koloriert) war als einfache
+          Zwiebelhaube gelesen worden. Die Gleichsetzung mit dem „Schüler-Glockethurm“ von 1591 ist eine
+          Schlussfolgerung des Bearbeiters; Q0006 S. 71 nur OCR. Kontinuität nicht ausdrücklich belegt,
+          daher wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Ansicht oben rechts, um x 2580–2600, y 200–330 px
+          aussage: kleiner Turmaufsatz mit Zwiebelhaube auf dem Kirchendach
+        - id: Q0004
+          fundstelle: x 1270–1360, y 685–1060 px
+          aussage: Dachreiter mit Laterne und Zwiebelhaube auf dem First am Übergang Langhaus/Chor
+        - id: Q0006
+          fundstelle: S. 71 (Scan 73)
+          aussage: 22. Mai 1591 wurde der „Schüler-Glockethurm auf der Husumischen Kirche gerichtet“;
+            nach Heimreich schon 1588 gerichtet, 1592 mit Kupfer gedeckt (nur OCR)
+        - id: Q0007
+          fundstelle: S. 65–66 (Scan 73–74)
+          aussage: '1717: „Schüler Glocke“ genannt (Scan 73 am Bild geprüft)'
+        - id: Q0009
+          fundstelle: Scan 113, Ansicht, Dachreiter bei x ≈ 6596; Grundriss, Kirchensymbol x 4890–4964,
+            y 1444–1556
+          aussage: 'Ansicht: auf dem Dach östlich des Turms ein Dachreiter mit zwei übereinanderliegenden
+            Zwiebeln oder Knäufen, Spitze und Wetterfahne; Grundriss: eine zweite, kleinere Spitze östlich
+            der Turmspitze (x ≈ 4930)'
+        - id: Q0011
+          fundstelle: S. 455 (n486)
+          aussage: „Kupfergedeckter Dachreiter über dem Chorbogen.“ (Zustand vor 1807)
+        - id: Q0011
+          fundstelle: S. 455 (n486), Fig. 676 „* Kirche zu Husum (Trap).“
+          aussage: 'Südansicht nach Trap: Westturm mit hohem, spitzem, schlankem Helm (Zustand mit Spitze,
+            also vor 1669), Langhaus unter einem hohen Satteldach, Chor mit Obergaden, niedrigerem Seitenschiff
+            mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
     oeffnungen:
       wert:
         fensterform: spitzbogig

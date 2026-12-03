@@ -3,6 +3,24 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 (Q0013),
+Datei von der Projektleitung bei der UB Heidelberg geladen.
+
+- Die Vogelschau liegt über 100 Jahre vor dem Stichjahr; sie stützt Mejer (1651), ändert
+  aber keine Belegstufe.
+- **GEB-0001:** Kirchhof um 1585 als Mauer mit Torbau dargestellt (Bauart im Stichjahr
+  weiter unbelegt); neuer Widerspruch beim Dachreiter (schlanke Spitze statt Zwiebel,
+  vielleicht ein Vorgänger des Baus von 1588/1591).
+- **GEB-0002:** Mittelturm mit Zwiebel und Laterne, Ecktürme und Zwerchgiebel schon um 1585.
+- **PLA-0003:** „Forum“ westlich der Kirche, zusammen mit Pontoppidans „Torvet“.
+- **GEB-0305 bis GEB-0310 (Tore):** Plankenzaun am ganzen Südrand um 1585, am Hafen keiner.
+- Kandidaten für spätere Features (nur im Exzerpt): Bau an der Südseite des Kirchhofs,
+  zwei Ladeplätze am Hafen, Friedhof („Coemiterium“) im Nordwesten.
+
+Belegstufen: unverändert (gesamt 3467 Attribute, gewichtet 0,24).
+
 ## 2026-12-03 – Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 (Q0012);

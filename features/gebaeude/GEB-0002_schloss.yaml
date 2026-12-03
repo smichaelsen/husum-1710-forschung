@@ -1092,13 +1092,17 @@ feature:
         und Glocke, zwei achteckige Treppentürme mit Zwiebelhaube und Laterne sowie Laternen auf den Schweifgiebeln
         der Kopfbauten; am Eckbau des Torflügels eine glockenförmige Haube. Mejer zeigt 1651 einen Mittelturm
         mit gestaffelter Haube und Laterne und mehrere schlanke Ecktürmchen mit Wimpeln. Haupt: „Die Giebel
-        waren wie die Türme reich geschmückt“; 1752 blieb „von den Türmen nur der Stumpf des Hauptturmes“.'
+        waren wie die Türme reich geschmückt“; 1752 blieb „von den Türmen nur der Stumpf des Hauptturmes“.
+        Schon Braun/Hogenberg (um 1582–1594) zeigt einen Mittelturm mit Zwiebelhaube und Laterne, mehrere
+        Ecktürme mit Hauben und Zwerchgiebel; damit ist die Turmgruppe von der Bauzeit bis Thurah dreimal
+        dargestellt.'
       belegstufe: wahrscheinlich
       begruendung: Belege vor (Mejer 1651, Q0009 Scan 113) und nach dem Stichjahr (Thurah 1740er, Q0010),
         beide am Bild gelesen; sie stimmen im Mittelturm mit mehrstufiger Haube und Laterne überein. Mejers
         Ansicht ist aber schematisch, und die Haube kann bei der Reparatur 1721 erneuert worden sein (Q0007,
         „der gröste Fleyer aufm Schloß“). Ob Mejers Ecktürmchen Thurahs Treppentürme sind, ist eine Deutung.
-        Daher wahrscheinlich.
+        Daher wahrscheinlich. Q0013 stützt Mejer für die Zeit kurz nach der Bauzeit (Bezugszeit 1582–1594),
+        ist aber wie Mejer schematisch und lange vor dem Stichjahr; die Stufe bleibt.
       quellen:
       - id: Q0010
         fundstelle: Tab. CLIII (n584), Fassade A (linke Blatthälfte, Bodenlinie x ≈ 797, y 560–2370)
@@ -1136,11 +1140,84 @@ feature:
         aussage: „1752 galt es für herstellungsbedürftig und ward gebessert, d. h. verdorben.“ „Vom Schloss
           blieb 1752 nur der Hauptbau, von den Türmen nur der Stumpf des Hauptturmes, Alles traurig vernüchtert,
           stehn; die Giebel, die Dächer, selbst die Inneneinteilung, wurden geändert oder zerstört.“
+      - id: Q0013
+        fundstelle: Husum-Ansicht, Schloss „Arx“ um x 1850–2330, y 650–940 px
+        aussage: Schloss mit Mittelturm (Zwiebel mit Laterne), Ecktürmen mit Hauben, Zwerchgiebeln, blauem
+          Dach (Zustand um 1582–1594)
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          mittelturm:
+            grundriss: quadratisch, in der Mitte der Hofseite des Hauptflügels
+            haube: doppelte Zwiebelhaube mit offener Laterne
+            uhr: true
+            glocke: true
+            wetterfahne: true
+          treppentuerme:
+            anzahl: 2
+            grundriss: achteckig
+            haube: Zwiebelhaube mit Laterne
+          laternen_auf_den_kopfbauten: 2
+          eckbau_oben_rechts: glockenförmige Haube mit Spitze und Wetterfahne
+        text: 'Thurah zeigt am Hauptflügel einen Mittelturm (im Grundriss der quadratische Treppenturm
+          an der Hofseite) mit Portal, Wappenschild, Zifferblatt und doppelter Zwiebelhaube mit offener
+          Laterne und Glocke, zwei achteckige Treppentürme mit Zwiebelhaube und Laterne sowie Laternen
+          auf den Schweifgiebeln der Kopfbauten; am Eckbau des Torflügels eine glockenförmige Haube. Mejer
+          zeigt 1651 einen Mittelturm mit gestaffelter Haube und Laterne und mehrere schlanke Ecktürmchen
+          mit Wimpeln. Haupt: „Die Giebel waren wie die Türme reich geschmückt“; 1752 blieb „von den Türmen
+          nur der Stumpf des Hauptturmes“.'
+        belegstufe: wahrscheinlich
+        begruendung: Belege vor (Mejer 1651, Q0009 Scan 113) und nach dem Stichjahr (Thurah 1740er, Q0010),
+          beide am Bild gelesen; sie stimmen im Mittelturm mit mehrstufiger Haube und Laterne überein.
+          Mejers Ansicht ist aber schematisch, und die Haube kann bei der Reparatur 1721 erneuert worden
+          sein (Q0007, „der gröste Fleyer aufm Schloß“). Ob Mejers Ecktürmchen Thurahs Treppentürme sind,
+          ist eine Deutung. Daher wahrscheinlich.
+        quellen:
+        - id: Q0010
+          fundstelle: Tab. CLIII (n584), Fassade A (linke Blatthälfte, Bodenlinie x ≈ 797, y 560–2370)
+          aussage: 'vermutlich Hofseite des linken Flügels: Mittelturm (y 1340–1460) mit Portal, Wappenschild,
+            Zifferblatt, doppelter Zwiebelhaube mit offener Laterne, Glocke und Wetterfahne (Spitze x
+            ≈ 45); beiderseits Flügelabschnitte mit zwei Geschossen zu je 5 Achsen, drei großen und drei
+            kleinen Gauben; Treppentürme mit Zwiebelhaube und Laterne (Spitze x ≈ 390); Giebelbauten mit
+            Schweifgiebel, Voluten, Obelisken und Laterne (Wetterfahne x ≈ 230)'
+        - id: Q0010
+          fundstelle: Tab. CLIII (n584), Fassade B (rechte Blatthälfte, Bodenlinie x ≈ 1600, y 300–2370)
+          aussage: langer eingeschossiger Vorderbau mit etwa 23 Fensterachsen und niedrigem Dach (Gesims
+            x ≈ 1500–1510); in der Mitte ein Torbau (y 1330–1500) mit rundbogiger Durchfahrt in Rustika-Rahmung,
+            einem Geschoss mit drei Fenstern und kleinem Schweifgiebel (Spitze x ≈ 1395); am rechten Ende
+            ein zweigeschossiger Eckbau mit glockenförmiger Haube; dahinter der hohe Bau von Fassade A
+        - id: Q0010
+          fundstelle: Tab. CLI (n580), Schlossbau x 470–1505, y 600–2300
+          aussage: 'Grundriss des untersten Stockwerks: vier Flügel umschließen einen Hof (x 690/770–1350,
+            y 1020/1050–2100), offen nur an der unteren linken Ecke; Tordurchfahrt im rechten Flügel (x
+            1350–1500, y 1405–1475); Treppentürme an der Hofseite des linken Flügels (achteckig x 705–775,
+            y 1020–1090; quadratisch x 657–773, y 1350–1463; achteckig x 653–717, y 1723–1800); unterer
+            Flügel gewölbt; keine Nordrichtung, Maßstab 5,26 px je „Fod/Fus“'
+        - id: Q0009
+          fundstelle: Scan 113, Ansicht „HUSUM ao 1651“, Schloss x 6111–6288, y 680–830
+          aussage: breiter Bau mit Treppengiebeln oder Zwerchgiebeln, Mittelturm mit gestaffelter Haube
+            und Laterne und Fahne (x ≈ 6180), mehrere schlanke Ecktürmchen mit Wimpeln (unkolorierter
+            Druck derselben Platte wie Q0001)
+        - id: Q0011
+          fundstelle: S. 463 (n494)
+          aussage: Das Schloss „baute Herzog Adolf 1577—82. Es sollte als Witwensitz der Herzoginnen dienen.“
+            „Der stattliche 125 m lange Bau war dem Friedrichsburger Schloss nicht unähnlich (Fig. 682.
+            683). Die Giebel waren wie die Türme reich geschmückt, überall waren auch Gesimse aus Sandstein.“
+            (ohne Einzelbeleg)
+        - id: Q0011
+          fundstelle: S. 463–464 (n494, n495)
+          aussage: „1752 galt es für herstellungsbedürftig und ward gebessert, d. h. verdorben.“ „Vom
+            Schloss blieb 1752 nur der Hauptbau, von den Türmen nur der Stumpf des Hauptturmes, Alles
+            traurig vernüchtert, stehn; die Giebel, die Dächer, selbst die Inneneinteilung, wurden geändert
+            oder zerstört.“
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
     dachform:
       wert:
         hauptfluegel: Satteldach, je Flügelabschnitt drei große und darüber drei kleine Gauben
