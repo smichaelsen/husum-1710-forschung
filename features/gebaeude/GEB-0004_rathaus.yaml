@@ -5,7 +5,8 @@ feature:
   modell: landmarke
   schema_version: 0.1
   beschreibung: Rathaus der Stadt am Markt, 1601 erbaut, mit Durchfahrt vom Markt nach dem Schloss (Q0006);
-    steht 1750 noch.
+    steht 1750 noch. Marktfront mit Arkade aus vier Bögen und drei geschweiften Giebeln, hohes Satteldach;
+    1702 umgebaut, Front 1809 abgetragen (Q0016).
   attribute:
     existenz_stichjahr:
       wert: true
@@ -52,10 +53,10 @@ feature:
       wert:
         referenzpunkt: null
         beschreibung: an der Großstraße, am Markt
-      text: 'An der Großstraße, am Markt. Panten nennt die Großstraße, Pontoppidan führt das Rathaus
-        im Quartier „den store Gade“; Laß nennt die Stelle „am Marckt“ (siehe lagebeschreibung). Beides
-        passt zusammen, wenn das Rathaus an der Ecke von Markt und Großstraße steht (Schluss des
-        Bearbeiters). Koordinaten sind nicht belegt.'
+      text: An der Großstraße, am Markt. Panten nennt die Großstraße, Pontoppidan führt das Rathaus im
+        Quartier „den store Gade“; Laß nennt die Stelle „am Marckt“ (siehe lagebeschreibung). Beides passt
+        zusammen, wenn das Rathaus an der Ecke von Markt und Großstraße steht (Schluss des Bearbeiters).
+        Koordinaten sind nicht belegt.
       belegstufe: wahrscheinlich
       begruendung: 'Zwei voneinander unabhängige Angaben zur Straße: Panten (Sekundärliteratur 2018, ohne
         Einzelnachweis) und Pontoppidan (Bezugszeit 1757–1781). Der Bau von 1601 steht 1750 noch (Q0006
@@ -65,8 +66,8 @@ feature:
       quellen:
       - id: Q0015
         fundstelle: S. 276 (4)
-        aussage: Rathaus, „das bis 1601 an der Großstraße entstand“; „Eine Durchfahrt gestattete den
-          direkten Weg zum nördlich gelegenen Gasthaus bzw. ab 1582 zum Schloss.“
+        aussage: Rathaus, „das bis 1601 an der Großstraße entstand“; „Eine Durchfahrt gestattete den direkten
+          Weg zum nördlich gelegenen Gasthaus bzw. ab 1582 zum Schloss.“
       - id: Q0012
         fundstelle: S. 774 (PDF 295)
         aussage: 'Erstes der sechs Stadtquartiere: „den store Gade med Raadhuset“ (am Bild geprüft)'
@@ -450,13 +451,16 @@ feature:
     ratsweinkeller:
       wert:
         vorhanden: true
-        im_rathaus: null
+        im_rathaus: true
       text: 1606 wird ein „Raths-Keller“ genannt, an den die Weinkeller-Freiheit des Hoyerschen Freihauses
         überlassen werden darf; 1725 wird der „Raths-Wein-Keller“ auf sechs Jahre für jährlich 505 Mk.
-        verpachtet. Dass er im Rathaus liegt, sagt Laß an keiner der beiden Stellen (daher null).
+        verpachtet. Dass er im Rathaus liegt, sagt Laß nicht; die Urkunde vom 23. April 1601 erlaubt aber
+        ausdrücklich einen Keller unter dem Rathaus für den Ausschank fremder Biere (nach Hielmcrone).
+        Wo im Keller er lag (vorn unter Gewölben oder unter dem Nordflügel), ist offen.
       belegstufe: wahrscheinlich
       begruendung: 1725 am Bild geprüft, aber nach dem Stichjahr; 1606 nur OCR, am Bild zu prüfen. Beide
-        klammern das Stichjahr ein, ohne dass die Kontinuität belegt ist.
+        klammern das Stichjahr ein, ohne dass die Kontinuität belegt ist. Lage im Rathaus nach der Urkunde
+        1601 (zweite Hand, Q0016).
       quellen:
       - id: Q0006
         fundstelle: S. 78 (Scan 80), Fußnote l
@@ -466,28 +470,77 @@ feature:
         fundstelle: S. 90 (Scan 98)
         aussage: '6. März 1725: „Raths-Wein-Keller“ auf 6 Jahre für jährlich 505 Mk. verpachtet (am Bild
           geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0016
+        fundstelle: S. 2–3
+        aussage: 'Urkunde 23. April 1601: Keller unter dem Rathaus, in dem die Husumer „allein allerhandt
+          frembde biere ausschenken mochten“'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          vorhanden: true
+          im_rathaus: null
+        text: 1606 wird ein „Raths-Keller“ genannt, an den die Weinkeller-Freiheit des Hoyerschen Freihauses
+          überlassen werden darf; 1725 wird der „Raths-Wein-Keller“ auf sechs Jahre für jährlich 505 Mk.
+          verpachtet. Dass er im Rathaus liegt, sagt Laß an keiner der beiden Stellen (daher null).
+        belegstufe: wahrscheinlich
+        begruendung: 1725 am Bild geprüft, aber nach dem Stichjahr; 1606 nur OCR, am Bild zu prüfen. Beide
+          klammern das Stichjahr ein, ohne dass die Kontinuität belegt ist.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 78 (Scan 80), Fußnote l
+          aussage: '1606: Die Weinkeller-Freiheit des Hoyerschen Freihauses darf „an dem Raths-Keller“
+            oder an einen Bürger überlassen werden (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 90 (Scan 98)
+          aussage: '6. März 1725: „Raths-Wein-Keller“ auf 6 Jahre für jährlich 505 Mk. verpachtet (am
+            Bild geprüft)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0016 (Hielmcrone, Rathaus von 1601) eingearbeitet
     bauzustand:
       wert: vor der Ausbesserung von 1702
       text: 1702 wurde „das Rathhause ziemlich ausgebessert“. Beim Stichjahr 1700 ist der Zustand davor
         anzusetzen (rund hundert Jahre nach dem Bau), bei 1710 der ausgebesserte. Was ausgebessert wurde,
-        sagt die Quelle nicht.
+        sagt die Quelle nicht. Hielmcrone bestätigt umfangreiche Baumaßnahmen 1702 aus der Kämmereirechnung
+        (siehe umbauten).
       belegstufe: wahrscheinlich
       begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
-        das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+        das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.
+        Gestützt durch Q0016 (Kämmereirechnung 1702, aus zweiter Hand).'
       quellen:
       - id: Q0007
         fundstelle: S. 10 (Scan 18)
         aussage: '1702: „das Rathhause ziemlich ausgebessert“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0016
+        fundstelle: S. 6
+        aussage: 1702 „umfangreiche Baumaßnahmen an dem Gebäude“, belegt durch die Kämmereirechnung; „die
+          auch Laß in seiner Chronik erwähnt“
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: vor der Ausbesserung von 1702
+        text: 1702 wurde „das Rathhause ziemlich ausgebessert“. Beim Stichjahr 1700 ist der Zustand davor
+          anzusetzen (rund hundert Jahre nach dem Bau), bei 1710 der ausgebesserte. Was ausgebessert wurde,
+          sagt die Quelle nicht.
+        belegstufe: wahrscheinlich
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+          das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 10 (Scan 18)
+          aussage: '1702: „das Rathhause ziemlich ausgebessert“ (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0016 (Hielmcrone, Rathaus von 1601) eingearbeitet
       alternativen:
       - wert: ziemlich ausgebessert (1702)
         text: Zustand bei Stichjahr 1710.
@@ -501,19 +554,40 @@ feature:
         erfasst_am: 2026-11-16
     umbauten:
       wert:
+      - jahr: 1702
+        art: umfangreiche Baumaßnahmen (Kämmereirechnung); vermutlich Gewölbekeller und Freitreppe (Hypothese
+          Hielmcrone)
+      - jahr: 1809
+        art: Front mit den drei Giebeln abgetragen, vorspringender Teil entfernt, neue Fassade, neuer
+          Dachstuhl, Dachreiter (bis 1812)
+      - jahr: 1858
+        art: Saal zu Büros umgebaut, Fassade neugotisch (Zustand bei Haupt 1887)
       - jahr: null
-        art: Äußeres „ganz neuartig gotisierend“ überformt (Zustand 1887)
-      text: 'Haupt sah 1887 ein Rathaus, das „aussen ganz neuartig gotisierend“ ist (Fig. 689: zwei Geschosse,
-        rundbogige Durchfahrt, doppelläufige Freitreppe, Giebel mit Fialen oder Staffeln, Dachreiter).
-        Den Zeitpunkt der Überformung nennt er nicht (null); „neuartig gotisierend“ deutet auf das 19.
-        Jahrhundert (Schluss der KI). Innen fand er „Reste einer Ren.-Türeinrahmung mit korinthischen
-        Säulen“. Folge für das Modell: Fig. 689 zeigt nicht den Bau des Stichjahrs. Die Ausbesserung von
-        1702 steht in bauzustand.'
+        art: Ende 19. Jh. Fassade im Stil der niederländischen Renaissance; 1970 fünfte Fassade
+      text: 'Umbauten nach 1601: 1702 umfangreiche Baumaßnahmen, nach Hielmcrone vermutlich Gewölbekeller
+        und Freitreppe (siehe raumaufteilung, alternativen). 1809–1812 wurde die einsturzgefährdete Front
+        mit den drei Giebeln abgetragen; der Dachreiter stammt erst aus dieser Zeit. 1858 neugotische
+        Fassade, die Haupt 1887 als „ganz neuartig gotisierend“ sah; Ende des 19. Jahrhunderts und 1970
+        weitere Fassaden. Folge für das Modell: Kein Bild nach 1809 zeigt den Bau des Stichjahrs.'
       belegstufe: wahrscheinlich
-      begruendung: Q0011 am Bild gelesen; Bezugszeit 1887. Dass die Überformung nach dem Stichjahr liegt,
-        folgt aus „neuartig“ und Laß’ „annoch vor Augen stehende[m] Rath-Hauß“ von 1750 (siehe existenz_stichjahr);
-        das Jahr ist nicht belegt.
+      begruendung: Jahreszahlen nach Hielmcrone mit Belegen aus den Kämmereirechnungen (1702, 1809–1812);
+        die Deutung der Arbeiten von 1702 ist eine Hypothese. Haupt (Q0011) nannte kein Jahr für die Überformung;
+        Hielmcrone datiert sie auf 1858.
       quellen:
+      - id: Q0016
+        fundstelle: S. 6
+        aussage: '1702 „umfangreiche Baumaßnahmen“, „durch die Kämmereirechnungen des Jahres belegt“;
+          neun Soldaten zum Reinigen des Hauses (Anm. 10: Kämmereirechnung 1702, lfd. Nr. 769)'
+      - &id001
+        id: Q0016
+        fundstelle: S. 10
+        aussage: „Der Saal in seiner ursprünglichen Form wurde 1809 aufgegeben … Die alte Front mit den
+          Giebeln war einsturzgefährdet und mußte abgetragen werden. Man entfernte den in den Straßenraum
+          hineinragenden Teil des Gebäudes.“
+      - id: Q0016
+        fundstelle: S. 11
+        aussage: „Bei einem weiteren Umbau 1858 wurde der Saal dann gänzlich aufgegeben und zu Büroräumen
+          umfunktioniert. Damals wurde auch die Fassade im Sinne der Neugotik umgestaltet“
       - id: Q0011
         fundstelle: S. 467 (n500)
         aussage: „Das Rathaus (Fig. 689), 1601 vom Baumeister Peter Mastricht aus Tönningen gebaut (10
@@ -529,24 +603,71 @@ feature:
           ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von eigentümlich düsterer Färbung.“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+        - jahr: null
+          art: Äußeres „ganz neuartig gotisierend“ überformt (Zustand 1887)
+        text: 'Haupt sah 1887 ein Rathaus, das „aussen ganz neuartig gotisierend“ ist (Fig. 689: zwei
+          Geschosse, rundbogige Durchfahrt, doppelläufige Freitreppe, Giebel mit Fialen oder Staffeln,
+          Dachreiter). Den Zeitpunkt der Überformung nennt er nicht (null); „neuartig gotisierend“ deutet
+          auf das 19. Jahrhundert (Schluss der KI). Innen fand er „Reste einer Ren.-Türeinrahmung mit
+          korinthischen Säulen“. Folge für das Modell: Fig. 689 zeigt nicht den Bau des Stichjahrs. Die
+          Ausbesserung von 1702 steht in bauzustand.'
+        belegstufe: wahrscheinlich
+        begruendung: Q0011 am Bild gelesen; Bezugszeit 1887. Dass die Überformung nach dem Stichjahr liegt,
+          folgt aus „neuartig“ und Laß’ „annoch vor Augen stehende[m] Rath-Hauß“ von 1750 (siehe existenz_stichjahr);
+          das Jahr ist nicht belegt.
+        quellen:
+        - id: Q0011
+          fundstelle: S. 467 (n500)
+          aussage: „Das Rathaus (Fig. 689), 1601 vom Baumeister Peter Mastricht aus Tönningen gebaut (10
+            600 M.), ist aussen ganz neuartig gotisierend.“
+        - id: Q0011
+          fundstelle: S. 467 (n500), Fig. 689 „Rathaus und Häuser.“
+          aussage: 'Zustand 1887: zwei Geschosse, im Erdgeschoss rechts eine große rundbogige Durchfahrt,
+            links eine doppelläufige Freitreppe, im Obergeschoss vier rundbogige Fenster, Giebel mit Fialen
+            oder Staffeln, Dachreiter mit Laterne'
+        - id: Q0011
+          fundstelle: S. 467 (n500)
+          aussage: '„Innen Reste einer Ren.-Türeinrahmung mit korinthischen Säulen, etliche Ren.-Möbel
+            und ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von eigentümlich düsterer
+            Färbung.“'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0016 (Hielmcrone, Rathaus von 1601) eingearbeitet
     ausstattung:
       wert:
         bild_juengstes_gericht:
           jahr: 1628
           maler: null
+          masse_cm: [125, 200]
+          stifter: Detlef Luth (laut Inschrift)
         renaissance_tuerrahmung: true
+        bild_alexander:
+          masse_cm: [125, 350]
+          vorlage: Kupferstich nach Joachim Wtewael, Thronus Iustitiae 1606
+        wappenscheiben:
+          anzahl: 6
+          datiert: [1679, 1704, 1705]
       text: 'Im Rathaus hängt 1887 „ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von
         eigentümlich düsterer Färbung“; 1623 hatte der Hofmaler Nic. Umbhöfer dem Rathaus ein großes Bild
         „Gericht“ versprochen, als er Bürger wurde. Ob das Bild von 1628 Umbhöfers Werk ist, sagt Haupt
         nicht ausdrücklich (maler null). Dazu Reste einer Renaissance-Türeinrahmung mit korinthischen
-        Säulen.'
+        Säulen. Hielmcrone nennt zwei große Gemälde aus dem Ratssaal: das „Jüngste Gericht“ (125 × 200
+        cm), laut Inschrift vom ersten Bürgermeister Detlef Luth gestiftet, und „Alexander der Große“
+        (125 × 350 cm). Dazu ein Glasfenster mit sechs Wappenscheiben Husumer Bürger, datiert 1679, 1704
+        und 1705. Unterschied 1700/1710: Die Scheiben von 1704 und 1705 können erst im späteren Kandidatenjahr
+        vorhanden sein.'
       belegstufe: wahrscheinlich
-      begruendung: Q0011 am Bild gelesen. Datierung 1628 und Bestand 1887 stammen aus derselben Quelle;
+      begruendung: 'Q0011 am Bild gelesen. Datierung 1628 und Bestand 1887 stammen aus derselben Quelle;
         dass Bild und Türrahmung im Stichjahr im Rathaus waren, ist wahrscheinlich, aber nicht belegt
-        (Regel 9).
+        (Regel 9). Ergänzungen nach Q0016 (heute Nissenhaus); dass die Wappenscheiben im Rathaus saßen,
+        sagt Hielmcrone im Zusammenhang des Saalschmucks, nicht ausdrücklich. Widerspruch: Haupt datiert
+        das Jüngste Gericht 1628, Detlef Luth war schon um 1607 Bürgermeister (Q0008); nicht aufgelöst.'
       quellen:
       - id: Q0011
         fundstelle: S. 467 (n500)
@@ -556,8 +677,206 @@ feature:
         fundstelle: S. 468 (n501)
         aussage: „Nic. Umbhöfer, aus Franken, F. Gn. Hofmaler, versprach 1623 ein grosses Bild »Gericht«
           dem Rathaus, als er Bürger ward.“
+      - id: Q0016
+        fundstelle: S. 10
+        aussage: Gemälde „Jüngstes Gericht“ 125:200 cm, gestiftet von Detlef Luth; „Alexander der Große“
+          125:350 cm nach Wtewael; „ein Glasfenster mit sechs Wappenscheiben Husumer Bürger und dem Stadtwappen.
+          Diese Scheiben sind mit den Jahreszahlen 1679, 1704 und 1705 datiert.“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie:
+      - wert:
+          bild_juengstes_gericht:
+            jahr: 1628
+            maler: null
+          renaissance_tuerrahmung: true
+        text: 'Im Rathaus hängt 1887 „ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch,
+          von eigentümlich düsterer Färbung“; 1623 hatte der Hofmaler Nic. Umbhöfer dem Rathaus ein großes
+          Bild „Gericht“ versprochen, als er Bürger wurde. Ob das Bild von 1628 Umbhöfers Werk ist, sagt
+          Haupt nicht ausdrücklich (maler null). Dazu Reste einer Renaissance-Türeinrahmung mit korinthischen
+          Säulen.'
+        belegstufe: wahrscheinlich
+        begruendung: Q0011 am Bild gelesen. Datierung 1628 und Bestand 1887 stammen aus derselben Quelle;
+          dass Bild und Türrahmung im Stichjahr im Rathaus waren, ist wahrscheinlich, aber nicht belegt
+          (Regel 9).
+        quellen:
+        - id: Q0011
+          fundstelle: S. 467 (n500)
+          aussage: '„Innen Reste einer Ren.-Türeinrahmung mit korinthischen Säulen, etliche Ren.-Möbel
+            und ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von eigentümlich düsterer
+            Färbung.“'
+        - id: Q0011
+          fundstelle: S. 468 (n501)
+          aussage: „Nic. Umbhöfer, aus Franken, F. Gn. Hofmaler, versprach 1623 ein grosses Bild »Gericht«
+            dem Rathaus, als er Bürger ward.“
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0016 (Hielmcrone, Rathaus von 1601) eingearbeitet
+    fassade:
+      wert:
+        vorsprung: eine Bogenbreite vor der Häuserflucht (Arkadengang)
+        arkade_boegen: 4
+        fenster_obergeschoss_front: 4
+        giebel:
+          anzahl: 3
+          form: geschweift
+          einfassung: ohne Sandstein, waagerechte Abdeckungen
+          bekroenung: Spitzen mit Wetterfahnen
+        maueranker: A O 1601
+        wasserspeier: true
+        wappen: Stadtwappen im Mittelgiebel; ein Wappen zwischen den Obergeschossfenstern, darunter zwei
+          weitere
+        sandstein:
+        - Gesimse und Bänder
+        - Rustika an den Ecken
+        - Quader über Bögen und Fensterstürzen
+        mauerwerk: rotes Mauerwerk mit hellen Sandsteinbändern
+        front_zum: Markt (Süden)
+      text: Die Marktfront springt um eine Bogenbreite vor die Häuserflucht. Im Erdgeschoss öffnet sich
+        eine Arkade mit vier Bögen, dahinter liegt die Südwand der unteren Halle. Darüber stehen vier
+        Fenster des Obergeschosses und drei geschweifte Giebel ohne Sandsteineinfassung, mit waagerechten
+        Abdeckungen und Spitzen mit Wetterfahnen. Maueranker bilden „A O 1601“, zwischen den Giebeln treten
+        Wasserspeier hervor, der Mittelgiebel trägt das Stadtwappen. Rotes Mauerwerk mit hellen Sandsteingesimsen,
+        Eckrustika und Quadern über Bögen und Fensterstürzen (niederländische Renaissance).
+      belegstufe: wahrscheinlich
+      begruendung: 'Hielmcrone beschreibt die Front nach zwei voneinander unabhängigen Ansichten vor und
+        nach dem Stichjahr (Becherdeckel 1650, Federzeichnung 1768), die übereinstimmen; die Front bestand
+        bis zum Abtrag 1809. Höchstens wahrscheinlich, weil keine Ansicht das Stichjahr selbst zeigt (Regel
+        9) und die Ansichten nur aus zweiter Hand vorliegen (V-102). Die Zahl der Fenster (vier) nennt
+        nur die Becherbeschreibung. Ersetzt die bisherige Lücke: Die Gestalt war bisher nicht erfasst
+        (Haupt, Q0011, zeigt den Zustand nach 1858).'
+      quellen:
+      - id: Q0016
+        fundstelle: S. 4
+        aussage: 'Uechtritz-Becher 1650: im Erdgeschoss vier Bögen, der Bau springt „um eine Bogenbreite
+          hervor, so daß sich ein Arkadengang bildete“; darüber vier Fenster, über dem Obergeschoss drei
+          geschweifte Giebel; davor der Kaak. Federzeichnung 1768: vier Bögen, Maueranker „A O 1601“ an
+          den drei Giebeln, Wasserspeier, Giebel ohne Sandsteineinfassung mit waagerechten Abdeckungen,
+          Spitzen mit Wetterfahnen, Stadtwappen im Mittelgiebel, Sandsteingesimse, Rustika an den Ecken'
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie: []
+    dachform:
+      wert:
+        form: Satteldach
+        hoehe: hoch aufragend
+        first_parallel_zur_front: true
+        wetterfahnen_an_den_enden: true
+        schornstein: true
+      text: Hinter den drei Frontgiebeln ein hohes, durchgehendes Satteldach mit Wetterfahnen an beiden
+        Enden und einem Schornstein. Deckung 1601 Pfannen und Ziegel (siehe material).
+      belegstufe: wahrscheinlich
+      begruendung: Drei Ansichten (1652, 1756, 1768) nach Hielmcrone; Mejers Ansicht liegt dem Projekt
+        als Q0001/Q0009 selbst vor, ist dort aber nicht eigens auf das Rathaus ausgewertet. Dass der First
+        parallel zur Marktfront lief, folgt aus dem Bautyp „querrechteckiger Baukörper mit einem durchgehenden
+        Satteldach“ (S. 3), den Hielmcrone für Husum annimmt.
+      quellen:
+      - id: Q0016
+        fundstelle: S. 4
+        aussage: 'Mejer 1652: drei Giebel, „darüber ein hoch aufragendes Satteldach“ mit Wetterfahnen;
+          Hopp 1756: „die drei Giebel, das hohe Satteldach und den Schornstein“; Zeichnung 1768: Spitzen
+          mit Wetterfahnen „auf den Giebeln und den Enden des Satteldaches“'
+      - id: Q0016
+        fundstelle: S. 3–4
+        aussage: 'Bautyp „deutsches Rathaus“: „zwei übereinander liegende Hallen formten einen querrechteckigen
+          Baukörper mit einem durchgehenden Satteldach“; „Aus den bekannten Quellen wissen wir, daß auch
+          das Husumer Rathaus diesem Typus entsprach.“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert:
+        vollgeschosse: 2
+        keller: true
+        rueckfluegel: true
+      text: 'Zwei Geschosse über dem Marktniveau: unten die Halle hinter der Arkade, oben der große Saal;
+        ein Keller (Ratskeller) und ein nördlicher Rückflügel mit eigenen Räumen.'
+      belegstufe: wahrscheinlich
+      begruendung: Nach Hielmcrones Rekonstruktion aus Ansichten und Bauuntersuchung 1988; der Keller
+        ist durch die Urkunde vom 23. April 1601 belegt, die Hielmcrone zitiert. Geschosshöhen sind nicht
+        überliefert (null, Regel 6).
+      quellen:
+      - id: Q0016
+        fundstelle: S. 2–3
+        aussage: 'Urkunde 23. April 1601: Erlaubnis, „einen Keller unter dem Rathaus zu bauen“ (Husumer
+          Urkundenbuch S. 302)'
+      - id: Q0016
+        fundstelle: S. 7–8
+        aussage: 'Obergeschoss: „mit Sicherheit von einem einzigen großen Saal auszugehen, der das gesamte
+          Geschoß im vorderen Teil des Gebäudes einnahm“; Portal zum Raum des nördlichen Anbaus'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    raumaufteilung:
+      wert:
+        untere_halle: 'ebenerdige Halle hinter der Arkade: Niedergericht, Markt, Maße und Gewichte, vielleicht
+          Stadtwache'
+        treppe: Wendeltreppe hinter einem schmalen Portal mitten in der Nordwand der Halle
+        obergeschoss: ein großer Ratssaal (Gericht, Rat, Feste) mit Kamin an der Westwand; Portal mittig
+          in der Nordwand, zweites Portal westlich davon für den Rat
+        saal_fenster: vier nach Süden, je eins nach Osten und Westen, eins in der Nordwestecke, zwei nach
+          Norden über der Durchfahrt
+        decke_saal: sichtbare schwere Balken auf Konsolen
+        rueckfluegel: Kanzlei, Ratsstuben, Gefängniszellen (angenommen)
+      text: 'Zustand vor dem Umbau von 1702 (Hypothese Hielmcrone): Unten eine ebenerdige Halle hinter
+        der Arkade, für Niedergericht, Markt sowie Maße und Gewichte, vielleicht auch die Stadtwache;
+        mitten in ihrer Nordwand ein schmales Portal zur Wendeltreppe. Oben ein einziger großer Saal mit
+        Kamin an der Westwand, sichtbaren Deckenbalken auf Konsolen und Fenstern nach allen Seiten; hier
+        tagte der Rat als Gericht und feierte die Bürgerschaft. Im Rückflügel vermutlich Kanzlei, Ratsstuben
+        und Gefängniszellen.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Der Saal im Obergeschoss ist durch Laß II S. 229 und Einladungsschriften belegt (nach
+        Hielmcrone) und baulich nachgewiesen (Balken, Konsolen, Portal 1988 vorhanden). Die Nutzung der
+        unteren Halle ist ein Analogieschluss des Autors aus dem Bautyp; der Rückflügel ist ausdrücklich
+        angenommen. Insgesamt wahrscheinlich; die Teile „vielleicht“ und „angenommen“ stehen so im Wert.
+        Unterschied 1700/1710: siehe alternativen.'
+      quellen:
+      - id: Q0016
+        fundstelle: S. 5–6
+        aussage: 'Untere Halle mit ebenerdigem Zugang: „Sie diente dem Markt- und Niedergericht, sie nahm
+          die öffentlichen Maße und Gewichte auf … und auch die Stadtwache kann dort Platz gehabt haben“;
+          in der Nordwand mittig ein schmales Portal, dahinter eine Wendeltreppe (in den 1960er Jahren
+          entfernt)'
+      - id: Q0016
+        fundstelle: S. 7–8
+        aussage: 'Großer Saal im Obergeschoss; Kamin an der Außenwand im Westen; Fenster: vier nach Süden,
+          je eines nach Osten und Westen, eines in der Nordwestecke, zwei nach Norden über der Durchfahrt;
+          schwere Deckenbalken auf Konsolen'
+      - id: Q0016
+        fundstelle: S. 4–5
+        aussage: 'Rückflügel: „Für den rückwärtigen Flügel wird man Kanzleiräume, Ratsstuben sowie Gefängniszellen
+          annehmen können.“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert:
+          untere_halle: aufgegeben; Gewölbekeller (Ratskeller nach vorn verlegt), darüber Untergeschoss
+            mit Gerichtsstube (Kamin) und kleinerer Halle
+          zugang: Freitreppe mit Sandsteinwangen unter der Arkade, Portal
+        text: Zustand nach dem Umbau von 1702 (für das Stichjahr 1710), wenn Hielmcrones Datierung zutrifft.
+        belegstufe: historisch_erfunden
+        begruendung: Umfangreiche Baumaßnahmen 1702 sind durch die Kämmereirechnung belegt (nach Hielmcrone;
+          auch Q0007 S. 10, nur OCR). Dass dabei Gewölbe und Freitreppe entstanden, ist eine Hypothese
+          des Autors aus Stil und Bauzusammenhang; daher nur historisch_erfunden.
+        quellen:
+        - id: Q0016
+          fundstelle: S. 6–7
+          aussage: „Ein mögliches Entstehungsdatum könnte das Jahr 1702 gewesen sein. Damals wurden umfangreiche
+            Baumaßnahmen an dem Gebäude durchgeführt, die durch die Kämmereirechnungen des Jahres belegt
+            sind“; Sandsteinwangen der Freitreppe „eindeutig in die Zeit um 1702 zu datieren“
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
