@@ -3,6 +3,39 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0016 bis Q0020 (Artikel aus dem Webarchiv husumer-stadtgeschichte.de) eingearbeitet
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 auf
+Vorschlag V-041, V-092, V-095, V-096, V-042; PDFs aus dem Internet Archive abgelegt (nur
+intern), weil die Website offline ist.
+
+- **Q0016 Hielmcrone, Rathaus von 1601 → GEB-0004:** neue Attribute `fassade` (Arkade mit
+  vier Bögen, drei geschweifte Giebel, Maueranker „A O 1601“), `dachform`, `geschosse`,
+  `raumaufteilung` (mit Zustand nach 1702 als Alternative); `umbauten` (1702, 1809, 1858),
+  `ratsweinkeller` (im Rathaus), `ausstattung` (Gemälde, Wappenscheiben 1679/1704/1705).
+- **Q0017 Sehnert/Knüppel, Garnison → GEB-0319, GEB-0320 neu:** Baracken von 1704–1707,
+  1700 nicht vorhanden, 1710 vorhanden. STA-0092/0093: Anteil verheirateter Soldaten 1690
+  und 1711.
+- **Q0018 Iben, Hafen- und Deichbau (Karte 1692):** WAS-0005 `name_stichjahr` „Husumer große
+  Schleuße“ (1692), Reparaturbedarf 1692 und Schleuse 1582 im Text, Widerspruch zu Laß;
+  WAS-0002 Verschlammung 1692; BRU-0001 Widerspruch (Schleuse statt Holzbrücke).
+- **Q0019 Iben, Hafeneinrichtungen:** GEB-0001 `turm_hoehe_umrechnung` mit Husumer Fuß
+  0,29573 m: 71 m bis zum Gitterwerk (`historisch_erfunden` → `wahrscheinlich`), `abmessungen`
+  angepasst. GEB-0304 Kran: `bautyp` Drehkran mit Handspaken nach Inventar 1710
+  (`erfunden` → `wahrscheinlich`), `abmessungen` neu (Plan 1784).
+- **Q0020 Hielmcrone, Amtshaus → GEB-0321 neu:** zweigeschossig, drei Stufengiebel, westlich
+  gegenüber dem Schloss. PLA-0006 `lage` `erfunden` → `wahrscheinlich`. Wohnort der
+  Amtsschreiber Geritz (PER-0074) und Loseck (PER-0075).
+
+| Belegstufe | vorher (5e45731) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 265 (8 %) | 265 (8 %) | +0 |
+| `wahrscheinlich` | 513 (15 %) | 536 (15 %) | +23 |
+| `historisch_erfunden` | 751 (22 %) | 751 (21 %) | +0 |
+| `erfunden` | 1943 (56 %) | 1943 (56 %) | +0 |
+| **gesamt** | 3472 | 3495 | +23 |
+| gewichtet | 0.25 | 0.25 | +0.00 |
+
 ## 2026-12-03 – Q0015 (Panten, Residenzstädte-Handbuch 2018) registriert und eingearbeitet
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 auf Vorschlag

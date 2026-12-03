@@ -151,6 +151,15 @@ brauchen:
 - [ ] Henning Friedrich von Bassewitz als Amtmann im Schloss (1710; wer ist es 1700?).
 - [ ] Bauliche Veränderungen zwischen 1700 und 1710 (Brände, Neubauten, Deichbrüche,
       Sturmfluten)?
+- [x] **Baracken** (Q0017, 2026-12-03): GEB-0319 (Langenharmstraße, fertig vermutlich
+      Ende 1705) und GEB-0320 (Pracherstraße, fertig 1707) bestehen 1710, nicht 1700.
+      `existenz_stichjahr` steht für 1700 auf false, 1710 unter `alternativen`.
+- [ ] **Rathaus-Umbau 1702** (Q0016): GEB-0004 `raumaufteilung` – 1700 ebenerdige Halle
+      hinter der Arkade, 1710 vermutlich Gewölbekeller und Freitreppe (`alternativen`,
+      nur historisch_erfunden, weil die Zuordnung zu 1702 eine Hypothese des Autors ist).
+      Dazu `bauzustand` (Ausbesserung 1702) und `ausstattung` (Wappenscheiben 1704, 1705).
+- [ ] **Amtsschreiber im Amtshaus** (Q0020, Q0008): GEB-0321 – 1700 Iuarus Geritz
+      (PER-0074), 1710 Georg Loseck (PER-0075 oder PER-0076).
 
 ## 5. Schema und Werkzeuge
 
@@ -382,6 +391,12 @@ Eingetragen von claude-opus-5-5.
       lange Holzbrücke mit Damm nach Rödemis, Mejer (1651) an derselben Stelle ein Bauwerk
       mit Bogenöffnung und Dach. Ist das die Schleuse (WAS-0005), ein Tor oder die Brücke?
       Eine Quelle zu Brücke und Schleuse um 1700 fehlt.
+      **Stand 2026-12-03 (Q0018):** Iben schreibt, die Brücke im Damm sei 1582 durch eine
+      Spülschleuse ersetzt worden (nach Fischer, ohne Quelle); die Karte von 1692 vermerkt
+      die „Husumer große Schleuße“ als reparaturbedürftig. Mejers Bogenbau ist danach die
+      Schleuse. **Vorschlag:** BRU-0001 und WAS-0005 als ein Bauwerk führen (Schleuse im Damm
+      mit Überweg), BRU-0001 `material` dann auf das Schleusenbauwerk umstellen. Bitte
+      entscheiden.
 - [ ] **Kapelle mit Glockenstuhl bei Rödemis** (Q0014, unten links): welche? Als Feature
       erst anlegen, wenn geklärt.
 
