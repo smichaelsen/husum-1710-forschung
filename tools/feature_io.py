@@ -98,7 +98,7 @@ def dachdeckung_attr(deckung: str) -> dict:
         "bewertung": "Voss' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige "
                      "Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach "
                      "der Darstellungsvorgabe des Haustyps.",
-        "autor": dict(KI)}, PETERSEN_STROH]
+        "autor": dict(KI)}, PETERSEN_STROH, MOMSEN_RESKRIPTE]
     return a
 
 
@@ -109,6 +109,17 @@ PETERSEN_STROH = {
     "bewertung": "Bezugszeit 1839, also lange nach dem Stichjahr; zeigt aber, dass es weiche Dächer in der Stadt "
                  "auch nach 1754 noch gab. Stützt den Zweifel an Voss' „alle“. Wert unverändert (Darstellungsvorgabe "
                  "des Haustyps).",
+    "autor": dict(KI)}
+
+MOMSEN_RESKRIPTE = {
+    "quelle": "Q0028", "fundstelle": "S. 124, am Bild",
+    "aussage": "„1754 und 1758 drangen königliche Reskripte darauf, daß in Husum möglichst alle Wohnhäuser mit "
+               "Ziegeln gedeckt würden“ (LAS Abt. 10 Nr. 299); „1860 besaßen von den 1 418 Gebäuden und "
+               "Nebengebäuden der Stadt nur noch 4 ein Strohdach.“",
+    "bewertung": "Bestätigt das Reskript von 1754 aus Q0008 (dort nur OCR) aus einer unabhängigen Aktenstelle und "
+                 "ergänzt ein zweites von 1758. Weiche Dächer gab es in der Stadt also um 1754 noch in nennenswerter "
+                 "Zahl; ihr Anteil 1710 ist unbekannt. Wert unverändert (Darstellungsvorgabe des Haustyps), Zweifel "
+                 "an Voss' „alle“ verstärkt.",
     "autor": dict(KI)}
 
 

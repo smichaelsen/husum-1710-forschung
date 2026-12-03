@@ -173,6 +173,16 @@ feature:
           der Stadt auch nach 1754 noch gab. Stützt den Zweifel an Voss' „alle“. Wert unverändert (Darstellungsvorgabe
           des Haustyps).
         autor: {typ: ki, name: claude-opus-5-5}
+      - quelle: Q0028
+        fundstelle: S. 124, am Bild
+        aussage: '„1754 und 1758 drangen königliche Reskripte darauf, daß in Husum möglichst alle
+          Wohnhäuser mit Ziegeln gedeckt würden“ (LAS Abt. 10 Nr. 299); „1860 besaßen von den 1 418
+          Gebäuden und Nebengebäuden der Stadt nur noch 4 ein Strohdach.“'
+        bewertung: Bestätigt das Reskript von 1754 aus Q0008 (dort nur OCR) aus einer unabhängigen
+          Aktenstelle und ergänzt ein zweites von 1758. Weiche Dächer gab es in der Stadt also um
+          1754 noch in nennenswerter Zahl; ihr Anteil 1710 ist unbekannt. Wert unverändert (Darstellungsvorgabe
+          des Haustyps), Zweifel an Voss' „alle“ verstärkt.
+        autor: {typ: ki, name: claude-opus-5-5}
       historie: []
     material:
       wert:

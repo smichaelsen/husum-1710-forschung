@@ -782,3 +782,25 @@ quellen:
     exzerpt: quellen/exzerpte/Q0027.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+  - id: Q0028
+    typ: sekundaerliteratur
+    titel: "Ingwer Ernst Momsen: Die Bevölkerung der Stadt Husum von 1769 bis 1860. Versuch einer historischen Sozialgeographie, Kiel: Selbstverlag des Geographischen Instituts der Universität Kiel 1969 (Schriften des Geographischen Instituts der Universität Kiel, Bd. 31)"
+    kurztitel: "Momsen, Bevölkerung Husum (1969)"
+    urheber: "Ingwer Ernst Momsen"
+    datierung: "1969"
+    bezugszeit: "1769-1860"
+    standort: "Digitalisat Slægtsforskernes Bibliotek, https://slaegtsbibliotek.dk/2024/945015.pdf (abgerufen 2026-12-03); PDF-Seite = Druckseite. Druck: Stadtbibliothek Husum MAGAZIN SH 600 M"
+    zuverlaessigkeit: hoch
+    anmerkung: >
+      Sozialgeographische Dissertation auf Grundlage der Volkszählungslisten 1769–1860,
+      Kirchenbücher, Neubürgerlisten und städtischer Akten. Für das Stichjahr: einzelne Zahlen
+      aus dem Steuersetzungsregister der Generalvisitation 1710 (LAS Abt. 7 Nr. 338) und der
+      Extrasteuer 1743; Reskripte 1754/1758 zu Ziegeldächern; 723 bebaute Grundstücke 1770.
+      Fundstellen mit eigener Bezugszeit angeben (E-036). Urheberrechtlich geschützt, nur
+      intern; die Bibliothek erlaubt den Download nur zum persönlichen Gebrauch. Datei
+      SHA-256 23ea9452ecb71867357093ae3bb244f2aacefb3e756034edae92abc1d4549821.
+      Registriert auf Vorschlag V-072, Freigabe Projektleitung 2026-12-03.
+    dateien: [quellen/dateien/Q0028_momsen_1969.pdf]
+    exzerpt: quellen/exzerpte/Q0028.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
