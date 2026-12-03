@@ -3,6 +3,22 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0014 (Braun/Hogenberg Bd. 5, Husum, um 1582–1599) eingearbeitet
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 (Q0014),
+Datei von der Projektleitung bei der UB Heidelberg geladen.
+
+- Zweite, eigene Ansicht Husums aus dem späten 16. Jahrhundert, von Süden über die Au.
+- **GEB-0001 Dachreiter:** zweiter Widerspruch (schlanke Spitze); mit Q0013 sprechen zwei
+  Ansichten um 1590 gegen Mejers Zwiebel, vermutlich ein Umbau vor 1651. Wert für das
+  Stichjahr unverändert (Mejer).
+- **Tore GEB-0305 bis GEB-0310:** Widerspruch zum Plankenzaun (Häuser bis ans Ufer).
+- **BRU-0001 Aubrücke:** `material` Holz von `erfunden` auf `historisch_erfunden` (Holzbrücke
+  um 1590), Widerspruch mit Mejers Bogenbau 1651. Existenz und **STR-0015** Stein-Damm um
+  Q0014 ergänzt; **GEB-0002** Schlosstürme ebenso.
+
+Belegstufen: `historisch_erfunden` +1, `erfunden` −1 (gesamt 3467, gewichtet 0,24).
+
 ## 2026-12-03 – Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 (Q0013),

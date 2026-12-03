@@ -793,14 +793,17 @@ feature:
         eine zweite, kleinere Spitze östlich des Turms; Q0004 (nach 1731) eine Laterne mit Zwiebelhaube;
         Haupt nennt ihn „Kupfergedeckt“ und „über dem Chorbogen“. Vermutlich ist er der „Schüler-Glockethurm
         auf der Husumischen Kirche“, der am 22. Mai 1591 gerichtet (nach Heimreich schon 1588) und 1592
-        mit Kupfer gedeckt wurde; in ihm hinge dann die 1717 genannte Schülerglocke.
+        mit Kupfer gedeckt wurde; in ihm hinge dann die 1717 genannte Schülerglocke. Braun/Hogenberg zeigt
+        den Dachreiter in zwei verschiedenen Ansichten (Q0013, Q0014; um 1582–1599) mit schlanker Spitze
+        statt Zwiebel; vermutlich wurde er zwischen etwa 1590 und 1651 umgebaut (Deutung).
       belegstufe: wahrscheinlich
       begruendung: Q0009 (1651) und Q0004 (nach 1731) zeigen den Dachreiter vor und nach dem Stichjahr,
         Haupt (Q0011) bestätigt Lage und Kupferdeckung für die Zeit vor 1807 (nicht unabhängig von Laß).
         Die Form „doppelte Zwiebel“ beruht auf Mejers kleiner Ansicht; Q0001 (koloriert) war als einfache
         Zwiebelhaube gelesen worden. Die Gleichsetzung mit dem „Schüler-Glockethurm“ von 1591 ist eine
         Schlussfolgerung des Bearbeiters; Q0006 S. 71 nur OCR. Kontinuität nicht ausdrücklich belegt,
-        daher wahrscheinlich (Regel 9).
+        daher wahrscheinlich (Regel 9). Zwei Darstellungen um 1590 weichen von Mejer ab (siehe widersprueche);
+        für das Stichjahr gilt weiter Mejers Form, die näher liegt und von Q0004 gestützt wird.
       quellen:
       - id: Q0001
         fundstelle: Ansicht oben rechts, um x 2580–2600, y 200–330 px
@@ -854,6 +857,18 @@ feature:
           die Errichtung des Schüler-Glockenturms auf 1591 (nach Heimreich 1588); die Vorlage von Q0013
           kann davor entstanden sein und einen Vorgänger zeigen. Für das Stichjahr gilt Mejers Form, die
           näher liegt und von Q0004 (nach 1731) gestützt wird.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+      - quelle: Q0014
+        fundstelle: Husum-Ansicht, Dachreiter um x 3095–3125, y 1980–2170 px
+        aussage: Um 1582–1599 trägt das Dach über dem Übergang zum Chor einen Dachreiter mit schlanker,
+          hoher Spitze.
+        wert:
+          form: schlanke Spitze
+        bewertung: Zweite, eigenständige Zeichnung derselben Zeit mit derselben Form wie Q0013. Das spricht
+          dafür, dass der Dachreiter um 1590 eine Spitze trug und erst vor 1651 die Zwiebelform erhielt;
+          vielleicht ist die Spitze der Bau von 1588/1591 selbst. Für das Stichjahr bleibt Mejers Form
+          (1651) gewählt.
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-12-03
       historie:
@@ -968,6 +983,60 @@ feature:
         ersetzt_am: 2026-12-03
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
+      - wert:
+          vorhanden: true
+          form: Laterne mit doppelter Zwiebelhaube (zwei übereinanderliegende Zwiebeln oder Knäufe), Spitze
+            und Wetterfahne
+          lage: auf dem First über dem Chorbogen, am Übergang von Langhaus zu Chor
+          name: Schüler-Glockethurm
+          baujahr: 1591
+          deckung: Kupfer
+        text: Dachreiter auf dem First über dem Chorbogen. Mejers Ansicht von 1651 zeigt im unkolorierten
+          Druck (Q0009) zwei übereinanderliegende Zwiebeln oder Knäufe mit Spitze und Wetterfahne, der
+          Grundriss eine zweite, kleinere Spitze östlich des Turms; Q0004 (nach 1731) eine Laterne mit
+          Zwiebelhaube; Haupt nennt ihn „Kupfergedeckt“ und „über dem Chorbogen“. Vermutlich ist er der
+          „Schüler-Glockethurm auf der Husumischen Kirche“, der am 22. Mai 1591 gerichtet (nach Heimreich
+          schon 1588) und 1592 mit Kupfer gedeckt wurde; in ihm hinge dann die 1717 genannte Schülerglocke.
+        belegstufe: wahrscheinlich
+        begruendung: Q0009 (1651) und Q0004 (nach 1731) zeigen den Dachreiter vor und nach dem Stichjahr,
+          Haupt (Q0011) bestätigt Lage und Kupferdeckung für die Zeit vor 1807 (nicht unabhängig von Laß).
+          Die Form „doppelte Zwiebel“ beruht auf Mejers kleiner Ansicht; Q0001 (koloriert) war als einfache
+          Zwiebelhaube gelesen worden. Die Gleichsetzung mit dem „Schüler-Glockethurm“ von 1591 ist eine
+          Schlussfolgerung des Bearbeiters; Q0006 S. 71 nur OCR. Kontinuität nicht ausdrücklich belegt,
+          daher wahrscheinlich (Regel 9).
+        quellen:
+        - id: Q0001
+          fundstelle: Ansicht oben rechts, um x 2580–2600, y 200–330 px
+          aussage: kleiner Turmaufsatz mit Zwiebelhaube auf dem Kirchendach
+        - id: Q0004
+          fundstelle: x 1270–1360, y 685–1060 px
+          aussage: Dachreiter mit Laterne und Zwiebelhaube auf dem First am Übergang Langhaus/Chor
+        - id: Q0006
+          fundstelle: S. 71 (Scan 73)
+          aussage: 22. Mai 1591 wurde der „Schüler-Glockethurm auf der Husumischen Kirche gerichtet“;
+            nach Heimreich schon 1588 gerichtet, 1592 mit Kupfer gedeckt (nur OCR)
+        - id: Q0007
+          fundstelle: S. 65–66 (Scan 73–74)
+          aussage: '1717: „Schüler Glocke“ genannt (Scan 73 am Bild geprüft)'
+        - id: Q0009
+          fundstelle: Scan 113, Ansicht, Dachreiter bei x ≈ 6596; Grundriss, Kirchensymbol x 4890–4964,
+            y 1444–1556
+          aussage: 'Ansicht: auf dem Dach östlich des Turms ein Dachreiter mit zwei übereinanderliegenden
+            Zwiebeln oder Knäufen, Spitze und Wetterfahne; Grundriss: eine zweite, kleinere Spitze östlich
+            der Turmspitze (x ≈ 4930)'
+        - id: Q0011
+          fundstelle: S. 455 (n486)
+          aussage: „Kupfergedeckter Dachreiter über dem Chorbogen.“ (Zustand vor 1807)
+        - id: Q0011
+          fundstelle: S. 455 (n486), Fig. 676 „* Kirche zu Husum (Trap).“
+          aussage: 'Südansicht nach Trap: Westturm mit hohem, spitzem, schlankem Helm (Zustand mit Spitze,
+            also vor 1669), Langhaus unter einem hohen Satteldach, Chor mit Obergaden, niedrigerem Seitenschiff
+            mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
     oeffnungen:
       wert:
         fensterform: spitzbogig

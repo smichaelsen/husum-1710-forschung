@@ -109,7 +109,17 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0014
+        fundstelle: Husum-Ansicht, Nordufer der Au um x 700–3790, y 2350–2550 px
+        aussage: Um 1582–1599 reichen die giebelständigen Häuser bis an das Nordufer der Au; ein Zaun
+          ist nicht gezeichnet.
+        bewertung: Q0014 zeigt den Uferabschnitt bei Hafen und Brücke, Q0013 den Gartenrand weiter östlich;
+          beide schließen sich nicht aus. Auch Mejer zeigt den Zaun nur für einen Abschnitt. Der Wert
+          (Zaun an Abschnitten des Stadtrands) bleibt; dass an jedem Tor ein Zaun anschloss, ist nicht
+          belegt.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
       historie:
       - wert: null
         text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
@@ -190,3 +200,66 @@ feature:
         ersetzt_am: 2026-12-03
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
+      - wert:
+          torbau: null
+          torfluegel: true
+          stadtmauer_oder_wall: false
+          einfriedung_stadtrand: Planken- oder Palisadenzaun (Ansicht 1651, ein Abschnitt)
+        text: 'Gestalt des Tores unbekannt (torbau null). Belegt ist, dass die Tore 1711 abends verschlossen
+          und die Schlüssel abgeliefert werden, sie also Torflügel haben. Eine Stadtmauer gab es nicht:
+          Danckwerth (1652) schreibt nach Ranzovius, Husum sei nicht „mit Mauren/ Wällen und Graben umbgeben“
+          worden; Haupt (1887): „Eigentliche Befestigungen hat sie nicht gehabt“, und 1465 „durfte sich
+          [Husum] mit einem Zaun befestigen“; Laß nennt nirgends Mauer oder Wall. Mejers Ansicht von 1651
+          zeigt am Stadtrand einen langen Planken- oder Palisadenzaun und dort, wo die Straße auf die
+          Stadt trifft, einen Holzbau mit dunkler Öffnung (Tor? Bude?). Haupt liest in derselben Ansicht:
+          „Tore schliessen daselbst die Ausgänge“ (am Hafen). Die Tore sind demnach Durchlässe in einer
+          Zaun- oder Häuserlinie, keine Mauertore; ob an diesem Tor ein Zaun anschloss, ist nicht belegt.
+          Schlagbäume „bey allen Thoren“ (1712) und Galgen vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten
+          und gehören nicht ins Modell. Braun/Hogenberg zeigt um 1582–1594 einen langen Zaun am ganzen
+          Südrand der Stadt, im Westen am Hafen keinen; das stützt den Zaun als Stadtgrenze für das 16.
+          und 17. Jahrhundert.'
+        belegstufe: wahrscheinlich
+        begruendung: '„Keine Stadtmauer“ ist dreifach belegt: Q0009 S. 140 (am Bild gelesen, nach Ranzovius),
+          Q0011 S. 454 (1887, nach Beccau) und das Schweigen von Laß (Q0006–Q0008). Torflügel nach Q0007
+          (1711). Der Zaun ist nur für einen Abschnitt des Stadtrands 1651 gezeichnet; dass er im Stichjahr
+          noch stand und an dieses Tor anschloss, ist nicht belegt. Wie der Torbau aussah, sagt keine
+          Quelle (null). Daher wahrscheinlich. Q0013 zeigt den Zustand um 1582–1594, also lange vor dem
+          Stichjahr; die Ansicht ist gestaltet. Sie ändert die Stufe nicht.'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 26 (Scan 34)
+          aussage: '1711: „Die Thoren und Schlagbäume mit einer Bürger-Wache besetzet / vor denen Thoren
+            Galgen errichtet“; abends „die Thore zugeschlossen / und deren Schlüssels denen dazu beorderten
+            Magistrats-Personen überliefert“ (am Bild geprüft)'
+        - id: Q0007
+          fundstelle: S. 38 (Scan 46)
+          aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“
+            (am Bild geprüft)'
+        - id: Q0009
+          fundstelle: S. 140, li. Sp. oben (Scan 216), Marg. „Warumb sie nicht befestiget.“
+          aussage: Nach Ranzovius wurde Husum nicht zur Stadt gemacht „noch mit Mauren/ Wällen und Graben
+            umbgeben“, aus Furcht, die Dithmarscher könnten den Ort überrumpeln (am Bild gelesen)
+        - id: Q0009
+          fundstelle: Scan 113, Ansicht „HUSUM ao 1651“, Zaun x 6420–7240, y 960–1005; Bau x 6205–6280,
+            y 910–975
+          aussage: langer Planken- oder Palisadenzaun am Stadtrand; wo die Straße aus dem Vordergrund
+            auf die Stadt trifft, ein Bau aus Holz mit dunkler Öffnung (Tor? Bude?)
+        - id: Q0011
+          fundstelle: S. 454 (n485)
+          aussage: „Eigentliche Befestigungen hat sie nicht gehabt (s. Beccau 31).“
+        - id: Q0011
+          fundstelle: S. 453 (n484)
+          aussage: „Von 1465 an genoss Husum städtisches Recht und durfte sich mit einem Zaun befestigen.“
+        - id: Q0011
+          fundstelle: S. 454 (n485)
+          aussage: „Danckwerths Ansicht von 1651 (Danckw. 79) zeigt die zahlreichen Giebelhäuser am Hafen.
+            Tore schliessen daselbst die Ausgänge.“
+        - id: Q0013
+          fundstelle: Husum-Ansicht, Zaun am Südrand um x 1970–4330, y 1490–1600 px
+          aussage: Planken- oder Palisadenzaun mit Versprüngen entlang der Gärten am Südrand der Stadt;
+            im Westen am Hafen kein Zaun (Zustand um 1582–1594)
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet

@@ -11,7 +11,8 @@ feature:
     existenz_stichjahr:
       wert: true
       text: 'Der Damm nach Rödemis besteht im Stichjahr: 1484 angelegt, 1610 gebrochen, 1674 Gegenstand
-        eines Reparaturvergleichs, 1713 und 1720 genannt, um 1750 „jetzo noch verhanden“.'
+        eines Reparaturvergleichs, 1713 und 1720 genannt, um 1750 „jetzo noch verhanden“. Braun/Hogenberg
+        zeigt um 1582–1599 den Damm von der Brücke nach Rödemis.'
       belegstufe: gesichert
       begruendung: 'Der „Stein-Damm“ ist 1674 (Q0006) und 1713 (Q0007) am Bild geprüft belegt, der Damm
         zwischen Husum und Rödemis 1484 mit Laß'' Zusatz „jetzo noch“ (1750) und als „Rödemisser Damm“
@@ -19,7 +20,8 @@ feature:
         ist die Kontinuität über das Stichjahr belegt (Regel 9). Dass „Stein-Damm“, „Rödemisser Damm“
         und der Damm von 1484 dasselbe Bauwerk meinen, ist eine Schlussfolgerung: 1619 läuft die Grenze
         zu Rödemis quer über den Stein-Damm (nur OCR, am Bild zu prüfen), 1713 liegt er am Zingel-Thor
-        bei Rödemisser Teich und Schmiede.'
+        bei Rödemisser Teich und Schmiede. Q0014 zeigt den Zustand um 1582–1599, lange vor dem Stichjahr;
+        die Ansicht ist gestaltet und ändert die Stufe nicht.'
       quellen:
       - id: Q0006
         fundstelle: S. 33 f. (Scan 35/36)
@@ -46,11 +48,57 @@ feature:
         fundstelle: Grundriss, Pixel (805, 1280)
         aussage: Bauwerk quer über der Au am Ostende des Hafenbeckens; südlich davon eine Häuserzeile
           und der Weg nach Rodemiß
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0014
+        fundstelle: Husum-Ansicht, Brücke um x 2700–2830, y 2570–2750 px; Damm bis x ≈ 3060, y ≈ 3150
+        aussage: lange hölzerne Brücke mit Geländern schräg über die Au, südlich ein Damm zu den Häusern
+          von Rödemis (Zustand um 1582–1599)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: 'Der Damm nach Rödemis besteht im Stichjahr: 1484 angelegt, 1610 gebrochen, 1674 Gegenstand
+          eines Reparaturvergleichs, 1713 und 1720 genannt, um 1750 „jetzo noch verhanden“.'
+        belegstufe: gesichert
+        begruendung: 'Der „Stein-Damm“ ist 1674 (Q0006) und 1713 (Q0007) am Bild geprüft belegt, der Damm
+          zwischen Husum und Rödemis 1484 mit Laß'' Zusatz „jetzo noch“ (1750) und als „Rödemisser Damm“
+          1610 und 1720. Belege vor und nach beiden Stichjahr-Kandidaten sind am Scanbild geprüft; damit
+          ist die Kontinuität über das Stichjahr belegt (Regel 9). Dass „Stein-Damm“, „Rödemisser Damm“
+          und der Damm von 1484 dasselbe Bauwerk meinen, ist eine Schlussfolgerung: 1619 läuft die Grenze
+          zu Rödemis quer über den Stein-Damm (nur OCR, am Bild zu prüfen), 1713 liegt er am Zingel-Thor
+          bei Rödemisser Teich und Schmiede.'
+        quellen:
+        - id: Q0006
+          fundstelle: S. 33 f. (Scan 35/36)
+          aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+            da sie jetzo noch verhanden, geleget worden.“
+        - id: Q0006
+          fundstelle: S. 84 (Scan 86)
+          aussage: '4. März 1610: Nach dem Mühlendamm bricht der „Rödemisser Damm“'
+        - id: Q0006
+          fundstelle: S. 88 (Scan 90)
+          aussage: '1619: Grenze Husum–Rödemis vom Sielzug der Milda „quer über den Stein-Damm“ (nur OCR)'
+        - id: Q0006
+          fundstelle: S. 132 (Scan 134)
+          aussage: Vergleich Stadt/Amt, Husum 13. Febr. 1674, über Reparaturen am „Mühlen-Damm“, dem „Umlauf“
+            und dem „Stein-Damm“
+        - id: Q0007
+          fundstelle: S. 44 (Scan 52)
+          aussage: 'März 1713: „bey dem Zingel-Thor eine Battarie angeleget / der Stein-Damm dahero an
+            der Wester Seite bis an Köpkens Haus mit Fachinen, und unten mit einem truckenen Graben versehen“'
+        - id: Q0007
+          fundstelle: S. 77 (Scan 85)
+          aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
+        - id: Q0001
+          fundstelle: Grundriss, Pixel (805, 1280)
+          aussage: Bauwerk quer über der Au am Ostende des Hafenbeckens; südlich davon eine Häuserzeile
+            und der Weg nach Rodemiß
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
     name_stichjahr:
       wert: Stein-Damm
       text: „Stein-Damm“ (1619, 1674, 1713); daneben „Rödemisser Damm“ (1610, 1720) und nur „der Damm“
