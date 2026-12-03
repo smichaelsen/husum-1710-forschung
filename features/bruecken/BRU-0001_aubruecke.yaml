@@ -189,6 +189,18 @@ feature:
           Darstellung der Brücke selbst eine Holzbrücke zeigt.
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-12-03
+      - quelle: Q0018
+        fundstelle: S. 2 und Anm. 3.8
+        aussage: 1582 wurde die Brücke über die Au im Damm „durch eine Spülschleuse ersetzt“; Braun/Hogenberg
+          zeige den älteren Zustand.
+        wert: Schleusenbauwerk statt Holzbrücke
+        bewertung: Stützt die Lesung, dass Mejers Bogenbau von 1651 die Schleuse ist und im Stichjahr
+          keine offene Holzbrücke über die Au führte, sondern der Weg über das Schleusenbauwerk im Damm
+          (WAS-0005). Iben folgt Fischer ohne Quellenangabe. Wert vorerst nicht geändert; Vorschlag an
+          die Projektleitung, BRU-0001 und WAS-0005 als ein Bauwerk zu behandeln (docs/offene_fragen.md,
+          Abschnitt 8).
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
       historie:
       - wert: Holz
         text: Holzbrücke.

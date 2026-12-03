@@ -128,13 +128,22 @@ feature:
         grund: Q0001 (Mejer 1651) eingearbeitet
       unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
     name_stichjahr:
-      wert: Stadts Schleuse
-      text: „Stadts Schleuse“ (1752); „Husumer Auen-Schleuse“ (Laß zu 1610); sonst nur „die Schleusse“.
+      wert: Husumer große Schleuße
+      text: „Husumer große Schleuße“ (Karte 1692, nach Iben); „Stadts Schleuse“ (1752); „Husumer Auen-Schleuse“
+        (Laß zu 1610); sonst nur „die Schleusse“. Iben setzt sie mit der späteren Zingelschleuse gleich;
+        Jakobsen nennt sie 1775 „Stadt-Haupt-Schleuse“ (Q0019).
       belegstufe: wahrscheinlich
-      begruendung: Beide Benennungen sind am Bild geprüft, aber keine stammt aus der Zeit des Stichjahrs,
-        und sie weichen voneinander ab. Als Wert steht die jüngere (1752); höchstens wahrscheinlich (Regel
-        9).
+      begruendung: Gewählt ist die Benennung, die dem Stichjahr am nächsten liegt (1692). Sie ist nur
+        aus zweiter Hand bekannt (Q0018); höchstens wahrscheinlich (Regel 9). Dass die Karte dieselbe
+        Schleuse meint, folgt aus Ibens Gleichsetzung mit der Zingelschleuse und aus der Lage im Damm
+        (Q0006 S. 68).
       quellen:
+      - &id001
+        id: Q0018
+        fundstelle: S. 5, Anm. 3.18
+        aussage: 'Karte „Husum 1692“ (LASH Abt. 402 A 20 Nr. 11) mit den Vermerken „Husumer aw so meiß
+          zugeslikt“ im Hafen vor der Schiffbrücke und „Husumer große Schleuße [= Zingelschleuse] so reparirt
+          werden sol“ (Klammer: Deutung Ibens)'
       - id: Q0008
         fundstelle: S. 4 (Scan 6), Fußnote d
         aussage: '1752: „Das Wasser die Auwe genannt“ entspringt beim Treyaer Holz, läuft „durch den Mühlen
@@ -144,11 +153,32 @@ feature:
         fundstelle: S. 84 (Scan 86)
         aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
           und Brückengerüst „auf Poggenberg“ werden weggerissen'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Stadts Schleuse
+        text: „Stadts Schleuse“ (1752); „Husumer Auen-Schleuse“ (Laß zu 1610); sonst nur „die Schleusse“.
+        belegstufe: wahrscheinlich
+        begruendung: Beide Benennungen sind am Bild geprüft, aber keine stammt aus der Zeit des Stichjahrs,
+          und sie weichen voneinander ab. Als Wert steht die jüngere (1752); höchstens wahrscheinlich
+          (Regel 9).
+        quellen:
+        - id: Q0008
+          fundstelle: S. 4 (Scan 6), Fußnote d
+          aussage: '1752: „Das Wasser die Auwe genannt“ entspringt beim Treyaer Holz, läuft „durch den
+            Mühlen Teich … nach der Stadts Schleuse, machet an der Stadt einen ziemlichen Hafen aus, und
+            ergiesset sich endlich in den Hever-Stromm“'
+        - id: Q0006
+          fundstelle: S. 84 (Scan 86)
+          aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
+            und Brückengerüst „auf Poggenberg“ werden weggerissen'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0018 (Iben, Erste Nachrichten vom Hafen- und Deichbau; Karte 1692) eingearbeitet
     ereignisse:
       wert:
       - jahr: 1484
@@ -169,12 +199,18 @@ feature:
         Bollwerk und Maße nach der Zerstörung von 1610 und dem Neubau von 1624–1626 noch galten, ist nicht
         belegt. Nach dem Stichjahr: 1713 öffnen die Schweden „die Schleusen“ und setzen die Südermarsch
         unter Wasser; 1718 Arbeiten an „der Schleuse“; um 1750 Hauptreparatur der „Schleusen bey der Brücke“
-        (nur OCR). Fußmaße sind nicht umgerechnet; welcher Fuß gemeint ist, sagt Laß nicht.'
+        (nur OCR). Fußmaße sind nicht umgerechnet; welcher Fuß gemeint ist, sagt Laß nicht. Iben (Q0018)
+        ergänzt: 1582 sei die Brücke im Damm durch eine Spülschleuse ersetzt worden (nach Fischer, ohne
+        Quelle; siehe widersprueche), und die Karte von 1692 vermerkt die „Husumer große Schleuße“ als
+        reparaturbedürftig („so reparirt werden sol“). Das ist der jüngste Beleg vor dem Stichjahr; ob
+        die Reparatur bis 1700 ausgeführt war, ist nicht bekannt. Beide Angaben stehen nur im Text, weil
+        sie aus zweiter Hand stammen.'
       belegstufe: gesichert
       begruendung: Alle vier Einträge sind in Q0006 am Bild geprüft. Das Attribut hält datierte Ereignisse
         fest, keinen Zustand im Stichjahr; die Stufe bezieht sich auf die Ereignisse. Die Angaben zu 1713,
         1718 und um 1750 stehen nur im Text, weil sie nach dem Stichjahr liegen und ihr Bezug auf die
-        Stadtschleuse nicht sicher ist.
+        Stadtschleuse nicht sicher ist. Die Ergänzungen aus Q0018 (1582, 1692) stehen nur im Text, nicht
+        in der Liste.
       quellen:
       - id: Q0006
         fundstelle: S. 33 f. (Scan 35/36)
@@ -215,9 +251,15 @@ feature:
       - id: Q0007
         fundstelle: Scan 221
         aussage: 'Um 1750: „Haupt Reparation der Schleusen bey der Brücke“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0018
+        fundstelle: S. 2 und Anm. 3.8
+        aussage: Bei Braun/Hogenberg „führt eine Brücke über die Au“; 1582 „wurde die Brücke durch eine
+          Spülschleuse ersetzt“ (nach Otto Fischer, der keine Quelle nennt); die Marsch zwischen Husum
+          und Rödemis („Salze Gräsung“) diente fortan als Spülbecken
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 93 (Scan 95) gegen S. 101 (Scan 103)
@@ -231,4 +273,85 @@ feature:
           wird bevorzugt.
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
-      historie: []
+      - quelle: Q0018
+        fundstelle: S. 2 und Anm. 3.8
+        aussage: Erst 1582 sei die Brücke im Damm durch eine Spülschleuse ersetzt worden; vorher „noch
+          keine Schleuse im Damm“.
+        bewertung: Laß spricht schon für 1484 von „Brücken oder Schleusse“ (Q0006 S. 33 f.) und nennt
+          1585 einen Schleusenflügel (S. 68). Iben folgt Fischer, der keine Quelle nennt. Beides ist mit
+          einer Schleuse im Stichjahr vereinbar; offen ist nur, wann die erste Schleuse entstand. Für
+          das Modell ohne Folgen.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+      historie:
+      - wert:
+        - jahr: 1484
+          art: bau
+          beschreibung: Damm nach Rödemis „samt der Brücken oder Schleusse“ angelegt
+        - jahr: 1585
+          art: verkauf
+          beschreibung: Stelle samt Bollwerk am Schleusenflügel an vier Nachbarn verkauft; Bollwerk 72
+            Fuß lang
+        - jahr: 1610
+          art: zerstoerung
+          beschreibung: Hochwasser am 4. März reißt die „Husumer Auen-Schleuse“ mit dem Haus daneben weg
+        - jahr: 1624
+          art: neubau
+          beschreibung: neue Schleuse, Kosten 4000 Rthlr. bzw. 13000 Mk (1624–1626)
+        text: 'Baugeschichte bis zum Stichjahr. Das Bollwerk von 72 Fuß (1585) reichte vom Schleusenflügel
+          nach Osten; zwischen Gebäuden und Schleuse waren 24 Fuß frei zu lassen (diese Zahl nur OCR).
+          Ob Bollwerk und Maße nach der Zerstörung von 1610 und dem Neubau von 1624–1626 noch galten,
+          ist nicht belegt. Nach dem Stichjahr: 1713 öffnen die Schweden „die Schleusen“ und setzen die
+          Südermarsch unter Wasser; 1718 Arbeiten an „der Schleuse“; um 1750 Hauptreparatur der „Schleusen
+          bey der Brücke“ (nur OCR). Fußmaße sind nicht umgerechnet; welcher Fuß gemeint ist, sagt Laß
+          nicht.'
+        belegstufe: gesichert
+        begruendung: Alle vier Einträge sind in Q0006 am Bild geprüft. Das Attribut hält datierte Ereignisse
+          fest, keinen Zustand im Stichjahr; die Stufe bezieht sich auf die Ereignisse. Die Angaben zu
+          1713, 1718 und um 1750 stehen nur im Text, weil sie nach dem Stichjahr liegen und ihr Bezug
+          auf die Stadtschleuse nicht sicher ist.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 33 f. (Scan 35/36)
+          aussage: „1484. ist erstlich der Damm zwischen Husum und Rödemis samt der Brücken oder Schleusse,
+            da sie jetzo noch verhanden, geleget worden.“ Vorher lag eine Brücke über die Au „recht Süden
+            mittagwerts von der Hohlen-Gasse nach Rödemis“; nach dem Deichbruch 1483 wurde die „Auwer-Brücke
+            gegen Osten nach der Rödemisser Vor-Geest verleget“
+        - id: Q0006
+          fundstelle: S. 68 (Scan 70)
+          aussage: '1585: Verkauf der Stelle „samt dem Bolwercke, so die Gemeine dem Tiefe zum besten
+            machen lassen“, vom „Schleussen-Flügel ins Osten biß an Claus Barm Bolwerck“, „lang 72 Fuß“,
+            samt Platz an der Gasse „von Peter Bartels Hauß biß an die Schleusse“; Fußnote k: die Häuser
+            liegen „in der Kramerstrasse“'
+        - id: Q0006
+          fundstelle: S. 84 (Scan 86)
+          aussage: '4. März 1610: Die „Husumer Auen-Schleuse mit dem nächst daran stehenden Hause“, Plankwerk
+            und Brückengerüst „auf Poggenberg“ werden weggerissen'
+        - id: Q0006
+          fundstelle: S. 93 (Scan 95)
+          aussage: '1624–1626: „zumahl in diesem Jahre die neue Schleusse 13000 Mk kostete“'
+        - id: Q0006
+          fundstelle: S. 101 (Scan 103)
+          aussage: „Die Erbauung einer neuen Schleusse in Anno 1624. so 4000 Rthlr. gekostet“
+        - id: Q0006
+          fundstelle: S. 91 (Scan 93)
+          aussage: '1624: zehn Eichen „zu ihrer Schleussen-Bau“ geschenkt (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 41 (Scan 49)
+          aussage: '1. Febr. 1713: „Die Schweden liessen … die Schleusen öffnen und die gantze Süder-Marsch
+            unter Wasser setzen“; Gefecht „bey dem Rödemisser Siehl“'
+        - id: Q0007
+          fundstelle: S. 71 (Scan 79)
+          aussage: 'Aug. 1718: Schildwachen, „damit die Schleusen Arbeit nicht der Lundenberger Teich
+            Arbeit vorgezogen werden möchte“; am 19. Beginn „mit dem Kay-Teich bey der Schleuse“'
+        - id: Q0007
+          fundstelle: S. 69 (Scan 77)
+          aussage: '4./5. Juli 1718: „der Neue-Siehl bey Rödemis in completen Stande gebracht“'
+        - id: Q0007
+          fundstelle: Scan 221
+          aussage: 'Um 1750: „Haupt Reparation der Schleusen bey der Brücke“ (nur OCR)'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0018 (Iben, Erste Nachrichten vom Hafen- und Deichbau; Karte 1692) eingearbeitet
