@@ -116,8 +116,69 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-104 | Akten des Kreisarchivs Nordfriesland zum Militär in Husum: Verhöre „in Sachen Militärschlägerei“ 1707, „Exzesse einquartierter Truppen“ 1714, Schreiben von Bürgermeister und Rat an den Gottorfer Hof 1706 (Rittmeister Hartewig), Einquartierungsrolle 1762; Signaturen nicht angegeben | Einquartierung in Bürgerhäusern nahe 1710 (welche Häuser, wie viele Soldaten), Namen von Soldaten und Quartiergebern | Q0024 S. 1, 4–5 (2026-12-03, claude-opus-5-5) | offen; für einen Kreisarchiv-Besuch, Signaturen am Findbuch suchen |
 | V-105 | Günter Knüppel: *Das Heerwesen des Fürstentums Schleswig-Holstein-Gottorf 1600–1715*, Neumünster 1972 (nach Q0017; Verlag und Reihe ungeprüft) | Grundlage von Q0017 und Q0023: Maße, Lage und Bauakten der Baracken in Husum, Rödemis und Friedrichstadt; klärt, welcher Baracke die Maße 50–60 × 10 m und 148 × 34 Fuß gehören | Q0017, Q0023 (2026-12-03, claude-opus-5-5) | offen; nicht im Katalog der Stadtbibliothek Husum (Suche „Heerwesen“, 2026-12-03), Fernleihe prüfen |
 | V-106 | *300 Jahre Garnisonsstadt Husum. 50 Jahre Bundeswehrstandort*, Festschrift, Hg. Heino Hünken, Zusammenstellung Henning Sehnert, Druck Zentraldruckerei Wahn [2006] (PDF-Metadaten März 2006), 74 S.; PDF: [static.yooco.de garnisonsstadt_husum.pdf](https://static.yooco.de/s2/images/website/2514523/image/garnisonsstadt_husum.pdf) (abgerufen 2026-12-03). Enthält Jürgen Dietrich, „Husums frühe Militärgeschichte“ (S. 4), **Sehnert, „Husum wird Garnison“ (S. 5) = Druckfassung von Q0017**, **Schumacher, „Krach im Quartier“ (S. 6) = Druckfassung von Q0024**, Sörensen, „Drei Dörfer zu Husum“ (S. 9, Eingemeindung von Rödemis 1938) | Klärt Erscheinungsort von Q0017 und Q0024. Dietrich S. 4: 1704 „in Friedrichstadt, Husum und Rödemis je eine ‚Baraque‘ genannte feste Kasernenanlage“; „Das Husumer Kasernengebäude war zwei Stockwerke hoch und enthielt 20 Stuben, in denen 200 Mann untergebracht werden konnten“ (Widerspruch zu Q0017: 20 Stuben = Pracherstraße, 200 Mann = Langenharmstraße); Schanze am Ostermontag „12. April“ 1700 geschleift (Laß: 11. April) | Websuche nach dem Rödemishof, 2026-12-03 (claude-opus-5-5) | offen; Kopie nur im Scratchpad |
-| V-107 | C. U. Beccau: „Geschichte der Stadtverfassung von Husum“, in: Michelsen (Hg.), *Archiv für Staats- und Kirchengeschichte der Herzogthümer Schleswig, Holstein und Lauenburg*, Bd. 4, S. 1–59 (am Bild gelesen in V-050, S. 574, Fußnote) | Stadtverfassung, Rat und Ämter bis ins 18. Jh.; anders als V-068 nicht auf die Zeit vor 1603 beschränkt (ungeprüft) | V-050 (Jensen 1840) S. 574, Fußnote | offen; Digitalisat des Archivs suchen (MDZ, Google Books) |
+| V-107 | C. U. Beccau: „Geschichte der Stadtverfassung von Husum“, in: Michelsen (Hg.), *Archiv für Staats- und Kirchengeschichte der Herzogthümer Schleswig, Holstein und Lauenburg*, Bd. 4, S. 1–59 (am Bild gelesen in V-050, S. 574, Fußnote) | Stadtverfassung, Rat und Ämter bis ins 18. Jh.; anders als V-068 nicht auf die Zeit vor 1603 beschränkt (ungeprüft) | V-050 (Jensen 1840) S. 574, Fußnote | **gefunden 2026-12-03**: Bd. 4, Altona 1840, archive.org bub_gb_bNdCAAAAcAAJ (Exemplar BSB); Registervorschlag unten |
 | V-108 | Fritz Jürgensen West: „De kgl. Amtmænd i Hertugdømmet Slesvig 1660–1864“, *Personalhistorisk Tidsskrift* 1921, S. 1–26, [tidsskrift.dk 80007](https://tidsskrift.dk/personalhistorisk_tidsskrift/article/view/80007) (PDF frei) | Nur königliche Amtmänner: Husum 1684–89 und ab 1713. Für 1710 (gottorfisch) **keine** Angabe. Belegt aber: Amt Schwabstedt 1701 aufgelöst, Vogtei Rödemis zum Amt Husum (Hansen V-048: 1702); Sehested ab 4.3.1713 Amtmann, darf „Am. Bassewitz“ als Vertreter einsetzen | Internetrecherche 2026-12-03 zur Frage Amtmann 1710 | offen; nachrangig, für 1710 nicht ergiebig |
+
+## Vorschlag Registereintrag zu V-107 (Beccau, Stadtverfassung von Husum, 1840)
+
+Gesichtet von claude-opus-5-5 am 2026-12-03. Volltext per OCR, Kernstellen am Seitenbild
+(Bildnummer n = Druckseite + 14, geprüft für S. 44, 45, 49). Gemeinfrei (Public Domain Mark).
+
+**Fundort:** *Archiv für Staats- und Kirchengeschichte der Herzogthümer Schleswig, Holstein,
+Lauenburg*, hg. A. L. J. Michelsen, Bd. 4, Altona: Hammerich 1840, S. 1–59;
+[archive.org bub_gb_bNdCAAAAcAAJ](https://archive.org/details/bub_gb_bNdCAAAAcAAJ) (Exemplar BSB).
+Ein zweiter Scan (Harvard) ist `archivfrstaatsu01gescgoog`.
+
+**Inhalt:** §1–19 Verfassung vom Dorf über Flecken und Weichbild (1582) bis zum Stadtrecht
+1603, §20–22 Verfassung nach 1603, Zünfte und Deputierte, §23–26 Charakter des Stadtrechts
+1608. Belege fast durchweg aus Laß, dem Corpus Statutorum Slesvicensium und dem Neuen
+Staatsbürgerlichen Magazin; Beccau war Advokat in Husum.
+
+**Für 1710 verwertbar (§20–22):**
+- S. 44, am Bild: Ab 1603 „ein Magistrat von 8 Mitgliedern“, zunächst von der Bürgerschaft
+  gewählt, „nachher ergänzt er sich selbst und wählt aus seiner Mitte zwei Bürgermeister, die
+  abwechselnd Jahr um Jahr das Wort führen; alle diese Aemter dauern lebenslänglich“. Der
+  wortführende Bürgermeister entscheidet Bagatellen unter 10 Mark. Seegericht (S. 43 f.):
+  „in späteren Zeiten“ im Haus des Tonnen- und Bakenmeisters, 4 Kaufleute und 4 Schiffer
+  unter dem wortführenden Bürgermeister.
+- S. 45, am Bild: Gerichtsschreiber „wird von der Landesherrschaft angestellt“, führt alle
+  Protokolle. Stadtreglement **1712** setzt „die Zahl der Senatoren auf vier“ herab (Corp.
+  Stat. Slesv. II p. 744). **Widerspruch:** STA-0028 hat für 1752 nach Laß sechs Ratsherren.
+  Für 1710 gilt in jedem Fall noch die Ordnung von 1603 (8 = 2 Bürgermeister + 6).
+- S. 46 (OCR): dritter Bürgermeister 1742; Präsidentschaft des Amtmanns ab 1722. Städtisches
+  Unterkonsistorium aus **den drei Stadtpredigern** „ohne Einmischung weltlicher Behörden“
+  (bis 1811). **Widerspruch** zu Q0007 S. 2 (nur OCR): zwei Bürgermeister und der älteste
+  Ratsverwandte im Unterkonsistorium (STA-0027). Gericht über Kirchenstände und Begräbnisse:
+  die vier Kirchenvorsteher, Versammlung im Haus des Küsters.
+- S. 47 f. (OCR): Ämter (Zünfte) blieben „offene“; einziges geschlossenes Amt das der Barbiere;
+  1562 Schuster, Schmiede, Schneider, Bäcker zu einem Amt vereinigt; Weber mit Hauptlade in
+  Lübeck. Passt zu Voss (Q0022).
+- S. 48 f., am Bild: Deputierte 1630 elf Bürger; dann 6 „eiserne“ auf Lebenszeit und 6 alle vier
+  Jahre wechselnd (Verordnung 1689; deckt STA-0029), später auf je 4 verringert. Die
+  „Quartiersleute“ bestehen daneben, „verlieren sich aber bald“.
+
+**Bewertung:** Juristische Sekundärdarstellung; für 1710 nur, wo sie Laß bestätigt oder
+Statuten zitiert. Eigener Wert: Reglement 1712 (Ratsverkleinerung), Zusammensetzung von
+Unterkonsistorium und Seegericht, Gerichtsschreiber. Bezugszeit nach dem Stichjahr, höchstens
+`wahrscheinlich`.
+
+```yaml
+  - id: Q00??                      # Vergabe durch die Projektleitung
+    typ: sekundaerliteratur
+    titel: "Beccau: Geschichte der Stadtverfassung von Husum nebst einer Charakteristik des dortigen Stadtrechtes, in: Archiv für Staats- und Kirchengeschichte der Herzogthümer Schleswig, Holstein, Lauenburg, Bd. 4, Altona 1840, S. 1–59"
+    kurztitel: "Beccau, Stadtverfassung (1840)"
+    urheber: "Beccau (Advokat in Husum; Vornamen nach V-068: C. U., ungeprüft)"
+    datierung: "1840"
+    bezugszeit: "1372-1840"
+    standort: "Digitalisat archive.org (Google-Scan, Exemplar BSB), https://archive.org/details/bub_gb_bNdCAAAAcAAJ; Seitenbild n = Druckseite + 14"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Rechtsgeschichtliche Darstellung nach Laß, Corp. Stat. Slesv. und Neuem
+      Staatsbürgerlichen Magazin. Für das Stichjahr verwertbar: Magistrat nach 1603,
+      Stadtreglement 1712, Unterkonsistorium, Seegericht, Deputierte. Gemeinfrei.
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: null
+```
 
 ## Vorschlag Registereinträge zu V-050 (Jensen 1840) und V-051 (Petersen 1839) (erledigt)
 
