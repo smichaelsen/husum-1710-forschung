@@ -690,13 +690,17 @@ feature:
         cm), laut Inschrift vom ersten Bürgermeister Detlef Luth gestiftet, und „Alexander der Große“
         (125 × 350 cm). Dazu ein Glasfenster mit sechs Wappenscheiben Husumer Bürger, datiert 1679, 1704
         und 1705. Unterschied 1700/1710: Die Scheiben von 1704 und 1705 können erst im späteren Kandidatenjahr
-        vorhanden sein.'
+        vorhanden sein. Voss (1896) zählt sieben Scheiben im Rathaus: das Husumer Wappen und sechs Familienscheiben
+        (Bürgermeister Peter Ipsen und Fridrich Oswatt, Ratsherr Jochim Jovers 1705, Lucia Bockelmann
+        1704, Hans Jensen und Thomas Zimmermann 1679, Andreas Petersen); das stimmt mit Hielmcrones sechs
+        Wappenscheiben überein.'
       belegstufe: wahrscheinlich
       begruendung: 'Q0011 am Bild gelesen. Datierung 1628 und Bestand 1887 stammen aus derselben Quelle;
         dass Bild und Türrahmung im Stichjahr im Rathaus waren, ist wahrscheinlich, aber nicht belegt
         (Regel 9). Ergänzungen nach Q0016 (heute Nissenhaus); dass die Wappenscheiben im Rathaus saßen,
         sagt Hielmcrone im Zusammenhang des Saalschmucks, nicht ausdrücklich. Widerspruch: Haupt datiert
-        das Jüngste Gericht 1628, Detlef Luth war schon um 1607 Bürgermeister (Q0008); nicht aufgelöst.'
+        das Jüngste Gericht 1628, Detlef Luth war schon um 1607 Bürgermeister (Q0008); nicht aufgelöst.
+        Voss (Q0022) bestätigt den Ort Rathaus für 1896, nicht für das Stichjahr.'
       quellen:
       - id: Q0011
         fundstelle: S. 467 (n500)
@@ -711,6 +715,13 @@ feature:
         aussage: Gemälde „Jüngstes Gericht“ 125:200 cm, gestiftet von Detlef Luth; „Alexander der Große“
           125:350 cm nach Wtewael; „ein Glasfenster mit sechs Wappenscheiben Husumer Bürger und dem Stadtwappen.
           Diese Scheiben sind mit den Jahreszahlen 1679, 1704 und 1705 datiert.“
+      - id: Q0022
+        fundstelle: S. 103–104 (Scan 111–112)
+        aussage: '1896 im Rathaus sieben Scheiben: „das Husumer und die Wappen oder Hausmarken von 6 hochangesehenen
+          Husumer Familien“: Bürgermeister Peter Ipsen, Bürgermeister Fridrich Oswatt, Ratsherr Jochim
+          Jovers (1705), „E Lucia Bockelmann (1704)“, Ratsverwandte Hans Jensen und Thomas Zimmermann
+          (1679), Ratsherr und Goldschmied Andreas Petersen'
+        bezugszeit: 1679-1896
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03

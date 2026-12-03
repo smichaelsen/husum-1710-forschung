@@ -60,11 +60,17 @@ person:
         in der OCR nicht sicher zuzuordnen. Als Bürgermeister des Jahres 1700 kommen nach den Quellen
         Zimmermann, Johann Christians und Friedrich Oswald in Frage; es amtierten zwei.
       belegstufe: wahrscheinlich
-      begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      begruendung: 'Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich. Voss (Q0022): 1679 als
+        Ratsverwandter auf einer Wappenscheibe.'
       quellen:
       - id: Q0006
         fundstelle: S. 8 (Scan 10)
         aussage: 'Ratsliste: Thomas Zimmermann, Rat 1665, „Consul 1692“ (nur OCR; Sterbejahr nicht geprüft).'
+      - id: Q0022
+        fundstelle: S. 103–104 (Scan 111–112)
+        aussage: 'Wappenscheibe im Rathaus: „der ‚Rahtsverwandten H. Hans Jensen und H. Thomas Zimmermann
+          (1679)‘“'
+        bezugszeit: '1679'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

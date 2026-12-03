@@ -68,7 +68,8 @@ person:
       text: Ratsverwandter („Senator“) seit 1704, dankte im Dezember 1719 ab; 1719 gehen seine Güter an
         die Gläubiger (nur OCR). „Goldschmid“ kann Beruf oder Beiname sein.
       belegstufe: gesichert
-      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      begruendung: 'Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Voss (Q0022): Wappenscheibe als Ratsherr und Goldschmied, ohne Jahr.'
       quellen:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
@@ -79,6 +80,10 @@ person:
       - id: Q0007
         fundstelle: S. 75 (Scan 83)
         aussage: Ratsverwandter Andr. Goldschmid tritt Dez. 1719 ab.
+      - id: Q0022
+        fundstelle: S. 104 (Scan 112)
+        aussage: 'Wappenscheibe im Rathaus: „des Rahtsherrn und Goldtschmiedes Andreas Petersen“ (ohne
+          Jahr)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

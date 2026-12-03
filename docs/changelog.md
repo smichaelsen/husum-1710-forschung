@@ -3,6 +3,32 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0022 Voss, Innungen und Zünfte (1896)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-046 mit Freigabe der Projektleitung.
+
+- **Exzerpt** `quellen/exzerpte/Q0022.md`: Stichproben am Bild (S. 5–8, 28–30, 54, 56,
+  92–93, 103–104, 161–162); Meisterlisten um 1710 noch offen.
+- **E-037 (vorgeschlagen):** neues Attribut `dachdeckung` bei 286 parametrischen Häusern
+  (Ziegel `historisch_erfunden`, Widerspruch Q0008 1754); `dach` ohne Deckung, alter Wert in
+  der Historie. Werkzeuge angepasst (`feature_io.py`, `haeuser_nach_mejer.py`,
+  `platzhalter_aus_osm.py`, `export_unity.py`, `blender/build.py`).
+- **Neu GEB-0322** Ratsapotheke am Markt, **GEB-0323** Glockengießerei gegenüber dem
+  Gasthaus (beide ohne Geometrie).
+- **Neu PER-0079** Joachim Buchart, **PER-0080** Marten Ingwersen (beide anwesend 1710
+  offen), **PER-0081** Johann Asmussen, Glockengießer (anwesend 1710 `wahrscheinlich`).
+- **Zusätzliche Belege:** GEB-0001 `turm` (1604, 335 Fuß), GEB-0004 `ausstattung`
+  (Stifter der Wappenscheiben), `beruf` bei PER-0021, PER-0025, PER-0033.
+
+| Belegstufe | vorher (0166172) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 282 (8 %) | 282 (7 %) | +0 |
+| `wahrscheinlich` | 545 (16 %) | 565 (15 %) | +20 |
+| `historisch_erfunden` | 970 (28 %) | 1258 (33 %) | +288 |
+| `erfunden` | 1713 (49 %) | 1717 (45 %) | +4 |
+| **gesamt** | 3510 | 3822 | +312 |
+| gewichtet | 0.27 | 0.28 | +0.01 |
+
 ## 2026-12-03 – Q0021 Pontoppidan, Theatrum Daniae (1730)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-103 mit Freigabe der Projektleitung.

@@ -1,0 +1,79 @@
+feature:
+  id: GEB-0323
+  typ: werkstatt
+  name: Glockengießerei gegenüber dem Gasthaus
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Haus und Gießstätte der Husumer Glockengießer gegenüber dem Gasthaus St. Jürgen (GEB-0006),
+    von Melcher Grapengeter (ab 1581) bis 1750 in Betrieb; um 1710 unter Johann Asmussen (Q0022).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Die Gießstätte besteht im Stichjahr: Voss nennt das Haus Gießstätte bis 1750 und die Gießerfolge
+        Grapengeter – Melchersen – Claussen – Klaus Asmussen (bis 1704) – Johann Asmussen († 1723) – Asmus
+        Asmussen (1723–28).'
+      belegstufe: wahrscheinlich
+      begruendung: Klammer aus Belegen davor und danach (E-033), aber nur aus Sekundärliteratur (Q0022);
+        dass alle Gießer im selben Haus arbeiteten, sagt Voss nur für die Zeit bis 1750 allgemein.
+      quellen:
+      - &id001
+        id: Q0022
+        fundstelle: S. 161 (Scan 169)
+        aussage: 'Melcher Grapengeter, selbständig ab 1581, † 1622: „Er wohnte gegenüber vom Gasthaus
+          in dem Hause, das bis zum Jahre 1750 Gießstätte geblieben und noch heute als solche bekannt
+          ist.“'
+        bezugszeit: 1581-1750
+      - &id002
+        id: Q0022
+        fundstelle: S. 162 (Scan 170)
+        aussage: Klaus Asmussen goss „bis zum Jahre 1704 38 Glocken“; „Nach ihm setzten seine Söhne Johann
+          und Asmus Asmussen die Gießerei nacheinander fort. Johann lebte bis 1723 und schuf während seiner
+          Geschäftsthätigkeit 10 Glocken, während Asmus von 1723—28 … nur 5 Glocken herstellte.“
+        bezugszeit: 1653-1728
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: gegenüber dem Gasthaus St. Jürgen (GEB-0006)
+      text: „gegenüber vom Gasthaus“, 1896 „noch heute als solche bekannt“. Die Straßenseite ist nicht
+        angegeben.
+      belegstufe: wahrscheinlich
+      begruendung: Lage nach Q0022 (Bezug 1581–1750); auf der Karte noch nicht verortet.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: glockengiesserei
+      text: Wohnhaus und Gießstätte eines Glocken- und Gelbgießers.
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0022; 1710 durch Johann Asmussens Tätigkeit 1704–1723 gestützt.
+      quellen:
+      - *id001
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    bewohner:
+      wert:
+      - PER-0081
+      text: Johann Asmussen, Glockengießer.
+      belegstufe: historisch_erfunden
+      begruendung: Johann führt die Gießerei nach dem Vater fort (nach 1704) bis zu seinem Tod 1723; dass
+        er im Gießhaus wohnte, ist ein Schluss aus Melcher Grapengeters Beispiel.
+      quellen:
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

@@ -1,0 +1,96 @@
+feature:
+  id: GEB-0322
+  typ: apotheke
+  name: Ratsapotheke am Markt
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Die ältere der beiden Husumer Apotheken, „die Apotheke am Markt“, seit 1682 „Rathsapotheke“
+    genannt; um 1710 im Besitz von Joachim Buchart oder Dr. med. Marten Ingwersen (Q0022). Gestalt und
+    genaue Lage unbekannt.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Die Ratsapotheke besteht im Stichjahr: Voss führt ihre Besitzer lückenlos von 1682 über Buchart
+        (ab 1697), Ingwersen und Elvers bis 1762 und später.'
+      belegstufe: wahrscheinlich
+      begruendung: Besitzerfolge vor und nach dem Stichjahr (Klammer nach E-033), aber nur aus Sekundärliteratur
+        ohne Fundstelle (Q0022); das Jahr des Verkaufs an Ingwersen fehlt. Daher wahrscheinlich.
+      quellen:
+      - &id001
+        id: Q0022
+        fundstelle: S. 29 (Scan 37)
+        aussage: '1682: Niclas Schröder erhält „beide Apotheken“; „die Apotheke am Markt, die ältere,
+          hieß von dieser Zeit an die ‚Rathsapotheke‘“'
+        bezugszeit: '1682'
+      - &id002
+        id: Q0022
+        fundstelle: S. 30 (Scan 38)
+        aussage: „1695 stirbt Niclas Schröder, und seine Wittwe heirathet 1697 Joachim Buchart. Dieser
+          verkauft sein Geschäft an den Doctor medicinae Marten Ingwersen und von dieser Zeit an wechselt
+          die ‚älteste und Rathsapotheke‘ häufiger ihren Besitzer. Nach Ingwersen hatte Johann Elvers
+          dieselbe in Besitz.“ 1762 Diederich Ludwig Heber
+        bezugszeit: 1695-1762
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: am Markt (PLA-0001)
+      text: „die Apotheke am Markt“ (Voss zu 1682). Welches Haus am Markt, ist offen; Elvers' Haus hatte
+        später einen Garten nach hinten, „hinter den Häusern der Groß- und Krämerstraße“.
+      belegstufe: wahrscheinlich
+      begruendung: Lage nur allgemein nach Q0022 (Bezug 1682); dass die Apotheke bis 1710 nicht umzog,
+        ist nicht belegt.
+      quellen:
+      - *id001
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: apotheke
+      text: Apotheke (Ratsapotheke); neben Arzneien laut Privileg auch Gewürze, Süßweine und Branntwein.
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0022; Warenkreis nach dem älteren Privileg (S. 28), für 1710 nicht eigens belegt.
+      quellen:
+      - *id001
+      - id: Q0022
+        fundstelle: S. 28 (Scan 36)
+        aussage: 'Privileg: Apotheker darf Simplicia und Composita, Sirupe, Pillen, gebrannte Wasser,
+          Spezereien, Gewürze, Süßweine („Lautertrank, Claret … Maluasier, Hispanische undt Reinische
+          Weine“) verkaufen; Branntwein gab es damals nur in den Apotheken'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    eigentuemer:
+      wert:
+      - PER-0079
+      text: Joachim Buchart (ab 1697) oder schon Dr. med. Marten Ingwersen (PER-0080); das Jahr des Verkaufs
+        nennt Voss nicht.
+      belegstufe: historisch_erfunden
+      begruendung: 'Buchart ist ab 1697 Besitzer, Ingwersen sein Nachfolger; für 1710 ist Buchart gesetzt,
+        weil kein Verkauf vor 1710 belegt ist. Alternative: Ingwersen.'
+      quellen:
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert:
+        - PER-0080
+        text: Dr. med. Marten Ingwersen, falls Buchart vor 1710 verkauft hatte.
+        belegstufe: historisch_erfunden
+        begruendung: Nachfolger Bucharts laut Q0022, Jahr unbekannt.
+        quellen:
+        - *id002
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03

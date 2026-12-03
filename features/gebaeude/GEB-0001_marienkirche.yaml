@@ -461,7 +461,8 @@ feature:
         runde Rechenwerte von Laß, keine Vermessung. Q0011 ist kein unabhängiger Beleg: Haupts Meterwerte
         sind offenbar aus Laß’ Fußangaben umgerechnet (92,90 m ↔ 324 Fuß; 24 m ↔ 84 Fuß; 27,20 m ↔ 95
         Fuß; 3,40 m ↔ 12 Fuß, jeweils ≈ 0,286 m je Fuß), und für 1731 folgt er Q0008. Q0009 zeigt die
-        Spitze von 1604 und belegt den Zustand im Stichjahr nicht.'
+        Spitze von 1604 und belegt den Zustand im Stichjahr nicht. Voss (Q0022) nennt Erneuerung 1604
+        und 335 Fuß ebenfalls, wohl nach Laß; kein unabhängiger Beleg.'
       quellen:
       - id: Q0008
         fundstelle: S. 15, Fußnote (Scan 25)
@@ -526,6 +527,11 @@ feature:
         aussage: 'Südansicht nach Trap: Westturm mit hohem, spitzem, schlankem Helm (Zustand mit Spitze,
           also vor 1669), Langhaus unter einem hohen Satteldach, Chor mit Obergaden, niedrigerem Seitenschiff
           mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
+      - id: Q0022
+        fundstelle: S. 93 (Scan 101)
+        aussage: „die im Jahre 1604 erfolgte Erneuerung des Kirchthurmes, der eine Höhe von 335 Fuß bekam,
+          erforderte viel Schmiedearbeit“ (nach den Amtsrechnungen; Höhe vermutlich nach Laß)
+        bezugszeit: '1604'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-17

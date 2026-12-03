@@ -1,0 +1,83 @@
+person:
+  id: PER-0081
+  art: belegt
+  attribute:
+    name:
+      wert: Johann Asmussen
+      text: 'Schreibung der Quelle (Voss 1896): „Johann Asmussen“.'
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild gelesen, aber nur in Sekundärliteratur mit moderner Schreibung (Q0022).
+      quellen: &id001
+      - id: Q0022
+        fundstelle: S. 162 (Scan 170)
+        aussage: Klaus Asmussen goss „bis zum Jahre 1704 38 Glocken“; „Nach ihm setzten seine Söhne Johann
+          und Asmus Asmussen die Gießerei nacheinander fort. Johann lebte bis 1723 und schuf während seiner
+          Geschäftsthätigkeit 10 Glocken, während Asmus von 1723—28 … nur 5 Glocken herstellte.“
+        bezugszeit: 1653-1728
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Asmussen, Johann
+      text: 'Normierte Namensform: Asmussen, Johann.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle; die Normierung ist eine Setzung des Bearbeiters.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: 1723
+      text: Gestorben 1723 („Johann lebte bis 1723“).
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0022 am Bild gelesen, ohne Fundstelle bei Voss.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Glockengießer
+        berufsgruppe: Glocken- und Gelbgießer
+        von: '1704'
+        bis: '1723'
+      text: Glockengießer.
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0022 (am Bild gelesen); Sekundärliteratur.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Beruf abgeleitet; die Quelle nennt den Stand nicht.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1710: ja; führt die Glockengießerei des Vaters fort (nach 1704) bis zu seinem Tod 1723.'
+      belegstufe: wahrscheinlich
+      begruendung: Tätigkeit vor und nach 1710 nach Q0022; Beginn nur als „nach ihm“ (Klaus Asmussen bis
+        1704) angegeben. Sekundärliteratur, daher wahrscheinlich.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

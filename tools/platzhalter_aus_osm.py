@@ -60,7 +60,7 @@ GEBAEUDE_AUSSCHLUSS = {
 FLAECHE_MIN, FLAECHE_MAX = 25.0, 350.0
 
 
-from feature_io import Dumper, attr, schreibe, setze, r1  # noqa: E402,F401
+from feature_io import Dumper, attr, dachdeckung_attr, schreibe, setze, r1  # noqa: E402,F401
 
 
 def q(fundstelle: str, aussage: str) -> list[dict]:
@@ -259,13 +259,13 @@ def main() -> int:
             "traufhoehe_m": attr(traufhoehe, f"Traufhöhe etwa {traufhoehe:g} m.", "erfunden",
                                  "Aus Geschosszahl und per Seed gezogener Geschosshöhe.", unsicherheit="±2 m"),
             "dach": attr(
-                {"form": "satteldach", "neigung_grad": neigung, "firstrichtung_grad": round(first, 1),
-                 "deckung": dl["dach"]},
-                f"Satteldach, {neigung}° Neigung, {dl['dach']}.", "erfunden",
+                {"form": "satteldach", "neigung_grad": neigung, "firstrichtung_grad": round(first, 1)},
+                f"Satteldach, {neigung}° Neigung.", "erfunden",
                 "Neigung per Seed; Firstrichtung aus Stellung und Richtung der nächsten heutigen Straße (Q0002).",
                 q(f"way {wid}; Straßenachse {strasse}", "Richtung der nächstgelegenen heutigen Straße"),
                 "Neigung ±10°; Firstrichtung ±20°",
             ),
+            "dachdeckung": dachdeckung_attr(dl["dach"]),
             "material": attr({"mauer": dl["mauer"]}, f"Mauerwerk: {dl['mauer']}.", "erfunden",
                              "Aus der Darstellungsvorgabe des Haustyps."),
         }

@@ -135,17 +135,58 @@ feature:
         form: satteldach
         neigung_grad: 52
         firstrichtung_grad: 160.4
-        deckung: ziegel
-      text: Satteldach, 52° Neigung, ziegel.
+      text: Satteldach, 52° Neigung.
       belegstufe: erfunden
       begruendung: Neigung per Seed; Firstrichtung aus der Stellung zur Straße.
       quellen: []
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
       unsicherheit: Neigung ±10°
+      historie:
+      - wert:
+          form: satteldach
+          neigung_grad: 52
+          firstrichtung_grad: 160.4
+          deckung: ziegel
+        text: Satteldach, 52° Neigung, ziegel.
+        belegstufe: erfunden
+        begruendung: Neigung per Seed; Firstrichtung aus der Stellung zur Straße.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'E-037: Dachdeckung in das eigene Attribut dachdeckung verschoben'
+    dachdeckung:
+      wert: ziegel
+      text: Ziegeldach.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung nach E-037: Nach den Bränden 1540 und 1549 wurden laut Voss binnen vier
+        Jahren „alle Strohdächer entfernt und Ziegeldächer an ihre Stelle gesetzt“ (Q0022, ohne Beleg
+        an der Stelle). Das Reskript von 1754 setzt aber noch weiche Dächer voraus (siehe widersprueche).
+        Für das einzelne Haus und das Stichjahr nicht belegt; bei kleinen Häusern ist Reet oder Stroh
+        möglich.'
+      quellen:
+      - id: Q0022
+        fundstelle: S. 6 (Scan 14)
+        aussage: nach dem Brand 1549 „innerhalb 4 Jahren … alle Strohdächer entfernt und Ziegeldächer
+          an ihre Stelle gesetzt“
+        bezugszeit: 1549-1553
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche:
+      - quelle: Q0008
+        fundstelle: S. 281 (Scan 309), nur OCR
+        aussage: 'Reskript 1754: wer es vermag, soll sein Gebäude „mit Dach Ziegeln“ belegen; neue Wohnungen
+          und Ställe nur mit Ziegeldach. Weiche Dächer gab es also 1754 noch.'
+        bewertung: 'Voss'' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige
+          Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach
+          der Darstellungsvorgabe des Haustyps.'
+        autor: {typ: ki, name: claude-opus-5-5}
+      historie: []
     material:
       wert:
         mauer: backstein

@@ -88,7 +88,8 @@ person:
         der Küsterbestallung; 1692 gab er mit Herman Hagge die Zusage zum Windfang an der Norder-Kirchtür
         (nur OCR).
       belegstufe: gesichert
-      begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+      begruendung: 'Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Voss (Q0022): Wappenscheibe als Ratsherr, datiert 1705.'
       quellen:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
@@ -104,6 +105,10 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
+      - id: Q0022
+        fundstelle: S. 103 (Scan 111)
+        aussage: 'Wappenscheibe im Rathaus: „des ‚Rathsherrn Jochim Jovers (1705)‘“'
+        bezugszeit: '1705'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

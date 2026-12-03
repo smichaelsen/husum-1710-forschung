@@ -57,7 +57,7 @@ def haus_parameter(f, ursprung):
         "traufhoehe": a["traufhoehe_m"]["wert"], "geschosse": a["geschosse"]["wert"],
         "neigung": dach["neigung_grad"], "stellung": a["stellung"]["wert"], "front": front,
         "mauer": MAUER.get((a.get("material", {}).get("wert") or {}).get("mauer"), "mauer_backstein"),
-        "dach": DACH.get(dach.get("deckung"), "dach_ziegel"),
+        "dach": DACH.get((a.get("dachdeckung") or {}).get("wert") or dach.get("deckung"), "dach_ziegel"),
     }
 
 

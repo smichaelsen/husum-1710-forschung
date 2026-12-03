@@ -1,0 +1,83 @@
+person:
+  id: PER-0079
+  art: belegt
+  attribute:
+    name:
+      wert: Joachim Buchart
+      text: 'Schreibung der Quelle (Voss 1896): „Joachim Buchart“.'
+      belegstufe: wahrscheinlich
+      begruendung: Am Bild gelesen, aber nur in Sekundärliteratur mit moderner Schreibung (Q0022).
+      quellen: &id001
+      - id: Q0022
+        fundstelle: S. 30 (Scan 38)
+        aussage: „1695 stirbt Niclas Schröder, und seine Wittwe heirathet 1697 Joachim Buchart. Dieser
+          verkauft sein Geschäft an den Doctor medicinae Marten Ingwersen und von dieser Zeit an wechselt
+          die ‚älteste und Rathsapotheke‘ häufiger ihren Besitzer. Nach Ingwersen hatte Johann Elvers
+          dieselbe in Besitz.“ 1762 Diederich Ludwig Heber
+        bezugszeit: 1695-1762
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Buchart, Joachim
+      text: 'Normierte Namensform: Buchart, Joachim.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle; die Normierung ist eine Setzung des Bearbeiters.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in den ausgewerteten Quellen; kein Wert ohne Grundlage (Regeln 2 und 6).
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Apotheker (Ratsapotheke)
+        berufsgruppe: Apotheker
+        von: '1697'
+        bis: null
+      text: Apotheker (Ratsapotheke).
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0022 (am Bild gelesen); Sekundärliteratur.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: 'Stand: Bürger.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Beruf abgeleitet; die Quelle nennt den Stand nicht.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1710: offen. Ab 1697 Besitzer der Ratsapotheke; wann er an Ingwersen verkaufte, ist unbekannt.'
+      belegstufe: erfunden
+      begruendung: Kein Beleg für 1710; Wert null (offen). Siehe GEB-0322 eigentuemer.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

@@ -660,3 +660,22 @@ quellen:
     exzerpt: quellen/exzerpte/Q0021.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+  - id: Q0022
+    typ: sekundaerliteratur
+    titel: "Magnus Voss: Die Innungen und Zünfte in Husum. Ein Beitrag zur Geschichte des Orts"
+    kurztitel: "Voss, Innungen und Zünfte (1896)"
+    urheber: "Magnus Voss"
+    datierung: "1896"
+    bezugszeit: "1372-1896"
+    standort: "Husum: Selbstverlag des Verfassers 1896. Digitalisat archive.org (Exemplar Harvard University, Google-Scan), https://archive.org/details/dieinnungenundz00vossgoog (abgerufen 2026-12-03); Seitenbilder IIIF https://iiif.archive.org/iiif/dieinnungenundz00vossgoog$<Scan>/full/900,/0/default.jpg (Scan = Druckseite + 8)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Heimatkundliche Darstellung nach Innungsladen, Husumer Amtsrechnungen (Staatsarchiv
+      Schleswig) und den Archiven von Stadt, Kirche und Gasthaus; Belege nur in Randnoten,
+      Datierungen oft ohne Fundstelle. Schwerpunkt 16. und 17. Jahrhundert; für das
+      Stichjahr höchstens wahrscheinlich (Regel 9). OCR der Fraktur unbrauchbar, nur am
+      Seitenbild lesen. Gemeinfrei; keine Datei abgelegt. Registriert auf Vorschlag V-046,
+      Freigabe Projektleitung 2026-12-03.
+    exzerpt: quellen/exzerpte/Q0022.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03

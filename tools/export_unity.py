@@ -379,7 +379,7 @@ class Export:
         satteldach(mauern, dn, mitte, az, laenge, breite, traufe, dach.get("neigung_grad", 50))
         mauer = MAUER_MATERIAL.get((a.get("material", {}).get("wert") or {}).get("mauer"), "mauer_backstein")
         self.teil(f, "Mauern", "grundriss", mauer, mauern)
-        self.teil(f, "Dach", "dach", DACH_MATERIAL.get(dach.get("deckung"), "dach_ziegel"), dn)
+        self.teil(f, "Dach", "dach", DACH_MATERIAL.get((a.get("dachdeckung") or {}).get("wert") or dach.get("deckung"), "dach_ziegel"), dn)
         self.haus_index.add(len(self.hindernisse))
         self.hindernisse.append((mitte, az, laenge, breite))
         self.feature_info(f)

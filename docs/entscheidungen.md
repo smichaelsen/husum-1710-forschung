@@ -41,6 +41,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-034 | 2026-12-03 | Haustyp `buergerhaus_giebel` belegt | entschieden (Projektleitung 2026-12-03) |
 | E-035 | 2026-12-03 | Massivbau: Material der Haustypen | entschieden (Projektleitung 2026-12-03) |
 | E-036 | 2026-12-03 | Stichjahr 1710 | entschieden (Projektleitung 2026-12-03), Validator-Anpassungen bestätigt |
+| E-037 | 2026-12-03 | Dachdeckung als eigenes Attribut | vorgeschlagen (KI), zur Bestätigung |
 
 ---
 
@@ -726,3 +727,29 @@ in der Schadenszeit.
 
 **Nachtrag 2026-12-03:** Statistiken geprüft; einzig STA-0010 (Bestattungen 1710) hat das
 Bezugsjahr 1710 und ist nach Bildprüfung `gesichert`. Reihe 1707–1713 ergänzt (STA-0094 bis STA-0099). Datei- und Projektnamen mit „1700“ bleiben.
+
+## E-037 – Dachdeckung als eigenes Attribut
+
+Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **vorgeschlagen**, zur Bestätigung durch
+die Projektleitung. Anlass: Einarbeitung von Q0022 (Voss), Freigabe „ja“ im Chat.
+
+**Problem:** Bei den parametrischen Häusern stand die Deckung im Attribut `dach` zusammen
+mit der per Seed gezogenen Neigung. Das ganze Attribut war deshalb `erfunden`, obwohl es
+für die Deckung Quellen gibt.
+
+**Entscheidung:**
+- Neues Attribut `dachdeckung` (Wert z. B. `ziegel`, `reet`) mit eigener Belegstufe;
+  `dach` behält Form, Neigung und Firstrichtung. Bei 286 Häusern umgestellt, der alte Wert
+  steht in der `historie` von `dach`.
+- Ziegel: `historisch_erfunden` nach Voss (Q0022 S. 6: nach 1549 „alle Strohdächer“
+  ersetzt), mit Widerspruch aus dem Reskript von 1754 (Q0008 S. 281, nur OCR), das noch
+  weiche Dächer voraussetzt. Andere Deckungen bleiben `erfunden`.
+- Erzeugung über `dachdeckung_attr()` in `tools/feature_io.py` (genutzt von
+  `haeuser_nach_mejer.py` und `platzhalter_aus_osm.py`). `export_unity.py` und
+  `blender/build.py` lesen `dachdeckung` und fallen auf `dach.deckung` zurück.
+- In Unity bleibt das Dachteil mit dem Attribut `dach` verknüpft (Belegstufen-Modus); die
+  Deckung erscheint in der Attributliste.
+
+**Begründung:** Belegstufen gelten je Attribut. Ein besser belegter Teil soll nicht von
+einem zufällig gestreuten Teil im selben Attribut nach unten gezogen werden.
+

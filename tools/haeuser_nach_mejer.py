@@ -28,7 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common  # noqa: E402
 import geo  # noqa: E402
 from common import ROOT  # noqa: E402
-from feature_io import attr, q, r1, schreibe, setze  # noqa: E402
+from feature_io import attr, dachdeckung_attr, q, r1, schreibe, setze  # noqa: E402
 
 REIHEN = ROOT / "gis" / "mejer_haeuserreihen.yaml"
 KIRCHHOF_RAND_M = 6.0
@@ -344,9 +344,10 @@ def haus(nr, reihe, typ, poly, tang, n, seed, ht, strassenname):
                           "Per Seed innerhalb der Haustyp-Grenzen gezogen.", unsicherheit="±1 Geschoss"),
         "traufhoehe_m": attr(traufhoehe, f"Traufhöhe etwa {traufhoehe:g} m.", "erfunden",
                              "Aus Geschosszahl und per Seed gezogener Geschosshöhe.", unsicherheit="±2 m"),
-        "dach": attr({"form": "satteldach", "neigung_grad": neigung, "firstrichtung_grad": round(first, 1),
-                      "deckung": dl["dach"]}, f"Satteldach, {neigung}° Neigung, {dl['dach']}.", "erfunden",
+        "dach": attr({"form": "satteldach", "neigung_grad": neigung, "firstrichtung_grad": round(first, 1)},
+                     f"Satteldach, {neigung}° Neigung.", "erfunden",
                      "Neigung per Seed; Firstrichtung aus der Stellung zur Straße.", unsicherheit="Neigung ±10°"),
+        "dachdeckung": dachdeckung_attr(dl["dach"]),
         "material": material_attr(ht),
     }
     daten = {"feature": {

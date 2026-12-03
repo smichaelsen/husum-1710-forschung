@@ -80,5 +80,27 @@ def q(quelle: str, fundstelle: str, aussage: str) -> dict:
     return {"id": quelle, "fundstelle": fundstelle, "aussage": aussage}
 
 
+def dachdeckung_attr(deckung: str) -> dict:
+    """Dachdeckung als eigenes Attribut (E-037). Ziegel ist nach Q0022 hergeleitet, alles andere erfunden."""
+    if deckung != "ziegel":
+        return attr(deckung, f"Dachdeckung: {deckung}.", "erfunden", "Aus der Darstellungsvorgabe des Haustyps.")
+    a = attr("ziegel", "Ziegeldach.", "historisch_erfunden",
+             "Herleitung nach E-037: Nach den Bränden 1540 und 1549 wurden laut Voss binnen vier Jahren „alle "
+             "Strohdächer entfernt und Ziegeldächer an ihre Stelle gesetzt“ (Q0022, ohne Beleg an der Stelle). "
+             "Das Reskript von 1754 setzt aber noch weiche Dächer voraus (siehe widersprueche). Für das einzelne "
+             "Haus und das Stichjahr nicht belegt; bei kleinen Häusern ist Reet oder Stroh möglich.",
+             [{**q("Q0022", "S. 6 (Scan 14)", "nach dem Brand 1549 „innerhalb 4 Jahren … alle Strohdächer entfernt und "
+                   "Ziegeldächer an ihre Stelle gesetzt“"), "bezugszeit": "1549-1553"}])
+    a["widersprueche"] = [{
+        "quelle": "Q0008", "fundstelle": "S. 281 (Scan 309), nur OCR",
+        "aussage": "Reskript 1754: wer es vermag, soll sein Gebäude „mit Dach Ziegeln“ belegen; neue Wohnungen und "
+                   "Ställe nur mit Ziegeldach. Weiche Dächer gab es also 1754 noch.",
+        "bewertung": "Voss' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige "
+                     "Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach "
+                     "der Darstellungsvorgabe des Haustyps.",
+        "autor": dict(KI)}]
+    return a
+
+
 def r1(x: float) -> float:
     return round(x, 1)
