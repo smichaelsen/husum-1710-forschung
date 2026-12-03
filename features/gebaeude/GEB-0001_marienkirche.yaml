@@ -182,21 +182,21 @@ feature:
         chor_dachneigung_grad: 60
         turm_breite_m: 11
         turm_mauerhoehe_m: 34
-        helm_hoehe_m: 38
+        helm_hoehe_m: 37
         dachreiter_hoehe_m: 14
       text: 'Darstellungswerte für das Blender-Modell: Hallenlanghaus 48 × 30 m, Traufe 13 m; basilikaler
         Chor 30 × 26 m mit Obergaden (Traufe 21 m) und Seitenschiffen (Traufe 11 m); Westturm 11 m breit,
-        Mauerwerk 34 m, darüber Helmstumpf 38 m bis zum Gitterwerk (gesamt 72 m, siehe turm_hoehe_umrechnung);
+        Mauerwerk 34 m, darüber Helmstumpf 37 m bis zum Gitterwerk (gesamt 71 m, siehe turm_hoehe_umrechnung);
         Dachreiter 14 m. Über dem Gitterwerk steht im Stichjahr keine Spitze (Attribut turm). helm_hoehe_m
         meint jetzt den Helmstumpf bis zum Gitterwerk; das Modell zeichnet ihn bisher als spitze Pyramide,
         was nur ein Behelf ist.'
       belegstufe: erfunden
       begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle in Metern (Regel 6). Gliederung
-        und Proportionen grob nach Q0004 (gezeichnet, nicht gemessen). Turm: Gesamthöhe 72 m aus der Umrechnung
-        der belegten 240 Fuß bis zum Gitterwerk (Q0008 S. 15; Attribut turm_hoehe_umrechnung, Fußmaß offen).
-        Die Teilung in 34 m Mauerwerk und 38 m Helmstumpf ist erfunden; wo das Mauerwerk endet, sagt keine
-        Quelle. Der bisherige Wert (Helm 46 m, gesamt 80 m) ging von einer Spitze aus, die seit 1669 fehlt.
-        Achse wie die heutige Kirche (Q0002).'
+        und Proportionen grob nach Q0004 (gezeichnet, nicht gemessen). Turm: Gesamthöhe 71 m aus der Umrechnung
+        der belegten 240 Fuß bis zum Gitterwerk (Q0008 S. 15; Attribut turm_hoehe_umrechnung, Husumer
+        Fuß nach Q0019). Die Teilung in 34 m Mauerwerk und 37 m Helmstumpf ist erfunden; wo das Mauerwerk
+        endet, sagt keine Quelle. Der bisherige Wert (Helm 46 m, gesamt 80 m) ging von einer Spitze aus,
+        die seit 1669 fehlt. Achse wie die heutige Kirche (Q0002).'
       quellen:
       - id: Q0008
         fundstelle: S. 15, Fußnote (Scan 25)
@@ -209,9 +209,9 @@ feature:
         fundstelle: gesamte Ansicht
         aussage: 'Proportionen: niedrige Traufe, sehr hohes Langhausdach, Chorfirst etwa auf Höhe des
           Langhausfirsts'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
       historie:
       - wert:
@@ -291,22 +291,52 @@ feature:
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: 'Q0005–Q0008 eingearbeitet: im Stichjahr keine hohe Turmspitze, Höhe bis zum Gitterwerk
           240 Fuß'
-      unsicherheit:
-        achse_grad: 15
-        langhaus_laenge_m: 15
-        langhaus_breite_m: 8
-        traufhoehe_m: 4
-        dachneigung_grad: 10
-        chor_laenge_m: 10
-        chor_breite_m: 8
-        chor_mittelschiff_breite_m: 4
-        chor_obergaden_traufhoehe_m: 5
-        chor_seitenschiff_traufhoehe_m: 3
-        chor_dachneigung_grad: 10
-        turm_breite_m: 3
-        turm_mauerhoehe_m: 10
-        helm_hoehe_m: 12
-        dachreiter_hoehe_m: 6
+      - wert:
+          achse_grad: 75
+          langhaus_laenge_m: 48
+          langhaus_breite_m: 30
+          traufhoehe_m: 13
+          dachneigung_grad: 55
+          chor_laenge_m: 30
+          chor_breite_m: 26
+          chor_mittelschiff_breite_m: 16
+          chor_obergaden_traufhoehe_m: 21
+          chor_seitenschiff_traufhoehe_m: 11
+          chor_dachneigung_grad: 60
+          turm_breite_m: 11
+          turm_mauerhoehe_m: 34
+          helm_hoehe_m: 38
+          dachreiter_hoehe_m: 14
+        text: 'Darstellungswerte für das Blender-Modell: Hallenlanghaus 48 × 30 m, Traufe 13 m; basilikaler
+          Chor 30 × 26 m mit Obergaden (Traufe 21 m) und Seitenschiffen (Traufe 11 m); Westturm 11 m breit,
+          Mauerwerk 34 m, darüber Helmstumpf 38 m bis zum Gitterwerk (gesamt 72 m, siehe turm_hoehe_umrechnung);
+          Dachreiter 14 m. Über dem Gitterwerk steht im Stichjahr keine Spitze (Attribut turm). helm_hoehe_m
+          meint jetzt den Helmstumpf bis zum Gitterwerk; das Modell zeichnet ihn bisher als spitze Pyramide,
+          was nur ein Behelf ist.'
+        belegstufe: erfunden
+        begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle in Metern (Regel 6). Gliederung
+          und Proportionen grob nach Q0004 (gezeichnet, nicht gemessen). Turm: Gesamthöhe 72 m aus der
+          Umrechnung der belegten 240 Fuß bis zum Gitterwerk (Q0008 S. 15; Attribut turm_hoehe_umrechnung,
+          Fußmaß offen). Die Teilung in 34 m Mauerwerk und 38 m Helmstumpf ist erfunden; wo das Mauerwerk
+          endet, sagt keine Quelle. Der bisherige Wert (Helm 46 m, gesamt 80 m) ging von einer Spitze
+          aus, die seit 1669 fehlt. Achse wie die heutige Kirche (Q0002).'
+        quellen:
+        - id: Q0008
+          fundstelle: S. 15, Fußnote (Scan 25)
+          aussage: 'Turmhöhe nach Abnahme der Spitze 1669 und bis zum Aufsatz von 1731: 240 Fuß bis an
+            das Gitterwerk (Zahlen am Bild geprüft)'
+        - id: Q0002
+          fundstelle: way 26216987
+          aussage: Längsachse der heutigen Kirche etwa 75°
+        - id: Q0004
+          fundstelle: gesamte Ansicht
+          aussage: 'Proportionen: niedrige Traufe, sehr hohes Langhausdach, Chorfirst etwa auf Höhe des
+            Langhausfirsts'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Turmhöhe an turm_hoehe_umrechnung angepasst (Husumer Fuß, Q0019): 72 → 71 m'
     grundriss:
       wert:
         polygon: null
@@ -1183,28 +1213,60 @@ feature:
         erfasst_am: 2026-11-16
     turm_hoehe_umrechnung:
       wert:
-        hoehe_bis_gitterwerk_m: 72
+        hoehe_bis_gitterwerk_m: 71.0
+        fuss_m: 0.29573
         fuss_m_min: 0.2866
         fuss_m_max: 0.3139
-      text: 240 Fuß bis zum Gitterwerk entsprechen je nach Fußmaß etwa 68,8 m (Hamburger Fuß, 0,2866 m)
-        bis 75,3 m (rheinländischer Fuß, 0,3139 m). Angesetzt ist die Mitte, 72 m. Der Wert dient nur
-        der Darstellung (abmessungen).
-      belegstufe: historisch_erfunden
-      begruendung: 'Annahme, weil das Attribut abmessungen Meterwerte braucht. Belegt sind nur die 240
-        Fuß (Attribut turm). Welches Fußmaß Laß meint, ist offen: Q0008 nennt es an der Stelle nicht,
-        und die Angabe zur Rute (S. 2, Fußnote) hilft nicht weiter. Die beiden Fußmaße und ihre Meterwerte
-        sind KI-Weltwissen, Quelle ausstehend; sie stecken nur eine plausible Spanne ab.'
+      text: 240 Fuß bis zum Gitterwerk entsprechen mit dem Husumer Fuß (0,29573 m, nach Iben) 71,0 m.
+        Die Spanne der in Frage kommenden Fußmaße reicht von 68,8 m (Hamburger Fuß) bis 75,3 m (rheinländischer
+        Fuß). Mit demselben Maß ergeben Laß' 324 Fuß bis zum Wetterhahn 95,8 m, also Pantens „96 Metern“
+        (Q0015). Der Wert dient der Darstellung (abmessungen).
+      belegstufe: wahrscheinlich
+      begruendung: Belegt sind die 240 Fuß (Attribut turm). Dass Laß als Husumer Chronist mit dem Husumer
+        Fuß rechnete, ist eine naheliegende Annahme; den Wert 0,29573 m nennt Iben (Q0019) ohne Beleg.
+        Pantens 96 m passen genau dazu, sind aber vielleicht selbst so umgerechnet und daher kein unabhängiger
+        Beleg. Höher als bisher (historisch_erfunden), weil das Maß nun aus einer Quelle stammt statt
+        aus KI-Weltwissen; nicht gesichert, weil Laß sein Maß nicht nennt.
       quellen:
       - id: Q0008
         fundstelle: S. 15, Fußnote (Scan 25)
         aussage: 240 Fuß vom Fundament bis an das Gitterwerk; welcher Fuß gemeint ist, sagt Laß nicht
           (Zahlen am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0019
+        fundstelle: S. 9, Abb. 48
+        aussage: „Der angegebene Maßstab in Fuß wurde mit dem Maß für ein Husumer Fuß = 0,29573 m umgerechnet.“
+      - id: Q0015
+        fundstelle: S. 276 (4)
+        aussage: 'Turm der Marienkirche: 1507 „die endgültige Höhe von 96 Metern“ erreicht (ohne Herleitung)'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      unsicherheit: ±4 m (68,8 bis 75,3 m je nach Fußmaß); die 240 Fuß sind selbst ein runder Rechenwert
+      historie:
+      - wert:
+          hoehe_bis_gitterwerk_m: 72
+          fuss_m_min: 0.2866
+          fuss_m_max: 0.3139
+        text: 240 Fuß bis zum Gitterwerk entsprechen je nach Fußmaß etwa 68,8 m (Hamburger Fuß, 0,2866
+          m) bis 75,3 m (rheinländischer Fuß, 0,3139 m). Angesetzt ist die Mitte, 72 m. Der Wert dient
+          nur der Darstellung (abmessungen).
+        belegstufe: historisch_erfunden
+        begruendung: 'Annahme, weil das Attribut abmessungen Meterwerte braucht. Belegt sind nur die 240
+          Fuß (Attribut turm). Welches Fußmaß Laß meint, ist offen: Q0008 nennt es an der Stelle nicht,
+          und die Angabe zur Rute (S. 2, Fußnote) hilft nicht weiter. Die beiden Fußmaße und ihre Meterwerte
+          sind KI-Weltwissen, Quelle ausstehend; sie stecken nur eine plausible Spanne ab.'
+        quellen:
+        - id: Q0008
+          fundstelle: S. 15, Fußnote (Scan 25)
+          aussage: 240 Fuß vom Fundament bis an das Gitterwerk; welcher Fuß gemeint ist, sagt Laß nicht
+            (Zahlen am Bild geprüft)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0019 (Iben, Hafeneinrichtungen) eingearbeitet
+      unsicherheit: ±1 m bei Husumer Fuß; ±4 m über alle in Frage kommenden Fußmaße; die 240 Fuß sind
+        selbst ein runder Rechenwert
       alternativen:
       - wert:
           hoehe_bis_gitterwerk_m: 68.9
