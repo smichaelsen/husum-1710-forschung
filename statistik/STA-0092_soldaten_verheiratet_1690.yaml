@@ -1,0 +1,23 @@
+statistik:
+  id: STA-0092
+  merkmal: Anteil verheirateter Soldaten der Gottorfer Truppen 1690
+  wert: 0.07
+  einheit: anteil
+  bezugsjahr: 1690
+  raum: Fürstentum Schleswig-Holstein-Gottorf (Truppen insgesamt)
+  belegstufe: wahrscheinlich
+  begruendung: Nach Sehnerts Zusammenfassung von Knüppel 1972; verheiratete Soldaten hatten „im Durchschnitt
+    ein bis zwei Kinder“. Gilt für die Gottorfer Truppen insgesamt, nicht eigens für die Husumer Garnison.
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Angabe höchstens wahrscheinlich; Grundlage
+    für Soldatenfamilien unter den generierten NPCs.
+  quellen:
+  - id: Q0017
+    fundstelle: S. 1
+    aussage: „Waren ursprünglich (1690) 7 % der Soldaten verheiratet, erhöhte sich dieser Anteil auf 34
+      % (1711) mit im Durchschnitt ein bis zwei Kindern.“
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  unsicherheit: Zahl aus zweiter Hand ohne Zählgrundlage.
+  widersprueche: []
+  historie: []

@@ -1,0 +1,99 @@
+feature:
+  id: GEB-0319
+  typ: kaserne
+  name: Große neue Baracke (Langenharmstraße)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Kaserne („Baraque“) der Gottorfer Truppen für 200 ledige Soldaten, gebaut ab 1704 nach
+    der Bauverfügung vom 31. Mai 1704, fertig vermutlich Ende 1705 (Q0017). Besteht 1710, nicht 1700.
+  attribute:
+    existenz_stichjahr:
+      wert: false
+      text: 'Im Stichjahr laut projekt.yaml (1700) steht die Baracke noch nicht: gebaut ab 1704, fertig
+        vermutlich Ende 1705. Für das spätere Kandidatenjahr (1710) besteht sie (siehe alternativen).'
+      belegstufe: wahrscheinlich
+      begruendung: Bau nach der Bauverfügung vom 31. Mai 1704 und Sehnerts Zusammenfassung von Knüppel
+        (1972). Sekundärliteratur ohne Einzelnachweise, daher höchstens wahrscheinlich. Unterschied 1700/1710
+        (docs/offene_fragen.md, Abschnitt 4).
+      quellen: &id001
+      - &id003
+        id: Q0017
+        fundstelle: S. 4
+        aussage: 'Bauverfügung Gottorf 31. Mai 1704: „zu Friedrichstadt und Husumb und zwar an jeden Ohrt
+          eine Baraque auff 200 Mann nach dem gemachten Dessein“ zu bauen, möglichst „vor dem bevorstehenden
+          Winter“'
+      - &id002
+        id: Q0017
+        fundstelle: S. 3
+        aussage: '„Zwei Baracken wurden gebaut: Eine ‚große neue Baracke‘ für 200 Ledige in der heutigen
+          Langenharmstraße ab 1704 und später eine Baracke in der Pracherstraße (heute Nordbahnhofstraße)
+          mit 20 Stuben (vermutlich 60 Verheiratete bzw. 120 Ledige).“'
+      - id: Q0017
+        fundstelle: S. 4
+        aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
+          wurde 1707 fertig.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: true
+        text: 'Stichjahr 1710: Die Baracke steht (fertig vermutlich Ende 1705).'
+        belegstufe: wahrscheinlich
+        begruendung: Wie oben; ein Abbruch vor 1710 ist nicht berichtet. 1707 und 1714 Konflikte mit Einquartierten
+          (Schumacher, V-093, unregistriert).
+        quellen: *id001
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: in der heutigen Langenharmstraße
+      text: In der heutigen Langenharmstraße. Vermutlich dieselbe Gasse wie Pontoppidans „Lange Harmens
+        Gade“ im 5. Quartier bei Hafen und Wasserreihe (STR-0019); die Gleichsetzung ist ein Schluss des
+        Bearbeiters. Koordinaten nicht belegt.
+      belegstufe: wahrscheinlich
+      begruendung: Lage nach Q0017 mit heutigem Straßennamen; keine Karte. Truppenunterkünfte wurden laut
+        Q0017 meist an den Stadtrand gelegt.
+      quellen:
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Kaserne für 200 ledige Soldaten der Gottorfer Truppen
+      text: Unterkunft für 200 Ledige („große neue Baracke“); die Bauverfügung spricht von „200 Mann“.
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0017 (Verfügung im Wortlaut und Zusammenfassung).
+      quellen:
+      - *id003
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    abmessungen:
+      wert:
+        laenge_m: null
+        breite_m: null
+      text: Maße der Husumer Baracke sind nicht überliefert. Die Friedrichstädter Baracke nach demselben
+        Bauprogramm war ca. 50–60 m lang und 10 m breit; die Husumer soll „ähnlich aber etwas kleiner“
+        gewesen sein. Für die Baracke in der Pracherstraße nennt Hielmcrone 148 × 34 Fuß (V-091, unregistriert).
+      belegstufe: erfunden
+      begruendung: 'Keine Zahl ohne Grundlage (Regel 6): Q0017 gibt nur die Friedrichstädter Maße und
+        eine Vermutung.'
+      quellen:
+      - id: Q0017
+        fundstelle: S. 2
+        aussage: 'Friedrichstädter Baracke (Zeichnung 1705): ca. 50–60 m lang, 10 m breit, Kammern 4,75
+          × 4,45 m für 6 Soldaten oder 3 Familien; „Die Husumer Baracken werden in der Anlage ähnlich
+          aber etwas kleiner gebaut worden sein.“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
