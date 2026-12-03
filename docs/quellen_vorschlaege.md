@@ -366,6 +366,14 @@ als Datei vor, Registervorschlag oben.
 2. **Laß 1701–1750 (Q0007) weiter auswerten:** Scans 30–42 (1710–1712) sind noch nicht
    gelesen; ebenso der Rest des Hauptbands Q0006 (z. B. Rathaus, Schule, Straßen,
    Hafen) und die Beschreibung der Stadt in Q0008 (S. 1–14, 16–70).
+   **Stand 2026-12-03 (claude-opus-5-5):** Erledigt, die Angabe war überholt. Q0008 ist
+   keine Stadtbeschreibung, sondern die Chronik 1751–1757 (siehe Exzerpt, „Titel und
+   Aufbau“); Q0006 und Q0008 sind seit 2026-11-16 vollständig per OCR gelesen, Q0007
+   Scans 30–47 sind ausgewertet. Fast alle Orte daraus sind als Features angelegt.
+   Offen ist die **Bildprüfung**: 243 Attribute (davon 132 in Personen) stützen sich
+   ganz oder teilweise auf Laß-Stellen, die nur per OCR gelesen sind (114 Scans). Noch
+   ohne Feature: „Soth“ (Brunnen mit Säule) auf der Neustadt (Q0006 S. 72), Klostergang
+   (S. 57), Wester-Ziegelhof (S. 61 f.), Hoyersches Freihaus mit 14 Buden (S. 80).
 3. **Danckwerth 1652 (V-002):** Prüfen, ob die ULB Halle oder ein anderes Portal den
    Text digitalisiert hat (Text zu Q0001). Faksimile der Karten in der Stadtbibliothek
    (MAGAZIN SH 274 M).
