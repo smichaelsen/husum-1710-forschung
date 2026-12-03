@@ -103,6 +103,13 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
   der Projektleitung bei der Stadtbibliothek Husum.
 
+- **Webarchiv husumer-stadtgeschichte.de (2026-12-03):** Funde zu Nr. 1, 2 und 7 sowie zu
+  Abschnitt 4 (V-041, V-042, V-091 bis V-103). Zwei belegte Unterschiede 1700/1710, sobald
+  registriert: **Baracken** für 200 Soldaten ab 1704 (fertig 1705/06) und Pracherstraße
+  (1707), 1700 noch nicht vorhanden (V-092, V-093); **Rathaus-Umbau 1702** (Freitreppe,
+  Gewölbe; Datierung ist Hypothese des Autors, V-041). Für Nr. 1: Stadtgrundriss 1775 im
+  Kreisarchiv Nordfriesland (V-097) und eine kleine Abbildung der Karte 1692 (V-095).
+
 ## 3. Zu prüfende KI-Annahmen
 
 Alles in der Featureliste stammt aus dem KI-Weltwissen. Diese Annahmen wiegen am
