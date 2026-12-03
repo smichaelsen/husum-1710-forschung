@@ -112,7 +112,64 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-100 | Klaus Peter Fuglsang-Petersen: „Zur Geschichte des Herrenhauses in Husum“, *Beiträge zur Husumer Stadtgeschichte* Heft 9 (2004), 12 S., [Wayback 20241219](https://web.archive.org/web/20241219163133/https://www.husumer-stadtgeschichte.de/files/Herrenhaus-Beitrag.pdf) | Herrenhaus am Markt (GEB-0314?): 1681 an den Korn- und Küchenschreiber Lorenz Clausen verkauft, Familie Clausen besitzt es über den Nordischen Krieg hinweg; Freiheiten 1732 bestätigt | Webarchiv, 2026-12-03 (claude-opus-5-5) | offen; nicht ausgewertet |
 | V-101 | Jürgen Schlüter: „Die Klosterglocken vom Gasthaus zum Ritter St. Jürgen (Kloster) in Husum“, 6 S., [Wayback 20241219](https://web.archive.org/web/20241219163314/https://www.husumer-stadtgeschichte.de/files/GasthausGlocken.pdf) | Glockengießerei am Osterende, 1670–1704 von Klaus Asmussen betrieben; „Hungerglocke“ des Klosters 1686; ab 1720er Jahren Getreidelager fürs Militär auf dem Klosterdachboden | Webarchiv, 2026-12-03 (claude-opus-5-5) | offen |
 | V-102 | Bildquellen zum Rathaus nach V-041: Deckel des **Uechtritz-Bechers** der Husumer Schützengilde (1650, Marktansicht mit Rathaus); Ölbild **Jacob Hopp, Ansicht von Husum, 1756** (Nissenhaus/NordseeMuseum Husum); **Federzeichnung „Rath Hause von Süden anzusehen“ 1768**, Rigsarkivet København, Håndskriftsamling I, Jakob Langebeks samlinger VIII | Fassade des Rathauses; Hopp 1756 auch Stadtsilhouette. Verbleib des Bechers ungeprüft | V-041, 2026-12-03 (claude-opus-5-5) | offen; Digitalisate suchen |
-| V-103 | Erik Pontoppidan: *Theatrum Daniae veteris et modernae*, Bremen 1730, Ansicht „Husum nach 1700“ (abgebildet in Jan Kempe, „Zur Entstehung und frühen Entwicklung Husums“, Abb. 7, [Wayback 2026](https://web.archive.org/web/2026/https://www.husumer-stadtgeschichte.de/files/Entstehung_Husums.pdf)) | **Stadtansicht 20–30 Jahre nach dem Stichjahr**, möglicherweise näher am Stichjahr als jede bisherige Ansicht (Silhouette, Turm ohne Spitze?). Ob eigene Zeichnung oder Nachstich nach Mejer, ist zu prüfen (vgl. Q0012) | Webarchiv, 2026-12-03 (claude-opus-5-5) | offen; **Digitalisat suchen** (KB København, MDZ, Google Books) |
+| V-103 | Erik Pontoppidan: *Theatrum Daniae veteris et modernae*, Bremen: Jäger 1730, Bd. 1, Husum-Text S. 294–296 und gefaltete Kupfertafel zwischen S. 294 und 295 (abgebildet in Jan Kempe, „Zur Entstehung und frühen Entwicklung Husums“, Abb. 7, [Wayback 2026](https://web.archive.org/web/2026/https://www.husumer-stadtgeschichte.de/files/Entstehung_Husums.pdf)) | **Korrektur 2026-12-03:** Die Tafel ist keine eigenständige Ansicht nach 1700, sondern eine Kombination aus Ansicht (oben, Titel „Hus[um] und Ge…“) und schematischem Grundriss (unten, Ziffern 1–3, Schloss als 2 im Quadratgraben, „HE[WER STROHM]“, Legendenkartusche). Die Ansicht folgt nach dem Durchscheinen Mejers Komposition mit hohem Spitzhelm (Zustand vor 1669), also **abgeleitet von Mejer 1651** wie die Tafeln in Q0012; als Bildquelle für das Stichjahr wertlos. **Der Text** ist dagegen brauchbar: Bezugszeit um 1730, u. a. „mit schönen steinern Häusern recht wohl bebauet“, Rathaus „prächtiges Gebäude“, Flut 1717, Verschuldung der Stadt, Donnerstagsmarkt (Einzelheiten im Registervorschlag unten) | Webarchiv, 2026-12-03; Digitalisate gesichtet 2026-12-03 (claude-opus-5-5) | **Registereintrag vorgeschlagen** (siehe unten); ausgefaltetes Exemplar der Tafel weiter offen (KB København) |
+
+## Vorschlag Registereintrag zu V-103 (Theatrum Daniae 1730) (offen)
+
+Gesichtet von claude-opus-5-5 am 2026-12-03, Text am Seitenbild gelesen. Nicht
+registriert, Entscheidung der Projektleitung. Die ID vergibt die Projektleitung.
+
+**Digitalisate (Google Books, Volltext frei):**
+- Exemplar Österreichische Nationalbibliothek: https://books.google.de/books?id=E11KAAAAcAAJ&pg=PA294
+  (Tafel = Seite `PA294-IA1`, Rückseite `PA294-IA2`; nur zur Hälfte ausgefaltet gescannt,
+  rechte Hälfte von Ansicht und Plan verdeckt)
+- Exemplar Bibliothèque municipale de Lyon (Stempel Société de Géographie de Lyon):
+  https://books.google.de/books?id=2RYIxxGaqzUC&pg=PA294 (Tafel ebenfalls gefaltet; die
+  ganze Tafel scheint auf `PA294-IA2` spiegelverkehrt durch)
+- Weder Scan zeigt die Tafel vollständig. Ein ausgefaltetes Exemplar ist zu suchen
+  (KB København, Einzelblätter „Findes også i: Theatrum Daniæ“; Kempes Abb. 7 nach Foto
+  Dr. Klatt).
+
+**Text (S. 294–296), am Bild gelesen:**
+- S. 295: Flecken 1603 privilegiert, 1608 Stadtrecht; Kriegsschäden; Nordstrander Flut
+  (1634); „Der An. 1717. gewesene grosse Wasser-Fluth“ habe die Husumer und die
+  Strandfriesen „in gar schlechten Zustand gesetzt“; dazu „die harte Krieges-
+  Beschwerden“; die Stadt sei „aniʒo mit algemeinen Schulden dermassen überhäufet“, dass
+  sie kaum die Zinsen tragen könne.
+- S. 295: „Das Wesen der Stadt betreffend / ist sie von ziemlicher Grösse / und mit
+  schönen steinern Häusern recht wohl bebauet / hat doch nur eine Pfarr-Kirche / die An.
+  1500. erbauet“.
+- S. 296: „Das Raht-Hauß kan für ein prächtiges Gebäude passiren“; Schloss 1582 von Herzog
+  Hans Adolph an der Stelle des Franziskanerklosters erbaut, Witwensitz; frühere Münze;
+  Danckwerth und Mejer; „alle Donnerstage / bevoraus in Frühling und zu Herbst-Zeiten / ein
+  ziemlich guter Vieh- und Pferde-Marckt“; Wappen zwei Löwen in einem offenen Tor.
+
+**Bewertung:** Der Text ist eine Kompilation (Danckwerth wird zitiert), die Angaben zu
+1717, den Schulden und den steinernen Häusern betreffen aber die Zeit um 1730.
+Bezugszeit um 1730, also nach dem Stichjahr: für sich höchstens `wahrscheinlich`
+(Regel 9). Zusammen mit Danckwerth 1652 (Q0009) ergäbe die Aussage über die steinernen
+Häuser eine Klammer um das Stichjahr (E-033) für das Material der Bürgerhäuser (E-035).
+Die Tafel ist von Mejer abgeleitet und belegt nichts Eigenes.
+
+```yaml
+  - id: Q00??                      # Vergabe durch die Projektleitung
+    typ: text
+    titel: "Theatrum Daniae veteris et modernae, oder Schau-Bühne des alten und jetzigen Dännemarcks …, Bd. 1, Abschnitt Husum (S. 294–296) mit Kupfertafel (Ansicht und Grundriss) zwischen S. 294 und 295"
+    kurztitel: "Pontoppidan, Theatrum Daniae (1730)"
+    urheber: "Erik Pontoppidan (der Jüngere); Stecher der Tafel unbekannt"
+    datierung: "1730"
+    bezugszeit: "1717-1730"
+    standort: "Digitalisat Google Books, Exemplar ÖNB Wien, https://books.google.de/books?id=E11KAAAAcAAJ (Husum S. 294–296, Tafel PA294-IA1); zweites Exemplar BM Lyon, https://books.google.de/books?id=2RYIxxGaqzUC"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kompilierte Landesbeschreibung; eigene Angaben zur Zeit um 1730 (Flut 1717,
+      Verschuldung, steinerne Häuser, Rathaus). Bezugszeit nach dem Stichjahr, daher für
+      sich höchstens wahrscheinlich (Regel 9). Die Tafel folgt nach dem Durchscheinen Mejer 1651 (Spitzhelm vor
+      1669) und ist keine unabhängige Bildquelle; in beiden Digitalisaten nur gefaltet
+      gescannt. Gemeinfrei.
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: null
+```
 
 ## Vorschlag Registereintrag zu V-012 (erledigt)
 
@@ -375,7 +432,7 @@ Verkehr, Militär, Personen, Verschiedenes durchgesehen, 21 PDFs mit Bezug auf d
 V-042 gefunden, neu V-091 bis V-103. Wichtigste Funde: Rathaus-Fassade 1601 und Umbau 1702
 (V-041), Baracken 1704–1707 als Unterschied 1700/1710 (V-092), Reproduktion der Karte 1692
 (V-095), Husumer Fuß 0,29573 m und Kran-Inventar 1710 (V-096), Stadtgrundriss 1775 im
-Kreisarchiv (V-097), Ansicht im *Theatrum Daniae* 1730 (V-103). Nicht ausgewertet: Personen-
+Kreisarchiv (V-097), Tafel im *Theatrum Daniae* 1730 (V-103; gesichtet 2026-12-03: von Mejer abgeleitet, Text brauchbar). Nicht ausgewertet: Personen-
 Seite ab Buchstabe K, Kempe (V-103, 29 S.), Sörensen (V-099), Fuglsang-Petersen (V-100),
 Iben zur Frühgeschichte, Noll zu den Grenzurkunden 1609. Abrufmuster:
 `https://web.archive.org/web/2026id_/https://www.husumer-stadtgeschichte.de/files/<Datei>`,
