@@ -51,16 +51,42 @@ feature:
     lage:
       wert:
         referenzpunkt: null
-        beschreibung: an der Großstraße, nahe dem Markt
-      text: An der Großstraße, nahe dem Markt.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-      quellen: []
+        beschreibung: an der Großstraße, am Markt
+      text: 'An der Großstraße, am Markt. Panten nennt die Großstraße, Pontoppidan führt das Rathaus
+        im Quartier „den store Gade“; Laß nennt die Stelle „am Marckt“ (siehe lagebeschreibung). Beides
+        passt zusammen, wenn das Rathaus an der Ecke von Markt und Großstraße steht (Schluss des
+        Bearbeiters). Koordinaten sind nicht belegt.'
+      belegstufe: wahrscheinlich
+      begruendung: 'Zwei voneinander unabhängige Angaben zur Straße: Panten (Sekundärliteratur 2018, ohne
+        Einzelnachweis) und Pontoppidan (Bezugszeit 1757–1781). Der Bau von 1601 steht 1750 noch (Q0006
+        S. 74, siehe existenz_stichjahr); die Lage gilt daher auch im Stichjahr. Höchstens wahrscheinlich,
+        weil keine Quelle mit Bezugszeit im Stichjahr die Straße nennt (Regel 9) und Panten keinen Beleg
+        angibt.'
+      quellen:
+      - id: Q0015
+        fundstelle: S. 276 (4)
+        aussage: Rathaus, „das bis 1601 an der Großstraße entstand“; „Eine Durchfahrt gestattete den
+          direkten Weg zum nördlich gelegenen Gasthaus bzw. ab 1582 zum Schloss.“
+      - id: Q0012
+        fundstelle: S. 774 (PDF 295)
+        aussage: 'Erstes der sechs Stadtquartiere: „den store Gade med Raadhuset“ (am Bild geprüft)'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          referenzpunkt: null
+          beschreibung: an der Großstraße, nahe dem Markt
+        text: An der Großstraße, nahe dem Markt.
+        belegstufe: erfunden
+        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0015 (Panten) und Q0012 (Pontoppidan) nennen die Großstraße
     material:
       wert:
         mauerwerk: Mauersteine
@@ -183,8 +209,8 @@ feature:
         genant, gestanden“. Unter ihm führt ein Fahrweg vom Markt nach dem Schloss; es steht demnach an
         der Seite des Markts, die zum Schloss weist (Schluss des Bearbeiters). Östlich schließt ein Haus
         an: 1605 das von Gerd Stetings Erben „zu Osten beym Rath-Hauße“, 1740 das vormals herrschaftliche
-        Haus (GEB-0314). Koordinaten sind nicht belegt. Das Attribut lage (erfunden: „an der Großstraße,
-        nahe dem Markt“) ist nicht geändert und widerspricht dieser Angabe.'
+        Haus (GEB-0314). Koordinaten sind nicht belegt. Das Attribut lage nennt nach Q0015 und Q0012 die
+        Großstraße; beides passt zusammen, wenn das Rathaus an der Ecke von Markt und Großstraße steht.'
       belegstufe: gesichert
       begruendung: 'Stelle am Markt und Fahrweg nach dem Schloss sind am Bild geprüft (Q0006 S. 72, S.
         74: Auflage 1593, Bau 1601, Bestand 1750) und gelten damit für beide Stichjahr-Kandidaten. Welche

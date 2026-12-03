@@ -1,0 +1,23 @@
+statistik:
+  id: STA-0090
+  merkmal: Hausbesitzer 1543
+  wert: 609
+  einheit: personen
+  bezugsjahr: 1543
+  raum: Husum (Flecken)
+  belegstufe: wahrscheinlich
+  begruendung: Steuerregister von 1543 nach Panten. Die Zahl liegt nahe an der Hälfte der Wohnungen (STA-0088),
+    passt also zu Pantens Angabe, die andere Hälfte seien Keller und Buden (Schluss des Bearbeiters).
+    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Angabe höchstens wahrscheinlich; eine Hochrechnung
+    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0015
+    fundstelle: S. 275 (2)
+    aussage: „Ein Steuerregister von 1543 gibt 1168 Wohnungen an, die Hälfte allerdings Keller und Buden
+      ausmachend, als Hausbesitzer werden 609 Personen genannt“
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  unsicherheit: Wiedergabe aus zweiter Hand.
+  widersprueche: []
+  historie: []

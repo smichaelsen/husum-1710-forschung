@@ -1,0 +1,25 @@
+statistik:
+  id: STA-0087
+  merkmal: Hauswirte 1438
+  wert: 214
+  einheit: haushalte
+  bezugsjahr: 1438
+  raum: Husum (Flecken)
+  belegstufe: wahrscheinlich
+  begruendung: Panten nennt 214 Hauswirte nach einer Steuererhebung von 1438 und schließt daraus auf knapp
+    1000 Einwohner (Schluss des Autors, hier nicht als eigene Statistik erfasst). Sekundärliteratur ohne
+    Einzelnachweis; Panten hat die Liste selbst ediert (Familienkundliches Jahrbuch 1981, Literaturliste
+    S. 277). Über 250 Jahre vor dem Stichjahr, als Vergleichswert. Für das Stichjahr (Kandidaten 1700
+    und 1710) stützt die Angabe höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine
+    eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0015
+    fundstelle: S. 274 (2)
+    aussage: „Eine kurz darauf (1438) durchgeführte Steuererhebung weist 214 Hauswirte auf, was auf knapp
+      1000 Einwohner schließen lässt.“
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  unsicherheit: Zählung der steuerpflichtigen Hauswirte; Nichtsteuerpflichtige fehlen.
+  widersprueche: []
+  historie: []

@@ -500,3 +500,30 @@ quellen:
     exzerpt: quellen/exzerpte/Q0014.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+
+  - id: Q0015
+    typ: sekundaerliteratur
+    titel: "Albert Panten: Husum (Hüsem), in: Residenzstädte im Alten Reich (1300–1800). Ein Handbuch, Abt. I: Analytisches Verzeichnis der Residenzstädte, Teil 1: Nordosten, S. 274–277"
+    kurztitel: "Panten, Residenzstädte-Handbuch (2018)"
+    urheber: "Albert Panten; Hg. des Bandes laut Satzvermerk im PDF Harm von Seggern"
+    datierung: "2018"
+    bezugszeit: "1362-1807"
+    standort: "Ostfildern: Jan Thorbecke 2018 (Jahr laut Bibliothekskatalog DHI Paris; Satzvermerk im PDF 29.01.2019); Artikel-PDF der Akademie der Wissenschaften zu Göttingen, https://adw-goe.de/fileadmin/forschungsprojekte/residenzstaedte/dokumente/pdfs/HB1/HB1-BD1/RESIST-HB1-BD1-ART076.pdf (abgerufen 2026-12-03)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Handbuchartikel ohne Einzelnachweise; Literatur- und Quellenliste am Schluss (u. a.
+      Steuerregister 1543 im Archiv der St. Marienkirche, Repertorium 1963, S. 23).
+      Zahlen: Steuererhebung 1438 mit 214 Hauswirten (Panten schließt auf knapp 1000
+      Einwohner), Steuerregister 1543 mit 1168 Wohnungen, davon die Hälfte Keller und
+      Buden, 609 Hausbesitzer; Einwohnerzahl 5–6000 für die zweite Hälfte des 16. Jh.
+      als Schätzung des Autors, „im weiteren Verlauf der frühen Neuzeit … in dieser
+      Größenordnung“ (widerspricht Q0012 für 1767). Für das Stichjahr höchstens
+      wahrscheinlich (Regel 9); die Schätzungen sind Schlüsse des Autors, keine Zählungen.
+      Lizenz des PDFs ungeprüft: urheberrechtlich geschützt, nur intern. Abgelegt, weil
+      ein Projekt-PDF online verschwinden kann. Registriert auf Vorschlag V-086, Freigabe
+      Projektleitung 2026-12-03.
+      SHA-256 der Datei: 064923a0176f5dc871dff69754aa4e2c17c826a39c97561b4f757b9979ef455a
+    dateien: [quellen/dateien/Q0015_panten_residenzstaedte_husum_adw.pdf]
+    exzerpt: quellen/exzerpte/Q0015.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03

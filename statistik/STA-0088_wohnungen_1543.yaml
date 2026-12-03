@@ -1,0 +1,24 @@
+statistik:
+  id: STA-0088
+  merkmal: Wohnungen 1543 (einschließlich Keller und Buden)
+  wert: 1168
+  einheit: haushalte
+  bezugsjahr: 1543
+  raum: Husum (Flecken)
+  belegstufe: wahrscheinlich
+  begruendung: 'Steuerregister von 1543 nach Panten (Register im Archiv der St. Marienkirche, als Kirchenrechnung
+    1543 verzeichnet). „Wohnungen“ ist hier als Haushalte gezählt; ob jede Wohnung genau einen Haushalt
+    bildet, sagt die Quelle nicht. Vergleich: 735 Häuser 1767 (STA-0048), dort ohne Angabe zu Kellern
+    und Buden. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Angabe höchstens wahrscheinlich;
+    eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  quellen:
+  - id: Q0015
+    fundstelle: S. 275 (2)
+    aussage: „Ein Steuerregister von 1543 gibt 1168 Wohnungen an, die Hälfte allerdings Keller und Buden
+      ausmachend, als Hausbesitzer werden 609 Personen genannt“
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  unsicherheit: Wiedergabe aus zweiter Hand; Zählweise des Registers unbekannt.
+  widersprueche: []
+  historie: []

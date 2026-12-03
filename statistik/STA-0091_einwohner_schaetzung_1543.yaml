@@ -1,0 +1,41 @@
+statistik:
+  id: STA-0091
+  merkmal: Einwohner, Schätzung für die zweite Hälfte des 16. Jahrhunderts
+  wert: 5500
+  einheit: personen
+  bezugsjahr: 1543
+  raum: Husum (Flecken)
+  belegstufe: wahrscheinlich
+  begruendung: Panten schätzt „um die 5–6000“ Einwohner aus dem Register von 1543 und hält sie für die
+    zweite Hälfte des 16. Jahrhunderts für wahrscheinlich. Der Wert 5500 ist die Mitte der Spanne (Bearbeiter).
+    Es ist eine Schätzung des Autors, keine Zählung; der Multiplikator ist nicht genannt. Pantens Fortschreibung
+    auf die ganze frühe Neuzeit steht im Widerspruch zu Pontoppidan 1767 (siehe widersprueche) und wird
+    hier nicht übernommen. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Angabe höchstens wahrscheinlich;
+    eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.
+  quellen:
+  - id: Q0015
+    fundstelle: S. 275 (2)
+    aussage: „Ein Steuerregister von 1543 gibt 1168 Wohnungen an, die Hälfte allerdings Keller und Buden
+      ausmachend, als Hausbesitzer werden 609 Personen genannt“; „insgesamt dürfte die Einwohnerzahl um
+      die 5–6000 gelegen und sich im weiteren Verlauf der frühen Neuzeit mit krisenbedingten Schwankungen
+      in dieser Größenordnung befunden haben.“
+  - id: Q0015
+    fundstelle: S. 277 (6)
+    aussage: Einwohnerzahl „von ca. 5–6000, die sich für die zweite Hälfte des 16. Jh.s wahrscheinlich
+      machen lässt“
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  unsicherheit: 5000–6000 (Spanne des Autors); Schätzung ohne genannte Methode.
+  widersprueche:
+  - quelle: Q0012
+    fundstelle: S. 786 (PDF 307)
+    aussage: 1767 etwa 735 Häuser und etwa 2640 Einwohner über 12 Jahre (STA-0048, STA-0049).
+    bewertung: 'Kein Widerspruch für 1543 selbst, wohl aber zu Pantens Annahme, die Zahl sei in der frühen
+      Neuzeit in dieser Größenordnung geblieben: Auch mit Kindern unter 12 Jahren liegt 1767 deutlich
+      unter 5000 (Schluss des Bearbeiters). Entweder schrumpfte die Stadt (Panten nennt selbst Flut 1634,
+      Kriege bis 1713, Rinderpest), oder die Schätzung ist zu hoch. Für das Stichjahr nicht entscheidbar;
+      eine Zahl um 1700 fehlt (V-075, V-079).'
+    autor: {typ: ki, name: claude-opus-5-5}
+    erfasst_am: 2026-12-03
+  historie: []

@@ -7,23 +7,50 @@ statistik:
   raum: Stadt Husum
   belegstufe: wahrscheinlich
   begruendung: '„omtrent 2640 Mennesker over 12 Aar“ im Jahr 1767. Kinder unter 12 Jahren sind nicht enthalten;
-    die Gesamtzahl liegt höher. Die moderne Abschrift auf chr4.dk liest falsch 2540. Unregistrierte Hinweise:
-    1769 3384 Einwohner (Nordfriesland-Lexikon, V-074) und eine Schätzung von 5000–6000 Einwohnern für
-    das 16. Jahrhundert, angeblich bis in die frühe Neuzeit gleichbleibend (Panten, V-086); beide stehen
-    nicht im Register und sind hier nicht als Quelle verwendet (Widerspruch siehe docs/offene_fragen.md).
-    Am Bild geprüft und für ihr Bezugsjahr direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich
-    Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
-    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
-    nicht angestellt.'
+    die Gesamtzahl liegt höher. Die moderne Abschrift auf chr4.dk liest falsch 2540. Unregistrierter Hinweis:
+    1769 3384 Einwohner (Nordfriesland-Lexikon, V-074). Panten (Q0015) schätzt 5000–6000 Einwohner für
+    das 16. Jahrhundert und nimmt an, die Zahl sei in der frühen Neuzeit in dieser Größenordnung geblieben;
+    das widerspricht dieser Zählung (siehe widersprueche, STA-0091). Am Bild geprüft und für ihr Bezugsjahr
+    direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich
+    zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Angabe höchstens wahrscheinlich; eine
+    Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
   quellen:
   - id: Q0012
     fundstelle: S. 786 (PDF 307)
     aussage: „I Aaret 1767 vare her omtrent 2640 Mennesker over 12 Aar“ (am Bild geprüft)
-  autor:
-    typ: ki
-    name: claude-opus-5-5
+  autor: {typ: ki, name: claude-opus-5-5}
   pruefstatus: ungeprueft
-  erfasst_am: '2026-12-03'
+  erfasst_am: 2026-12-03
   unsicherheit: „omtrent“ (ungefähr); ohne Kinder unter 12 Jahren.
-  widersprueche: []
-  historie: []
+  widersprueche:
+  - quelle: Q0015
+    fundstelle: S. 275 (2)
+    aussage: Einwohnerzahl „um die 5–6000“ (Schätzung aus dem Steuerregister 1543), „im weiteren Verlauf
+      der frühen Neuzeit mit krisenbedingten Schwankungen in dieser Größenordnung“.
+    bewertung: 'Pontoppidan zählt für 1767, Panten schätzt für 1543 und schreibt ohne Beleg fort. Die
+      Zählung von 1767 wiegt für 1767 schwerer. Auch mit Kindern unter 12 Jahren (KI-Weltwissen: grob
+      ein Viertel bis ein Drittel der Bevölkerung) läge 1767 deutlich unter 5000. Welcher Stand im Stichjahr
+      galt, ist offen.'
+    autor: {typ: ki, name: claude-opus-5-5}
+    erfasst_am: 2026-12-03
+  historie:
+  - wert: 2640
+    belegstufe: wahrscheinlich
+    begruendung: '„omtrent 2640 Mennesker over 12 Aar“ im Jahr 1767. Kinder unter 12 Jahren sind nicht
+      enthalten; die Gesamtzahl liegt höher. Die moderne Abschrift auf chr4.dk liest falsch 2540. Unregistrierte
+      Hinweise: 1769 3384 Einwohner (Nordfriesland-Lexikon, V-074) und eine Schätzung von 5000–6000 Einwohnern
+      für das 16. Jahrhundert, angeblich bis in die frühe Neuzeit gleichbleibend (Panten, V-086); beide
+      stehen nicht im Register und sind hier nicht als Quelle verwendet (Widerspruch siehe docs/offene_fragen.md).
+      Am Bild geprüft und für ihr Bezugsjahr direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich
+      Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung
+      höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist
+      hier nicht angestellt.'
+    quellen:
+    - id: Q0012
+      fundstelle: S. 786 (PDF 307)
+      aussage: „I Aaret 1767 vare her omtrent 2640 Mennesker over 12 Aar“ (am Bild geprüft)
+    autor: {typ: ki, name: claude-opus-5-5}
+    erfasst_am: 2026-12-03
+    ersetzt_am: 2026-12-03
+    ersetzt_von: {typ: ki, name: claude-opus-5-5}
+    grund: 'Q0015 (Panten) registriert: Begründung nachgeführt, Widerspruch eingetragen; Wert unverändert'

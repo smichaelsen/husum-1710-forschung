@@ -358,8 +358,9 @@ Eingetragen von claude-opus-5-5.
       sein (V-074, unregistriert). Panten (V-086, unregistriert) schätzt dagegen für das 16.
       Jahrhundert 5000–6000 Einwohner nach dem Steuerregister von 1543 (1168 Wohnungen, die
       Hälfte Keller und Buden, 609 Hausbesitzer) und meint, die Zahl sei in der frühen
-      Neuzeit in dieser Größenordnung geblieben. Soll V-086 registriert werden, damit der
-      Widerspruch in der Statistik stehen kann? Für eine Hochrechnung auf das Stichjahr
+      Neuzeit in dieser Größenordnung geblieben. **Erledigt 2026-12-03:** V-086 ist als
+      Q0015 registriert, der Widerspruch steht bei STA-0049 und STA-0091; Zahlen 1438 und
+      1543 als STA-0087 bis STA-0091. Offen bleibt: Für eine Hochrechnung auf das Stichjahr
       fehlt eine Zahl um 1700; Kandidaten sind die Steuerrolle 1710 (V-079) und die
       Bürger-Schatzungen 1702 und 1713 (V-075).
 - [ ] **Klammerregel, neue Fälle:** STR-0001 Großstraße (1549/1651 und 1781) und STR-0017

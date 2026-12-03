@@ -3,6 +3,28 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0015 (Panten, Residenzstädte-Handbuch 2018) registriert und eingearbeitet
+
+Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 auf Vorschlag
+V-086 (Freigabe im Chat); PDF der Akademie Göttingen abgelegt (nur intern).
+
+- **Statistik:** STA-0087 Hauswirte 1438 (214), STA-0088 Wohnungen 1543 (1168), STA-0089
+  Anteil Keller und Buden 1543 (die Hälfte), STA-0090 Hausbesitzer 1543 (609), STA-0091
+  Einwohnerschätzung 16. Jh. (5–6000) mit Widerspruch zu Pontoppidan 1767.
+- **STA-0049** (Einwohner über 12 Jahre 1767): Widerspruch zu Panten eingetragen, Wert
+  unverändert.
+- **GEB-0004 Rathaus** `lage`: `erfunden` → `wahrscheinlich` (Großstraße nach Q0015 und Q0012).
+- Turmhöhe 96 m (1507) nur im Exzerpt: ohne Herleitung, für das Stichjahr ohne Bedeutung.
+
+| Belegstufe | vorher (HEAD) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 265 (8 %) | 265 (8 %) | +0 |
+| `wahrscheinlich` | 507 (15 %) | 513 (15 %) | +6 |
+| `historisch_erfunden` | 751 (22 %) | 751 (22 %) | +0 |
+| `erfunden` | 1944 (56 %) | 1943 (56 %) | -1 |
+| **gesamt** | 3467 | 3472 | +5 |
+| gewichtet | 0.24 | 0.25 | +0.00 |
+
 ## 2026-12-03 – Q0014 (Braun/Hogenberg Bd. 5, Husum, um 1582–1599) eingearbeitet
 
 Autor: claude-opus-5-5 im Auftrag der Projektleitung. Registriert am 2026-12-03 (Q0014),

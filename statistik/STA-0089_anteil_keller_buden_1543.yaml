@@ -1,0 +1,24 @@
+statistik:
+  id: STA-0089
+  merkmal: Anteil der Keller- und Budenwohnungen 1543
+  wert: 0.5
+  einheit: anteil
+  bezugsjahr: 1543
+  raum: Husum (Flecken)
+  belegstufe: wahrscheinlich
+  begruendung: „die Hälfte“ der 1168 Wohnungen sind nach Panten Keller und Buden. Einziger Hinweis auf
+    das Verhältnis von Häusern zu Keller- und Budenwohnungen; relevant für die Haustypen `bude` und für
+    die Verteilung generierter Haushalte. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Angabe
+    höchstens wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier
+    nicht angestellt.
+  quellen:
+  - id: Q0015
+    fundstelle: S. 275 (2)
+    aussage: „Ein Steuerregister von 1543 gibt 1168 Wohnungen an, die Hälfte allerdings Keller und Buden
+      ausmachend, als Hausbesitzer werden 609 Personen genannt“
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  unsicherheit: „die Hälfte“ ist gerundet; genaue Zahl nicht angegeben.
+  widersprueche: []
+  historie: []
