@@ -55,7 +55,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-043 | Ulf von Hielmcrone: Kunstführer zur Marienkirche Husum, DKV-Kunstführer Nr. 586, 2002 (ungeprüft; nicht im Bestand der Stadtbibliothek) | Kurzfassung Baugeschichte | Vorgänger-Session | offen |
 | V-044 | Ulrich Anton Christiansen: *Die Geschichte Husums im Rahmen der Geschichte Schleswig-Holsteins*, Husum: Petersen 1903 (178 S.) und 1905 (144 S.). SH-Bestand Stadtbibliothek; Gemeinfreiheit ungeprüft, Digitalisat nicht gefunden | ältere Gesamtdarstellung | Katalog Stadtbibliothek Husum 2026-11-15 | offen |
 | V-045 | Richard Haupt: *Die Bau- und Kunstdenkmäler der Provinz Schleswig-Holstein*, Bd. 1, Kiel 1887: [archive.org bub_gb_4wIVAAAAYAAJ](https://archive.org/details/bub_gb_4wIVAAAAYAAJ) (Harvard, Public Domain Mark). Kreis Husum ab S. 433, Stadt Husum S. 453 bis mind. 471 (Kirche S. 455–460); Scannummern noch zu bestimmen, OCR schlecht. Nachträge Bd. 3: [bub_gb_ewMVAAAAYAAJ](https://archive.org/details/bub_gb_ewMVAAAAYAAJ), Scan 23, 85, 88 | Ältestes Inventar: alte Kirche, Schloss, Gasthaus, Bürgerhäuser; gemeinfreier Ersatz, solange V-018 nur in der Bibliothek liegt | Internetrecherche 2026-11-16, Text am Abruf gelesen, Abbildungen ungeprüft | registriert als Q0011 (2026-11-16) |
-| V-046 | Magnus Voss: *Die Innungen und Zünfte in Husum*, 1896: [archive.org dieinnungenundz00vossgoog](https://archive.org/details/dieinnungenundz00vossgoog) (Harvard, NOT_IN_COPYRIGHT, 186 Scans; OCR fast leer, Inhalt ungeprüft) | Gewerke und Zünfte, Grundlage für Berufsstatistik und NPCs | Internetrecherche 2026-11-16 | offen (4, zusammen mit V-034) |
+| V-046 | Magnus Voss: *Die Innungen und Zünfte in Husum. Ein Beitrag zur Geschichte des Orts*, Husum: Selbstverlag 1896: [archive.org dieinnungenundz00vossgoog](https://archive.org/details/dieinnungenundz00vossgoog) (Harvard, NOT_IN_COPYRIGHT, 186 Scans, etwa 169 S. und Anlagen) | Gewerke und Zünfte, Grundlage für Berufsstatistik und NPCs. **Gesichtet 2026-12-03:** Fraktur-OCR stark verstümmelt, Seitenbilder gut lesbar. Ämter einzeln mit Beliebungen, Gesellenbräuchen und Meisterlisten, Schwerpunkt 16./17. Jh.; für das Stichjahr v. a. Apotheke, Wappenscheiben 1704/05 im Rathaus, Dachdeckung nach 1549 (Einzelheiten im Registervorschlag unten) | Internetrecherche 2026-11-16; Sichtung claude-opus-5-5 2026-12-03 | **Registereintrag vorgeschlagen** (siehe unten) |
 | V-047 | Anton Heimreich: *Nordfresische Chronik*, hg. Falck, 1819 (Bd. 1): [archive.org bub_gb_UE5AAAAAcAAJ](https://archive.org/details/bub_gb_UE5AAAAAcAAJ) (Univ. Gent, 502 Scans, kein Rechtevermerk). Beschreibung Husums Scan 209, Schlossbau Scan 401, Stadtprivileg 1603 Scan 479 (OCR-Treffer). Originaldruck 1666/68 nicht gefunden | Chronik bis in die 1660er; von Laß (Q0006) und Krafft (Q0005) vielfach zitiert | Q0006, Q0005; Internetrecherche 2026-11-16 | offen (5) |
 | V-048 | Johann Friedrich Hansen: *Vollständigere Staatsbeschreibung des Herzogthums Schleswig*, 1770, Teil 2: [MDZ bsb11248353](https://www.digitale-sammlungen.de/de/view/bsb11248353) (NoC-NC), „Von den Aemtern Husum und Schwabstedt“ ab S. 426 = Scan 62; Gesamtband bsb10457123. Vorläufer 1758: [bsb10363156](https://www.digitale-sammlungen.de/de/view/bsb10363156), Husum-Treffer Scan 93–104 (ungelesen) | Amt und Stadt um 1770, Verwaltung; Abschnitt zur Stadt noch nicht lokalisiert | Internetrecherche 2026-11-16 | offen (5) |
 | V-049 | Johannes von Schröder: *Topographie des Herzogthums Schleswig*, 2. Aufl. 1853: [archive.org bub_gb_egU3AAAAYAAJ](https://archive.org/details/bub_gb_egU3AAAAYAAJ) (Harvard). Artikel „Husum“ vorhanden, Scan nicht bestimmt | Häuser- und Einwohnerzahlen und Straßen im 19. Jh. (Bezugszeit weit nach dem Stichjahr) | Internetrecherche 2026-11-16, Artikel ungelesen | offen |
@@ -113,6 +113,80 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-101 | Jürgen Schlüter: „Die Klosterglocken vom Gasthaus zum Ritter St. Jürgen (Kloster) in Husum“, 6 S., [Wayback 20241219](https://web.archive.org/web/20241219163314/https://www.husumer-stadtgeschichte.de/files/GasthausGlocken.pdf) | Glockengießerei am Osterende, 1670–1704 von Klaus Asmussen betrieben; „Hungerglocke“ des Klosters 1686; ab 1720er Jahren Getreidelager fürs Militär auf dem Klosterdachboden | Webarchiv, 2026-12-03 (claude-opus-5-5) | offen |
 | V-102 | Bildquellen zum Rathaus nach V-041: Deckel des **Uechtritz-Bechers** der Husumer Schützengilde (1650, Marktansicht mit Rathaus); Ölbild **Jacob Hopp, Ansicht von Husum, 1756** (Nissenhaus/NordseeMuseum Husum); **Federzeichnung „Rath Hause von Süden anzusehen“ 1768**, Rigsarkivet København, Håndskriftsamling I, Jakob Langebeks samlinger VIII | Fassade des Rathauses; Hopp 1756 auch Stadtsilhouette. Verbleib des Bechers ungeprüft | V-041, 2026-12-03 (claude-opus-5-5) | offen; Digitalisate suchen |
 | V-103 | Erik Pontoppidan: *Theatrum Daniae veteris et modernae*, Bremen: Jäger 1730, Bd. 1, Husum-Text S. 294–296 und gefaltete Kupfertafel zwischen S. 294 und 295 (abgebildet in Jan Kempe, „Zur Entstehung und frühen Entwicklung Husums“, Abb. 7, [Wayback 2026](https://web.archive.org/web/2026/https://www.husumer-stadtgeschichte.de/files/Entstehung_Husums.pdf)) | **Korrektur 2026-12-03:** Die Tafel ist keine eigenständige Ansicht nach 1700, sondern eine Kombination aus Ansicht (oben, Titel „Hus[um] und Ge…“) und schematischem Grundriss (unten, Ziffern 1–3, Schloss als 2 im Quadratgraben, „HE[WER STROHM]“, Legendenkartusche). Die Ansicht folgt nach dem Durchscheinen Mejers Komposition mit hohem Spitzhelm (Zustand vor 1669), also **abgeleitet von Mejer 1651** wie die Tafeln in Q0012; als Bildquelle für das Stichjahr wertlos. **Der Text** ist dagegen brauchbar: Bezugszeit um 1730, u. a. „mit schönen steinern Häusern recht wohl bebauet“, Rathaus „prächtiges Gebäude“, Flut 1717, Verschuldung der Stadt, Donnerstagsmarkt (Einzelheiten im Registervorschlag unten) | Webarchiv, 2026-12-03; Digitalisate gesichtet 2026-12-03 (claude-opus-5-5) | **registriert als Q0021** (2026-12-03); ausgefaltetes Exemplar der Tafel weiter offen (KB København) |
+
+## Vorschlag Registereintrag zu V-046 (Voss, Innungen und Zünfte 1896) (offen)
+
+Gesichtet von claude-opus-5-5 am 2026-12-03. Nicht registriert, Entscheidung der
+Projektleitung. Seitenbilder über IIIF:
+`https://iiif.archive.org/iiif/dieinnungenundz00vossgoog$<Scan>/full/900,/0/default.jpg`
+(Scan = Druckseite + 8). Die OCR (archive.org) ist bei der Fraktur weitgehend unbrauchbar,
+nur Jahreszahlen sind oft richtig; daher ist bisher nur stichprobenartig am Bild gelesen.
+
+**Aufbau:** Vorwort (Husum, Oktober 1896; Grundlagen: Innungspapiere aus der
+Ausstellung 1894, Husumer Amtsrechnungen im Staatsarchiv Schleswig, Archive von Stadt,
+Kirche und Gasthaus; Belege in Randnoten). Einleitung S. 1–8, dann einzelne Ämter und
+Innungen (u. a. Barbiere/Apotheke, „Bodtger Ampt“, Weber, Bäcker, Schuster, Schneider,
+Schmiede, Glaser, Bildschnitzer, Glockengießer), Anlagen mit Urkunden (Niederdeutsch,
+Latein).
+
+**Am Bild gelesen, für das Stichjahr wichtig:**
+- **S. 6:** Nach den Bränden 1540 und 1549 wurden „innerhalb 4 Jahren von dem letzten
+  Brandunglück angerechnet alle Strohdächer entfernt und Ziegeldächer an ihre Stelle
+  gesetzt“; die Gebäude wurden „geräumiger, höher und prächtiger“ wieder aufgebaut.
+  Betrifft `dach`/`dachdeckung` der Häuser (Beleg vor dem Stichjahr, ohne Quellenangabe
+  an der Stelle).
+- **S. 6–7:** Die „4 Aemter“: 1. Schuster und Pantoffelmacher, 2. Schmiede (Klein- und
+  Büchsenschmiede, Schwertfeger, Messermacher, Schlosser), 3. Schneider und Überscherer,
+  4. Bäcker. Weniger bedeutend: Schlachter, Tischler und Snitger, Leinweber und Bandmacher,
+  Barbiere (Bartscherer, Chirurgi), Böttcher, Maler, Gerber, Hutmacher, Kanngeter,
+  Glocken- und Gelbgießer, Töpfer. Die Reepschläger gehörten bis 1633 zum Amt in
+  Flensburg, die Weber zum Weberamt in Lübeck. Für die Berufsstatistik und die NPCs.
+- **S. 29–30:** Apotheke. 1682 heiratet Magdalena Schmidt den Provisor Niclas Schröder,
+  dem „beide Apotheken“ übergeben werden; die ältere „Apotheke am Markt“ heißt fortan
+  „Rathsapotheke“. Schröder stirbt 1695, seine Witwe heiratet 1697 Joachim Buchart; der
+  verkauft an Dr. med. Marten Ingwersen (Jahr nicht genannt), danach Johann Elvers. Die
+  andere Apotheke heißt später „Schwanapotheke“. „Damals lagen also hinter den Häusern der
+  Groß- und Krämerstraße noch Gärten“ (zur Zeit Elvers, Jahr offen). Möglich: neues
+  Feature Ratsapotheke, Personen Buchart und Ingwersen (nicht identisch mit PER-0028
+  Broder Ingwersen).
+- **S. 93:** Erneuerung des Kirchturms 1604, „der eine Höhe von 335 Fuß bekam“ (stützt
+  GEB-0001, bisher nach Laß); Gebäude des Herzogs nach den Amtsrechnungen bis 1586:
+  Pfortenhaus, Vorwerk, Ställe, Hofschmiede, Wassermühle und Walkmühle in Osterhusum,
+  Windmühle auf dem Norderkamp („jetzigen Ochsenmarktskamp“), Wasserkunst und Kunstmühle
+  im Narrenthal.
+- **S. 103–104:** Bunte Fensterscheiben waren „früher in fast allen Häusern“ (Schenksitte
+  bei Neubauten, „Fensterbier“). Im Rathaus (Stand 1896) sieben Wappenscheiben:
+  Bürgermeister Peter Ipsen, Bürgermeister Friedrich Oswatt, Ratsherr Jochim Jovers
+  (1705), „E Lucia Bockelmann (1704)“, Ratsverwandte Hans Jensen und Thomas Zimmermann
+  (1679), Ratsherr und Goldschmied Andreas Petersen. Im Gasthaus zum Ritter St. Jürgen
+  Scheiben der „Spiesemeister“ 1646–1672 und 1675–1704. Betrifft GEB-0004
+  (`fassade_details`) und Personen (PER-0025 Jouers, PER-0021 Zimmermann, PER-0033
+  Petersen); ob die Scheiben 1710 schon im Rathaus saßen, sagt Voss nicht.
+
+**Bewertung:** Heimatkundliche Darstellung mit vielen wörtlichen Urkundenzitaten, aber
+Belegen nur in Randnoten; Datierungen ohne Fundstelle sind zu prüfen. Bezugszeit
+überwiegend vor dem Stichjahr (16./17. Jh.), einzelne Angaben bis 1896. Für das
+Stichjahr höchstens `wahrscheinlich` (Regel 9), mit Gegenbelegen (z. B. Q0012 für 1767)
+als Klammer nutzbar. Gemeinfrei.
+
+```yaml
+  - id: Q00??                      # Vergabe durch die Projektleitung
+    typ: sekundaerliteratur
+    titel: "Magnus Voss: Die Innungen und Zünfte in Husum. Ein Beitrag zur Geschichte des Orts"
+    kurztitel: "Voss, Innungen und Zünfte (1896)"
+    urheber: "Magnus Voss"
+    datierung: "1896"
+    bezugszeit: "1372-1896"
+    standort: "Husum: Selbstverlag des Verfassers 1896. Digitalisat archive.org (Exemplar Harvard University, Google-Scan), https://archive.org/details/dieinnungenundz00vossgoog; Seitenbilder IIIF https://iiif.archive.org/iiif/dieinnungenundz00vossgoog$<Scan>/full/900,/0/default.jpg (Scan = Seite + 8)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Heimatkundliche Darstellung nach Innungsladen, Husumer Amtsrechnungen (Staatsarchiv
+      Schleswig) und den Archiven von Stadt, Kirche und Gasthaus; Belege nur in Randnoten.
+      Schwerpunkt 16. und 17. Jahrhundert; für das Stichjahr höchstens wahrscheinlich
+      (Regel 9). OCR der Fraktur unbrauchbar, nur am Seitenbild lesen. Gemeinfrei.
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: null
+```
 
 ## Vorschlag Registereintrag zu V-103 (Theatrum Daniae 1730) (erledigt)
 
