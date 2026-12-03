@@ -56,11 +56,11 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-044 | Ulrich Anton Christiansen: *Die Geschichte Husums im Rahmen der Geschichte Schleswig-Holsteins*, Husum: Petersen 1903 (178 S.) und 1905 (144 S.). SH-Bestand Stadtbibliothek; Gemeinfreiheit ungeprüft, Digitalisat nicht gefunden | ältere Gesamtdarstellung | Katalog Stadtbibliothek Husum 2026-11-15 | offen |
 | V-045 | Richard Haupt: *Die Bau- und Kunstdenkmäler der Provinz Schleswig-Holstein*, Bd. 1, Kiel 1887: [archive.org bub_gb_4wIVAAAAYAAJ](https://archive.org/details/bub_gb_4wIVAAAAYAAJ) (Harvard, Public Domain Mark). Kreis Husum ab S. 433, Stadt Husum S. 453 bis mind. 471 (Kirche S. 455–460); Scannummern noch zu bestimmen, OCR schlecht. Nachträge Bd. 3: [bub_gb_ewMVAAAAYAAJ](https://archive.org/details/bub_gb_ewMVAAAAYAAJ), Scan 23, 85, 88 | Ältestes Inventar: alte Kirche, Schloss, Gasthaus, Bürgerhäuser; gemeinfreier Ersatz, solange V-018 nur in der Bibliothek liegt | Internetrecherche 2026-11-16, Text am Abruf gelesen, Abbildungen ungeprüft | registriert als Q0011 (2026-11-16) |
 | V-046 | Magnus Voss: *Die Innungen und Zünfte in Husum. Ein Beitrag zur Geschichte des Orts*, Husum: Selbstverlag 1896: [archive.org dieinnungenundz00vossgoog](https://archive.org/details/dieinnungenundz00vossgoog) (Harvard, NOT_IN_COPYRIGHT, 186 Scans, etwa 169 S. und Anlagen) | Gewerke und Zünfte, Grundlage für Berufsstatistik und NPCs. **Gesichtet 2026-12-03:** Fraktur-OCR stark verstümmelt, Seitenbilder gut lesbar. Ämter einzeln mit Beliebungen, Gesellenbräuchen und Meisterlisten, Schwerpunkt 16./17. Jh.; für das Stichjahr v. a. Apotheke, Wappenscheiben 1704/05 im Rathaus, Dachdeckung nach 1549 (Einzelheiten im Registervorschlag unten) | Internetrecherche 2026-11-16; Sichtung claude-opus-5-5 2026-12-03 | **registriert als Q0022** (2026-12-03) |
-| V-047 | Anton Heimreich: *Nordfresische Chronik*, hg. Falck, 1819 (Bd. 1): [archive.org bub_gb_UE5AAAAAcAAJ](https://archive.org/details/bub_gb_UE5AAAAAcAAJ) (Univ. Gent, 502 Scans, kein Rechtevermerk). Beschreibung Husums Scan 209, Schlossbau Scan 401, Stadtprivileg 1603 Scan 479 (OCR-Treffer). Originaldruck 1666/68 nicht gefunden | Chronik bis in die 1660er; von Laß (Q0006) und Krafft (Q0005) vielfach zitiert | Q0006, Q0005; Internetrecherche 2026-11-16 | offen (5) |
-| V-048 | Johann Friedrich Hansen: *Vollständigere Staatsbeschreibung des Herzogthums Schleswig*, 1770, Teil 2: [MDZ bsb11248353](https://www.digitale-sammlungen.de/de/view/bsb11248353) (NoC-NC), „Von den Aemtern Husum und Schwabstedt“ ab S. 426 = Scan 62; Gesamtband bsb10457123. Vorläufer 1758: [bsb10363156](https://www.digitale-sammlungen.de/de/view/bsb10363156), Husum-Treffer Scan 93–104 (ungelesen) | Amt und Stadt um 1770, Verwaltung; Abschnitt zur Stadt noch nicht lokalisiert | Internetrecherche 2026-11-16 | offen (5) |
-| V-049 | Johannes von Schröder: *Topographie des Herzogthums Schleswig*, 2. Aufl. 1853: [archive.org bub_gb_egU3AAAAYAAJ](https://archive.org/details/bub_gb_egU3AAAAYAAJ) (Harvard). Artikel „Husum“ vorhanden, Scan nicht bestimmt | Häuser- und Einwohnerzahlen und Straßen im 19. Jh. (Bezugszeit weit nach dem Stichjahr) | Internetrecherche 2026-11-16, Artikel ungelesen | offen |
-| V-050 | H. N. A. Jensen: *Versuch einer kirchlichen Statistik des Herzogthums Schleswig*, 1840: [archive.org versucheinerkir01jensgoog](https://archive.org/details/versucheinerkir01jensgoog) (NOT_IN_COPYRIGHT) | Kirchen, Kapellen, Pastorate; Husum-Abschnitt nicht lokalisiert | Internetrecherche 2026-11-16, Inhalt ungeprüft | offen |
-| V-051 | J. A. Petersen: *Wanderungen durch das Herzogthum Schleswig, Holstein und Lauenburg. 3. Nordfriesland*, 1839: [archive.org bub_gb_X9ZCAAAAcAAJ](https://archive.org/details/bub_gb_X9ZCAAAAcAAJ) (BSB, Public Domain Mark) | Stadtbeschreibung 1839, weit nach dem Stichjahr | Internetrecherche 2026-11-16, Inhalt ungeprüft | offen |
+| V-047 | Anton Heimreich: *Nordfresische Chronik*, hg. Falck, 1819 (Bd. 1): [archive.org bub_gb_UE5AAAAAcAAJ](https://archive.org/details/bub_gb_UE5AAAAAcAAJ) (Univ. Gent, 502 Scans, kein Rechtevermerk). Beschreibung Husums Scan 209, Schlossbau Scan 401, Stadtprivileg 1603 Scan 479 (OCR-Treffer). Originaldruck 1666/68 nicht gefunden | Chronik bis in die 1660er; von Laß (Q0006) und Krafft (Q0005) vielfach zitiert | Q0006, Q0005; Internetrecherche 2026-11-16 | offen (5); gesichtet 2026-12-03 nur per Volltext: Bezugszeit bis 1660er, für 1710 nachrangig |
+| V-048 | Johann Friedrich Hansen: *Vollständigere Staatsbeschreibung des Herzogthums Schleswig*, 1770, Teil 2: [MDZ bsb11248353](https://www.digitale-sammlungen.de/de/view/bsb11248353) (NoC-NC), „Von den Aemtern Husum und Schwabstedt“ ab S. 426 = Scan 62; Gesamtband bsb10457123. Vorläufer 1758: [bsb10363156](https://www.digitale-sammlungen.de/de/view/bsb10363156), Husum-Treffer Scan 93–104 (ungelesen) | Amt und Stadt um 1770, Verwaltung; Abschnitt zur Stadt noch nicht lokalisiert | Internetrecherche 2026-11-16 | gesichtet 2026-12-03 (Gesamtband bsb10457123 Scan 384–389 = S. 346–351, Stadt Husum; bsb11248353 Scan 62–69, Amt Husum): Stadtteil nach eigener Angabe aus Laß und Krafft abgeleitet, keine Häuser- oder Einwohnerzahl; neu nur Vogtei Rödemis 1702 zum Amt Husum (S. 431 f.). Registrierung nicht nötig |
+| V-049 | Johannes von Schröder: *Topographie des Herzogthums Schleswig*, 2. Aufl. 1853: [archive.org bub_gb_egU3AAAAYAAJ](https://archive.org/details/bub_gb_egU3AAAAYAAJ) (Harvard). Artikel „Husum“ vorhanden, Scan nicht bestimmt | Häuser- und Einwohnerzahlen und Straßen im 19. Jh. (Bezugszeit weit nach dem Stichjahr) | Internetrecherche 2026-11-16, Artikel ungelesen | gesichtet 2026-12-03: Artikel „Husum“ S. 229–230 (OCR): 3982 Einwohner, 740 Häuser, Brandkassenwert 1848, 75 Pflüge. Registervorschlag unten |
+| V-050 | H. N. A. Jensen: *Versuch einer kirchlichen Statistik des Herzogthums Schleswig*, 1840: [archive.org versucheinerkir01jensgoog](https://archive.org/details/versucheinerkir01jensgoog) (NOT_IN_COPYRIGHT) | Kirchen, Kapellen, Pastorate; Husum-Abschnitt nicht lokalisiert | Internetrecherche 2026-11-16, Inhalt ungeprüft | gesichtet 2026-12-03: Propstei Husum S. 573–590 (OCR), u. a. Predigerlisten, Einwohner 1769/1803/1835/1840. **Registervorschlag unten** |
+| V-051 | J. A. Petersen: *Wanderungen durch das Herzogthum Schleswig, Holstein und Lauenburg. 3. Nordfriesland*, 1839: [archive.org bub_gb_X9ZCAAAAcAAJ](https://archive.org/details/bub_gb_X9ZCAAAAcAAJ) (BSB, Public Domain Mark) | Stadtbeschreibung 1839, weit nach dem Stichjahr | Internetrecherche 2026-11-16, Inhalt ungeprüft | gesichtet 2026-12-03: Husum S. 237–253 (OCR), u. a. „Kanzelleigut Rödemishof“, Strohdächer 1839. **Registervorschlag unten** |
 | V-052 | „Praefectura Husumensis Lunderbergh Nordstrand et Nordhoesgerde … authore Iohannes Meier … 1649“, Blaeu 1659; in [Commons, Category:Old maps of Husum](https://commons.wikimedia.org/wiki/Category:Old_maps_of_Husum) (Univ. Sevilla, CC BY 2.0, 4275 × 3113 px) | Nachstich der Amtskarte aus V-002, nur zum Vergleich | Internetrecherche 2026-11-16 (Metadaten, Bild nicht geöffnet) | offen, nachrangig |
 | V-053 | Johann Friedrich Camerer: *Vermischte historisch-politische Nachrichten in Briefen*, 1762: [MDZ bsb10456989](https://www.digitale-sammlungen.de/de/view/bsb10456989) (NoC-NC), Husum-Treffer Scan 447–534 | gering: Husum nur beiläufig | Internetrecherche 2026-11-16 | offen, nachrangig |
 | V-054 | *Zeitschrift der Gesellschaft für Schleswig-Holsteinische Geschichte*, einzelne Bände bei archive.org (z. B. [Bd. 48](https://archive.org/details/zeitschriftderge48geseuoft)) | Aufsätze zur Stadtgeschichte möglich; nicht nach Husum durchsucht | Internetrecherche 2026-11-16 | offen |
@@ -77,7 +77,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-065 | Schriften des Stadtsekretärs Augustus Giese (u. a. „Vindiciæ eines freyen Marckts-Ganges“ 1689, „Der Weh-schreyende Stein“ 1685/87, „Brodt-Rolle“); vgl. V-026 | Stadtverfassung, Markt im späten 17. Jh. | Q0005, Q0006 | offen |
 | V-066 | Petrus Richardi: „Antiquitates Nordstrandicas“ (Handschrift); Diarium Jacob Sax; „Kern-Chronic“ (zu 1713, 1714, 1721); Lackmann, Schleswig-Holsteinische Historie | weitere von Laß und Krafft benutzte Chroniken | Q0005, Q0006, Q0007 | offen, nachrangig |
 | V-067 | Vernon, Reisen, S. 342 (von Haupt zitiert; Autor, Titel und Jahr ungeprüft) | Zustand des Schlossgartens 1702 („im Verfall“), nahe am Stichjahr | Q0011 S. 463–464 | offen |
-| V-068 | Beccau, *Versuch einer urkundlichen Darstellung der Geschichte Husums*, 1854 (von Haupt zitiert, u. a. S. 31 zur Befestigung) | Stadtgeschichte aus Urkunden; bei archive.org 2026-11-16 nicht gefunden | Q0011 S. 454 | offen |
+| V-068 | Beccau, *Versuch einer urkundlichen Darstellung der Geschichte Husums*, 1854 (von Haupt zitiert, u. a. S. 31 zur Befestigung) | Stadtgeschichte aus Urkunden; bei archive.org 2026-11-16 nicht gefunden | Q0011 S. 454 | offen, nachrangig: reicht laut Titel nur „bis zur Erteilung des Stadtrechtes“ (1603); Digitalisat 2026-12-03 nicht gefunden. Siehe V-107 |
 | V-069 | Trap, *Statistisk-topographisk Beskrivelse af Hertugdømmet Slesvig* (von Haupt als Vorlage von Holzstichen genannt, z. B. Fig. 693) | Ansichten von Häusern der Großen Straße, Mitte 19. Jh. | Q0011 S. 469 | offen |
 | V-070 | Erik Pontoppidan (Hg. Hans de Hofman): *Den Danske Atlas*, Tomus VII, Kiøbenhavn: Godiche 1781; Kap. XIX „Om Husum og Svabsted Amter“, Stadt Husum ab S. 774, mit zwei Kupfertafeln „HUSUM“ (Grundplan mit Legende 1–19; Ansicht mit 1 Kirken, 2 Klosteret, 3 Slottet, 4 Latinsk Skole). **Digitalisat gefunden 2026-12-02:** Faksimile Rosenkilde og Bagger 1972 (Tomus VII, 2. Bind) als PDF bei [Slægtsforskernes Bibliotek 908194](https://slaegtsbibliotek.dk/2025/908194.pdf) (486 S., 21 MB, OCR; Husum PDF-S. 290–325, Tafeln PDF-S. 292–293; laut Bibliothek bei geschützten Werken nur persönlicher Gebrauch). Zusätzlich moderne Abschrift mit Tafelbildern auf [chr4.dk](https://chr4.dk/den-danske-atlas) (Del 7, dda98.pdf; privat, nicht als Quelle). Exemplare im Kartenkatalog der KB Kopenhagen (KBK 8-775) | Stadt um 1767: etwa 735 Häuser, „alle opførte af Grundmuur“; etwa 2640 Einwohner über 12 Jahre (1767; die Abschrift chr4.dk liest falsch 2540); Geburten, Tote, Trauungen 1757–1767; Zahl der Kaufleute, Krämer, Brauer und Handwerker je Amt (1767); sechs Stadtquartiere mit Straßen; Rathaus 1601 mit Durchfahrt Markt–Schloss; Lateinschule (Bau um 1531) in der Ansicht markiert. **Tafeln vermutlich nach Mejer 1651 (Q0001/Q0009) gestochen** (gleiche Flurnamen, Ansicht mit der 1669 abgehauenen Spitze); Bildvergleich 2026-12-03: freie Neuzeichnungen nach Mejer, kein unabhängiger Beleg (Exzerpt Q0012) | Q0011 S. 453; Recherche 2026-12-02 (claude-opus-5-5) | registriert als Q0012 (2026-12-03) |
 | V-071 | *Allgemeine Deutsche Biographie*, Bd. 17, Leipzig 1883, S. 13–14: „Kraft, Johann Melchior“ (Autor Carstens). Online: [Wikisource](https://de.wikisource.org/wiki/ADB:Kraft,_Johann_Melchior) | Geburtstag Kraffts (11. Juni 1673; im Druck Q0005 unsicher lesbar), Lebenslauf; Sekundärquelle | Recherche 2026-12-02 (claude-opus-5-5) | offen |
@@ -116,6 +116,94 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-104 | Akten des Kreisarchivs Nordfriesland zum Militär in Husum: Verhöre „in Sachen Militärschlägerei“ 1707, „Exzesse einquartierter Truppen“ 1714, Schreiben von Bürgermeister und Rat an den Gottorfer Hof 1706 (Rittmeister Hartewig), Einquartierungsrolle 1762; Signaturen nicht angegeben | Einquartierung in Bürgerhäusern nahe 1710 (welche Häuser, wie viele Soldaten), Namen von Soldaten und Quartiergebern | Q0024 S. 1, 4–5 (2026-12-03, claude-opus-5-5) | offen; für einen Kreisarchiv-Besuch, Signaturen am Findbuch suchen |
 | V-105 | Günter Knüppel: *Das Heerwesen des Fürstentums Schleswig-Holstein-Gottorf 1600–1715*, Neumünster 1972 (nach Q0017; Verlag und Reihe ungeprüft) | Grundlage von Q0017 und Q0023: Maße, Lage und Bauakten der Baracken in Husum, Rödemis und Friedrichstadt; klärt, welcher Baracke die Maße 50–60 × 10 m und 148 × 34 Fuß gehören | Q0017, Q0023 (2026-12-03, claude-opus-5-5) | offen; nicht im Katalog der Stadtbibliothek Husum (Suche „Heerwesen“, 2026-12-03), Fernleihe prüfen |
 | V-106 | *300 Jahre Garnisonsstadt Husum. 50 Jahre Bundeswehrstandort*, Festschrift, Hg. Heino Hünken, Zusammenstellung Henning Sehnert, Druck Zentraldruckerei Wahn [2006] (PDF-Metadaten März 2006), 74 S.; PDF: [static.yooco.de garnisonsstadt_husum.pdf](https://static.yooco.de/s2/images/website/2514523/image/garnisonsstadt_husum.pdf) (abgerufen 2026-12-03). Enthält Jürgen Dietrich, „Husums frühe Militärgeschichte“ (S. 4), **Sehnert, „Husum wird Garnison“ (S. 5) = Druckfassung von Q0017**, **Schumacher, „Krach im Quartier“ (S. 6) = Druckfassung von Q0024**, Sörensen, „Drei Dörfer zu Husum“ (S. 9, Eingemeindung von Rödemis 1938) | Klärt Erscheinungsort von Q0017 und Q0024. Dietrich S. 4: 1704 „in Friedrichstadt, Husum und Rödemis je eine ‚Baraque‘ genannte feste Kasernenanlage“; „Das Husumer Kasernengebäude war zwei Stockwerke hoch und enthielt 20 Stuben, in denen 200 Mann untergebracht werden konnten“ (Widerspruch zu Q0017: 20 Stuben = Pracherstraße, 200 Mann = Langenharmstraße); Schanze am Ostermontag „12. April“ 1700 geschleift (Laß: 11. April) | Websuche nach dem Rödemishof, 2026-12-03 (claude-opus-5-5) | offen; Kopie nur im Scratchpad |
+| V-107 | C. U. Beccau: „Geschichte der Stadtverfassung von Husum“, in: Michelsen (Hg.), *Archiv für Staats- und Kirchengeschichte der Herzogthümer Schleswig, Holstein und Lauenburg*, Bd. 4, S. 1–59 (am Bild gelesen in V-050, S. 574, Fußnote) | Stadtverfassung, Rat und Ämter bis ins 18. Jh.; anders als V-068 nicht auf die Zeit vor 1603 beschränkt (ungeprüft) | V-050 (Jensen 1840) S. 574, Fußnote | offen; Digitalisat des Archivs suchen (MDZ, Google Books) |
+| V-108 | Fritz Jürgensen West: „De kgl. Amtmænd i Hertugdømmet Slesvig 1660–1864“, *Personalhistorisk Tidsskrift* 1921, S. 1–26, [tidsskrift.dk 80007](https://tidsskrift.dk/personalhistorisk_tidsskrift/article/view/80007) (PDF frei) | Nur königliche Amtmänner: Husum 1684–89 und ab 1713. Für 1710 (gottorfisch) **keine** Angabe. Belegt aber: Amt Schwabstedt 1701 aufgelöst, Vogtei Rödemis zum Amt Husum (Hansen V-048: 1702); Sehested ab 4.3.1713 Amtmann, darf „Am. Bassewitz“ als Vertreter einsetzen | Internetrecherche 2026-12-03 zur Frage Amtmann 1710 | offen; nachrangig, für 1710 nicht ergiebig |
+
+## Vorschlag Registereinträge zu V-050 (Jensen 1840) und V-051 (Petersen 1839)
+
+Gesichtet von claude-opus-5-5 am 2026-12-03. Gelesen per OCR (archive.org), die unten
+zitierten Stellen **am Seitenbild geprüft** (Bildnummern `page/n<N>` bei archive.org).
+Beide sind gemeinfrei und dauerhaft online; Dateien müssen nicht abgelegt werden.
+
+**V-050 Jensen 1840**, Abschnitt Propstei Husum, S. 573–590. Achtung: Im Digitalisat sind die
+Seiten verschränkt (Husum- und Tondern-Seiten wechseln), daher Bildnummer mit angeben.
+- S. 574 (n597), am Bild: Gemeinde Husum 1840: 3838 Seelen, 1835: 3882, 1803: 3658,
+  1769: 3342; 1797: 843 Familien. Fußnote: Beccau, „Geschichte der Stadtverfassung von
+  Husum“ (→ V-107). Für STA: 1769 und 1803 sind amtliche Zählungen, 1769 erstmals ein
+  belegter Wert in der Nähe von Pontoppidans 1767 (STA-0049; widerspricht 3384 bei V-074).
+- S. 584 (n607), am Bild: Rechelius „Von 1705 an konnte er wegen Schwäche des Gedächtnisses
+  und des Gesichtes nicht mehr die Kanzel betreten; sein Vicarius war bis 1711 Zacharias
+  Hasselmann, der Diac. zu Oldenburg wurde. 1712 dankte er ab“. **Für 1710 neu:** Den
+  Hauptgottesdienst hielt nicht Rechelius (PER-0001), sondern ein Vikar, Hasselmann, der als
+  Person noch fehlt. Krafft: 1698 Compastor Süderstapel, 1706 Sandesneben, 1709 vom
+  Landesherrn zum Archidiakon berufen „da wegen der Archidiaconatwahl in Husum
+  Streitigkeiten waren“.
+- S. 585–587 (OCR): Archidiakone und Diakone (Giese 1691–1709, Krafft ab 1709; Richardi
+  1686/87–1706, von Strassen ab 1706); deckt sich mit Krafft (Q0005).
+- S. 575 (n608), am Bild: Stadtgeschichte bis 1609 (Neustadt 1526 eingegliedert,
+  Feldgemeinschaft mit Nord- und Osterhusum 1609 aufgehoben).
+- S. 577 (n610), am Bild: Kapelle zum Heiligen Kreuz = Siechenhaus östlich vor Husum (nach Laß
+  S. 44).
+- S. 588 (OCR): Schloss „mit Thürmen versehen, die aber 1752 bei einer Hauptreparatur
+  abgebrochen wurden“ (stützt die Türme 1710, schon in GEB-0002 über Haupt/Thurah).
+- S. 594 (n617), am Bild: Gut Arlewatt besaß „in Husum 3 Häuser“.
+- S. 581 f. (OCR, Seite am Bild noch prüfen): Pastorat „ein altes jedoch ziemlich geräumiges Haus mitten in der
+  Stadt, in der Nähe der Kirche“ mit zwei durch einen Stall getrennten Gärten;
+  Compastorat (früher Archidiakonat) mit großem Garten. Bezugszeit 1840.
+
+**V-051 Petersen 1839**, Husum S. 237–253.
+- S. 252 (n253), am Bild: Rödemis „enthält eine ziemlich große Anzahl kleiner und schlechter
+  Häuser, wovon wohl keines ohne Gemüsegarten. Nur einzelne ansehnliche Landstellen sind in
+  und bei demselben, worunter das Kanzelleigut Rödemishof.“ Beantwortet teilweise die
+  Rückfrage zum Rödemishof (offene_fragen Abschnitt 11): Den Namen gab es 1839 als
+  Kanzleigut in Rödemis; mit der Baracke hat das nichts zu tun.
+- S. 248 (OCR, Bild n249 noch prüfen): in den Hauptstraßen „auch reichlich viele sehr
+  unansehnliche und schlechte Häuser, worunter selbst mit Stroh gedeckte“. Bezugszeit 1839;
+  zur Frage Reet/Stroh (E-037) nur ein spätes Indiz, dass weiche Dächer in der Stadt
+  vorkamen.
+- S. 237–241 (OCR): Ereignisse 1699–1718 (Schanze 1699 durch schwedisches Bataillon, Graben
+  26 Fuß; 1712 noch 22 größere Schiffe; Einquartierung 1713 mit Quartiergebern). Weitgehend
+  aus Laß, kein unabhängiger Beleg.
+
+**V-049 Schröder 1853**, Artikel „Husum“ S. 229–230 (OCR): 3982 Einwohner, 740 Häuser,
+Brandkassenwert 1848, 75 Pflüge. Nur als späte Vergleichszahl; Registrierung nachrangig.
+
+**Bewertung:** Beide sind Kompilationen nach Krafft und Laß, liefern aber zwei Dinge, die die
+bisherigen Quellen nicht haben: amtliche Einwohnerzahlen 1769/1803 (Jensen) und den
+Vikar Hasselmann 1705–1711 (Jensen; Quelle vermutlich Kirchenakten oder Krafft, ungeprüft).
+Bezugszeit nach dem Stichjahr, für 1710 höchstens `wahrscheinlich` (Regel 9).
+
+```yaml
+  - id: Q00??                      # Vergabe durch die Projektleitung
+    typ: sekundaerliteratur
+    titel: "H. N. A. Jensen: Versuch einer kirchlichen Statistik des Herzogthums Schleswig, Bd. 1, Flensburg: Kastrup 1840, Propstei Husum S. 573–590"
+    kurztitel: "Jensen, Kirchliche Statistik (1840)"
+    urheber: "Hans Nicolai Andreas Jensen"
+    datierung: "1840"
+    bezugszeit: "1527-1840"
+    standort: "Digitalisat archive.org versucheinerkir01jensgoog (Google-Scan, Seiten teils verschränkt), https://archive.org/details/versucheinerkir01jensgoog"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kirchliche Landesbeschreibung mit Predigerlisten und Einwohnerzahlen; stützt sich für
+      Husum auf Krafft 1723 und Laß. Eigenständig: Zählungen 1769, 1803, 1835, 1840; Vikar
+      Hasselmann 1705–1711. Gemeinfrei.
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: null
+  - id: Q00??
+    typ: text
+    titel: "J. A. Petersen: Wanderungen durch das Herzogthum Schleswig, Holstein und Lauenburg, Abt. 3: Nordfriesland, Rendsburg 1839, Husum S. 237–253"
+    kurztitel: "Petersen, Wanderungen (1839)"
+    urheber: "J. A. Petersen"
+    datierung: "1839"
+    bezugszeit: "1839"
+    standort: "Digitalisat archive.org bub_gb_X9ZCAAAAcAAJ (Google-Scan, Exemplar BSB), https://archive.org/details/bub_gb_X9ZCAAAAcAAJ"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Reisebeschreibung; Geschichte nach Laß, eigene Beobachtungen von 1839 (Strohdächer,
+      Rödemis mit dem Kanzleigut Rödemishof, Schloss nach dem Rückbau 1752). Gemeinfrei.
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: null
+```
 
 ## Vorschlag Registereintrag zu V-046 (Voss, Innungen und Zünfte 1896) (erledigt)
 
@@ -463,7 +551,7 @@ Q0013, weil anderer Blickpunkt und andere Zeichnung. Vorschlag: unverändert abl
 
 ## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
 
-Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-107**.
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-109**.
 
 **Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) ~~PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen~~ entfällt (Entscheidung 2026-12-02, siehe unten); (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
 
@@ -515,6 +603,19 @@ Seite ab Buchstabe K, Kempe (V-103, 29 S.), Sörensen (V-099), Fuglsang-Petersen
 Iben zur Frühgeschichte, Noll zu den Grenzurkunden 1609. Abrufmuster:
 `https://web.archive.org/web/2026id_/https://www.husumer-stadtgeschichte.de/files/<Datei>`,
 nur nacheinander (sonst HTTP 429).
+
+**Stand 2026-12-03, gedruckte Landesbeschreibungen (claude-opus-5-5):** Schritt 6 teilweise:
+V-047 bis V-051 und V-068 gesichtet. Ergiebig sind Jensen 1840 (V-050) und Petersen 1839
+(V-051), Registervorschläge oben: Einwohner 1769/1803, Vikar Hasselmann 1705–1711 statt
+Rechelius, Kanzleigut Rödemishof, Strohdächer 1839. Hansen 1770 (V-048) ist aus Laß
+abgeschrieben, Beccau 1854 (V-068) reicht nur bis 1603. Neu: V-107 (Beccau,
+Stadtverfassung, Michelsens Archiv Bd. 4, S. 1–59; Digitalisat suchen) und V-108 (Liste der
+königlichen Amtmänner; für den Amtmann 1710 nicht ergiebig, weil Husum 1689–1713 gottorfisch
+war). Der Amtmann 1710 bleibt offen; Kandidaten wären eine Liste der gottorfischen
+Amtleute oder die Schlossakten 1689–1712 (V-081). Abrufmuster archive.org: Volltext
+`/download/<id>/<id>_djvu.txt`, Suche im Buch `https://<server>/fulltext/inside.php?item_id=<id>&doc=<id>&path=<dir>&q=<Wort>`
+(server/dir aus `/metadata/<id>`), Seitenbild `/download/<id>/page/n<N>_w1100.jpg`; die
+Trefferseite der Suche ist nicht immer gleich `n<N>`, Seitenzahl am Bild prüfen.
 
 ### Nächste Schritte, nach Nutzen geordnet
 

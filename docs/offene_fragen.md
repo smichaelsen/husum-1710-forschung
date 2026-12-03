@@ -104,6 +104,12 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
   der Projektleitung bei der Stadtbibliothek Husum.
 
+- **Gedruckte Landesbeschreibungen 1770–1853 (2026-12-03):** Zu Nr. 5: Jensen 1840 (V-050)
+  nennt amtliche Einwohnerzahlen 1769: 3342 und 1803: 3658, dazu 1797: 843 Familien (am Bild).
+  Schröder 1853 (V-049): 740 Häuser, also kaum mehr als 1767 (735). Zu Personen: Rechelius
+  predigte ab 1705 nicht mehr; Vikar war bis 1711 **Zacharias Hasselmann** (Jensen S. 584, am
+  Bild), im Stichjahr also der tatsächliche Prediger an St. Marien neben Krafft und von
+  Strassen. Registervorschläge in `docs/quellen_vorschlaege.md`.
 - **Webarchiv husumer-stadtgeschichte.de (2026-12-03):** Funde zu Nr. 1, 2 und 7 sowie zu
   Abschnitt 4 (V-041, V-042, V-091 bis V-103). Zwei belegte Unterschiede 1700/1710, sobald
   registriert: **Baracken** für 200 Soldaten ab 1704 (fertig 1705/06) und Pracherstraße
@@ -489,4 +495,7 @@ Eingetragen von claude-opus-5-5.
       damit wohl ein anderer Ort als die Kaserne; das passt zur Herleitung des Namens vom
       Kanzleigut. Offen: Lage und Geschichte des Kanzleiguts; Lage der Baracke auf einer Karte
       vor 1850 (z. B. Jansen 1849, V-097; Karte 1692, V-082).
+      **Nachtrag 2026-12-03 (claude-opus-5-5):** Petersen 1839 (V-051, S. 252, am Bild) nennt
+      in Rödemis „das Kanzelleigut Rödemishof“ unter den ansehnlichen Landstellen. Der Name ist
+      damit 1839 als Kanzleigut belegt (sobald registriert) und hängt nicht an der Kaserne.
 
