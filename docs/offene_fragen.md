@@ -77,6 +77,15 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   Exzerpt) und kein unabhängiger Beleg für Stadtgrundriss oder Silhouette; verwendbar sind
   nur die Legendenzuordnungen (Markt, Rathaus, Lohmühle, Lateinschule; Bezugszeit 1781).
   Für Nr. 5 (Einwohner, Berufe) außerdem Momsen 1969 (V-072) am Samstag holen.
+- **Nr. 5, Stand 2026-12-03:** Laß nennt für 1690–1720 keine Häuser- oder Einwohnerzahl
+  (Volltextsuche Q0006–Q0008). Das Mandat zur Haustaxierung vom 14.11.1710 ist am Bild
+  bestätigt (Q0007 S. 24). Die städtischen Schatzungs- und Bürgerbücher um 1700 liegen im
+  **Kreisarchiv Nordfriesland in Husum**: Bürger-Schatzung 1696, 1702, 1713; Bürgerbuch
+  1691–1713; Häuserliste mit Besitzern und Berufen 1733; Kopfsteuer-Register 1717
+  (Abschrift); Sootbücher (V-075 bis V-078). Vorschlag: Archivbesuch der Projektleitung,
+  zuerst das Hauptbuch der Wohnplätze 1733 (D2-1294) und die Schatzungen 1702 (D2-1303) und
+  1713 (D2-1189), Aufnahmen fotografieren. Momsen 1969 vorher lesen: Er dürfte diese
+  Bestände kennen.
 - Bibliotheksliteratur zu Nr. 4, 7 und zu Hafen, Schule und Kloster: V-018, V-020,
   V-021 und V-025 bis V-044; Merkliste „Husum um 1700 – Quellenrecherche“ im Konto
   der Projektleitung bei der Stadtbibliothek Husum.
