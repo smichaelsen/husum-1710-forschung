@@ -64,29 +64,67 @@ person:
           von: '1708'
         - original: Bürgermeister
           bis: '1728'
+        - original: Kirchgeschworener (Glockengeld)
+          von: '1708'
       text: In Laß' Ratsliste unter den Ratsverwandten von 1704, 1707, 1708 (Jahr nicht sicher zuzuordnen);
-        1708 Kirchenvorsteher; 1716 Ratsverwandter; 1727/28 als Bürgermeister gestorben.
+        1708 Kirchenvorsteher; 1716 Ratsverwandter; 1727/28 als Bürgermeister gestorben. 1708 Kirchgeschworener
+        (Glockengeld-Liste bei Laß, am Bild geprüft). Die Gleichsetzung beruht auf dem Namen; 1708 ist
+        er auch Kirchenvorsteher.
       belegstufe: wahrscheinlich
       begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
       quellen:
-      - id: Q0007
+      - &id001
+        id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: '18. Juni 1708: Kirchenvorsteher als Unterzeichner des Bücherschrank-Vertrags: Raetie
           Richters, Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
-      - id: Q0006
+      - &id002
+        id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Johannes Jansen unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
-      - id: Q0007
+      - &id003
+        id: Q0007
         fundstelle: S. 63–64 (Scan 71–72)
         aussage: '1716–17: Ratsverwandter Joh. Jansen (nur OCR).'
-      - id: Q0007
+      - &id004
+        id: Q0007
         fundstelle: S. 97–98 (Scan 105–106)
         aussage: '1727–28: Bürgermeister Johan Jansen † (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Kirchgeschworener des Jahres 1708 in der Glockengeld-Liste: „Johannes Janſen“ (am Bild
+          geprüft)'
+        bezugszeit: '1708'
+      autor: &id005 {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          original: Rat (Ratsverwandter)
+          berufsgruppe: Rat
+          von: null
+          bis: null
+          weitere:
+          - original: Kirchenvorsteher
+            von: '1708'
+          - original: Bürgermeister
+            bis: '1728'
+        text: In Laß' Ratsliste unter den Ratsverwandten von 1704, 1707, 1708 (Jahr nicht sicher zuzuordnen);
+          1708 Kirchenvorsteher; 1716 Ratsverwandter; 1727/28 als Bürgermeister gestorben.
+        belegstufe: wahrscheinlich
+        begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+        quellen:
+        - *id001
+        - *id002
+        - *id003
+        - *id004
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: *id005
+        grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
+          offene_fragen §9)
     stand:
       wert: Bürger
       text: 'Stand: Bürger.'
@@ -115,7 +153,7 @@ person:
         des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
         trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
         wird aber auch nichts behauptet.'
-      quellen: &id001
+      quellen: &id006
       - id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: '18. Juni 1708: Kirchenvorsteher als Unterzeichner des Bücherschrank-Vertrags: Raetie
@@ -143,7 +181,7 @@ person:
           Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener
           Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für
           das Jahr, es wird aber auch nichts behauptet.'
-        quellen: *id001
+        quellen: *id006
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
         ersetzt_am: 2026-12-03

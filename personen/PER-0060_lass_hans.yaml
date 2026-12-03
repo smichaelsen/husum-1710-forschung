@@ -54,21 +54,49 @@ person:
         berufsgruppe: Kirchenvorsteher
         von: '1708'
         bis: null
+        weitere:
+        - original: Kirchgeschworener (Glockengeld)
+          von: '1709'
       text: 1708 Mitunterzeichner des Vertrags über den Bücherschrank unter dem Turm der Kirche. Eine
         Verwandtschaft mit dem Chronisten J. Laß ist nicht belegt; 1723 ist ein Peter Laß Deputierter
-        (Q0005, nur OCR).
+        (Q0005, nur OCR). 1709 Kirchgeschworener (Glockengeld-Liste bei Laß, am Bild geprüft).
       belegstufe: wahrscheinlich
       begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
       quellen:
-      - id: Q0007
+      - &id001
+        id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
           Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - &id003
+        id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Kirchgeschworener des Jahres 1709 in der Glockengeld-Liste: „Hans Laſſ (q)“ (am Bild
+          geprüft)'
+        bezugszeit: '1709'
+      autor: &id002 {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          original: Kirchenvorsteher
+          berufsgruppe: Kirchenvorsteher
+          von: '1708'
+          bis: null
+        text: 1708 Mitunterzeichner des Vertrags über den Bücherschrank unter dem Turm der Kirche. Eine
+          Verwandtschaft mit dem Chronisten J. Laß ist nicht belegt; 1723 ist ein Peter Laß Deputierter
+          (Q0005, nur OCR).
+        belegstufe: wahrscheinlich
+        begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: *id002
+        grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
+          offene_fragen §9)
     stand:
       wert: Bürger
       text: 'Stand: Bürger.'
@@ -86,21 +114,39 @@ person:
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: null
-      text: '1700: offen; nur 1708 genannt. 1710: offen; zwei Jahre zuvor genannt, für 1710 kein Beleg.'
-      belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
-        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
-        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
-        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
-        für das Jahr, es wird aber auch nichts behauptet.'
+      wert: true
+      text: '1700: offen; nur 1708 und 1709 genannt. 1710: vermutlich ja; 1708 Kirchenvorsteher, 1709
+        Kirchgeschworener.'
+      belegstufe: wahrscheinlich
+      begruendung: '1708 und 1709 in Kirchenämtern belegt (1709 am Bild); ein Wegzug oder Tod bis 1710
+        ist nicht berichtet. Kein Beleg aus 1710 selbst, daher wahrscheinlich. Wert und Belegstufe gelten
+        für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: null (offen), Belegstufe
+        erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich.'
       quellen:
-      - id: Q0007
+      - &id004
+        id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
           Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - *id003
+      autor: *id002
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: '1700: offen; nur 1708 genannt. 1710: offen; zwei Jahre zuvor genannt, für 1710 kein Beleg.'
+        belegstufe: erfunden
+        begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03:
+          1710). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe
+          erfunden. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.
+          Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen
+          Beleg für das Jahr, es wird aber auch nichts behauptet.'
+        quellen:
+        - *id004
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: *id002
+        grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
+          offene_fragen §9)

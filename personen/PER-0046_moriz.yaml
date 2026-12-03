@@ -58,23 +58,51 @@ person:
         berufsgruppe: Bürgerschaft (Deputierter oder Bürger)
         von: null
         bis: null
+        weitere:
+        - original: Kirchgeschworener (Glockengeld)
+          von: '1712'
       text: Einer der Kläger im Streit um die Predigerpräsentation gegen Bürgermeister und Rat (Urteil
         vom 11. März 1710). Die Quelle bezeichnet die Kläger zusammen als „respective Deputirten und Bürgere“;
-        wer von ihnen Deputierter und wer nur Bürger war, sagt sie nicht.
+        wer von ihnen Deputierter und wer nur Bürger war, sagt sie nicht. 1712 Kirchgeschworener (Glockengeld-Liste
+        bei Laß, am Bild geprüft).
       belegstufe: gesichert
       begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
       quellen:
-      - id: Q0007
+      - &id001
+        id: Q0007
         fundstelle: S. 22–23 (Scan 30–31)
         aussage: 'Urteil des Obergerichts, Gottorf 11. März 1710: Kläger Johann Feddersen „für sich und
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0006
+        fundstelle: S. 169 (Scan 171)
+        aussage: 'Kirchgeschworener des Jahres 1712 in der Glockengeld-Liste: „Christian Moriz“ (am Bild
+          geprüft)'
+        bezugszeit: '1712'
+      autor: &id002 {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          original: respective Deputirten und Bürgere
+          berufsgruppe: Bürgerschaft (Deputierter oder Bürger)
+          von: null
+          bis: null
+        text: Einer der Kläger im Streit um die Predigerpräsentation gegen Bürgermeister und Rat (Urteil
+          vom 11. März 1710). Die Quelle bezeichnet die Kläger zusammen als „respective Deputirten und
+          Bürgere“; wer von ihnen Deputierter und wer nur Bürger war, sagt sie nicht.
+        belegstufe: gesichert
+        begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: *id002
+        grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
+          offene_fragen §9)
     stand:
       wert: Bürger
       text: 'Stand: Bürger.'
@@ -104,7 +132,7 @@ person:
         sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
         dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch
         nichts behauptet.'
-      quellen: &id001
+      quellen: &id003
       - id: Q0007
         fundstelle: S. 22–23 (Scan 30–31)
         aussage: 'Urteil des Obergerichts, Gottorf 11. März 1710: Kläger Johann Feddersen „für sich und
@@ -125,7 +153,7 @@ person:
           sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
           dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber
           auch nichts behauptet.'
-        quellen: *id001
+        quellen: *id003
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
         ersetzt_am: 2026-12-03

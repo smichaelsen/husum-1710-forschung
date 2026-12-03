@@ -419,21 +419,28 @@ Eingetragen von claude-opus-5-5.
 
 Eingetragen von claude-opus-5-5.
 
-- [ ] **Amtmann 1710, Hinweis:** Laß vermerkt zu 1709, die „Frau Land-Räthin von Wohnsfleth“
+- [x] **Amtmann 1710, Hinweis:** Laß vermerkt zu 1709, die „Frau Land-Räthin von Wohnsfleth“
       sei mit allen Glocken beläutet worden (Q0006 S. 168, Fußnote q, am Bild). Die Familie
       des Landrats von Wohnsfleth war also um 1709 in Husum. Das stützt Wohnsfleth als
       Amtmann um 1710 (GEB-0002 `amtmann`, PER-0070), belegt es aber nicht. Soll das als
       Indiz eingetragen werden (Stufe höchstens `historisch_erfunden`)?
-- [ ] **Kirchgeschworene 1707–1713** (Q0006 S. 168–169, am Bild): Michael Peterſen (1707),
+      **Erledigt 2026-12-03:** GEB-0002 `amtmann` Wohnsfleth (`historisch_erfunden`, Reventlow als
+      Alternative); PER-0070 `anwesend_stichjahr` true (`historisch_erfunden`).
+- [x] **Kirchgeschworene 1707–1713** (Q0006 S. 168–169, am Bild): Michael Peterſen (1707),
       Johannes Janſen (1708), Hans Laſſ (1709), Chriſt. Albrecht Woldſen (1710), Hinrich
       Büſcher (1711), Christian Moriz (1712), Lubbe Hattieſen (1713). Mögliche
       Zusammenführungen: PER-0061, PER-0039, PER-0060, PER-0042, PER-0046, PER-0062 (dort
       „Lubbe Matthiesen“; Druck hier „Hattieſen“). Hinrich Büscher fehlt als Person. Für
       `anwesend_stichjahr` 1710 wären mehrere davon `wahrscheinlich` statt offen. Bitte
       bestätigen, dass die Einarbeitung gewünscht ist.
-- [ ] **Einwohnerzahl 1710 (Hochrechnung):** Es gibt keine Zählung um 1710. Eine
+      **Erledigt 2026-12-03:** eingearbeitet; PER-0060 und neu PER-0078 (Büscher) 1710 `wahrscheinlich`
+      anwesend. PER-0062 heißt am Bild in Q0007 S. 48 „Lubbe Hatthieſen“ (OCR „Matthiesen“ war
+      falsch); normiert „Hattiesen, Lubbe“, Datei umbenannt. Die Projektleitung hielt „Matthiesen“
+      für plausibler: bitte bestätigen oder die Normierung ändern.
+- [x] **Einwohnerzahl 1710 (Hochrechnung):** Es gibt keine Zählung um 1710. Eine
       Hochrechnung aus den Bestattungen (Untergrenze der Todesfälle; Zählweise 1706
       geändert) und Pontoppidans Zahlen für 1757/1767 bräuchte zwei unbelegte Annahmen
       (Anteil der Bestattungen ohne Geläut, Sterberate). Sie wäre `historisch_erfunden` mit
       großer Spanne. Vorschlag: erst nach Momsen (V-072) und den Schatzungen 1702/1713
       (V-075) anstellen.
+      **Entschieden 2026-12-03:** zurückgestellt bis Momsen und Schatzungen vorliegen.

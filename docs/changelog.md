@@ -3,6 +3,29 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Kirchgeschworene 1706–1713 und Amtmann 1710
+
+Autor: claude-opus-5-5, Entscheidungen der Projektleitung im Chat (offene_fragen §9).
+
+- **GEB-0002 `amtmann`:** Wohnsfleth für 1710 angesetzt (`wahrscheinlich` → `historisch_erfunden`,
+  Indiz: Beisetzung seiner Frau in Husum 1709, Q0006 Fußnote q); Reventlow als Alternative.
+  **PER-0070** `anwesend_stichjahr` null → true (`historisch_erfunden`).
+- **Kirchgeschworene** aus Q0006 S. 168–169 (am Bild) bei PER-0059 (1706), PER-0061 (1707),
+  PER-0039 (1708), PER-0060 (1709), PER-0042 (1710), PER-0046 (1712), PER-0062 (1713) im
+  `beruf` ergänzt. PER-0060 anwesend 1710 null → true (`wahrscheinlich`).
+- **Neu PER-0078** Hinrich Büscher (Kirchgeschworener 1711), anwesend 1710 `wahrscheinlich`.
+- **PER-0062** Lubbe „Hatthieſen“ statt OCR „Matthiesen“ (Q0007 S. 48 am Bild); Datei
+  umbenannt in `PER-0062_hattiesen_lubbe.yaml`; `name` und `beruf` `gesichert`.
+
+| Belegstufe | vorher (bf8dad3) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 279 (8 %) | 282 (8 %) | +3 |
+| `wahrscheinlich` | 543 (15 %) | 545 (16 %) | +2 |
+| `historisch_erfunden` | 968 (28 %) | 970 (28 %) | +2 |
+| `erfunden` | 1714 (49 %) | 1713 (49 %) | -1 |
+| **gesamt** | 3504 | 3510 | +6 |
+| gewichtet | 0.27 | 0.27 | +0.00 |
+
 ## 2026-12-03 – Statistik für Stichjahr 1710
 
 Autor: claude-opus-5-5. E-036 von der Projektleitung bestätigt.

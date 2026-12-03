@@ -54,20 +54,48 @@ person:
         berufsgruppe: Kirchenvorsteher
         von: '1708'
         bis: null
+        weitere:
+        - original: Kirchgeschworener (Glockengeld)
+          von: '1707'
       text: 1708 Mitunterzeichner des Vertrags über den Bücherschrank unter dem Turm der Kirche. Im Exzerpt
-        mit dem Zusatz „(Kurator)“; wessen Kurator, ist nicht angegeben.
+        mit dem Zusatz „(Kurator)“; wessen Kurator, ist nicht angegeben. 1707 Kirchgeschworener (Glockengeld-Liste
+        bei Laß, am Bild geprüft). Die Gleichsetzung mit dem Kurator von 1708 beruht auf dem Namen und
+        der Nähe der Jahre.
       belegstufe: wahrscheinlich
       begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
       quellen:
-      - id: Q0007
+      - &id001
+        id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
           Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170)
+        aussage: 'Kirchgeschworener des Jahres 1707 in der Glockengeld-Liste: „Michael Peterſen“ (am Bild
+          geprüft)'
+        bezugszeit: '1707'
+      autor: &id002 {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          original: Kurator
+          berufsgruppe: Kirchenvorsteher
+          von: '1708'
+          bis: null
+        text: 1708 Mitunterzeichner des Vertrags über den Bücherschrank unter dem Turm der Kirche. Im
+          Exzerpt mit dem Zusatz „(Kurator)“; wessen Kurator, ist nicht angegeben.
+        belegstufe: wahrscheinlich
+        begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: *id002
+        grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
+          offene_fragen §9)
     stand:
       wert: Bürger
       text: 'Stand: Bürger.'

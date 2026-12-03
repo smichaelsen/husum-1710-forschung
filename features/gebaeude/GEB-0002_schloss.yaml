@@ -613,7 +613,7 @@ feature:
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     amtmann:
       wert:
-        name: null
+        name: Der Land-Rath von Wohnsfleth
         kandidaten:
         - Graf Friedr. Reventlow
         - Der Land-Rath von Wohnsfleth
@@ -624,35 +624,46 @@ feature:
         in die Amtszeit Reventlows oder Wohnsfleths; die Grenze zwischen beiden nennt Laß nicht. Bassewitz
         ist erst ab 1711 Amtmann (urkundlich im April 1712: „Henning Friedrich von Bassewiz auf Dalwitz“).
         Die Lücke besteht für beide Stichjahr-Kandidaten; die Annahme in CLAUDE.md, Bassewitz residiere
-        1710 als Amtmann im Schloss, ist durch Q0005–Q0008 nicht gedeckt.'
-      belegstufe: wahrscheinlich
-      begruendung: 'Liste in Q0008 S. 53–54 am Bild geprüft (1711; die OCR liest 1741). Der Name bleibt
-        null, weil die Quelle zwei Amtmänner ohne Jahresgrenze nennt (Regel 6: keine Jahreszahl ohne Grundlage;
-        Regel 8: nicht auflösen). Die beiden Kandidaten sind nur wahrscheinlich, weil die Liste für 1684
-        bis 1711 lückenhaft ist und an anderer Stelle der Quelle Q0007 widerspricht. An anderer Quelle
-        zu klären.'
+        1710 als Amtmann im Schloss, ist durch Q0005–Q0008 nicht gedeckt. Für 1710 ist Wohnsfleth angesetzt:
+        Laß vermerkt zu 1709, die „Frau Land-Räthin von Wohnsfleth“ sei in Husum mit allen Glocken beläutet
+        worden; der Haushalt des Landrats war also um 1709 in Husum.'
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Laß’ Amtmännerliste (Q0008, am Bild) nennt Wohnsfleth als Nachfolger Reventlows
+        und Vorgänger Bannier (1711), ohne Jahre. Die Beisetzung seiner Frau in Husum 1709 (Q0006 Fußnote
+        q, am Bild) spricht dafür, dass er um 1709/10 im Amt und in Husum war, belegt es aber nicht (sie
+        kann auch auf Familiengrab oder Wohnsitz ohne Amt beruhen). Daher historisch_erfunden (Entscheidung
+        Projektleitung 2026-12-03). Reventlow steht als Alternative.'
       quellen:
-      - id: Q0008
+      - &id003
+        id: Q0008
         fundstelle: S. 53–54, Fußnote a (Scan 63–64)
         aussage: 'Amtmänner: nach 1684 „Graf Friedr. Reventlow“; „Der Land-Rath von Wohnsfleth“ (ohne
           Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“ „von
           1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722; Nicolas Baron von Gersdorff
           1722 bis 1735 (am Bild geprüft)'
-      - id: Q0008
+      - &id004
+        id: Q0008
         fundstelle: S. 285–286 (Scan 313–314)
         aussage: Schreiben vom 4. April 1712 an den „Amtmann zu Husum … Henning Friedrich von Bassewiz
           auf Dalwitz“ (am Bild geprüft)
-      - id: Q0005
+      - &id005
+        id: Q0005
         fundstelle: S. 206 (Scan 242)
         aussage: '1712: „damahligen Herrn Amtmann und Stadt-Præsidenten, nunmehrigen Hn. geheimten Raht
           von Bassewitz“ (am Bild geprüft)'
-      - id: Q0007
+      - &id006
+        id: Q0007
         fundstelle: S. 35 (Scan 43)
         aussage: '21. Juli 1712: Amtmann von Bassewitz erhält den „Characteur als Praesident in Husum“
           (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0006
+        fundstelle: S. 168 (Scan 170), Fußnote q
+        aussage: „In diesem Jahre [1709] ist die verstorbene Frau Land-Räthin von Wohnsfleth mit allen
+          Glocken 8 Pulßweise beläutet worden“ (am Bild geprüft)
+        bezugszeit: '1709'
+      autor: &id007 {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 64–65 (Scan 72–73)
@@ -666,7 +677,52 @@ feature:
           dass die Liste in Q0008 nicht verlässlich datiert.'
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
-      historie: []
+      historie:
+      - wert:
+          name: null
+          kandidaten:
+          - Graf Friedr. Reventlow
+          - Der Land-Rath von Wohnsfleth
+        text: 'Wer 1700 und 1710 Amtmann zu Husum war, ist offen. Laß’ Liste nennt nach dem Tod der Herzogin
+          Maria Elisabeth (1684) „Graf Friedr. Reventlow“, dann ohne Jahre „Der Land-Rath von Wohnsfleth“,
+          dann „Der [G]eneral-Major Bannier“, „1711. jedoch nur ein halb Jahr“, „von Bassewitz“ „von 1711
+          bis 1713“ und „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722. Danach fallen 1700 und
+          1710 in die Amtszeit Reventlows oder Wohnsfleths; die Grenze zwischen beiden nennt Laß nicht.
+          Bassewitz ist erst ab 1711 Amtmann (urkundlich im April 1712: „Henning Friedrich von Bassewiz
+          auf Dalwitz“). Die Lücke besteht für beide Stichjahr-Kandidaten; die Annahme in CLAUDE.md, Bassewitz
+          residiere 1710 als Amtmann im Schloss, ist durch Q0005–Q0008 nicht gedeckt.'
+        belegstufe: wahrscheinlich
+        begruendung: 'Liste in Q0008 S. 53–54 am Bild geprüft (1711; die OCR liest 1741). Der Name bleibt
+          null, weil die Quelle zwei Amtmänner ohne Jahresgrenze nennt (Regel 6: keine Jahreszahl ohne
+          Grundlage; Regel 8: nicht auflösen). Die beiden Kandidaten sind nur wahrscheinlich, weil die
+          Liste für 1684 bis 1711 lückenhaft ist und an anderer Stelle der Quelle Q0007 widerspricht.
+          An anderer Quelle zu klären.'
+        quellen:
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: *id007
+        grund: Indiz Beisetzung Frau von Wohnsfleth 1709 (Entscheidung Projektleitung 2026-12-03)
+      alternativen:
+      - wert:
+          name: Graf Friedr. Reventlow
+        text: Reventlow (Amtmann ab 1684) ist 1710 noch im Amt.
+        belegstufe: historisch_erfunden
+        begruendung: Laß nennt für Reventlow kein Ende; möglich, aber durch die Beisetzung der Frau von
+          Wohnsfleth 1709 weniger wahrscheinlich.
+        quellen:
+        - id: Q0008
+          fundstelle: S. 53–54, Fußnote a (Scan 63–64)
+          aussage: 'Amtmänner: nach 1684 „Graf Friedr. Reventlow“; „Der Land-Rath von Wohnsfleth“ (ohne
+            Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“ „von
+            1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722; Nicolas Baron von
+            Gersdorff 1722 bis 1735 (am Bild geprüft)'
+        autor: *id007
+        erfasst_am: 2026-12-03
     dachdeckung:
       wert:
         material: Schiefer
