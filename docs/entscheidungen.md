@@ -577,6 +577,11 @@ Offen bleibt, ob Laß mit diesem Fuß rechnete. Die Regel oben ist entsprechend 
 **entschieden** durch die Projektleitung am 2026-12-03 (im Chat). Weitere Umrechnungen
 sind davon derzeit nicht betroffen.
 
+**Nachtrag 2026-12-03 (claude-opus-5-5, Q0023/Q0024):** neue Attribute `bauausfuehrung`
+(GEB-0319, GEB-0320: Vergabe und Unternehmer eines Baus) und `hofanlage` (GEB-0324:
+Einfriedung, Eingang, Nebengebäude, Wasser eines Hofes). Abmessungen mit Spanne als
+`laenge_m_von`/`laenge_m_bis` im Wert von `abmessungen`.
+
 ## E-032 – BRU-0001 (Aubrücke) und WAS-0005 (Stadtschleuse) zusammengelegt
 
 Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die

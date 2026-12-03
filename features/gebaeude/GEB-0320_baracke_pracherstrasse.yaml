@@ -13,8 +13,9 @@ feature:
       belegstufe: wahrscheinlich
       begruendung: Bau nach der Bauverfügung vom 31. Mai 1704 und Sehnerts Zusammenfassung von Knüppel
         (1972). Sekundärliteratur ohne Einzelnachweise, daher höchstens wahrscheinlich. Ein Abbruch vor
-        1710 ist nicht berichtet; 1707 und 1714 Konflikte mit Einquartierten (Schumacher, V-093, unregistriert).
-        Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
+        1710 ist nicht berichtet; 1707 und 1714 Konflikte mit Einquartierten (Q0024 S. 1). Seit E-036
+        (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
+        Hielmcrone (Q0023) bestätigt eine Baracke in der Pracherstraße „kurz nach 1700“.
       quellen:
       - id: Q0017
         fundstelle: S. 3
@@ -25,6 +26,12 @@ feature:
         fundstelle: S. 4
         aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
           wurde 1707 fertig.“
+      - &id003
+        id: Q0023
+        fundstelle: S. 1
+        aussage: „Schon kurz nach 1700 wurden hier die ersten Unterkünfte für die Truppen des Herzogs
+          von Schleswig-Holstein-Gottorf errichtet. Sie standen damals in der sogenannten Pracherstraße,
+          der heutigen Nordbahnhofstraße.“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
@@ -81,9 +88,10 @@ feature:
         in der Westerende zum Porrenkoog (STR-0017); dass es dieselbe Straße ist, ist ein Schluss des
         Bearbeiters. Koordinaten nicht belegt.
       belegstufe: wahrscheinlich
-      begruendung: Lage nach Q0017 mit heutigem Straßennamen; keine Karte.
+      begruendung: Lage nach Q0017 und Q0023 übereinstimmend mit heutigem Straßennamen; keine Karte.
       quellen:
       - *id002
+      - *id003
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
@@ -105,13 +113,73 @@ feature:
       historie: []
     abmessungen:
       wert:
-        laenge_fuss: null
-        breite_fuss: null
-      text: Hielmcrone nennt für die Baracke in der Pracherstraße 148 × 34 Fuß (V-091, nicht im Register);
-        bis zur Registrierung null.
+        laenge_fuss: 148
+        breite_fuss: 34
+        laenge_m: 43.8
+        breite_m: 10.1
+      text: 148 Fuß lang und 34 Fuß breit (Hielmcrone), mit dem Husumer Fuß (0,29573 m) etwa 43,8 × 10,1
+        m. Das passt zu Sehnerts Vermutung, die Husumer Baracken seien „etwas kleiner“ als die Friedrichstädter
+        (50–60 × 10 m) gewesen.
+      belegstufe: wahrscheinlich
+      begruendung: 'Maße nach Q0023, Sekundärliteratur ohne Einzelnachweis („Quellenmaterial im Landesarchiv“).
+        Hielmcrone nennt nur eine Husumer Baracke und verortet sie in der Pracherstraße; ob die Maße zu
+        dieser oder zur Baracke in der Langenharmstraße (GEB-0319) gehören, ist nicht sicher (siehe widersprueche).
+        Umrechnung in Meter nach Q0019; dass Hielmcrones Fuß der Husumer Fuß ist, ist angenommen (E-031:
+        höchstens wahrscheinlich).'
+      quellen:
+      - id: Q0023
+        fundstelle: S. 2
+        aussage: '„Die Baracke in Husum war ebenfalls 148 Fuß lang und 34 Fuß breit.“ (Vorher: Rödemisser
+          Baracke „etwa 50 bis 60 Meter lang und 10 Meter breit“.)'
+      - id: Q0019
+        fundstelle: S. 9, Abb. 48
+        aussage: „Der angegebene Maßstab in Fuß wurde mit dem Maß für ein Husumer Fuß = 0,29573 m umgerechnet.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche:
+      - quelle: Q0017
+        fundstelle: S. 3
+        aussage: 'Q0017 nennt zwei Husumer Baracken: die „große neue Baracke“ für 200 Ledige in der Langenharmstraße
+          (ab 1704) und die Baracke in der Pracherstraße mit 20 Stuben (fertig 1707).'
+        bewertung: 'Hielmcrones Maße gelten „der Baracke in Husum“, die er nur in der Pracherstraße kennt.
+          Gewählt: Pracherstraße. Möglich ist, dass sie zur größeren Baracke in der Langenharmstraße gehören;
+          20 Stuben à 4,75 m (Friedrichstädter Maß, Q0017 S. 2) passen in zwei Reihen oder zwei Geschossen
+          in 43,8 × 10,1 m.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+      historie:
+      - wert:
+          laenge_fuss: null
+          breite_fuss: null
+        text: Hielmcrone nennt für die Baracke in der Pracherstraße 148 × 34 Fuß (V-091, nicht im Register);
+          bis zur Registrierung null.
+        belegstufe: erfunden
+        begruendung: Keine Zahl ohne registrierte Quelle (Regel 1 und 6).
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Maße aus Q0023 (zuvor null, weil V-091 nicht registriert war)
+    bauausfuehrung:
+      wert:
+        unternehmer: null
+      text: Wer die Baracke baute, ist offen. Hielmcrone vermutet Pelli für „die Baracken“; Pellis Angebot
+        für die erste Husumer Baracke wurde 1704 verworfen (Q0024).
       belegstufe: erfunden
-      begruendung: Keine Zahl ohne registrierte Quelle (Regel 1 und 6).
-      quellen: []
+      begruendung: 'Keine Angabe ohne Grundlage (Regel 6): Die Quellen widersprechen sich, und keine bezieht
+        sich ausdrücklich auf diese zweite Baracke.'
+      quellen:
+      - id: Q0023
+        fundstelle: S. 2
+        aussage: „Gebaut wurden die Baracken wahrscheinlich von dem damals recht bedeutenden Bauunternehmer
+          Pelli.“
+      - id: Q0024
+        fundstelle: S. 4
+        aussage: 'Angebot Domenico Pellis, „die Husumer Baracke“ mit Soldaten und gebrauchten Baumaterialien
+          für 15 000 Reichstaler zu errichten, verworfen: „Weilln aber der Preyß zu hoch gefunden wirdt,
+          … als gehet unsere unterthänigste Meynung dahin, solche baraquen auf Rechnung erbauen zu laßen“.'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03

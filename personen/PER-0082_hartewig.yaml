@@ -1,0 +1,87 @@
+person:
+  id: PER-0082
+  art: belegt
+  attribute:
+    name:
+      wert: Hartewig
+      text: 'Schreibung im zitierten Ratsschreiben: „H. Rittmeister Hartewig“; ein Vorname ist nicht genannt.'
+      belegstufe: wahrscheinlich
+      begruendung: Wörtliches Aktenzitat, aber nur über Sekundärliteratur ohne Signatur (Q0024).
+      quellen:
+      - &id001
+        id: Q0024
+        fundstelle: S. 4–5
+        aussage: '1706, Schreiben von Bürgermeister und Rat an den Gottorfer Hof: „dem H. Rittmeister
+          Hartewig, alß der anitzo alß chef commandieret“; Bitte, „an den H. Rittmeister Hartewig als
+          Chef der Cavallerie gnädigst zu rescribieren“. (Zitat aus Akten des Kreisarchivs, ohne Signatur.)'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Hartewig (Rittmeister)
+      text: 'Normierte Namensform: Hartewig (Rittmeister).'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle; die Normierung folgt der Quellenschreibung und ist eine Setzung des
+        Bearbeiters.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in Q0024; kein Wert ohne Grundlage (Regeln 2 und 6).
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Rittmeister, Chef der Cavallerie
+        berufsgruppe: Militär (Offizier)
+        von: '1706'
+        bis: '1706'
+      text: Rittmeister, 1706 als Chef der in Husum liegenden Kavallerie kommandierend.
+      belegstufe: wahrscheinlich
+      begruendung: Nach dem in Q0024 zitierten Ratsschreiben von 1706; Sekundärliteratur.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    stand:
+      wert: landesherrlicher Beamter (Offizier)
+      text: 'Stand: Offizier der Gottorfer Truppen.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Rang abgeleitet; Bezeichnung wie bei PER-0071.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: null
+      text: '1710: offen. 1706 in Husum als Chef der Kavallerie belegt.'
+      belegstufe: erfunden
+      begruendung: Kein Beleg für 1710; Wert null (offen).
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

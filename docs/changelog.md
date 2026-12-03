@@ -3,6 +3,32 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0023 Hielmcrone, Baracken; Q0024 Schumacher, Krach im Quartier
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-091 und V-093 mit Freigabe der
+Projektleitung; PDFs aus dem Webarchiv abgelegt (nur intern).
+
+- **Exzerpte** `quellen/exzerpte/Q0023.md`, `Q0024.md`.
+- **GEB-0320** Baracke Pracherstraße: `abmessungen` null → 148 × 34 Fuß ≈ 43,8 × 10,1 m
+  (`erfunden` → `wahrscheinlich`, Widerspruch: Zuordnung zu GEB-0319 möglich); Q0023 bei
+  `existenz_stichjahr` und `lage`; `bauausfuehrung` neu (offen).
+- **GEB-0319** Baracke Langenharmstraße: Widersprüche zum Bezug (Sommer 1706 statt Ende
+  1705) und zur Zahl der Baracken; `bauausfuehrung` neu (Pellis Angebot 1704 verworfen,
+  Bau „auf Rechnung“).
+- **Neu GEB-0324** Baracke in Rödemis (1710 ja, 1700 nein; 50–60 × 10 m, zweigeschossig,
+  steinern; Hofanlage `historisch_erfunden`, weil undatiert). Ohne Geometrie.
+- **Neu PER-0082** Rittmeister Hartewig, 1706 Chef der Kavallerie (anwesend 1710 offen).
+- Quellenhinweise **V-104** (Militärakten im Kreisarchiv) und **V-105** (Knüppel 1972);
+  Rückfragen in `docs/offene_fragen.md` §11; Attributnamen als Nachtrag zu E-031.
+
+| Belegstufe | vorher (3202096) | nachher | Δ |
+|---|---|---|---|
+| `wahrscheinlich` | 575 | 587 | +12 |
+| `historisch_erfunden` | 1258 | 1259 | +1 |
+| `erfunden` | 1717 | 1719 | +2 |
+| **gesamt** | 3832 | 3847 | +15 |
+| gewichtet | 0.28 | 0.28 | +0.00 |
+
 ## 2026-12-03 – Q0022: Meisterlisten gesucht, Meisterzahlen 1797
 
 Autor: claude-opus-5-5.

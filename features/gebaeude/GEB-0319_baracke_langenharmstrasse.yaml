@@ -14,8 +14,8 @@ feature:
       belegstufe: wahrscheinlich
       begruendung: Bau nach der Bauverfügung vom 31. Mai 1704 und Sehnerts Zusammenfassung von Knüppel
         (1972). Sekundärliteratur ohne Einzelnachweise, daher höchstens wahrscheinlich. Ein Abbruch vor
-        1710 ist nicht berichtet; 1707 und 1714 Konflikte mit Einquartierten (Schumacher, V-093, unregistriert).
-        Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
+        1710 ist nicht berichtet; 1707 und 1714 Konflikte mit Einquartierten (Q0024 S. 1). Seit E-036
+        (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
       quellen:
       - id: Q0017
         fundstelle: S. 4
@@ -27,10 +27,32 @@ feature:
         aussage: '„Zwei Baracken wurden gebaut: Eine ‚große neue Baracke‘ für 200 Ledige in der heutigen
           Langenharmstraße ab 1704 und später eine Baracke in der Pracherstraße (heute Nordbahnhofstraße)
           mit 20 Stuben (vermutlich 60 Verheiratete bzw. 120 Ledige).“'
+      - id: Q0024
+        fundstelle: S. 4
+        aussage: „Bereits im Sommer 1706 war es schließlich so weit, daß die ersten Soldaten ihr Quartier
+          in den neu errichteten Baracken bezogen.“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0024
+        fundstelle: S. 4
+        aussage: Die ersten Soldaten beziehen die Baracken „im Sommer 1706“, nicht „vermutlich Ende 1705“
+          (Q0017 S. 4).
+        bewertung: 'Schumacher zitiert die Akten wörtlich, Sehnert schreibt „vermutlich“; Sommer 1706
+          ist wohl genauer. Für das Stichjahr 1710 ohne Folgen: Die Baracke steht in beiden Fällen.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+      - quelle: Q0023
+        fundstelle: S. 1–2
+        aussage: Hielmcrone kennt nur eine Baracke in der Stadt, in der Pracherstraße; die ersten Unterkünfte
+          „standen damals in der sogenannten Pracherstraße“. Eine Baracke in der Langenharmstraße nennt
+          er nicht.
+        bewertung: 'Q0017 nennt beide Baracken mit Straßen und Bauzeiten und beruft sich auf Knüppel 1972;
+          Hielmcrones Kurztext ist knapper. Gewählt: zwei Baracken nach Q0017. Ob Hielmcrone die beiden
+          verwechselt oder zusammengezogen hat, ist offen.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
       historie:
       - wert: false
         text: 'Im Stichjahr laut projekt.yaml (1700) steht die Baracke noch nicht: gebaut ab 1704, fertig
@@ -120,9 +142,10 @@ feature:
       wert:
         laenge_m: null
         breite_m: null
-      text: Maße der Husumer Baracke sind nicht überliefert. Die Friedrichstädter Baracke nach demselben
-        Bauprogramm war ca. 50–60 m lang und 10 m breit; die Husumer soll „ähnlich aber etwas kleiner“
-        gewesen sein. Für die Baracke in der Pracherstraße nennt Hielmcrone 148 × 34 Fuß (V-091, unregistriert).
+      text: Maße dieser Baracke sind nicht überliefert. Die Friedrichstädter Baracke nach demselben Bauprogramm
+        war ca. 50–60 m lang und 10 m breit; die Husumer soll „ähnlich aber etwas kleiner“ gewesen sein.
+        Hielmcrone nennt für „die Baracke in Husum“ 148 × 34 Fuß (Q0023 S. 2), verortet sie aber in der
+        Pracherstraße; die Maße stehen daher bei GEB-0320. Ob sie für diese Baracke gelten, ist offen.
       belegstufe: erfunden
       begruendung: 'Keine Zahl ohne Grundlage (Regel 6): Q0017 gibt nur die Friedrichstädter Maße und
         eine Vermutung.'
@@ -136,4 +159,34 @@ feature:
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
       widersprueche: []
+      historie: []
+    bauausfuehrung:
+      wert:
+        unternehmer: null
+        vergabe: auf Rechnung (in Regie), nicht an Pelli vergeben
+      text: 1704 wurde das Angebot des Militärarchitekten Domenico Pelli (15 000 Reichstaler) als zu teuer
+        verworfen; die Baracke sollte „auf Rechnung“ gebaut werden. Wer den Bau ausführte, ist nicht überliefert.
+      belegstufe: wahrscheinlich
+      begruendung: Nach den von Schumacher wörtlich zitierten Gottorfer Akten (Q0024). Sekundärliteratur
+        ohne Signaturen, daher wahrscheinlich. Bezieht sich auf „die Husumer Baracke“ von 1704, also nach
+        Q0017 auf diese erste Baracke.
+      quellen:
+      - id: Q0024
+        fundstelle: S. 4
+        aussage: 'Angebot Domenico Pellis, „die Husumer Baracke“ mit Soldaten und gebrauchten Baumaterialien
+          für 15 000 Reichstaler zu errichten, verworfen: „Weilln aber der Preyß zu hoch gefunden wirdt,
+          … als gehet unsere unterthänigste Meynung dahin, solche baraquen auf Rechnung erbauen zu laßen“.'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche:
+      - quelle: Q0023
+        fundstelle: S. 2
+        aussage: „Gebaut wurden die Baracken wahrscheinlich von dem damals recht bedeutenden Bauunternehmer
+          Pelli.“
+        bewertung: 'Hielmcrone schreibt „wahrscheinlich“ und gibt keinen Beleg; Schumacher zitiert die
+          Ablehnung von Pellis Angebot. Gewählt: nicht an Pelli vergeben. Eine spätere Beteiligung Pellis
+          ist damit nicht ausgeschlossen.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
       historie: []

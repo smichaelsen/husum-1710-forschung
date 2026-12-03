@@ -158,6 +158,8 @@ brauchen:
 - [x] **Baracken** (Q0017, 2026-12-03): GEB-0319 (Langenharmstraße, fertig vermutlich
       Ende 1705) und GEB-0320 (Pracherstraße, fertig 1707) bestehen 1710, nicht 1700.
       `existenz_stichjahr` steht für 1700 auf false, 1710 unter `alternativen`.
+      Nachtrag 2026-12-03: Mit Q0023 kommt GEB-0324 (Baracke in Rödemis) hinzu, ebenfalls
+      1710 ja, 1700 nein. Bezug nach Q0024 erst „im Sommer 1706“.
 - [ ] **Rathaus-Umbau 1702** (Q0016): GEB-0004 `raumaufteilung` – 1700 ebenerdige Halle
       hinter der Arkade, 1710 vermutlich Gewölbekeller und Freitreppe (`alternativen`,
       nur historisch_erfunden, weil die Zuordnung zu 1702 eine Hypothese des Autors ist).
@@ -458,4 +460,22 @@ Eingetragen von claude-opus-5-5.
       „weich“ gedeckt je Haus) und die Haustaxierung 1710 (Q0007 S. 24, Mandat; Register
       selbst nicht bekannt). Bis dahin: Ziegel `historisch_erfunden` mit Widerspruch (E-037);
       denkbar wäre, Kleinhäuser am Stadtrand und ländliche Häuser mit Reet darzustellen.
+
+## 11. Rückfragen aus Q0023 und Q0024 (Baracken, 2026-12-03)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Eine oder zwei Baracken in der Stadt?** Q0017 nennt zwei (Langenharmstraße ab 1704,
+      Pracherstraße fertig 1707), Hielmcrone (Q0023) nur eine in der Pracherstraße. Das
+      Modell folgt Q0017; die Maße 148 × 34 Fuß (≈ 43,8 × 10,1 m) stehen bei GEB-0320, könnten
+      aber zur größeren Baracke GEB-0319 gehören. Klären würde Knüppel 1972 (V-105, nicht in
+      der Stadtbibliothek; Fernleihe?).
+- [ ] **Maße 50–60 × 10 m:** Q0017 ordnet sie Friedrichstadt zu, Q0023 Rödemis (GEB-0324).
+      Gewählt: Rödemis, mit Widerspruch. Ebenfalls über Knüppel zu klären.
+- [ ] **Hofanlage in Rödemis** (Pappeln, schwarzer Lattenzaun, rote Schilderhäuschen) steht
+      als `historisch_erfunden`, weil die Beschreibung undatiert ist. Einverstanden, oder
+      soll sie als `wahrscheinlich` gelten?
+- [ ] **Einquartierung in Bürgerhäusern 1710:** Nach Q0024 lagen auch nach dem Barackenbau
+      Soldaten in Bürgerhäusern. Für den NPC-Generator fehlt eine Zahl; Spur sind die Akten
+      im Kreisarchiv (V-104).
 

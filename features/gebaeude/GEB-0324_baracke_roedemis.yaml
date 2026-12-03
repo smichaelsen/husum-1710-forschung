@@ -1,0 +1,158 @@
+feature:
+  id: GEB-0324
+  typ: kaserne
+  name: Baracke in Rödemis
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Kaserne der Gottorfer Truppen in Rödemis südlich der Au, gebaut zusammen mit den Husumer
+    Baracken ab 1704 (Q0017, Q0023). Zweigeschossiger Steinbau mit Hof; heute erinnert der Straßenname
+    „Bracken“ daran. Besteht 1710, nicht 1700.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Baracke in Rödemis entstand zusammen mit den Husumer Baracken (ab 1704), also vor dem
+        Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Q0017 und Q0023 nennen eine Baracke in Rödemis „kurz nach 1700“ bzw. zusammen mit den
+        Husumer Baracken (1704–1707). Kein Baujahr; Sekundärliteratur ohne Einzelnachweise, daher höchstens
+        wahrscheinlich. Ein Abbruch vor 1710 ist nicht berichtet. 1700 bestand sie noch nicht (siehe alternativen).
+      quellen:
+      - &id001
+        id: Q0017
+        fundstelle: S. 3
+        aussage: '„Zwei Baracken wurden gebaut: Eine ‚große neue Baracke‘ für 200 Ledige in der heutigen
+          Langenharmstraße ab 1704 und später eine Baracke in der Pracherstraße (heute Nordbahnhofstraße)
+          mit 20 Stuben“; „Zusammen mit den Baracken sind Baracken in Friedrichstadt, Rödemis und Schwabstedt
+          gebaut worden.“'
+      - id: Q0023
+        fundstelle: S. 1
+        aussage: '„Aber nicht nur in Husum gab es eine Kaserne, sondern auch im nahen Rödemis.“ Überschrift:
+          „Schon kurz nach 1700 entstanden Kasernenanlagen in Husum und Rödemis“.'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+      alternativen:
+      - wert: false
+        text: 'Zustand bei Stichjahr 1700: noch nicht gebaut (Bauprogramm ab 1704).'
+        belegstufe: wahrscheinlich
+        begruendung: Bau zusammen mit den Husumer Baracken ab der Verfügung vom 31. Mai 1704 (Q0017).
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+    lage:
+      wert:
+        referenzpunkt: null
+        beschreibung: in Rödemis, an der heutigen Straße „Bracken“
+      text: In Rödemis südlich der Au; der heutige Straßenname „Bracken“ erinnert an die Kaserne. Das
+        Anwesen stand „verhältnismäßig frei“. Koordinaten nicht belegt.
+      belegstufe: wahrscheinlich
+      begruendung: Ort nach Q0017 und Q0023; die genaue Stelle nur über den heutigen Straßennamen erschlossen
+        (Q0023), keine Karte.
+      quellen:
+      - &id003
+        id: Q0023
+        fundstelle: S. 2
+        aussage: Straßenname „Bracken“ in Rödemis als Verballhornung von „Baracke“; Pumpe am „Bracken“
+          Ende der 1960er Jahre entfernt; Foto „Bracken“ um 1900 (S. 1).
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    abmessungen:
+      wert:
+        laenge_m_von: 50
+        laenge_m_bis: 60
+        breite_m: 10
+      text: Etwa 50 bis 60 m lang und 10 m breit (Hielmcrone nach Knüppel).
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0023 (Zitat aus Knüppel 1972). Q0017 schreibt dieselben Maße der Friedrichstädter
+        Baracke zu (siehe widersprueche). Die Spanne ist die Unsicherheit der Quelle.
+      quellen:
+      - &id002
+        id: Q0023
+        fundstelle: S. 1–2
+        aussage: 'Rödemis (nach Knüppel 1972): Anwesen von „holländischer Weißpappeln“ begrenzt, „schwarzer
+          Lattenzaun mit weißen Köpfen“, Eingang mit „zwei rot gestrichene[n] Schilderhäuschen“; „das
+          etwa 50 bis 60 Meter lange und 10 Meter breite, zweigeschossige (steinerne) Gebäude, in denen
+          auch die Familien der Soldaten wohnten“; Wäscheplatz vor, Torfschuppen und Toiletten hinter
+          dem Haus, Brunnen in der Nähe, Abflussgraben an der Rückwand.'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche:
+      - quelle: Q0017
+        fundstelle: S. 2
+        aussage: '„Die Friedrichstädter Baracke (Zeichnung von 1705) Gebäude: ca 50 - 60 m lang, 10 m
+          breit“.'
+        bewertung: 'Beide Autoren folgen Knüppel 1972 und ordnen die Maße verschiedenen Baracken zu. Hielmcrone
+          gibt außerdem für Husum „ebenfalls“ 148 × 34 Fuß (≈ 43,8 × 10,1 m) an, was zu 50–60 m nicht
+          passt. Gewählt: Q0023, weil es die einzige Quelle zu Rödemis ist; bis zur Einsicht in Knüppel
+          unsicher.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+      historie: []
+    geschosse:
+      wert: 2
+      text: Zweigeschossig.
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0023 (Knüppel). Wann die Beschreibung entstand, ist nicht gesagt; ein Aufstocken
+        ist nicht berichtet.
+      quellen:
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    material:
+      wert: Backstein
+      text: Massivbau („steinerne“ Gebäude); Backstein als regional übliches Mauermaterial.
+      belegstufe: wahrscheinlich
+      begruendung: „steinern“ nach Q0023 (Knüppel). Dass es Backstein war, ist ein Schluss des Bearbeiters
+        (Massivbau in der Region), die Quelle sagt nur „steinern“.
+      quellen:
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    nutzung:
+      wert: Kaserne der Gottorfer Truppen, auch für die Familien der Soldaten
+      text: Kaserne, in der auch die Familien der Soldaten wohnten.
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0023 (Knüppel).
+      quellen:
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    hofanlage:
+      wert:
+        einfriedung: Reihe holländischer Weißpappeln; schwarzer Lattenzaun mit weißen Köpfen um den Hof
+        eingang: zwei rot gestrichene Schilderhäuschen
+        nebengebaeude:
+        - Torfschuppen
+        - Toiletten
+        wasser: Brunnen mit hölzerner Pumpe in der Nähe; Abflussgraben an der Rückwand
+        sonstiges: Wäscheplatz vor der Kaserne
+      text: Hof mit Pappelreihe, schwarzem Lattenzaun mit weißen Köpfen, zwei roten Schilderhäuschen am
+        Eingang, Wäscheplatz vorn, Torfschuppen und Toiletten hinten, Brunnen und Abflussgraben.
+      belegstufe: historisch_erfunden
+      begruendung: Beschreibung nach Q0023 (Knüppel), aber ohne Zeitangabe; sie kann einen späteren Zustand
+        zeigen (Anstrich, Zaun und Bäume ändern sich schneller als der Bau). Für 1710 als stimmige Darstellung
+        übernommen, nicht als Beleg.
+      quellen:
+      - *id002
+      - *id003
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
