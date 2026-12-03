@@ -482,7 +482,11 @@ Eingetragen von claude-opus-5-5.
       Der heutige Wohnblock „Rödemishof“ führt seinen Namen laut einer Immobilienanzeige auf
       ein ehemaliges Kanzleigut der Vogtei Rödemis zurück (unbelegt). Die Kaserne lebt dagegen
       im Wegnamen „Bracken“ fort (OSM: Fußweg bei 54,4694 N, 9,0537 O, nahe dem
-      Therapiezentrum Rödemis). Zu klären: Lage des Rödemishofs (Adresse?), Lage und Geschichte
-      des Kanzleiguts, Lage der Baracke auf einer Karte vor 1850 (z. B. Jansen 1849, V-097;
-      Karte 1692, V-082).
+      Therapiezentrum Rödemis). **Nachtrag 2026-12-03:** Der Rödemishof ist Friedrichstraße 40
+      (Projektleitung). Nr. 40 fehlt in OSM; nach den Nachbarhäusern (Nr. 34c, 42, 43) liegt
+      sie bei etwa 54,4665 N, 9,0605 O, rund 500–550 m südöstlich des Wegs „Bracken“. Die
+      Häuser Friedrichstraße 1–13 stehen dagegen direkt am Weg (40–90 m). Der Rödemishof ist
+      damit wohl ein anderer Ort als die Kaserne; das passt zur Herleitung des Namens vom
+      Kanzleigut. Offen: Lage und Geschichte des Kanzleiguts; Lage der Baracke auf einer Karte
+      vor 1850 (z. B. Jansen 1849, V-097; Karte 1692, V-082).
 
