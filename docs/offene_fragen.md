@@ -446,3 +446,16 @@ Eingetragen von claude-opus-5-5.
       großer Spanne. Vorschlag: erst nach Momsen (V-072) und den Schatzungen 1702/1713
       (V-075) anstellen.
       **Entschieden 2026-12-03:** zurückgestellt bis Momsen und Schatzungen vorliegen.
+
+## 10. Rückfragen aus Q0022 (Voss, 2026-12-03)
+
+- [ ] **Reet- und Strohdächer um 1710.** Hinweis der Projektleitung (2026-12-03): Heute gibt
+      es in Husum vereinzelt Reetdachhäuser; ob die Tradition durchgehend besteht oder
+      wiederbelebt wurde, ist offen. Heutige Dächer sind kein Beleg für 1710. Stand der
+      Quellen: Voss (Q0022 S. 6) behauptet für die Zeit nach 1549 Ziegel für „alle“ Dächer,
+      das Reskript von 1754 (Q0008 S. 281, nur OCR) setzt weiche Dächer voraus. Klären würden
+      das **Brandkassen- oder Brandgilderegister** des 18. Jahrhunderts (Angaben „hart“ oder
+      „weich“ gedeckt je Haus) und die Haustaxierung 1710 (Q0007 S. 24, Mandat; Register
+      selbst nicht bekannt). Bis dahin: Ziegel `historisch_erfunden` mit Widerspruch (E-037);
+      denkbar wäre, Kleinhäuser am Stadtrand und ländliche Häuser mit Reet darzustellen.
+

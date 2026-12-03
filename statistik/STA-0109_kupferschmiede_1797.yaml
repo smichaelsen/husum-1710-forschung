@@ -1,0 +1,24 @@
+statistik:
+  id: STA-0109
+  merkmal: Kupferschmiede 1797
+  berufsgruppe: Kupferschmiede
+  wert: 22
+  einheit: betriebe
+  bezugsjahr: 1797
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Nach Voss (Q0022), der für 1797 die Provinzialberichte 1798 nennt (Sekundärüberlieferung,
+    am Bild gelesen). Bezugsjahr 1797, weit nach dem Stichjahr: für das Stichjahr höchstens wahrscheinlich
+    (validate.py); als Zeitreihe neben Pontoppidan 1767 (Q0012) gedacht, keine Hochrechnung auf 1710.
+    Auffällig hoch: Pontoppidan zählt 1767 nur 2 Kupferschmiede (STA-0077). Druck- oder Lesefehler bei
+    Voss (etwa Hufschmiede?) nicht ausgeschlossen; Zahl wie gedruckt übernommen.'
+  quellen:
+  - id: Q0022
+    fundstelle: S. 96 (Scan 104)
+    aussage: „1797 waren in Husum 9 Grob-, 5 Klein- und 22 Kupferschmiede.“ (am Bild gelesen)
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  widersprueche: []
+  historie: []
+  unsicherheit: 'Zahl möglicherweise verdruckt (vgl. 1767: 2).'

@@ -3,6 +3,24 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0022: Meisterlisten gesucht, Meisterzahlen 1797
+
+Autor: claude-opus-5-5.
+
+- **Meisterlisten:** Alle Seiten von Q0022 über eine Übersicht gesichtet. Einzige
+  Meisterliste ist die des Snitker-Amts 1602–1680 (S. 150–152, ins Exzerpt übernommen);
+  für 1710 enthält Voss keine Meisterliste. Weg dorthin: Bürgerbuch 1691–1713 (V-075).
+- **Neu STA-0100 bis STA-0109:** Meisterzahlen 1797 nach Voss (Provinzialberichte 1798):
+  Schuster 45, Schuhflicker 5, Klobbenmacher 3, Ledertauer 2, Lohgerber 2, Sattler und
+  Riemer 6, Schneider 31, Grobschmiede 9, Kleinschmiede 5, Kupferschmiede 22 (auffällig).
+- **E-037** von der Projektleitung bestätigt; offene Frage zu Reet- und Strohdächern
+  (`docs/offene_fragen.md` §10).
+
+| Belegstufe | vorher (c487b96) | nachher | Δ |
+|---|---|---|---|
+| `wahrscheinlich` | 565 | 575 | +10 |
+| übrige | unverändert | | |
+
 ## 2026-12-03 – Q0022 Voss, Innungen und Zünfte (1896)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-046 mit Freigabe der Projektleitung.

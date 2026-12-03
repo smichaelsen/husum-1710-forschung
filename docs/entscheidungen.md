@@ -41,7 +41,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-034 | 2026-12-03 | Haustyp `buergerhaus_giebel` belegt | entschieden (Projektleitung 2026-12-03) |
 | E-035 | 2026-12-03 | Massivbau: Material der Haustypen | entschieden (Projektleitung 2026-12-03) |
 | E-036 | 2026-12-03 | Stichjahr 1710 | entschieden (Projektleitung 2026-12-03), Validator-Anpassungen bestätigt |
-| E-037 | 2026-12-03 | Dachdeckung als eigenes Attribut | vorgeschlagen (KI), zur Bestätigung |
+| E-037 | 2026-12-03 | Dachdeckung als eigenes Attribut | entschieden (Projektleitung 2026-12-03) |
 
 ---
 
@@ -730,8 +730,8 @@ Bezugsjahr 1710 und ist nach Bildprüfung `gesichert`. Reihe 1707–1713 ergänz
 
 ## E-037 – Dachdeckung als eigenes Attribut
 
-Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **vorgeschlagen**, zur Bestätigung durch
-die Projektleitung. Anlass: Einarbeitung von Q0022 (Voss), Freigabe „ja“ im Chat.
+Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die Projektleitung
+(2026-12-03, im Chat: „E-037 bestätigt“). Anlass: Einarbeitung von Q0022 (Voss).
 
 **Problem:** Bei den parametrischen Häusern stand die Deckung im Attribut `dach` zusammen
 mit der per Seed gezogenen Neigung. Das ganze Attribut war deshalb `erfunden`, obwohl es
