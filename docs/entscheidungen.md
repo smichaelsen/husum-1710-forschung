@@ -40,7 +40,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-033 | 2026-12-03 | Klammerregel: Belege davor und danach genügen für `gesichert` | entschieden (Projektleitung 2026-12-03) |
 | E-034 | 2026-12-03 | Haustyp `buergerhaus_giebel` belegt | entschieden (Projektleitung 2026-12-03) |
 | E-035 | 2026-12-03 | Massivbau: Material der Haustypen | entschieden (Projektleitung 2026-12-03) |
-| E-036 | 2026-12-03 | Stichjahr 1710 | entschieden (Projektleitung 2026-12-03); Validator-Anpassungen vorgelegt |
+| E-036 | 2026-12-03 | Stichjahr 1710 | entschieden (Projektleitung 2026-12-03), Validator-Anpassungen bestätigt |
 
 ---
 
@@ -681,7 +681,8 @@ vielleicht Holz oder Fachwerk (Q0013, Deutung unsicher).
 
 Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die
 Projektleitung (2026-12-03, im Chat: „ja, stell auf 1710 um“, auf Empfehlung der KI).
-Die Anpassungen an Schema und Validator (unten) sind **vorgelegt**.
+Die Anpassungen an Schema und Validator (unten) hat die Projektleitung am 2026-12-03
+bestätigt („E-036 bestätigt“).
 
 **Gründe (Empfehlung der KI):** Haustaxierung nach dem Mandat vom 14.11.1710 (Q0007 S. 24)
 und Steuerrolle der Professionen, Veranlagung 1710 (V-079), fallen auf das Jahr; die
@@ -705,7 +706,7 @@ in der Schadenszeit.
 - STA-0003 (Bestattungen 1700): `gesichert` → `wahrscheinlich`, weil das Bezugsjahr vom
   Stichjahr abweicht.
 
-**Vorgelegt – Anpassungen an Regel 9 (`tools/validate.py`, `schema/attribut.schema.json`):**
+**Bestätigt – Anpassungen an Regel 9 (`tools/validate.py`, `schema/attribut.schema.json`):**
 1. Eine Quellenreferenz kann eine eigene `bezugszeit` tragen, wenn sich die Fundstelle auf
    eine andere Zeit bezieht als die Quelle im Register (Laß' „jetzo annoch stehende“ =
    1750 in Q0006 mit Bezugszeit 1089–1700). Verwendet bei GEB-0298 (`existenz_stichjahr`,
@@ -716,5 +717,5 @@ in der Schadenszeit.
    aus Ereignissen davor oder danach (Tod, Zuzug), und Angaben zu abwesenden oder
    ungeklärten Personen beschreiben nicht den Zustand im Stichjahr.
 
-**Offen:** Statistiken mit Bezugsjahr 1710 (z. B. Bestattungen 1710, nur OCR) könnten jetzt
-`gesichert` werden; noch nicht geprüft. Datei- und Projektnamen mit „1700“ bleiben.
+**Nachtrag 2026-12-03:** Statistiken geprüft; einzig STA-0010 (Bestattungen 1710) hat das
+Bezugsjahr 1710 und ist nach Bildprüfung `gesichert`. Reihe 1707–1713 ergänzt (STA-0094 bis STA-0099). Datei- und Projektnamen mit „1700“ bleiben.

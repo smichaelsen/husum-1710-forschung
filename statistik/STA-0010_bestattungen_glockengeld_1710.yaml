@@ -5,20 +5,40 @@ statistik:
   einheit: personen
   bezugsjahr: 1710
   raum: Kirchengemeinde Husum (Stadtkirche)
-  belegstufe: wahrscheinlich
-  begruendung: 'Fortsetzung der Reihe von S. 168; 1710: 64. Reihe 1698–1706: 1698: 103, 1699: 74, 1700:
-    76, 1701: 82, 1702: 132, 1703: 90, 1704: 116, 1705: 124, 1706: 140. Untergrenze der Sterbefälle, da
-    nur Bestattungen mit Geläut gezählt sind. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
-    Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
-    auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+  belegstufe: gesichert
+  begruendung: 'Am Bild geprüft (Q0006 S. 169, Scan 171, 2026-12-03): „1710 Christ. Albrecht Woldsen …
+    64 Personen“. Laß führt die Reihe in seinem Band 1089–1700 bis 1736 weiter; die Fundstelle trägt deshalb
+    die Bezugszeit 1710 (E-036). Bezugsjahr gleich Stichjahr, direkt belegt. Reihe am Bild (Q0006 S. 168–169,
+    Scan 170–171): 1706: 140, 1707: 72, 1708: 66, 1709: 58, 1710: 64, 1711: 89, 1712: 93, 1713: 141 (dazu
+    227 Leichen ohne Glocken). Die Zahl erfasst nur Bestattungen mit Geläut und ist eine Untergrenze der
+    Sterbefälle. Nach Fußnote p (S. 168) wurde seit 1694 nur ein Puls geläutet, 1706 auf zweimaliges Läuten
+    je Leiche umgestellt; der Einbruch der Zahlen nach 1706 kann daher an der Zählweise liegen, nicht
+    an weniger Todesfällen. Eine Hochrechnung auf alle Sterbefälle oder die Einwohnerzahl wäre eine eigene
+    Statistik.'
   quellen:
   - id: Q0006
     fundstelle: S. 169 (Scan 171)
-    aussage: 'Bestattungen mit Glockengeld 1710: 64; Kirchgeschworener Christ. Albrecht Woldsen.'
-  autor:
-    typ: ki
-    name: claude-fable-5-2
+    aussage: „1710 Christ. Albrecht Woldsen … 64 Personen“ (Bestattungen mit Glockengeld; Kirchgeschworener
+      des Jahres), am Bild geprüft
+    bezugszeit: '1710'
+  autor: &id001 {typ: ki, name: claude-opus-5-5}
   pruefstatus: ungeprueft
-  erfasst_am: '2026-11-16'
+  erfasst_am: 2026-12-03
   widersprueche: []
-  historie: []
+  historie:
+  - wert: 64
+    belegstufe: wahrscheinlich
+    begruendung: 'Fortsetzung der Reihe von S. 168; 1710: 64. Reihe 1698–1706: 1698: 103, 1699: 74, 1700:
+      76, 1701: 82, 1702: 132, 1703: 90, 1704: 116, 1705: 124, 1706: 140. Untergrenze der Sterbefälle,
+      da nur Bestattungen mit Geläut gezählt sind. Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+      Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine Hochrechnung
+      auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
+    quellen:
+    - id: Q0006
+      fundstelle: S. 169 (Scan 171)
+      aussage: 'Bestattungen mit Glockengeld 1710: 64; Kirchgeschworener Christ. Albrecht Woldsen.'
+    autor: {typ: ki, name: claude-fable-5-2}
+    erfasst_am: 2026-11-16
+    ersetzt_am: 2026-12-03
+    ersetzt_von: *id001
+    grund: Am Bild geprüft (Scan 171); Bezugsjahr gleich Stichjahr 1710 (E-036)

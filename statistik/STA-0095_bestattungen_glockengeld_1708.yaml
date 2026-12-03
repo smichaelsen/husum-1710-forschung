@@ -1,0 +1,25 @@
+statistik:
+  id: STA-0095
+  merkmal: Bestattungen mit Glockengeld im Jahr 1708
+  wert: 66
+  einheit: personen
+  bezugsjahr: 1708
+  raum: Kirchengemeinde Husum (Stadtkirche)
+  belegstufe: wahrscheinlich
+  begruendung: 'Am Bild geprüft (Q0006 S. 168 (Scan 170)): 1708: 66 Personen, Kirchgeschworener Johannes
+    Jansen. Direkt belegt, für das Bezugsjahr 1708 wäre die Zahl gesichert; für das Stichjahr 1710 höchstens
+    wahrscheinlich. Reihe am Bild (Q0006 S. 168–169, Scan 170–171): 1706: 140, 1707: 72, 1708: 66, 1709:
+    58, 1710: 64, 1711: 89, 1712: 93, 1713: 141 (dazu 227 Leichen ohne Glocken). Die Zahl erfasst nur
+    Bestattungen mit Geläut und ist eine Untergrenze der Sterbefälle. Nach Fußnote p (S. 168) wurde seit
+    1694 nur ein Puls geläutet, 1706 auf zweimaliges Läuten je Leiche umgestellt; der Einbruch der Zahlen
+    nach 1706 kann daher an der Zählweise liegen, nicht an weniger Todesfällen. '
+  quellen:
+  - id: Q0006
+    fundstelle: S. 168 (Scan 170)
+    aussage: „8 Johannes Janſen … 66“ in der Reihe der Bestattungen mit Glockengeld (am Bild geprüft)
+    bezugszeit: '1708'
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  widersprueche: []
+  historie: []

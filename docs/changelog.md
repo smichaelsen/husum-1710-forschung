@@ -3,6 +3,29 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Statistik für Stichjahr 1710
+
+Autor: claude-opus-5-5. E-036 von der Projektleitung bestätigt.
+
+- **STA-0010** Bestattungen mit Glockengeld 1710 (64): am Bild geprüft (Q0006 S. 169,
+  Scan 171), Bezugsjahr = Stichjahr: `wahrscheinlich` → `gesichert`. Fundstelle mit
+  `bezugszeit` 1710.
+- **Neu STA-0094 bis STA-0099:** Bestattungen mit Glockengeld 1707 (72), 1708 (66),
+  1709 (58), 1711 (89), 1712 (93), 1713 (141), am Bild geprüft, `wahrscheinlich`.
+- **STA-0011** (227 Leichen ohne Glocken 1713): am Bild geprüft, Stufe unverändert.
+- Exzerpt Q0006: Reihe, Kirchgeschworene 1707–1713 und Fußnoten p (Läuteordnung 1706) und
+  q (Beisetzung der Frau von Wohnsfleth 1709) am Bild nachgetragen.
+- Offene Fragen §9: Amtmann-Indiz, Kirchgeschworene als Personen, Hochrechnung Einwohner.
+
+| Belegstufe | vorher (a47f05b) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 278 (8 %) | 279 (8 %) | +1 |
+| `wahrscheinlich` | 538 (15 %) | 543 (15 %) | +5 |
+| `historisch_erfunden` | 968 (28 %) | 968 (28 %) | +0 |
+| `erfunden` | 1714 (49 %) | 1714 (49 %) | +0 |
+| **gesamt** | 3498 | 3504 | +6 |
+| gewichtet | 0.27 | 0.27 | +0.00 |
+
 ## 2026-12-03 – E-036: Stichjahr 1710
 
 Entscheidung der Projektleitung im Chat, umgesetzt von claude-opus-5-5.
