@@ -640,3 +640,23 @@ quellen:
     exzerpt: quellen/exzerpte/Q0020.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+  - id: Q0021
+    typ: text
+    titel: "Theatrum Daniae veteris et modernae, oder Schau-Bühne des alten und jetzigen Dännemarcks …, Bd. 1, Abschnitt Husum (S. 294–296) mit Kupfertafel (Ansicht und Grundriss) zwischen S. 294 und 295"
+    kurztitel: "Pontoppidan, Theatrum Daniae (1730)"
+    urheber: "Erik Pontoppidan (der Jüngere); Stecher der Tafel unbekannt"
+    datierung: "1730"
+    bezugszeit: "1717-1730"
+    standort: "Bremen: Hermann Jäger 1730. Digitalisat Google Books, Exemplar Österreichische Nationalbibliothek, https://books.google.de/books?id=E11KAAAAcAAJ&pg=PA294 (Husum S. 294–296, Tafel PA294-IA1, abgerufen 2026-12-03); zweites Exemplar Bibliothèque municipale de Lyon, https://books.google.de/books?id=2RYIxxGaqzUC&pg=PA294"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kompilierte Landesbeschreibung (Danckwerth wird zitiert); eigene Angaben zur Zeit um
+      1730 (Flut 1717, Verschuldung der Stadt, steinerne Häuser, Rathaus, Viehmarkt).
+      Bezugszeit nach dem Stichjahr, daher für sich höchstens wahrscheinlich (Regel 9); mit
+      Q0009 (1652) Klammer nach E-033 möglich. Die Tafel folgt nach dem Durchscheinen der
+      Rückseite Mejer 1651 (Spitzhelm vor 1669) und ist keine unabhängige Bildquelle; in
+      beiden Digitalisaten nur gefaltet gescannt. Gemeinfrei; keine Datei abgelegt.
+      Registriert auf Vorschlag V-103, Freigabe Projektleitung 2026-12-03.
+    exzerpt: quellen/exzerpte/Q0021.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03

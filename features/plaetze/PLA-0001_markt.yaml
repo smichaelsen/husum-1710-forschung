@@ -220,13 +220,15 @@ feature:
       text: 'Zwei Jahrmärkte (1582, 1708, 1710), nach der Ordnung von 1582 um Pfingsten und Michaelis.
         Die Wochentage des Wochenmarkts im Stichjahr sind nicht belegt: 1611 Donnerstag, 1752 Dienstag,
         Donnerstag und Sonnabend; 1710 ist nur von „Wochenmarktstagen“ (Mehrzahl) die Rede. Vorkauf der
-        Einwohner bis 10 Uhr (1710).'
+        Einwohner bis 10 Uhr (1710). Um 1730 fand donnerstags, besonders im Frühjahr und Herbst, ein Vieh-
+        und Pferdemarkt statt; wo, sagt die Quelle nicht.'
       belegstufe: wahrscheinlich
       begruendung: Die Zahl von zwei Jahrmärkten ist für 1710 am Bild geprüft; für die Zeit vor 1700 stehen
         Zahl und Termine nur in OCR-Stellen (1582; 1708; nur OCR, am Bild zu prüfen). Für das frühere
         Kandidatenjahr ist die Angabe daher nur wahrscheinlich; für das spätere wäre die Zahl direkt belegt.
         Die Wochentage bleiben null, weil die Belege von 1611 (OCR) und 1752 voneinander abweichen und
-        keiner das Stichjahr trifft.
+        keiner das Stichjahr trifft. Der Vieh- und Pferdemarkt am Donnerstag ist erst um 1730 belegt (Q0021,
+        nach dem Stichjahr) und nicht in den Wert übernommen.
       quellen:
       - id: Q0006
         fundstelle: S. 66 f. (Scan 68/69)
@@ -250,6 +252,10 @@ feature:
       - id: Q0008
         fundstelle: S. 4 (Scan 6)
         aussage: '1752: Markttage Dienstag, Donnerstag und Sonnabend „auf dem Marckte und bey denen Thüren“'
+      - id: Q0021
+        fundstelle: S. 296, Randnotiz „Marckt“
+        aussage: 'um 1730: „alle Donnerstage / bevoraus in Frühling und zu Herbst-Zeiten / ein ziemlich
+          guter Vieh- und Pferde-Marckt“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

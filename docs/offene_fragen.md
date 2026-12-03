@@ -437,6 +437,8 @@ Eingetragen von claude-opus-5-5.
       anwesend. PER-0062 heißt am Bild in Q0007 S. 48 „Lubbe Hatthieſen“ (OCR „Matthiesen“ war
       falsch); normiert „Hattiesen, Lubbe“, Datei umbenannt. Die Projektleitung hielt „Matthiesen“
       für plausibler: bitte bestätigen oder die Normierung ändern.
+      **Entschieden 2026-12-03 (Projektleitung):** „Hattiesen“ bleibt, weil es besser belegt ist
+      (drei Druckstellen am Bild mit H, „Matthiesen“ nur aus der OCR).
 - [x] **Einwohnerzahl 1710 (Hochrechnung):** Es gibt keine Zählung um 1710. Eine
       Hochrechnung aus den Bestattungen (Untergrenze der Todesfälle; Zählweise 1706
       geändert) und Pontoppidans Zahlen für 1757/1767 bräuchte zwei unbelegte Annahmen

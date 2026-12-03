@@ -677,6 +677,13 @@ vielleicht Holz oder Fachwerk (Q0013, Deutung unsicher).
   Haus und das Stichjahr bleibt es eine Herleitung; die helle Fassung der Kleinhäuser ist
   erfunden.
 
+**Nachtrag 2026-12-03 (claude-opus-5-5):** Q0021 (Pontoppidan, *Theatrum Daniae* 1730,
+S. 295: die Stadt „mit schönen steinern Häusern recht wohl bebauet“) ergänzt die Grundlage.
+Mit Danckwerth 1652 klammern zwei Belege das Stichjahr ein (E-033). Die Belegstufen bleiben
+unverändert: Beide Stellen betreffen die Stadt allgemein, nicht einen Haustyp oder ein
+einzelnes Haus. Q0021 steht in `material_beleg` der vier gemauerten Typen und bei den 216
+Häusern unter `material`.
+
 ## E-036 – Stichjahr 1710
 
 Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die

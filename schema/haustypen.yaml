@@ -133,7 +133,7 @@ haustypen:
     # E-035 Massivbau: Material des Typs belegt (wahrscheinlich, Quellen wie beleg plus Q0012).
     material_beleg:
       belegstufe: wahrscheinlich
-      quellen: [Q0009, Q0011, Q0012, Q0015]
+      quellen: [Q0009, Q0011, Q0012, Q0015, Q0021]
     darstellung_lowfi:
       geschosse: [2, 3]
       geschosshoehe_m: [3.0, 3.4]
@@ -158,7 +158,7 @@ haustypen:
     # Fachwerk/Holz: Braun/Hogenberg zeigt am Stadtrand dunklere Häuser (Deutung unsicher).
     material_beleg:
       belegstufe: historisch_erfunden
-      quellen: [Q0009, Q0012, Q0013]
+      quellen: [Q0009, Q0012, Q0013, Q0021]
     darstellung_lowfi:
       geschosse: [1, 1.5]
       geschosshoehe_m: [2.8, 3.2]
@@ -180,7 +180,7 @@ haustypen:
     # mitzählen, ist offen (1543: 1168 Wohnungen, die Hälfte Keller und Buden, Q0015).
     material_beleg:
       belegstufe: historisch_erfunden
-      quellen: [Q0012, Q0015]
+      quellen: [Q0012, Q0015, Q0021]
     darstellung_lowfi:
       geschosse: [1, 1]
       geschosshoehe_m: [2.5, 2.9]
@@ -203,7 +203,7 @@ haustypen:
     # E-035 Massivbau: hergeleitet wie kleinhaus_trauf; Mejer zeigt Treppengiebel am Hafen.
     material_beleg:
       belegstufe: historisch_erfunden
-      quellen: [Q0009, Q0012]
+      quellen: [Q0009, Q0012, Q0021]
     darstellung_lowfi:
       geschosse: [3, 4]
       geschosshoehe_m: [2.8, 3.2]

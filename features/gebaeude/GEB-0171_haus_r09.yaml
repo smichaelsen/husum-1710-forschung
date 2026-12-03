@@ -128,9 +128,10 @@ feature:
       text: Massiv gemauert (Backstein).
       belegstufe: historisch_erfunden
       begruendung: 'Herleitung nach E-035: 1767 waren alle Häuser Husums gemauert (Q0012), 1652 schon
-        viele (Q0009); der Haustyp ist als Massivbau beschrieben (Material des Typs wahrscheinlich). Für
-        das einzelne Haus und das Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern
-        möglich.'
+        viele (Q0009), um 1730 war die Stadt „mit schönen steinern Häusern recht wohl bebauet“ (Q0021);
+        1652 und 1730 klammern das Stichjahr ein (E-033), betreffen aber die Stadt allgemein. Der Haustyp
+        ist als Massivbau beschrieben (Material des Typs wahrscheinlich). Für das einzelne Haus und das
+        Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern möglich.'
       quellen:
       - id: Q0009
         fundstelle: S. 139, re. Sp. unten
@@ -144,6 +145,9 @@ feature:
       - id: Q0015
         fundstelle: S. 276
         aussage: zahlreiche steinerne Bürgerhäuser um Markt und Kirche
+      - id: Q0021
+        fundstelle: S. 295, Randnotiz „Gebäude“
+        aussage: 'um 1730: die Stadt sei „mit schönen steinern Häusern recht wohl bebauet“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03

@@ -3,6 +3,28 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0021 Pontoppidan, Theatrum Daniae (1730)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-103 mit Freigabe der Projektleitung.
+
+- **Exzerpt** `quellen/exzerpte/Q0021.md`: Husum-Text S. 294–296 (am Bild), Kupfertafel.
+  Die Tafel (Ansicht und Grundriss) ist von Mejer 1651 abgeleitet und keine eigene
+  Bildquelle; Kempes „Husum nach 1700“ ist irreführend.
+- **216 Häuser, `material`:** Q0021 ergänzt („mit schönen steinern Häusern recht wohl
+  bebauet“), Begründung nennt die Klammer 1652/1730 (E-033). Belegstufe unverändert
+  `historisch_erfunden`. `schema/haustypen.yaml` und `tools/haeuser_nach_mejer.py` angepasst.
+- **PLA-0001 `markttage`:** Donnerstags-Vieh- und Pferdemarkt um 1730 im Text, nicht im Wert.
+- **PER-0062:** Normierung „Hattiesen, Lubbe“ von der Projektleitung bestätigt.
+
+| Belegstufe | vorher (2dec3ae) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 282 (8 %) | 282 (8 %) | +0 |
+| `wahrscheinlich` | 545 (16 %) | 545 (16 %) | +0 |
+| `historisch_erfunden` | 970 (28 %) | 970 (28 %) | +0 |
+| `erfunden` | 1713 (49 %) | 1713 (49 %) | +0 |
+| **gesamt** | 3510 | 3510 | +0 |
+| gewichtet | 0.27 | 0.27 | +0.00 |
+
 ## 2026-12-03 – Kirchgeschworene 1706–1713 und Amtmann 1710
 
 Autor: claude-opus-5-5, Entscheidungen der Projektleitung im Chat (offene_fragen §9).

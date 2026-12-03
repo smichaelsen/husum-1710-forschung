@@ -288,6 +288,7 @@ MATERIAL_QUELLEN = {
     "Q0011": q("Q0011", "S. 468/469 (n501, n502)", "massive Giebel, Stromschichten, Blenden, Sandstein für Zierteile (Bestand 1887)"),
     "Q0015": q("Q0015", "S. 276", "zahlreiche steinerne Bürgerhäuser um Markt und Kirche"),
     "Q0013": q("Q0013", "Husum-Ansicht, Stadtrand", "am Rand und an der Südseite kleinere, teils dunklere Häuser (Holz oder Fachwerk?)"),
+    "Q0021": q("Q0021", "S. 295, Randnotiz „Gebäude“", "um 1730: die Stadt sei „mit schönen steinern Häusern recht wohl bebauet“"),
 }
 
 
@@ -300,7 +301,8 @@ def material_attr(ht):
     hell = " Die helle Fassung ist erfunden (Darstellung)." if mauer.endswith("_hell") else ""
     return attr({"mauer": mauer}, "Massiv gemauert (Backstein)." + hell, "historisch_erfunden",
                 f"Herleitung nach E-035: 1767 waren alle Häuser Husums gemauert (Q0012), 1652 schon viele "
-                f"(Q0009); der Haustyp ist als Massivbau beschrieben (Material des Typs {mb['belegstufe']}). Für "
+                f"(Q0009), um 1730 war die Stadt „mit schönen steinern Häusern recht wohl bebauet“ (Q0021); "
+                f"1652 und 1730 klammern das Stichjahr ein (E-033), betreffen aber die Stadt allgemein. Der Haustyp ist als Massivbau beschrieben (Material des Typs {mb['belegstufe']}). Für "
                 f"das einzelne Haus und das Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern "
                 f"möglich.{hell}", quellen)
 
