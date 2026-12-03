@@ -63,33 +63,51 @@ feature:
       widersprueche: []
       historie: []
     bauzustand:
-      wert: vor der Verbesserung von 1707/08
-      text: 1707/08 wird das „Hohe Gericht“ verbessert. Beim Stichjahr 1700 ist der Zustand davor anzusetzen,
-        bei 1710 der verbesserte. Was verbessert wurde, gibt das Exzerpt nicht an.
+      wert: verbessert (1707/08)
+      text: 1707/08 wird das „Hohe Gericht“ verbessert; im Stichjahr ist der verbesserte Zustand anzusetzen.
+        Was verbessert wurde, gibt das Exzerpt nicht an.
       belegstufe: wahrscheinlich
-      begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
-        das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+      begruendung: Q0007 S. 17; nur OCR, am Bild zu prüfen. Seit E-036 (Stichjahr 1710) ist der Zustand
+        für 1710 der Hauptwert; der für 1700 steht unter alternativen.
       quellen:
       - id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: '1707/08: Das „Hohe Gericht“ wird verbessert (nach der Kämmereirechnung Martini 1707
           bis 1708) (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
-      - wert: verbessert (1707/08)
-        text: Zustand bei Stichjahr 1710.
+      historie:
+      - wert: vor der Verbesserung von 1707/08
+        text: 1707/08 wird das „Hohe Gericht“ verbessert. Beim Stichjahr 1700 ist der Zustand davor anzusetzen,
+          bei 1710 der verbesserte. Was verbessert wurde, gibt das Exzerpt nicht an.
         belegstufe: wahrscheinlich
-        begruendung: Q0007 S. 17; nur OCR, am Bild zu prüfen.
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+          das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
         quellen:
         - id: Q0007
           fundstelle: S. 17 (Scan 25)
           aussage: '1707/08: Das „Hohe Gericht“ wird verbessert (nach der Kämmereirechnung Martini 1707
             bis 1708) (nur OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
+        autor: &id001 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: vor der Verbesserung von 1707/08
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+          das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 17 (Scan 25)
+          aussage: '1707/08: Das „Hohe Gericht“ wird verbessert (nach der Kämmereirechnung Martini 1707
+            bis 1708) (nur OCR)'
+        autor: *id001
         erfasst_am: 2026-11-16
     bautyp:
       wert: null

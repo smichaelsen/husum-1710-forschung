@@ -3,6 +3,28 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – E-036: Stichjahr 1710
+
+Entscheidung der Projektleitung im Chat, umgesetzt von claude-opus-5-5.
+
+- `projekt.yaml` und CLAUDE.md: Stichjahr 1710, entschieden.
+- Personen: `anwesend_stichjahr` auf die vorbereiteten Werte für 1710 (44 geändert).
+- Features: 13 Attribute mit Alternative für 1710 getauscht, Zustand 1700 unter
+  `alternativen` (u. a. Baracken GEB-0319/0320 stehen, Hinterhaus GEB-0318 abgebrochen,
+  Schanze GEL-0010 geschleift, Deich WAS-0004 beschädigt, Rathaus nach Umbau 1702).
+- STA-0003 `gesichert` → `wahrscheinlich` (Bezugsjahr 1700).
+- Validator (vorgelegt): `bezugszeit` je Quellenreferenz; Regel 9 ohne zeitlose Angaben und
+  nur für anwesende Personen. Export getestet.
+
+| Belegstufe | vorher (ea678e5) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 268 (8 %) | 278 (8 %) | +10 |
+| `wahrscheinlich` | 536 (15 %) | 538 (15 %) | +2 |
+| `historisch_erfunden` | 967 (28 %) | 968 (28 %) | +1 |
+| `erfunden` | 1727 (49 %) | 1714 (49 %) | -13 |
+| **gesamt** | 3498 | 3498 | +0 |
+| gewichtet | 0.27 | 0.27 | +0.00 |
+
 ## 2026-12-03 – E-033 bis E-035: Klammerregel, Haustyp Bürgerhaus, Massivbau
 
 Entscheidungen der Projektleitung im Chat, umgesetzt von claude-opus-5-5.

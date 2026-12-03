@@ -16,11 +16,9 @@ person:
       - id: Q0006
         fundstelle: S. 11 (Scan 13)
         aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -41,11 +39,9 @@ person:
       - id: Q0007
         fundstelle: S. 18 (Scan 26), Fußnote z
         aussage: „Dieser wurde 1691. alhier Archidiaconus, starb aber erst 1712.“ (nur OCR)
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -69,11 +65,9 @@ person:
       - id: Q0006
         fundstelle: S. 11 (Scan 13)
         aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -105,11 +99,9 @@ person:
       - id: Q0005
         fundstelle: S. 291 (Scan 327)
         aussage: Giese hielt 1706 die Leichpredigt für Richardi.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 18 (Scan 26)
@@ -119,20 +111,16 @@ person:
         bewertung: Nicht aufgelöst. Laß setzt die Niederlegung unter 1708, Krafft die Entlassung in den
           Juni 1709. Denkbar ist, dass das Gesuch 1708 gestellt und 1709 vollzogen wurde; das sagt keine
           der Quellen. Gewählt ist Krafft, weil am Bild geprüft und aus dem Kirchenbuch zitiert.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       - quelle: Q0006
         fundstelle: S. 10–11 (Scan 12–13)
         aussage: 'Liste: Giese „1691 † 1712“, daneben Krafft als Archidiakon „709 – 712“; die Überschneidung
           steht so in der Liste.'
         bewertung: Laß' Liste nennt bei Giese das Sterbejahr statt des Amtsendes; das widerspricht dem
           Amtsende 1709 nicht zwingend.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Geistlicher
@@ -145,11 +133,9 @@ person:
         aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
           auf eigenes Ansuchen „endlich 1709. im Junio“; eigenhändiger Kirchenbucheintrag „post 18. annorum
           operam“; gestorben „Anno 1712. den 25. Julii“, „Seines Alters im 64.“
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -171,24 +157,22 @@ person:
       - id: Q0005
         fundstelle: S. 271 (Scan 307)
         aussage: Ehe „nicht lange gewähret“, die Frau starb „im ersten Kind-Bette“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
       wert: true
       text: '1700: ja, Archidiakon (1691–1709). 1710: ja, als Emeritus (Entlassung Juni 1709, gestorben
         25. Juli 1712); nicht mehr im Amt.'
-      belegstufe: gesichert
+      belegstufe: wahrscheinlich
       begruendung: '1700 liegt eindeutig in der am Bild geprüften Amtszeit. Für 1710 ist nur belegt, dass
         er lebte; dass er in Husum blieb, sagt Krafft nicht ausdrücklich. Wert und Belegstufe gelten für
-        das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe gesichert.
         Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert
         und belegstufe dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 268 (Scan 304)
         aussage: „Anno 1691. aber um Ostern von dieser Stadt zum Archi-Diacono bestellet“; Entlassung
@@ -197,10 +181,23 @@ person:
       - id: Q0006
         fundstelle: S. 11 (Scan 13)
         aussage: 'Liste der Archidiakone: „Joach. Giese, Husum.“ 1691 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Archidiakon (1691–1709). 1710: ja, als Emeritus (Entlassung Juni 1709, gestorben
+          25. Juli 1712); nicht mehr im Amt.'
+        belegstufe: gesichert
+        begruendung: '1700 liegt eindeutig in der am Bild geprüften Amtszeit. Für 1710 ist nur belegt,
+          dass er lebte; dass er in Husum blieb, sagt Krafft nicht ausdrücklich. Wert und Belegstufe gelten
+          für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+          Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert
+          und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

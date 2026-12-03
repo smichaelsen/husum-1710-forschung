@@ -8,21 +8,22 @@ Oberstes Ziel ist **nachvollziehbare historische Genauigkeit**. Das Modell darf 
 haben, die mit Erfindungen gefüllt werden. Jede Aussage muss aber erkennbar machen, wie
 gut sie belegt ist und wer sie verfasst hat.
 
-### Stichjahr: 1700 oder 1710 – Entscheidung offen
+### Stichjahr: 1710 (entschieden 2026-12-03)
 
-Das Modell zeigt einen einzigen festen Zeitpunkt, kein Zeitfenster. Zur Wahl stehen
-1700 und 1710. Für 1710 spricht die bessere personelle Beleglage: Johann Melchior
-Krafft ist Archidiakon in Husum, Henning Friedrich von Bassewitz residiert als Amtmann
-im Schloss, und Kraffts Kirchen- und Schulhistorie von 1723 liegt zeitlich näher.
-In beiden Jahren gehört Husum zum Gottorfer Anteil.
+Das Modell zeigt einen einzigen festen Zeitpunkt, kein Zeitfenster. Die Projektleitung
+hat am 2026-12-03 **1710** gewählt (`docs/entscheidungen.md` E-036); bis dahin galt
+vorläufig 1700. Gründe: Haustaxierung (Mandat 14.11.1710) und Steuerrolle der
+Professionen (Veranlagung 1710) fallen auf das Jahr, Johann Melchior Krafft ist seit
+1709 Archidiakon, die Garnison mit ihren Baracken besteht, und 1710 ist anders als 1700
+kein Kriegsjahr in Husum. Henning Friedrich von Bassewitz ist erst ab 1711 Amtmann
+(Q0008); wer 1710 amtierte, ist offen. Husum gehört zum Gottorfer Anteil.
 
-Die Entscheidung fällt die Projektleitung, sobald die ersten Karten und Stadtansichten
-vorliegen, denn sie prägen das Stadtbild am stärksten. Bis dahin:
+Weiterhin gilt:
 - Im Code und in den Daten steht das Stichjahr an genau **einer** Stelle:
-  `projekt.yaml` → `stichjahr`. Nirgends wird 1700 oder 1710 fest einprogrammiert.
-- Attribute, die sich zwischen 1700 und 1710 nachweislich unterscheiden, erhalten
-  einen Eintrag in `docs/offene_fragen.md`.
-- Feldnamen sind jahresneutral (`existenz_stichjahr`, `name_stichjahr`).
+  `projekt.yaml` → `stichjahr`. Nirgends wird es fest einprogrammiert.
+- Belegte Zustände für 1700 bleiben unter `alternativen` erhalten.
+- Feldnamen sind jahresneutral (`existenz_stichjahr`, `name_stichjahr`). Datei- und
+  Projektnamen mit „1700“ (z. B. `gis/husum1700.qgz`) bleiben aus Kompatibilität.
 
 ### Methodische Grundlage
 
@@ -112,7 +113,10 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
 9. **Stichjahr beachten.** Zeigt eine Quelle einen anderen Zeitpunkt als das Stichjahr,
    ist ihre `bezugszeit` zu berücksichtigen. Eine Quelle von 1650 oder 1750 belegt den
    Zustand im Stichjahr nur dann als `gesichert`, wenn Kontinuität ebenfalls belegt ist.
-   Andernfalls gilt höchstens `wahrscheinlich`.
+   Andernfalls gilt höchstens `wahrscheinlich`. Als belegte Kontinuität gilt auch eine
+   Klammer aus Belegen davor und danach (E-033). Bezieht sich eine Fundstelle auf eine
+   andere Zeit als die Quelle insgesamt, trägt die Quellenreferenz eine eigene
+   `bezugszeit` (E-036).
 10. **Gelieferte Quellen nicht verändern.** Dateien unter `quellen/dateien/` sind
     unveränderliche Originale.
 11. **Reale Personen respektvoll behandeln.** Für belegte Personen werden keine
@@ -406,7 +410,7 @@ tools/gis_aktualisieren.sh            # GeoTIFF, features.geojson, gis/husum1700
 
 Diese Punkte entscheidet die Projektleitung. Bis dahin baust du so, dass jede Option
 möglich bleibt:
-1. Stichjahr 1700 oder 1710.
+1. ~~Stichjahr 1700 oder 1710.~~ Entschieden: 1710 (E-036, 2026-12-03).
 2. Wechsel der Belegstufen auf die Skala von Apollonio et al., und welche Feinheit
    (7, 5 oder 3 Stufen).
 

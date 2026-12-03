@@ -12,11 +12,9 @@ person:
         fundstelle: S. 14 (Scan 16)
         aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
           1706 † 1723.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -31,11 +29,9 @@ person:
         fundstelle: S. 14 (Scan 16)
         aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
           1706 † 1723.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -47,11 +43,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -71,11 +65,9 @@ person:
         fundstelle: S. 14 (Scan 16)
         aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
           1706 † 1723.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0005
         fundstelle: S. 350 (Scan 386)
@@ -87,10 +79,8 @@ person:
           1669–1705 bei Dassovius, 1706 † 1723 bei Kistner; Bendel fehlt in der geprüften Zeile. Das spricht
           für eine verschobene Zeile in Laß'' Druck, ist aber eine Vermutung des Bearbeiters. Laß selbst
           verweist für Schulbediente auf Krafft (Q0006, S. 146).'
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Schulbedienter
@@ -102,11 +92,9 @@ person:
         fundstelle: S. 14 (Scan 16)
         aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
           1706 † 1723.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -115,19 +103,18 @@ person:
         offen; nach Laß'' Liste 1705 ausgeschieden, weiterer Verbleib unbekannt.'
       belegstufe: erfunden
       begruendung: 'Wegen des Widerspruchs zwischen Q0006 und Q0005 wird kein Wert gesetzt. Wert und Belegstufe
-        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe
-        erfunden. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind
-        nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild
-        der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+        gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: null (offen),
+        Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs
+        sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
+        dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch
+        nichts behauptet.'
       quellen:
       - id: Q0006
         fundstelle: S. 14 (Scan 16)
         aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
           1706 † 1723.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

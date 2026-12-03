@@ -14,11 +14,9 @@ person:
       - id: Q0005
         fundstelle: S. 222 (Scan 258)
         aussage: '24. Juni 1709: Einführung Kraffts „vom ältesten Hn. Burgermeister Hn. Peter Ipsen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -37,11 +35,9 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -55,11 +51,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Peter Ipsen, Rat 1692, „Consul 1704“, † 1713 Sept.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -92,11 +86,9 @@ person:
       - id: Q0007
         fundstelle: S. 48 (Scan 56)
         aussage: Bürgermeister Peter Ipsen † 7. Sept. 1713, begraben in der Kirche (nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -111,11 +103,9 @@ person:
       - id: Q0005
         fundstelle: S. 222 (Scan 258)
         aussage: '24. Juni 1709: Einführung Kraffts „vom ältesten Hn. Burgermeister Hn. Peter Ipsen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -134,11 +124,9 @@ person:
         fundstelle: S. 339–340 (Scan 375–376)
         aussage: Rudlof heiratet am 8. Okt. 1714 Catharina Maria, jüngste Tochter des verstorbenen Bürgermeisters
           Petrus Ipsen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -147,9 +135,9 @@ person:
         ältester Bürgermeister.'
       belegstufe: gesichert
       begruendung: 'Ratseintritt 1692, Wahl 1704 und Tod 1713 am Bild geprüft; 1709 zusätzlich durch Krafft
-        und Laß belegt. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
-        Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem
-        Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+        und Laß belegt. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03:
+        1710). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei
+        einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
       quellen:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
@@ -166,10 +154,8 @@ person:
       - id: Q0007
         fundstelle: S. 48 (Scan 56)
         aussage: Bürgermeister Peter Ipsen † 7. Sept. 1713, begraben in der Kirche (nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

@@ -91,25 +91,39 @@ person:
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: false
       text: '1700: ja, Amtsschreiber (1690–1701). 1710: nein, gestorben 1701.'
       belegstufe: gesichert
       begruendung: 'Amtszeit am Bild geprüft. Dass der Amtsschreiber in Husum saß, folgt aus dem Amtssitz
         (1713 stirbt der Amtsschreiber „auf dem Fürstlichen Schlosse“), ist für Geritz aber nicht eigens
-        gesagt. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat
-        1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel
-        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+        gesagt. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
+        Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem
+        Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen: &id001
       - id: Q0008
         fundstelle: S. 54 (Scan 64)
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Amtsschreiber (1690–1701). 1710: nein, gestorben 1701.'
+        belegstufe: gesichert
+        begruendung: 'Amtszeit am Bild geprüft. Dass der Amtsschreiber in Husum saß, folgt aus dem Amtssitz
+          (1713 stirbt der Amtsschreiber „auf dem Fürstlichen Schlosse“), ist für Geritz aber nicht eigens
+          gesagt. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+          Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem
+          Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)
     wohnort:
       wert:
       - gebaeude: GEB-0321

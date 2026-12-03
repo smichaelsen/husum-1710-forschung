@@ -19,21 +19,17 @@ person:
         fundstelle: S. 357 (Scan 393)
         aussage: Laurentius Brodersen war (vor 1697) Schüler der Husumer Schule unter Prætorius, „Kistnero“
           und Ebio.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 14 (Scan 16)
         aussage: Schreibung „Adamus Kistner“.
         wert: Kistner
         bewertung: Schreibvariante (Kistner/Kistener); Krafft verwendet selbst beide Formen.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     name_normiert:
       wert: Kistener, Adamus
@@ -52,11 +48,9 @@ person:
         fundstelle: S. 14 (Scan 16)
         aussage: 'Liste der Konrektoren: „M. Joh. Christoph. Dassovius“ 1669 – 1705; „Adamus Kistner“
           1706 † 1723.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -74,11 +68,9 @@ person:
           „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
           Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
           starb, „seines Alters 81. Jahr“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 14 (Scan 16)
@@ -92,10 +84,8 @@ person:
           1669–1705 bei Dassovius, 1706 † 1723 bei Kistner; Bendel fehlt in der geprüften Zeile. Das spricht
           für eine verschobene Zeile in Laß'' Druck, ist aber eine Vermutung des Bearbeiters. Laß selbst
           verweist für Schulbediente auf Krafft (Q0006, S. 146).'
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     beruf:
       wert:
@@ -121,11 +111,9 @@ person:
         fundstelle: S. 357 (Scan 393)
         aussage: Laurentius Brodersen war (vor 1697) Schüler der Husumer Schule unter Prætorius, „Kistnero“
           und Ebio.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 14 (Scan 16)
@@ -140,10 +128,8 @@ person:
           1669–1705 bei Dassovius, 1706 † 1723 bei Kistner; Bendel fehlt in der geprüften Zeile. Das spricht
           für eine verschobene Zeile in Laß'' Druck, ist aber eine Vermutung des Bearbeiters. Laß selbst
           verweist für Schulbediente auf Krafft (Q0006, S. 146).'
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Schulbedienter
@@ -157,11 +143,9 @@ person:
           „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
           Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
           starb, „seines Alters 81. Jahr“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -186,11 +170,9 @@ person:
         fundstelle: S. 96 (Scan 98)
         aussage: 'Zustand 1750: „Die Herren Rector & Conrector haben freye Häuser. Die Herren Subrector
           & Cantor nicht“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -200,7 +182,7 @@ person:
       belegstufe: wahrscheinlich
       begruendung: 'Nach Krafft eindeutig; wegen des Widerspruchs zu Laß'' Liste (dort Kistner erst ab
         1706) nur wahrscheinlich. Dass das freie Haus in Husum lag, ist nicht ausdrücklich gesagt. Wert
-        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700:
         true, Belegstufe wahrscheinlich. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
         des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
       quellen:
@@ -210,10 +192,8 @@ person:
           „Anno 1705. nahm er Alters und Unvermögens wegen seine Dimission …, da ihm, nebst einem freyen
           Haus, ein gewisses an Geld jährlich gereichet ward, bis er endlich 1713. in der Fasten-Zeit“
           starb, „seines Alters 81. Jahr“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

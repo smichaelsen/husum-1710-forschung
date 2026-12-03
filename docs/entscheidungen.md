@@ -40,6 +40,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-033 | 2026-12-03 | Klammerregel: Belege davor und danach genügen für `gesichert` | entschieden (Projektleitung 2026-12-03) |
 | E-034 | 2026-12-03 | Haustyp `buergerhaus_giebel` belegt | entschieden (Projektleitung 2026-12-03) |
 | E-035 | 2026-12-03 | Massivbau: Material der Haustypen | entschieden (Projektleitung 2026-12-03) |
+| E-036 | 2026-12-03 | Stichjahr 1710 | entschieden (Projektleitung 2026-12-03); Validator-Anpassungen vorgelegt |
 
 ---
 
@@ -675,3 +676,45 @@ vielleicht Holz oder Fachwerk (Q0013, Deutung unsicher).
   Häuser, künftig über `material_attr` in `tools/haeuser_nach_mejer.py`). Für das einzelne
   Haus und das Stichjahr bleibt es eine Herleitung; die helle Fassung der Kleinhäuser ist
   erfunden.
+
+## E-036 – Stichjahr 1710
+
+Datum: 2026-12-03. Autor: claude-opus-5-5. Status: **entschieden** durch die
+Projektleitung (2026-12-03, im Chat: „ja, stell auf 1710 um“, auf Empfehlung der KI).
+Die Anpassungen an Schema und Validator (unten) sind **vorgelegt**.
+
+**Gründe (Empfehlung der KI):** Haustaxierung nach dem Mandat vom 14.11.1710 (Q0007 S. 24)
+und Steuerrolle der Professionen, Veranlagung 1710 (V-079), fallen auf das Jahr; die
+Bürger-Schatzungen 1702 und 1713 (V-075) liegen nah davor und danach. Krafft ist seit 1709
+Archidiakon, Laß (Q0007) berichtet die Jahre ab 1701 Jahr für Jahr, die Garnison mit
+Baracken ist belegt. 1700 ist in Husum ein Kriegsjahr (Schanze am 11.4.1700 geschleift,
+Graben neu) und hätte einen Stichtag im Jahr verlangt. Dagegen: Bassewitz ist erst ab 1711
+Amtmann (das Argument in CLAUDE.md war nicht gedeckt), die Karte von 1692 liegt näher an
+1700, der Rathaus-Umbau 1702 ist nur vom Autor datiert, der Deich am Porrenkoog ist 1710
+in der Schadenszeit.
+
+**Umsetzung:**
+- `projekt.yaml`: `stichjahr: 1710`, `stichjahr_status: entschieden`. CLAUDE.md angepasst.
+- Personen: `anwesend_stichjahr` bei allen 77 Personen nach dem in der Begründung
+  vorbereiteten „Kandidat 1710“ gesetzt (44 Werte geändert, Historie erhalten).
+- Features: 13 Attribute mit vorbereiteter Alternative für 1710 getauscht; der Zustand
+  für 1700 steht jetzt unter `alternativen` (GEB-0001 `emporen`, `buecherschrank`; GEB-0004
+  `bauzustand`, `raumaufteilung`; GEB-0302, GEB-0311 `bauzustand`; GEB-0318, GEB-0319,
+  GEB-0320, GEL-0010, WAS-0010 `existenz_stichjahr`; GEL-0001 `zustand`; WAS-0004
+  `zustand`). GEL-0001 `einfriedung` bleibt (Höhe null, Erhöhung undatiert).
+- STA-0003 (Bestattungen 1700): `gesichert` → `wahrscheinlich`, weil das Bezugsjahr vom
+  Stichjahr abweicht.
+
+**Vorgelegt – Anpassungen an Regel 9 (`tools/validate.py`, `schema/attribut.schema.json`):**
+1. Eine Quellenreferenz kann eine eigene `bezugszeit` tragen, wenn sich die Fundstelle auf
+   eine andere Zeit bezieht als die Quelle im Register (Laß' „jetzo annoch stehende“ =
+   1750 in Q0006 mit Bezugszeit 1089–1700). Verwendet bei GEB-0298 (`existenz_stichjahr`,
+   `lage`, `nutzung`: 1571–1750) und GEB-0004 `material` (1601–1750).
+2. Regel 9 prüft keine zeitlosen Angaben: `name`, `name_normiert`, `lebensdaten`,
+   `bauzeit`, `familie`.
+3. Bei Personen prüft Regel 9 nur, wenn `anwesend_stichjahr` true ist. Abwesenheit folgt
+   aus Ereignissen davor oder danach (Tod, Zuzug), und Angaben zu abwesenden oder
+   ungeklärten Personen beschreiben nicht den Zustand im Stichjahr.
+
+**Offen:** Statistiken mit Bezugsjahr 1710 (z. B. Bestattungen 1710, nur OCR) könnten jetzt
+`gesichert` werden; noch nicht geprüft. Datei- und Projektnamen mit „1700“ bleiben.

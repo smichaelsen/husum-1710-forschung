@@ -11,11 +11,9 @@ person:
       - id: Q0007
         fundstelle: S. 2 (Scan 10)
         aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -29,11 +27,9 @@ person:
       - id: Q0007
         fundstelle: S. 2 (Scan 10)
         aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -45,11 +41,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -65,11 +59,9 @@ person:
       - id: Q0007
         fundstelle: S. 2 (Scan 10)
         aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -81,30 +73,41 @@ person:
       - id: Q0007
         fundstelle: S. 2 (Scan 10)
         aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: null
       text: '1700: ja, ab Mai 1700 Stadtphysicus. 1710: offen; nach 1700 nicht mehr genannt.'
-      belegstufe: wahrscheinlich
+      belegstufe: erfunden
       begruendung: 'Die Nennung gilt dem Jahr 1700 selbst, ist aber nur OCR. Wert und Belegstufe gelten
-        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe wahrscheinlich.
+        für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe wahrscheinlich.
         Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind nur wert
         und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der
         Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
-      quellen:
+      quellen: &id001
       - id: Q0007
         fundstelle: S. 2 (Scan 10)
         aussage: 'Mai 1700: „Doctor Schmid“ als Stadtphysicus angenommen (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, ab Mai 1700 Stadtphysicus. 1710: offen; nach 1700 nicht mehr genannt.'
+        belegstufe: wahrscheinlich
+        begruendung: 'Die Nennung gilt dem Jahr 1700 selbst, ist aber nur OCR. Wert und Belegstufe gelten
+          für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe wahrscheinlich.
+          Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind nur
+          wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild
+          der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts
+          behauptet.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

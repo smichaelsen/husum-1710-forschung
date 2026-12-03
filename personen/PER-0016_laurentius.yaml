@@ -17,11 +17,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Enowald. Laurentius, Husum.“ 1702 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -38,11 +36,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Enowald. Laurentius, Husum.“ 1702 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -61,11 +57,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Enowald. Laurentius, Husum.“ 1702 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -86,11 +80,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Enowald. Laurentius, Husum.“ 1702 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -104,11 +96,9 @@ person:
         aussage: „XII. Enewald Laurentius“, „Ein Husumer“; Vater Jens Lorentzen, Bürger; Mutter Cathrina,
           geb. Sturmin; acht Jahre Kantor zu Stade, „von dar 1702.“ nach Husum berufen; zwei Ehen; gestorben
           6. April 1712.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -139,11 +129,9 @@ person:
         aussage: „XII. Enewald Laurentius“, „Ein Husumer“; Vater Jens Lorentzen, Bürger; Mutter Cathrina,
           geb. Sturmin; acht Jahre Kantor zu Stade, „von dar 1702.“ nach Husum berufen; zwei Ehen; gestorben
           6. April 1712.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -165,22 +153,20 @@ person:
         fundstelle: S. 65–66, 69 (Scan 73–74, 77)
         aussage: '1717: dem Cantor 10 Rthlr. „zur Reparation seiner Wohn-Stube auf der Schulen“; 1718:
           Cantor Heinsius stirbt „auf seiner Cammer auf der Schule“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: false
+      wert: true
       text: '1700: nein; acht Jahre Kantor zu Stade, erst 1702 von dort berufen. 1710: ja, Kantor (1702–1712).'
       belegstufe: gesichert
       begruendung: 'Krafft nennt Stade für die acht Jahre vor 1702; am Bild geprüft. Wert und Belegstufe
-        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: false, Belegstufe
         gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur
         wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 361–362 (Scan 397–398)
         aussage: „XII. Enewald Laurentius“, „Ein Husumer“; Vater Jens Lorentzen, Bürger; Mutter Cathrina,
@@ -189,10 +175,21 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Enowald. Laurentius, Husum.“ 1702 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: false
+        text: '1700: nein; acht Jahre Kantor zu Stade, erst 1702 von dort berufen. 1710: ja, Kantor (1702–1712).'
+        belegstufe: gesichert
+        begruendung: 'Krafft nennt Stade für die acht Jahre vor 1702; am Bild geprüft. Wert und Belegstufe
+          gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe
+          gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind
+          nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

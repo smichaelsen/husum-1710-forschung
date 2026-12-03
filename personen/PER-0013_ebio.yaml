@@ -16,11 +16,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -37,11 +35,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -57,11 +53,9 @@ person:
         aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
           zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
           jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -84,11 +78,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 15 (Scan 17)
@@ -98,10 +90,8 @@ person:
         bewertung: Nicht aufgelöst. Krafft nennt 1674 als Jahr der Wahl, Laß 1676 als Beginn; beide am
           Bild geprüft. Möglich ist ein späterer Amtsantritt nach der Wahl. Für die Stichjahr-Kandidaten
           ohne Folge.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Schulbedienter
@@ -114,11 +104,9 @@ person:
         aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
           zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
           jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -143,22 +131,20 @@ person:
         aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
           zum Subrektor gewählt; 1704 erkrankt und von der Schularbeit dispensiert mit 50 Reichstalern
           jährlich; gestorben 2. Mai 1705, alt 60 Jahre 9 Monate; Witwe und eine Tochter.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: false
       text: '1700: ja, Subrektor (bis 1704). 1710: nein, gestorben 2. Mai 1705.'
       belegstufe: gesichert
       begruendung: 'Beide Quellen schließen 1700 ein (Beginn 1674 bzw. 1676, Ende 1704). Wert und Belegstufe
-        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe
         gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur
         wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 357 (Scan 393)
         aussage: „V. Dethlevus Ebio“, „Ein Husumer“, geboren Aug. 1644; Vater Matthias Ebio, Kantor; 1674
@@ -167,10 +153,21 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Subrektoren: „Detlevus Ebio, Husum.“ 1676 – 1704.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Subrektor (bis 1704). 1710: nein, gestorben 2. Mai 1705.'
+        belegstufe: gesichert
+        begruendung: 'Beide Quellen schließen 1700 ein (Beginn 1674 bzw. 1676, Ende 1704). Wert und Belegstufe
+          gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+          gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind
+          nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

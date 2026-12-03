@@ -11,11 +11,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Simon Petersen, Rat 1682, „Consul 1706“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -36,11 +34,9 @@ person:
       - id: Q0007
         fundstelle: S. 13 (Scan 21)
         aussage: '1706: Simon Petersen Bürgermeister (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -58,11 +54,9 @@ person:
         fundstelle: S. 250 (Scan 286)
         aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
           im Amt (nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -90,11 +84,9 @@ person:
       - id: Q0007
         fundstelle: S. 13 (Scan 21)
         aussage: '1706: Simon Petersen Bürgermeister (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -106,24 +98,22 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Simon Petersen, Rat 1682, „Consul 1706“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
       wert: true
       text: '1700: ja, Ratsverwandter (Rat seit 1682, Consul 1706). 1710: ja, Bürgermeister (seit 1706,
         gestorben Mai 1712).'
-      belegstufe: gesichert
+      belegstufe: wahrscheinlich
       begruendung: '1700 liegt zwischen Ratseintritt 1682 und Wahl zum Consul 1706, beide am Bild geprüft.
         Für 1710 hängt der Wert am Sterbejahr 1712, das nur OCR ist. Wert und Belegstufe gelten für das
-        Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert. Kandidat
-        1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
-        dieses Attributs umzustellen.'
-      quellen:
+        Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe gesichert.
+        Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert
+        und belegstufe dieses Attributs umzustellen.'
+      quellen: &id001
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Simon Petersen, Rat 1682, „Consul 1706“.'
@@ -134,10 +124,23 @@ person:
       - id: Q0007
         fundstelle: S. 13 (Scan 21)
         aussage: '1706: Simon Petersen Bürgermeister (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Ratsverwandter (Rat seit 1682, Consul 1706). 1710: ja, Bürgermeister (seit 1706,
+          gestorben Mai 1712).'
+        belegstufe: gesichert
+        begruendung: '1700 liegt zwischen Ratseintritt 1682 und Wahl zum Consul 1706, beide am Bild geprüft.
+          Für 1710 hängt der Wert am Sterbejahr 1712, das nur OCR ist. Wert und Belegstufe gelten für
+          das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+          Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert
+          und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

@@ -13,21 +13,17 @@ person:
         aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
           anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
           des verstorbenen Bürgermeisters Petrus Ipsen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 39 (Scan 47)
         aussage: Schreibung „Rudloff“.
         wert: Rudloff
         bewertung: Schreibvariante.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     name_normiert:
       wert: Rudlof, Johann Nicolaus
@@ -40,11 +36,9 @@ person:
         aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
           anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
           des verstorbenen Bürgermeisters Petrus Ipsen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -56,11 +50,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -78,11 +70,9 @@ person:
         aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
           anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
           des verstorbenen Bürgermeisters Petrus Ipsen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 39 (Scan 47)
@@ -92,10 +82,8 @@ person:
         bewertung: Nicht aufgelöst. Krafft nennt den 11. Nov. 1712 als Tag der Einführung, Laß den 18.
           Okt. 1712; beide am Bild geprüft. Möglicherweise Berufung und Einführung; für die Stichjahr-Kandidaten
           ohne Folge.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Schulbedienter
@@ -108,11 +96,9 @@ person:
         aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
           anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
           des verstorbenen Bürgermeisters Petrus Ipsen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -134,31 +120,40 @@ person:
         aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
           anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
           des verstorbenen Bürgermeisters Petrus Ipsen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
       wert: false
       text: '1700: nein; 1697 in Jena, 1703 in Halle. 1710: nein; erst 1712 „anhero beruffen“.'
-      belegstufe: wahrscheinlich
+      belegstufe: gesichert
       begruendung: '1700 liegt zwischen den Stationen Jena (1697) und Halle (1703); das ist ein Schluss.
-        Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
-        false, Belegstufe wahrscheinlich. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel
-        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+        Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat
+        1700: false, Belegstufe wahrscheinlich. Kandidat 1710: false, Belegstufe gesichert. Bei einem
+        Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 339–340 (Scan 375–376)
         aussage: „XX. Joh. Nicolaus Rudlof“, aus Eisenach; 1697 Jena, 1703 Halle (Pädagogium); „Anno 1712.
           anhero beruffen“, eingeführt 11. Nov. 1712; Ehe 8. Okt. 1714 mit Catharina Maria, jüngster Tochter
           des verstorbenen Bürgermeisters Petrus Ipsen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: false
+        text: '1700: nein; 1697 in Jena, 1703 in Halle. 1710: nein; erst 1712 „anhero beruffen“.'
+        belegstufe: wahrscheinlich
+        begruendung: '1700 liegt zwischen den Stationen Jena (1697) und Halle (1703); das ist ein Schluss.
+          Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat
+          1700: false, Belegstufe wahrscheinlich. Kandidat 1710: false, Belegstufe gesichert. Bei einem
+          Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

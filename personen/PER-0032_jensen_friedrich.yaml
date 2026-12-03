@@ -15,11 +15,9 @@ person:
         fundstelle: S. 41 (Scan 49)
         aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
           Menschikow „bey Friedrich Jensen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -41,11 +39,9 @@ person:
         fundstelle: S. 41 (Scan 49)
         aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
           Menschikow „bey Friedrich Jensen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -59,11 +55,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -99,11 +93,9 @@ person:
         fundstelle: S. 85 (Scan 93)
         aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten
           „unter dem Rathhause bey dem Schwiebogen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 39 (Scan 47), Fußnote
@@ -113,10 +105,8 @@ person:
         bewertung: 'Laß'' Liste nennt 1713 als Jahr des Konsulats. Die Fußnote (wie Krafft S. 206: „den
           jetzigen Burgemeister“) bezeichnet ihn vermutlich mit dem späteren Titel. Nicht aufgelöst; für
           die Stichjahr-Kandidaten ohne Folge.'
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Bürger
@@ -131,11 +121,9 @@ person:
         fundstelle: S. 41 (Scan 49)
         aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
           Menschikow „bey Friedrich Jensen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -152,23 +140,21 @@ person:
         fundstelle: S. 41 (Scan 49)
         aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
           Menschikow „bey Friedrich Jensen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
       wert: true
       text: '1700: ja, sofern der Kirchenbaumeister von 1692 dieselbe Person ist; Ratsverwandter erst
         ab 1701. 1710: ja, Ratsverwandter (1701–1724).'
-      belegstufe: wahrscheinlich
+      belegstufe: gesichert
       begruendung: '1700 hängt an der nicht belegten Gleichsetzung mit dem Baumeister von 1692. Wert und
-        Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true,
+        Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true,
         Belegstufe wahrscheinlich. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs
         sind nur wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „Friedr. Jensen“, Rat 1701, „Consul 1713“, † 1724.'
@@ -184,10 +170,22 @@ person:
         fundstelle: S. 85 (Scan 93)
         aussage: '1722: Bürgermeister Friedrich Jensen und Ratsverwandter Schröder empfangen den Präsidenten
           „unter dem Rathhause bey dem Schwiebogen“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, sofern der Kirchenbaumeister von 1692 dieselbe Person ist; Ratsverwandter erst
+          ab 1701. 1710: ja, Ratsverwandter (1701–1724).'
+        belegstufe: wahrscheinlich
+        begruendung: '1700 hängt an der nicht belegten Gleichsetzung mit dem Baumeister von 1692. Wert
+          und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+          true, Belegstufe wahrscheinlich. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel
+          des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

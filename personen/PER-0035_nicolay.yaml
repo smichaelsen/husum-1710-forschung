@@ -14,11 +14,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -34,11 +32,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -50,11 +46,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -88,11 +82,9 @@ person:
         fundstelle: S. 318 (Scan 354)
         aussage: '1723: Friedrich Jensen älterer Bürgermeister und Martinus Nicolai als Mit-Inspektor
           der Kirche.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -107,24 +99,22 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Martinus Nicolay unter den Ratsverwandten von 1704, 1707, 1708 (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: null
+      wert: true
       text: '1700: offen; erst ab 1707 im Rat belegt. 1710: ja, Ratsverwandter.'
-      belegstufe: erfunden
+      belegstufe: wahrscheinlich
       begruendung: 'Alle Belege nur OCR; 1710 liegt zwischen Ratseintritt und späteren Nennungen. Wert
-        und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+        und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700:
         null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem Wechsel
         des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
         trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
         wird aber auch nichts behauptet.'
-      quellen:
+      quellen: &id001
       - id: Q0007
         fundstelle: S. 15 (Scan 23)
         aussage: '1707: Martin Nicolai Ratsherr (nur OCR).'
@@ -139,10 +129,23 @@ person:
         fundstelle: S. 318 (Scan 354)
         aussage: '1723: Friedrich Jensen älterer Bürgermeister und Martinus Nicolai als Mit-Inspektor
           der Kirche.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: '1700: offen; erst ab 1707 im Rat belegt. 1710: ja, Ratsverwandter.'
+        belegstufe: erfunden
+        begruendung: 'Alle Belege nur OCR; 1710 liegt zwischen Ratseintritt und späteren Nennungen. Wert
+          und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
+          null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe wahrscheinlich. Bei einem
+          Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener
+          Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für
+          das Jahr, es wird aber auch nichts behauptet.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

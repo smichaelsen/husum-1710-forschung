@@ -16,11 +16,9 @@ person:
       - id: Q0006
         fundstelle: S. 10 (Scan 12)
         aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 20 (Scan 28)
@@ -29,28 +27,22 @@ person:
         wert: Rachelius
         bewertung: Reine Schreibvariante (Rachelius statt Rechelius), kein sachlicher Widerspruch. Scan
           28 am Bild geprüft.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       - quelle: Q0008
         fundstelle: S. 11 (Scan 21)
         aussage: „der damahlige Pastor“ Rachelius (1688), am Bild geprüft.
         wert: Rachelius
         bewertung: Schreibvariante; Laß verwendet durchgehend die a-Form.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       - quelle: Q0005
         fundstelle: S. 203 (Scan 239)
         aussage: Krafft nennt selbst die zweite Form „Rekelius“.
         wert: Rekelius
         bewertung: Von der Quelle selbst als gleichwertig angegeben.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     name_normiert:
       wert: Rechelius, Simon
@@ -73,11 +65,9 @@ person:
         fundstelle: S. 11, Fußnote p (Scan 21)
         aussage: 'Pastor Rachelius: „5 Jahre als Diaconus, 20 Jahre als Archidia[co]nus, 27 Jahre als
           Haupt-Pastor mithin überhaupt 52 Jahre“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -100,11 +90,9 @@ person:
       - id: Q0006
         fundstelle: S. 10 (Scan 12)
         aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 38–39 (Scan 46–47)
@@ -114,10 +102,8 @@ person:
           alter_beim_tod: 83
         bewertung: Krafft nennt Geburtsmonat und -jahr und „im 85sten Jahre“, beides am Bild geprüft und
           in sich stimmig; die Altersangabe 83 bei Laß ist ungeprüft. Sterbejahr 1713 stimmt überein.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     beruf:
       wert:
@@ -158,11 +144,9 @@ person:
         fundstelle: S. 39 (Scan 47), Fußnote
         aussage: Rachelius nahm 1712 Abschied „im Pastorat-Hause gegen den Hrn. AmtMann von Bassewitz
           und den Hrn. Bürger Meister Friedrich Jensen“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -176,11 +160,9 @@ person:
         aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat 5.
           Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der Kanzel
           „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im 85sten Jahre“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -208,11 +190,9 @@ person:
       - id: Q0005
         fundstelle: S. 204, 206–208 (Scan 240, 242–244)
         aussage: Namen der Kinder, der Eltern und des Bruders Jacob (Scan 242 am Bild, sonst nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -239,11 +219,9 @@ person:
         fundstelle: S. 26–27 (Scan 28–29)
         aussage: 'Urkunde 1477: Haus „in der Süder Straten bi der Wedeme“; Pastorat „eben an dem Ort,
           da selbiges noch belegen“ (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -252,7 +230,7 @@ person:
         selbst, wohnt im Pastorat-Haus.'
       belegstufe: gesichert
       begruendung: 'Amtszeit 1685–1712 und Tod 1713 schließen beide Jahre ein, am Bild geprüft. Wert und
-        Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true,
+        Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true,
         Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs
         sind nur wert und belegstufe dieses Attributs umzustellen.'
       quellen:
@@ -264,10 +242,8 @@ person:
       - id: Q0006
         fundstelle: S. 10 (Scan 12)
         aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

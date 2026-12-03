@@ -9,16 +9,15 @@ feature:
     (Q0005). Steht bei Stichjahr 1700, fehlt bei 1710.
   attribute:
     existenz_stichjahr:
-      wert: true
+      wert: false
       text: In der Süderstraße diente ein Hinterhaus im Haus des Matthias Knutzen den ersten evangelischen
         Gottesdiensten; es war, „wie dann solches noch bis 1705. in dem Stande zu sehen gewesen“, einer
-        kleinen Kapelle ähnlich gemacht, bis der Besitzer „J. T.“ es 1705 abbrechen ließ. Beim Stichjahr
-        1700 steht das Hinterhaus, bei 1710 ist es abgebrochen.
+        kleinen Kapelle ähnlich gemacht, bis der Besitzer „J. T.“ es 1705 abbrechen ließ. Im Stichjahr
+        ist es abgebrochen.
       belegstufe: gesichert
-      begruendung: 'Am Bild geprüft (Q0005 S. 103–104); Krafft nennt das Jahr des Abbruchs ausdrücklich,
-        der Bestand bis 1705 schließt 1700 ein. Unterschied 1700/1710: Eingetragen ist der Wert für das
-        Stichjahr aus projekt.yaml (derzeit vor 1705, also true); bei Stichjahr 1710 ist der Wert false
-        (siehe alternativen).'
+      begruendung: 'Am Bild geprüft (Q0005 S. 103–104): 1705 „herunter brechen lassen“; Krafft nennt das
+        Jahr des Abbruchs ausdrücklich. Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert;
+        der für 1700 steht unter alternativen.'
       quellen:
       - id: Q0005
         fundstelle: S. 103–104 (Scan 139–140)
@@ -26,16 +25,21 @@ feature:
           Sternen einer kleinen Capelle“ ähnlich gemacht, dort die ersten evangelischen Gottesdienste;
           „wie dann solches noch bis 1705. in dem Stande zu sehen gewesen, da der jetzige Besitzer, ein
           bekandter Bürger, J. T. solches herunter brechen lassen“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
-      - wert: false
-        text: 'Zustand bei Stichjahr 1710: 1705 abgebrochen.'
+      historie:
+      - wert: true
+        text: In der Süderstraße diente ein Hinterhaus im Haus des Matthias Knutzen den ersten evangelischen
+          Gottesdiensten; es war, „wie dann solches noch bis 1705. in dem Stande zu sehen gewesen“, einer
+          kleinen Kapelle ähnlich gemacht, bis der Besitzer „J. T.“ es 1705 abbrechen ließ. Beim Stichjahr
+          1700 steht das Hinterhaus, bei 1710 ist es abgebrochen.
         belegstufe: gesichert
-        begruendung: 'Q0005 S. 103–104, am Bild geprüft: 1705 „herunter brechen lassen“.'
+        begruendung: 'Am Bild geprüft (Q0005 S. 103–104); Krafft nennt das Jahr des Abbruchs ausdrücklich,
+          der Bestand bis 1705 schließt 1700 ein. Unterschied 1700/1710: Eingetragen ist der Wert für
+          das Stichjahr aus projekt.yaml (derzeit vor 1705, also true); bei Stichjahr 1710 ist der Wert
+          false (siehe alternativen).'
         quellen:
         - id: Q0005
           fundstelle: S. 103–104 (Scan 139–140)
@@ -43,7 +47,28 @@ feature:
             Sternen einer kleinen Capelle“ ähnlich gemacht, dort die ersten evangelischen Gottesdienste;
             „wie dann solches noch bis 1705. in dem Stande zu sehen gewesen, da der jetzige Besitzer,
             ein bekandter Bürger, J. T. solches herunter brechen lassen“ (am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
+        autor: &id001 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: true
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: gesichert
+        begruendung: 'Am Bild geprüft (Q0005 S. 103–104); Krafft nennt das Jahr des Abbruchs ausdrücklich,
+          der Bestand bis 1705 schließt 1700 ein. Unterschied 1700/1710: Eingetragen ist der Wert für
+          das Stichjahr aus projekt.yaml (derzeit vor 1705, also true); bei Stichjahr 1710 ist der Wert
+          false (siehe alternativen).'
+        quellen:
+        - id: Q0005
+          fundstelle: S. 103–104 (Scan 139–140)
+          aussage: In der Süderstraße ein Hinterhaus im Haus des Matthias Knutzen, „mit allerley gemahlten
+            Sternen einer kleinen Capelle“ ähnlich gemacht, dort die ersten evangelischen Gottesdienste;
+            „wie dann solches noch bis 1705. in dem Stande zu sehen gewesen, da der jetzige Besitzer,
+            ein bekandter Bürger, J. T. solches herunter brechen lassen“ (am Bild geprüft)
+        autor: *id001
         erfasst_am: 2026-11-16
     lage:
       wert:

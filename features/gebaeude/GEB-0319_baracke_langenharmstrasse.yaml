@@ -8,43 +8,83 @@ feature:
     der Bauverfügung vom 31. Mai 1704, fertig vermutlich Ende 1705 (Q0017). Besteht 1710, nicht 1700.
   attribute:
     existenz_stichjahr:
-      wert: false
-      text: 'Im Stichjahr laut projekt.yaml (1700) steht die Baracke noch nicht: gebaut ab 1704, fertig
-        vermutlich Ende 1705. Für das spätere Kandidatenjahr (1710) besteht sie (siehe alternativen).'
+      wert: true
+      text: 'Die Baracke steht im Stichjahr: gebaut ab 1704 nach der Bauverfügung vom 31. Mai 1704, fertig
+        vermutlich Ende 1705.'
       belegstufe: wahrscheinlich
       begruendung: Bau nach der Bauverfügung vom 31. Mai 1704 und Sehnerts Zusammenfassung von Knüppel
-        (1972). Sekundärliteratur ohne Einzelnachweise, daher höchstens wahrscheinlich. Unterschied 1700/1710
-        (docs/offene_fragen.md, Abschnitt 4).
-      quellen: &id001
-      - &id003
-        id: Q0017
+        (1972). Sekundärliteratur ohne Einzelnachweise, daher höchstens wahrscheinlich. Ein Abbruch vor
+        1710 ist nicht berichtet; 1707 und 1714 Konflikte mit Einquartierten (Schumacher, V-093, unregistriert).
+        Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
+      quellen:
+      - id: Q0017
         fundstelle: S. 4
         aussage: 'Bauverfügung Gottorf 31. Mai 1704: „zu Friedrichstadt und Husumb und zwar an jeden Ohrt
           eine Baraque auff 200 Mann nach dem gemachten Dessein“ zu bauen, möglichst „vor dem bevorstehenden
           Winter“'
-      - &id002
-        id: Q0017
+      - id: Q0017
         fundstelle: S. 3
         aussage: '„Zwei Baracken wurden gebaut: Eine ‚große neue Baracke‘ für 200 Ledige in der heutigen
           Langenharmstraße ab 1704 und später eine Baracke in der Pracherstraße (heute Nordbahnhofstraße)
           mit 20 Stuben (vermutlich 60 Verheiratete bzw. 120 Ledige).“'
-      - id: Q0017
-        fundstelle: S. 4
-        aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
-          wurde 1707 fertig.“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
-      - wert: true
-        text: 'Stichjahr 1710: Die Baracke steht (fertig vermutlich Ende 1705).'
+      historie:
+      - wert: false
+        text: 'Im Stichjahr laut projekt.yaml (1700) steht die Baracke noch nicht: gebaut ab 1704, fertig
+          vermutlich Ende 1705. Für das spätere Kandidatenjahr (1710) besteht sie (siehe alternativen).'
         belegstufe: wahrscheinlich
-        begruendung: Wie oben; ein Abbruch vor 1710 ist nicht berichtet. 1707 und 1714 Konflikte mit Einquartierten
-          (Schumacher, V-093, unregistriert).
-        quellen: *id001
-        autor: {typ: ki, name: claude-opus-5-5}
+        begruendung: Bau nach der Bauverfügung vom 31. Mai 1704 und Sehnerts Zusammenfassung von Knüppel
+          (1972). Sekundärliteratur ohne Einzelnachweise, daher höchstens wahrscheinlich. Unterschied
+          1700/1710 (docs/offene_fragen.md, Abschnitt 4).
+        quellen:
+        - &id003
+          id: Q0017
+          fundstelle: S. 4
+          aussage: 'Bauverfügung Gottorf 31. Mai 1704: „zu Friedrichstadt und Husumb und zwar an jeden
+            Ohrt eine Baraque auff 200 Mann nach dem gemachten Dessein“ zu bauen, möglichst „vor dem bevorstehenden
+            Winter“'
+        - &id002
+          id: Q0017
+          fundstelle: S. 3
+          aussage: '„Zwei Baracken wurden gebaut: Eine ‚große neue Baracke‘ für 200 Ledige in der heutigen
+            Langenharmstraße ab 1704 und später eine Baracke in der Pracherstraße (heute Nordbahnhofstraße)
+            mit 20 Stuben (vermutlich 60 Verheiratete bzw. 120 Ledige).“'
+        - id: Q0017
+          fundstelle: S. 4
+          aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
+            wurde 1707 fertig.“
+        autor: &id001 {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: false
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: Bau nach der Bauverfügung vom 31. Mai 1704 und Sehnerts Zusammenfassung von Knüppel
+          (1972). Sekundärliteratur ohne Einzelnachweise, daher höchstens wahrscheinlich. Unterschied
+          1700/1710 (docs/offene_fragen.md, Abschnitt 4).
+        quellen:
+        - id: Q0017
+          fundstelle: S. 4
+          aussage: 'Bauverfügung Gottorf 31. Mai 1704: „zu Friedrichstadt und Husumb und zwar an jeden
+            Ohrt eine Baraque auff 200 Mann nach dem gemachten Dessein“ zu bauen, möglichst „vor dem bevorstehenden
+            Winter“'
+        - id: Q0017
+          fundstelle: S. 3
+          aussage: '„Zwei Baracken wurden gebaut: Eine ‚große neue Baracke‘ für 200 Ledige in der heutigen
+            Langenharmstraße ab 1704 und später eine Baracke in der Pracherstraße (heute Nordbahnhofstraße)
+            mit 20 Stuben (vermutlich 60 Verheiratete bzw. 120 Ledige).“'
+        - id: Q0017
+          fundstelle: S. 4
+          aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
+            wurde 1707 fertig.“
+        autor: *id001
         erfasst_am: 2026-12-03
     lage:
       wert:

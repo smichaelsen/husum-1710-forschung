@@ -13,11 +13,9 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -33,11 +31,9 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -49,11 +45,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -71,11 +65,9 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -90,18 +82,16 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
       wert: null
       text: '1700: offen; erst im Nov. 1701 genannt. 1710: offen.'
       belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
         Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
         Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
         offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
@@ -112,10 +102,8 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

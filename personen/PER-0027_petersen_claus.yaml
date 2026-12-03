@@ -11,11 +11,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -29,11 +27,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -47,11 +43,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -73,11 +67,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -89,28 +81,36 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: false
       text: '1700: ja, Ratsverwandter (1692–1705). 1710: nein, gestorben 1705.'
       belegstufe: gesichert
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
         Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem
         Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Claus Petersen „Goldschmid“, Senator 1692, † 1705.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Ratsverwandter (1692–1705). 1710: nein, gestorben 1705.'
+        belegstufe: gesichert
+        begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+          Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem
+          Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

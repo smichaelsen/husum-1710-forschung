@@ -5,23 +5,38 @@ statistik:
   einheit: personen
   bezugsjahr: 1700
   raum: Kirchengemeinde Husum (Stadtkirche)
-  belegstufe: gesichert
+  belegstufe: wahrscheinlich
   begruendung: 'Laß gibt die Zahl der Bestattungen, für die Glockengeld gezahlt wurde, jahrweise an; 1700:
     76. Volle Reihe: 1698: 103, 1699: 74, 1700: 76, 1701: 82, 1702: 132, 1703: 90, 1704: 116, 1705: 124,
     1706: 140; 1710: 64 (nur OCR). Die Zahl erfasst nur Bestattungen mit Geläut, ist also eine Untergrenze
-    der Sterbefälle (1713 nennt Laß 227 Leichen „ohne Glocken“). Am Bild geprüft und direkt belegt; Bezugsjahr
-    gleich Stichjahr. Bei einem Wechsel des Stichjahrs lässt tools/validate.py nur noch wahrscheinlich
-    zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens wahrscheinlich; eine
-    Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht angestellt.'
-  quellen:
+    der Sterbefälle (1713 nennt Laß 227 Leichen „ohne Glocken“). Für 1700 am Bild geprüft und direkt belegt;
+    seit dem Stichjahr 1710 (E-036) weicht das Bezugsjahr ab. Bei einem Wechsel des Stichjahrs lässt tools/validate.py
+    nur noch wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens
+    wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht
+    angestellt.'
+  quellen: &id001
   - id: Q0006
     fundstelle: S. 168 (Scan 170)
     aussage: 'Bestattungen mit Glockengeld je Jahr (1698: 103, 1699: 74, 1700: 76, 1701: 82, 1702: 132,
       1703: 90, 1704: 116, 1705: 124, 1706: 140), mit dem Kirchgeschworenen des Jahres.'
-  autor:
-    typ: ki
-    name: claude-fable-5-2
+  autor: {typ: ki, name: claude-opus-5-5}
   pruefstatus: ungeprueft
-  erfasst_am: '2026-11-16'
+  erfasst_am: 2026-12-03
   widersprueche: []
-  historie: []
+  historie:
+  - wert: 76
+    belegstufe: gesichert
+    begruendung: 'Laß gibt die Zahl der Bestattungen, für die Glockengeld gezahlt wurde, jahrweise an;
+      1700: 76. Volle Reihe: 1698: 103, 1699: 74, 1700: 76, 1701: 82, 1702: 132, 1703: 90, 1704: 116,
+      1705: 124, 1706: 140; 1710: 64 (nur OCR). Die Zahl erfasst nur Bestattungen mit Geläut, ist also
+      eine Untergrenze der Sterbefälle (1713 nennt Laß 227 Leichen „ohne Glocken“). Am Bild geprüft und
+      direkt belegt; Bezugsjahr gleich Stichjahr. Bei einem Wechsel des Stichjahrs lässt tools/validate.py
+      nur noch wahrscheinlich zu. Für das Stichjahr (Kandidaten 1700 und 1710) stützt die Zählung höchstens
+      wahrscheinlich; eine Hochrechnung auf das Stichjahr wäre eine eigene Statistik und ist hier nicht
+      angestellt.'
+    quellen: *id001
+    autor: {typ: ki, name: claude-fable-5-2}
+    erfasst_am: 2026-11-16
+    ersetzt_am: 2026-12-03
+    ersetzt_von: {typ: ki, name: claude-opus-5-5}
+    grund: 'Stichjahr 1710 (E-036): bezugsjahr 1700 weicht ab'

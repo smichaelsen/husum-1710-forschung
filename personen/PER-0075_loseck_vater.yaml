@@ -112,7 +112,7 @@ person:
       text: '1700: offen; Amtsschreiber erst ab 1702. 1710: offen; seit 1708 mit adjungiertem Sohn, Ende
         nicht genannt. Möglicher Amtsschreiber des Jahres.'
       belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
         Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
         Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
         offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg

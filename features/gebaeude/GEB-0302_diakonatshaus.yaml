@@ -46,33 +46,51 @@ feature:
       widersprueche: []
       historie: []
     bauzustand:
-      wert: vor der Reparatur von 1709
-      text: 1709 wird das Diakonatshaus repariert. Beim Stichjahr 1700 ist der Zustand davor anzusetzen,
-        bei 1710 der reparierte. Was repariert wurde, gibt das Exzerpt nicht an.
+      wert: repariert (1709)
+      text: 1709 wird das Diakonatshaus repariert; im Stichjahr ist der reparierte Zustand anzusetzen.
+        Was repariert wurde, gibt das Exzerpt nicht an.
       belegstufe: wahrscheinlich
-      begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
-        das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+      begruendung: Q0007 S. 20–21; nur OCR, am Bild zu prüfen. Seit E-036 (Stichjahr 1710) ist der Zustand
+        für 1710 der Hauptwert; der für 1700 steht unter alternativen.
       quellen:
       - id: Q0007
         fundstelle: S. 20–21 (Scan 28–29)
         aussage: '1709: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude genannt;
           das Diakonatshaus wird repariert (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
-      - wert: repariert (1709)
-        text: Zustand bei Stichjahr 1710.
+      historie:
+      - wert: vor der Reparatur von 1709
+        text: 1709 wird das Diakonatshaus repariert. Beim Stichjahr 1700 ist der Zustand davor anzusetzen,
+          bei 1710 der reparierte. Was repariert wurde, gibt das Exzerpt nicht an.
         belegstufe: wahrscheinlich
-        begruendung: Q0007 S. 20–21; nur OCR, am Bild zu prüfen.
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+          das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
         quellen:
         - id: Q0007
           fundstelle: S. 20–21 (Scan 28–29)
           aussage: '1709: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude
             genannt; das Diakonatshaus wird repariert (nur OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
+        autor: &id001 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: vor der Reparatur von 1709
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+          das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 20–21 (Scan 28–29)
+          aussage: '1709: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude
+            genannt; das Diakonatshaus wird repariert (nur OCR)'
+        autor: *id001
         erfasst_am: 2026-11-16
     nutzung:
       wert: Haus des Diakons

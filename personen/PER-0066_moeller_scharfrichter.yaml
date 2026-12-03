@@ -12,11 +12,9 @@ person:
         fundstelle: S. 53 (Scan 61)
         aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
           begraben“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -31,11 +29,9 @@ person:
         fundstelle: S. 53 (Scan 61)
         aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
           begraben“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -50,11 +46,9 @@ person:
         fundstelle: S. 53 (Scan 61)
         aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
           begraben“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -73,11 +67,9 @@ person:
         fundstelle: S. 53 (Scan 61)
         aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
           begraben“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -90,11 +82,9 @@ person:
         fundstelle: S. 53 (Scan 61)
         aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
           begraben“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -102,7 +92,7 @@ person:
       text: '1700: offen; Amtsbeginn nicht genannt. 1710: offen; Amtsbeginn nicht genannt, gestorben 1715
         im Amt.'
       belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700).
+      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
         Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
         Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
         offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
@@ -112,10 +102,8 @@ person:
         fundstelle: S. 53 (Scan 61)
         aussage: '1715: Scharfrichter Jochim Hinrich Möller († 6. Febr.) wird „aufm Kloster Kirchhoffe
           begraben“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

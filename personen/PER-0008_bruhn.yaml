@@ -15,11 +15,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Organisten: „Georg Bruhn“ 1697 † 1742.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -35,11 +33,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Organisten: „Georg Bruhn“ 1697 † 1742.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -58,11 +54,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Organisten: „Georg Bruhn“ 1697 † 1742.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -84,11 +78,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Organisten: „Georg Bruhn“ 1697 † 1742.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -102,11 +94,9 @@ person:
         fundstelle: S. 318 (Scan 354)
         aussage: „VI. Georg Bruhn“, Bruder des vorigen Organisten Nicolaus Bruhn, geboren Schwabstedt
           Nov. 1666; Nachfolger seines Vaters in Schwabstedt; „Anno 1697. im April ward er anhero vociret“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -126,11 +116,9 @@ person:
         fundstelle: S. 318 (Scan 354)
         aussage: „VI. Georg Bruhn“, Bruder des vorigen Organisten Nicolaus Bruhn, geboren Schwabstedt
           Nov. 1666; Nachfolger seines Vaters in Schwabstedt; „Anno 1697. im April ward er anhero vociret“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -138,9 +126,9 @@ person:
       text: '1700: ja, Organist (seit April 1697). 1710: ja, Organist.'
       belegstufe: gesichert
       begruendung: 'Antritt 1697 (Krafft) und Tod 1742 (Laß) am Bild geprüft; beide Jahre liegen dazwischen.
-        Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
-        true, Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs
-        sind nur wert und belegstufe dieses Attributs umzustellen.'
+        Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat
+        1700: true, Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel
+        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
       quellen:
       - id: Q0005
         fundstelle: S. 318 (Scan 354)
@@ -149,10 +137,8 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Organisten: „Georg Bruhn“ 1697 † 1742.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

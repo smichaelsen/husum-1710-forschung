@@ -110,6 +110,7 @@ feature:
         aussage: 'Kämmereirechnung 1601: Arbeitsleute 1523 Mk 11 ß; Bretter und Holz 829 Mk 5 ß 9 ₰; Mauersteine
           1335 Mk 11 ß 6 ₰; gehauene Steine 149 Mk 6 ß; Pfannen und Ziegeln 319 Mk 14 ß 8 ₰; Kalk 1016
           Mk 10 ß 6 ₰; Eichenbretter 308 Mk 7 ß; außerordentliche Ausgaben 1178 Mk 15 ß (am Bild geprüft)'
+        bezugszeit: 1601-1750
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -503,15 +504,14 @@ feature:
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0016 (Hielmcrone, Rathaus von 1601) eingearbeitet
     bauzustand:
-      wert: vor der Ausbesserung von 1702
-      text: 1702 wurde „das Rathhause ziemlich ausgebessert“. Beim Stichjahr 1700 ist der Zustand davor
-        anzusetzen (rund hundert Jahre nach dem Bau), bei 1710 der ausgebesserte. Was ausgebessert wurde,
-        sagt die Quelle nicht. Hielmcrone bestätigt umfangreiche Baumaßnahmen 1702 aus der Kämmereirechnung
-        (siehe umbauten).
+      wert: ziemlich ausgebessert (1702)
+      text: 1702 wurde „das Rathhause ziemlich ausgebessert“; im Stichjahr ist der ausgebesserte Zustand
+        anzusetzen. Was ausgebessert wurde, sagt die Quelle nicht. Hielmcrone bestätigt umfangreiche Baumaßnahmen
+        1702 aus der Kämmereirechnung (siehe umbauten).
       belegstufe: wahrscheinlich
-      begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
-        das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.
-        Gestützt durch Q0016 (Kämmereirechnung 1702, aus zweiter Hand).'
+      begruendung: Q0007 S. 10, nur OCR, am Bild zu prüfen. Gestützt durch Q0016 (Kämmereirechnung 1702,
+        aus zweiter Hand). Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für
+        1700 steht unter alternativen.
       quellen:
       - id: Q0007
         fundstelle: S. 10 (Scan 18)
@@ -541,17 +541,46 @@ feature:
         ersetzt_am: 2026-12-03
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0016 (Hielmcrone, Rathaus von 1601) eingearbeitet
-      alternativen:
-      - wert: ziemlich ausgebessert (1702)
-        text: Zustand bei Stichjahr 1710.
+      - wert: vor der Ausbesserung von 1702
+        text: 1702 wurde „das Rathhause ziemlich ausgebessert“. Beim Stichjahr 1700 ist der Zustand davor
+          anzusetzen (rund hundert Jahre nach dem Bau), bei 1710 der ausgebesserte. Was ausgebessert wurde,
+          sagt die Quelle nicht. Hielmcrone bestätigt umfangreiche Baumaßnahmen 1702 aus der Kämmereirechnung
+          (siehe umbauten).
         belegstufe: wahrscheinlich
-        begruendung: Q0007 S. 10; nur OCR, am Bild zu prüfen.
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+          das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.
+          Gestützt durch Q0016 (Kämmereirechnung 1702, aus zweiter Hand).'
         quellen:
         - id: Q0007
           fundstelle: S. 10 (Scan 18)
           aussage: '1702: „das Rathhause ziemlich ausgebessert“ (nur OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        - id: Q0016
+          fundstelle: S. 6
+          aussage: 1702 „umfangreiche Baumaßnahmen an dem Gebäude“, belegt durch die Kämmereirechnung;
+            „die auch Laß in seiner Chronik erwähnt“
+        autor: &id001 {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: vor der Ausbesserung von 1702
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Eingetragen ist der Zustand für
+          das Stichjahr aus projekt.yaml; der Zustand für den anderen Kandidaten steht unter alternativen.
+          Gestützt durch Q0016 (Kämmereirechnung 1702, aus zweiter Hand).'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 10 (Scan 18)
+          aussage: '1702: „das Rathhause ziemlich ausgebessert“ (nur OCR)'
+        - id: Q0016
+          fundstelle: S. 6
+          aussage: 1702 „umfangreiche Baumaßnahmen an dem Gebäude“, belegt durch die Kämmereirechnung;
+            „die auch Laß in seiner Chronik erwähnt“
+        autor: *id001
+        erfasst_am: 2026-12-03
     umbauten:
       wert:
       - jahr: 1702
@@ -578,7 +607,7 @@ feature:
         fundstelle: S. 6
         aussage: '1702 „umfangreiche Baumaßnahmen“, „durch die Kämmereirechnungen des Jahres belegt“;
           neun Soldaten zum Reinigen des Hauses (Anm. 10: Kämmereirechnung 1702, lfd. Nr. 769)'
-      - &id001
+      - &id002
         id: Q0016
         fundstelle: S. 10
         aussage: „Der Saal in seiner ursprünglichen Form wurde 1809 aufgegeben … Die alte Front mit den
@@ -757,7 +786,7 @@ feature:
           geschweifte Giebel; davor der Kaak. Federzeichnung 1768: vier Bögen, Maueranker „A O 1601“ an
           den drei Giebeln, Wasserspeier, Giebel ohne Sandsteineinfassung mit waagerechten Abdeckungen,
           Spitzen mit Wetterfahnen, Stadtwappen im Mittelgiebel, Sandsteingesimse, Rustika an den Ecken'
-      - *id001
+      - *id002
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
@@ -820,28 +849,26 @@ feature:
       historie: []
     raumaufteilung:
       wert:
-        untere_halle: 'ebenerdige Halle hinter der Arkade: Niedergericht, Markt, Maße und Gewichte, vielleicht
-          Stadtwache'
-        treppe: Wendeltreppe hinter einem schmalen Portal mitten in der Nordwand der Halle
-        obergeschoss: ein großer Ratssaal (Gericht, Rat, Feste) mit Kamin an der Westwand; Portal mittig
-          in der Nordwand, zweites Portal westlich davon für den Rat
-        saal_fenster: vier nach Süden, je eins nach Osten und Westen, eins in der Nordwestecke, zwei nach
-          Norden über der Durchfahrt
-        decke_saal: sichtbare schwere Balken auf Konsolen
-        rueckfluegel: Kanzlei, Ratsstuben, Gefängniszellen (angenommen)
-      text: 'Zustand vor dem Umbau von 1702 (Hypothese Hielmcrone): Unten eine ebenerdige Halle hinter
-        der Arkade, für Niedergericht, Markt sowie Maße und Gewichte, vielleicht auch die Stadtwache;
-        mitten in ihrer Nordwand ein schmales Portal zur Wendeltreppe. Oben ein einziger großer Saal mit
-        Kamin an der Westwand, sichtbaren Deckenbalken auf Konsolen und Fenstern nach allen Seiten; hier
-        tagte der Rat als Gericht und feierte die Bürgerschaft. Im Rückflügel vermutlich Kanzlei, Ratsstuben
-        und Gefängniszellen.'
-      belegstufe: wahrscheinlich
-      begruendung: 'Der Saal im Obergeschoss ist durch Laß II S. 229 und Einladungsschriften belegt (nach
-        Hielmcrone) und baulich nachgewiesen (Balken, Konsolen, Portal 1988 vorhanden). Die Nutzung der
-        unteren Halle ist ein Analogieschluss des Autors aus dem Bautyp; der Rückflügel ist ausdrücklich
-        angenommen. Insgesamt wahrscheinlich; die Teile „vielleicht“ und „angenommen“ stehen so im Wert.
-        Unterschied 1700/1710: siehe alternativen.'
+        untere_halle: aufgegeben; Gewölbekeller (Ratskeller nach vorn verlegt), darüber Untergeschoss
+          mit Gerichtsstube (Kamin) und kleinerer Halle
+        zugang: Freitreppe mit Sandsteinwangen unter der Arkade, Portal
+      text: 'Zustand nach dem Umbau von 1702, wenn Hielmcrones Datierung zutrifft: Die ebenerdige Halle
+        hinter der Arkade ist aufgegeben; darunter ein Gewölbekeller (Ratskeller nach vorn verlegt), darüber
+        ein Untergeschoss mit Gerichtsstube (Kamin) und kleinerer Halle; Zugang über eine Freitreppe mit
+        Sandsteinwangen unter der Arkade. Der große Saal im Obergeschoss bleibt (siehe Alternative für
+        den Zustand vor 1702).'
+      belegstufe: historisch_erfunden
+      begruendung: Umfangreiche Baumaßnahmen 1702 sind durch die Kämmereirechnung belegt (nach Hielmcrone;
+        auch Q0007 S. 10, nur OCR). Dass dabei Gewölbe und Freitreppe entstanden, ist eine Hypothese des
+        Autors aus Stil und Bauzusammenhang; daher nur historisch_erfunden. Trifft die Datierung nicht
+        zu, gilt im Stichjahr der Zustand vor dem Umbau (Alternative). Seit E-036 (Stichjahr 1710) ist
+        der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
       quellen:
+      - id: Q0016
+        fundstelle: S. 6–7
+        aussage: „Ein mögliches Entstehungsdatum könnte das Jahr 1702 gewesen sein. Damals wurden umfangreiche
+          Baumaßnahmen an dem Gebäude durchgeführt, die durch die Kämmereirechnungen des Jahres belegt
+          sind“; Sandsteinwangen der Freitreppe „eindeutig in die Zeit um 1702 zu datieren“
       - id: Q0016
         fundstelle: S. 5–6
         aussage: 'Untere Halle mit ebenerdigem Zugang: „Sie diente dem Markt- und Niedergericht, sie nahm
@@ -861,22 +888,84 @@ feature:
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
+      historie:
       - wert:
-          untere_halle: aufgegeben; Gewölbekeller (Ratskeller nach vorn verlegt), darüber Untergeschoss
-            mit Gerichtsstube (Kamin) und kleinerer Halle
-          zugang: Freitreppe mit Sandsteinwangen unter der Arkade, Portal
-        text: Zustand nach dem Umbau von 1702 (für das Stichjahr 1710), wenn Hielmcrones Datierung zutrifft.
-        belegstufe: historisch_erfunden
-        begruendung: Umfangreiche Baumaßnahmen 1702 sind durch die Kämmereirechnung belegt (nach Hielmcrone;
-          auch Q0007 S. 10, nur OCR). Dass dabei Gewölbe und Freitreppe entstanden, ist eine Hypothese
-          des Autors aus Stil und Bauzusammenhang; daher nur historisch_erfunden.
+          untere_halle: 'ebenerdige Halle hinter der Arkade: Niedergericht, Markt, Maße und Gewichte,
+            vielleicht Stadtwache'
+          treppe: Wendeltreppe hinter einem schmalen Portal mitten in der Nordwand der Halle
+          obergeschoss: ein großer Ratssaal (Gericht, Rat, Feste) mit Kamin an der Westwand; Portal mittig
+            in der Nordwand, zweites Portal westlich davon für den Rat
+          saal_fenster: vier nach Süden, je eins nach Osten und Westen, eins in der Nordwestecke, zwei
+            nach Norden über der Durchfahrt
+          decke_saal: sichtbare schwere Balken auf Konsolen
+          rueckfluegel: Kanzlei, Ratsstuben, Gefängniszellen (angenommen)
+        text: 'Zustand vor dem Umbau von 1702 (Hypothese Hielmcrone): Unten eine ebenerdige Halle hinter
+          der Arkade, für Niedergericht, Markt sowie Maße und Gewichte, vielleicht auch die Stadtwache;
+          mitten in ihrer Nordwand ein schmales Portal zur Wendeltreppe. Oben ein einziger großer Saal
+          mit Kamin an der Westwand, sichtbaren Deckenbalken auf Konsolen und Fenstern nach allen Seiten;
+          hier tagte der Rat als Gericht und feierte die Bürgerschaft. Im Rückflügel vermutlich Kanzlei,
+          Ratsstuben und Gefängniszellen.'
+        belegstufe: wahrscheinlich
+        begruendung: 'Der Saal im Obergeschoss ist durch Laß II S. 229 und Einladungsschriften belegt
+          (nach Hielmcrone) und baulich nachgewiesen (Balken, Konsolen, Portal 1988 vorhanden). Die Nutzung
+          der unteren Halle ist ein Analogieschluss des Autors aus dem Bautyp; der Rückflügel ist ausdrücklich
+          angenommen. Insgesamt wahrscheinlich; die Teile „vielleicht“ und „angenommen“ stehen so im Wert.
+          Unterschied 1700/1710: siehe alternativen.'
         quellen:
         - id: Q0016
-          fundstelle: S. 6–7
-          aussage: „Ein mögliches Entstehungsdatum könnte das Jahr 1702 gewesen sein. Damals wurden umfangreiche
-            Baumaßnahmen an dem Gebäude durchgeführt, die durch die Kämmereirechnungen des Jahres belegt
-            sind“; Sandsteinwangen der Freitreppe „eindeutig in die Zeit um 1702 zu datieren“
-        autor: {typ: ki, name: claude-opus-5-5}
+          fundstelle: S. 5–6
+          aussage: 'Untere Halle mit ebenerdigem Zugang: „Sie diente dem Markt- und Niedergericht, sie
+            nahm die öffentlichen Maße und Gewichte auf … und auch die Stadtwache kann dort Platz gehabt
+            haben“; in der Nordwand mittig ein schmales Portal, dahinter eine Wendeltreppe (in den 1960er
+            Jahren entfernt)'
+        - id: Q0016
+          fundstelle: S. 7–8
+          aussage: 'Großer Saal im Obergeschoss; Kamin an der Außenwand im Westen; Fenster: vier nach
+            Süden, je eines nach Osten und Westen, eines in der Nordwestecke, zwei nach Norden über der
+            Durchfahrt; schwere Deckenbalken auf Konsolen'
+        - id: Q0016
+          fundstelle: S. 4–5
+          aussage: 'Rückflügel: „Für den rückwärtigen Flügel wird man Kanzleiräume, Ratsstuben sowie Gefängniszellen
+            annehmen können.“'
+        autor: &id003 {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert:
+          untere_halle: 'ebenerdige Halle hinter der Arkade: Niedergericht, Markt, Maße und Gewichte,
+            vielleicht Stadtwache'
+          treppe: Wendeltreppe hinter einem schmalen Portal mitten in der Nordwand der Halle
+          obergeschoss: ein großer Ratssaal (Gericht, Rat, Feste) mit Kamin an der Westwand; Portal mittig
+            in der Nordwand, zweites Portal westlich davon für den Rat
+          saal_fenster: vier nach Süden, je eins nach Osten und Westen, eins in der Nordwestecke, zwei
+            nach Norden über der Durchfahrt
+          decke_saal: sichtbare schwere Balken auf Konsolen
+          rueckfluegel: Kanzlei, Ratsstuben, Gefängniszellen (angenommen)
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Der Saal im Obergeschoss ist durch Laß II S. 229 und Einladungsschriften belegt
+          (nach Hielmcrone) und baulich nachgewiesen (Balken, Konsolen, Portal 1988 vorhanden). Die Nutzung
+          der unteren Halle ist ein Analogieschluss des Autors aus dem Bautyp; der Rückflügel ist ausdrücklich
+          angenommen. Insgesamt wahrscheinlich; die Teile „vielleicht“ und „angenommen“ stehen so im Wert.
+          Unterschied 1700/1710: siehe alternativen.'
+        quellen:
+        - id: Q0016
+          fundstelle: S. 5–6
+          aussage: 'Untere Halle mit ebenerdigem Zugang: „Sie diente dem Markt- und Niedergericht, sie
+            nahm die öffentlichen Maße und Gewichte auf … und auch die Stadtwache kann dort Platz gehabt
+            haben“; in der Nordwand mittig ein schmales Portal, dahinter eine Wendeltreppe (in den 1960er
+            Jahren entfernt)'
+        - id: Q0016
+          fundstelle: S. 7–8
+          aussage: 'Großer Saal im Obergeschoss; Kamin an der Außenwand im Westen; Fenster: vier nach
+            Süden, je eines nach Osten und Westen, eines in der Nordwestecke, zwei nach Norden über der
+            Durchfahrt; schwere Deckenbalken auf Konsolen'
+        - id: Q0016
+          fundstelle: S. 4–5
+          aussage: 'Rückflügel: „Für den rückwärtigen Flügel wird man Kanzleiräume, Ratsstuben sowie Gefängniszellen
+            annehmen können.“'
+        autor: *id003
         erfasst_am: 2026-12-03

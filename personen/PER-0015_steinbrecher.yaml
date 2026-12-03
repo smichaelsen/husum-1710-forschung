@@ -15,11 +15,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -35,11 +33,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -58,11 +54,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 69, 75 (Scan 77, 83)
@@ -73,10 +67,8 @@ person:
           Petrus Steinbrecher übereinstimmend auf 1702, und Krafft führt 1702–1719 vier weitere Kantoren.
           Der 1719 Verstorbene ist vermutlich eine andere Person gleichen Familiennamens oder der Exzerpteintrag
           ist verkürzt; am Bild zu prüfen.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     beruf:
       wert:
@@ -95,11 +87,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -112,11 +102,9 @@ person:
         fundstelle: S. 361 (Scan 397)
         aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
           vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -133,11 +121,9 @@ person:
         fundstelle: S. 361 (Scan 397)
         aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
           vociret“; 1692 Ehe mit Agneta Catharina Fabricien; gestorben Sept. 1702, alt 43 Jahre 7 Monate.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -159,22 +145,20 @@ person:
         fundstelle: S. 65–66, 69 (Scan 73–74, 77)
         aussage: '1717: dem Cantor 10 Rthlr. „zur Reparation seiner Wohn-Stube auf der Schulen“; 1718:
           Cantor Heinsius stirbt „auf seiner Cammer auf der Schule“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: false
       text: '1700: ja, Kantor (1687–1702). 1710: nein, gestorben September 1702.'
       belegstufe: gesichert
       begruendung: 'Zwei am Bild geprüfte Quellen stimmen überein; die abweichende Notiz zu 1719 ist unter
-        lebensdaten dokumentiert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung
-        1700). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe gesichert.
-        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+        lebensdaten dokumentiert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit
+        2026-12-03: 1710). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe
+        gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 361 (Scan 397)
         aussage: „XI. Petrus Steinbrecher“, geboren Neustadt in Holstein 21. Febr. 1659; „1687. anhero
@@ -182,10 +166,21 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Kantoren: „Petr. Steinbrecher“ 1687 † 1702.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Kantor (1687–1702). 1710: nein, gestorben September 1702.'
+        belegstufe: gesichert
+        begruendung: 'Zwei am Bild geprüfte Quellen stimmen überein; die abweichende Notiz zu 1719 ist
+          unter lebensdaten dokumentiert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
+          (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710: false, Belegstufe
+          gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

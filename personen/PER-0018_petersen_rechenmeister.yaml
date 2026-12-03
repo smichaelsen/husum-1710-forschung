@@ -16,11 +16,9 @@ person:
       - id: Q0006
         fundstelle: S. 16 (Scan 18)
         aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -38,11 +36,9 @@ person:
       - id: Q0006
         fundstelle: S. 16 (Scan 18)
         aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -60,11 +56,9 @@ person:
       - id: Q0006
         fundstelle: S. 16 (Scan 18)
         aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -90,11 +84,9 @@ person:
       - id: Q0006
         fundstelle: S. 16 (Scan 18)
         aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -107,11 +99,9 @@ person:
         fundstelle: S. 365 (Scan 401)
         aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
           Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -124,11 +114,9 @@ person:
         fundstelle: S. 365 (Scan 401)
         aussage: „XII. Simon Petersen“, „Von Oster-Husum. Er war Anfangs ein Bürger und Brauer in dieser
           Stadt“; „Anno 1697. zu diesem Amte beruffen“; „Er starb 1722. um Ostern“; ohne überlebende Angehörige.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -136,7 +124,7 @@ person:
       text: '1700: ja, Schreib- und Rechenmeister (1697–1722). 1710: ja, Schreib- und Rechenmeister.'
       belegstufe: gesichert
       begruendung: 'Amtszeit in zwei am Bild geprüften Quellen übereinstimmend. Wert und Belegstufe gelten
-        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe gesichert.
         Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und
         belegstufe dieses Attributs umzustellen.'
       quellen:
@@ -147,10 +135,8 @@ person:
       - id: Q0006
         fundstelle: S. 16 (Scan 18)
         aussage: 'Liste der Rechenmeister: „Simon Petersen von Oster-Husum“ 1697 † 1722.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

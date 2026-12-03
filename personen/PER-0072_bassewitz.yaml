@@ -19,21 +19,17 @@ person:
           zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
           (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
           „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 35 (Scan 43)
         aussage: Schreibung „von Bassewitz“; ebenso Q0005 S. 206, 223.
         wert: Bassewitz
         bewertung: Schreibvariante z/tz.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     name_normiert:
       wert: Bassewitz, Henning Friedrich von
@@ -60,11 +56,9 @@ person:
         fundstelle: S. 206 (Scan 242)
         aussage: '1712: „damahligen Herrn Amtmann und Stadt-Præsidenten, nunmehrigen Hn. geheimten Raht
           von Bassewitz“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -76,11 +70,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -116,11 +108,9 @@ person:
         fundstelle: S. 206, 223 (Scan 242, 259)
         aussage: '1712: „Herrn Amtmann und Stadt-Præsidenten … von Bassewitz“; Hauptpastorat auf Vorstellung
           „des Hn. Amtmanns und Stadt-Präsidenten … des Hn. H. von Bassewitz“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 64–65 (Scan 72–73)
@@ -130,10 +120,8 @@ person:
         bewertung: Nicht aufgelöst. Laß' Liste (Q0008) lässt Bassewitz 1713 enden und Sehestedt 1713–1722
           folgen; derselbe Laß nennt ihn 1717 noch „Amt-Mann“ und lässt ihn erst dann das Schloss räumen.
           Möglich ist ein fortgeführter Titel oder ein Fehler der Liste. Beide Stellen am Bild geprüft.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Adel, landesherrlicher Beamter
@@ -151,11 +139,9 @@ person:
           zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
           (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
           „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -172,11 +158,9 @@ person:
         fundstelle: S. 37 (Scan 45)
         aussage: '1712: Taufe „bey des Amt-Manns von Bassewitzen kleinem Fräulein“ „in der Schloß Kirche“;
           Bürgerwache mit 24 Mann und 1 Lieutenant.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -196,11 +180,9 @@ person:
       - id: Q0007
         fundstelle: S. 37 (Scan 45)
         aussage: '1712: Taufe in der Schlosskirche.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -210,10 +192,10 @@ person:
       belegstufe: erfunden
       begruendung: 'Kein Beleg für eine Anwesenheit vor 1711. Die Annahme aus CLAUDE.md (1710 Amtmann
         im Schloss) ist keine Quelle und wird nicht als Wert übernommen. Wert und Belegstufe gelten für
-        das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe erfunden.
-        Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind nur wert
-        und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der
-        Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+        das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: null (offen), Belegstufe
+        erfunden. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind
+        nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild
+        der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
       quellen:
       - id: Q0008
         fundstelle: S. 53–54, Fußnote a (Scan 63–64)
@@ -233,10 +215,8 @@ person:
         fundstelle: S. 206, 223 (Scan 242, 259)
         aussage: '1712: „Herrn Amtmann und Stadt-Præsidenten … von Bassewitz“; Hauptpastorat auf Vorstellung
           „des Hn. Amtmanns und Stadt-Präsidenten … des Hn. H. von Bassewitz“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

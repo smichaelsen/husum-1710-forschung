@@ -6,12 +6,12 @@ projekt:
   name: "Husum um 1700"
   schema_version: 0.1
 
-stichjahr: 1700
-stichjahr_status: offen          # offen | entschieden
+stichjahr: 1710
+stichjahr_status: entschieden    # offen | entschieden
 stichjahr_kandidaten: [1700, 1710]
 stichjahr_hinweis: >
-  Vorläufig 1700. Die Projektleitung entscheidet zwischen 1700 und 1710, sobald
-  erste Karten und Stadtansichten vorliegen (siehe docs/offene_fragen.md).
+  Entschieden für 1710 (Projektleitung 2026-12-03, E-036). Bis dahin galt vorläufig 1700;
+  Zustände für 1700 stehen bei den betroffenen Attributen unter `alternativen`.
 
 belegstufen:
   skala: vierstufig_v1           # Definition in schema/belegstufen.yaml

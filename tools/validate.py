@@ -28,6 +28,8 @@ from common import ROOT, AttributRef, Datei  # noqa: E402
 
 ID_MUSTER = re.compile(r"^(GEB|STR|PLA|WAS|BRU|GEL|PER|STA)-\d{4,}$")
 JAHR_IM_NAMEN = re.compile(r"(^|_)1\d{3}($|_)")
+# Angaben, die nicht vom Stichjahr abhängen (E-036): Regel 9 prüft sie nicht.
+ZEITLOS = {"name", "name_normiert", "lebensdaten", "bauzeit", "familie"}
 GENERISCHE_KI_NAMEN = {"ki", "ai", "claude", "chatgpt", "gpt", "llm", "modell", "assistant"}
 KI_MODELL_ID = re.compile(r"^[a-z][a-z0-9.\-]*\d[a-z0-9.\-]*$")
 ZEITRAUM = re.compile(r"^\s*(\d{4})\s*(?:[-–]\s*(\d{4}))?\s*$")
@@ -223,11 +225,19 @@ def pruefe_attribut(a: AttributRef, register, stufen: common.Belegstufen, jahr: 
 
     # Regel 9: Bezugszeit der Quellen. Klammerregel (E-033): Belege davor und danach
     # genügen für 'gesichert'; ob sie dieselbe Aussage stützen, prüft der Mensch.
-    if stufe == "gesichert" and quellen:
+    # Ausgenommen (E-036): Angaben, die nicht vom Stichjahr abhängen (ZEITLOS), und alle Angaben
+    # zu Personen, die im Stichjahr nicht nachweislich anwesend sind.
+    anwesend = None
+    if a.datei.art == "person":
+        anwesend = ((a.datei.objekt.get("attribute") or {}).get("anwesend_stichjahr") or {}).get("wert")
+    # Abwesenheit (anwesend_stichjahr false) folgt aus Ereignissen davor oder danach (Tod, Zuzug)
+    # und wird ebenfalls nicht über die Bezugszeit geprüft.
+    regel9 = a.name not in ZEITLOS and not (a.datei.art == "person" and anwesend is not True)
+    if stufe == "gesichert" and quellen and regel9:
         zeiten = []
         for ref in quellen:
             q = register.get(ref.get("id"))
-            z = zeitraum(q.get("bezugszeit")) if q else None
+            z = zeitraum(ref["bezugszeit"]) if ref.get("bezugszeit") else (zeitraum(q.get("bezugszeit")) if q else None)
             if z is not None:
                 zeiten.append(z)
         im_jahr = any(z[0] <= jahr <= z[1] for z in zeiten)

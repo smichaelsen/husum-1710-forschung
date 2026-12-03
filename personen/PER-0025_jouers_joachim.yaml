@@ -12,21 +12,17 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0005
         fundstelle: S. 286–291 (Scan 322–327)
         aussage: Schreibung „Joachim Jovers“ (nur OCR); ebenso Q0007 S. 3–4 (Scan 11–12).
         wert: Jovers
         bewertung: Schreibvariante u/v, kein sachlicher Widerspruch.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     name_normiert:
       wert: Jovers, Joachim
@@ -49,11 +45,9 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -74,11 +68,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -112,11 +104,9 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0005
         fundstelle: S. 286–291 (Scan 322–327)
@@ -125,10 +115,8 @@ person:
           von: '1681'
         bewertung: Laß' Liste (am Bild geprüft) nennt 1682; Kraffts Angabe ist nur OCR. Nicht aufgelöst,
           für die Stichjahr-Kandidaten ohne Folge.
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Bürger
@@ -139,11 +127,9 @@ person:
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -174,23 +160,21 @@ person:
           1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
           Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
           (bis auf Scan 327 nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: false
       text: '1700: ja, Ratsverwandter (1682–1708); betete nach Krafft 1700 während der Belagerung von
         Tönning (nur OCR). 1710: nein, gestorben 1708.'
       belegstufe: gesichert
       begruendung: 'Ratseintritt und Sterbejahr in Laß'' Liste am Bild geprüft. Wert und Belegstufe gelten
-        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe gesichert.
         Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und
         belegstufe dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0006
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „Joachim Jouers“, Rat 1682, † 1708.'
@@ -205,10 +189,22 @@ person:
         aussage: 'Bestallung des Küsters vom 2. Nov. 1701, Unterzeichner: Inspectores Joachim Jovers,
           Broder Ingwersen; Kirchenvorsteher Nummen Nummensen, Karsten Stockmann, Friederich Gahlenbeck
           (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Ratsverwandter (1682–1708); betete nach Krafft 1700 während der Belagerung von
+          Tönning (nur OCR). 1710: nein, gestorben 1708.'
+        belegstufe: gesichert
+        begruendung: 'Ratseintritt und Sterbejahr in Laß'' Liste am Bild geprüft. Wert und Belegstufe
+          gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+          gesichert. Kandidat 1710: false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind
+          nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

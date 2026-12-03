@@ -1554,19 +1554,17 @@ feature:
       historie: []
     emporen:
       wert:
-        neuer_boden: vorhanden, vor der Erweiterung von 1705
+        neuer_boden: erweitert (1705/06)
         herrschaftlicher_boden: true
         orgelboden: true
       text: Die Kirche hat Emporen („Böden“). 1702 wird „der Herrschaftl. Boden“ zur Landestrauer schwarz
         bezogen. Der „neue Boden“ wird 1705/06 erweitert (Stuhlnummern auf dem neuen Boden 363–368, auf
-        der Norderseite 421–427). Beim Stichjahr 1700 ist der Zustand vor der Erweiterung anzusetzen,
-        bei 1710 der erweiterte. 1713 wird „der oberste Orgel-Boden“ unterstützt, 1716 gibt es Gestühle
-        „auf dem Wester-Orgel-Boden“; die Orgel steht demnach auf einer Empore, vermutlich im Westen.
+        der Norderseite 421–427); im Stichjahr ist er erweitert. 1713 wird „der oberste Orgel-Boden“ unterstützt,
+        1716 gibt es Gestühle „auf dem Wester-Orgel-Boden“; die Orgel steht demnach auf einer Empore,
+        vermutlich im Westen.
       belegstufe: wahrscheinlich
-      begruendung: 'Alle Stellen nur OCR, am Bild zu prüfen. Dass der „neue Boden“ 1700 schon bestand,
-        folgt nur daraus, dass er 1705 erweitert wird; seit wann er steht, ist nicht belegt. Unterschied
-        1700/1710: Eingetragen ist der Zustand für das Stichjahr aus projekt.yaml (vor der Erweiterung);
-        der Zustand für 1710 steht unter alternativen.'
+      begruendung: Alle Stellen nur OCR, am Bild zu prüfen. Erweiterung 1705/06 nach Q0007 S. 13–14. Seit
+        E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
       quellen:
       - id: Q0007
         fundstelle: S. 13–14 (Scan 21–22)
@@ -1582,25 +1580,73 @@ feature:
       - id: Q0007
         fundstelle: S. 59–61 (Scan 67–69)
         aussage: '1716: Gestühle „auf dem Wester-Orgel-Boden“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
+      historie:
       - wert:
-          neuer_boden: erweitert (1705/06)
+          neuer_boden: vorhanden, vor der Erweiterung von 1705
           herrschaftlicher_boden: true
           orgelboden: true
-        text: 'Zustand bei Stichjahr 1710: Der „neue Boden“ ist erweitert.'
+        text: Die Kirche hat Emporen („Böden“). 1702 wird „der Herrschaftl. Boden“ zur Landestrauer schwarz
+          bezogen. Der „neue Boden“ wird 1705/06 erweitert (Stuhlnummern auf dem neuen Boden 363–368,
+          auf der Norderseite 421–427). Beim Stichjahr 1700 ist der Zustand vor der Erweiterung anzusetzen,
+          bei 1710 der erweiterte. 1713 wird „der oberste Orgel-Boden“ unterstützt, 1716 gibt es Gestühle
+          „auf dem Wester-Orgel-Boden“; die Orgel steht demnach auf einer Empore, vermutlich im Westen.
         belegstufe: wahrscheinlich
-        begruendung: Erweiterung 1705/06 nach Q0007 S. 13–14; nur OCR, am Bild zu prüfen.
+        begruendung: 'Alle Stellen nur OCR, am Bild zu prüfen. Dass der „neue Boden“ 1700 schon bestand,
+          folgt nur daraus, dass er 1705 erweitert wird; seit wann er steht, ist nicht belegt. Unterschied
+          1700/1710: Eingetragen ist der Zustand für das Stichjahr aus projekt.yaml (vor der Erweiterung);
+          der Zustand für 1710 steht unter alternativen.'
         quellen:
         - id: Q0007
           fundstelle: S. 13–14 (Scan 21–22)
           aussage: '1705–1706: Der „neue Boden“ in der Kirche wird erweitert; Stuhlnummern auf dem neuen
             Boden 363–368, auf der Norderseite 421–427 (nur OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
+        - id: Q0007
+          fundstelle: S. 9 (Scan 17)
+          aussage: '1702, nach dem Tod Herzog Friedrichs: in der Kirche werden „der Cantzel / der Altar
+            und der Herrschaftl. Boden“ schwarz bezogen (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 48 (Scan 56)
+          aussage: '12. Dez. 1713: „den obersten Orgel-Boden unterstützen“ (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 59–61 (Scan 67–69)
+          aussage: '1716: Gestühle „auf dem Wester-Orgel-Boden“ (nur OCR)'
+        autor: &id004 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert:
+          neuer_boden: vorhanden, vor der Erweiterung von 1705
+          herrschaftlicher_boden: true
+          orgelboden: true
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Alle Stellen nur OCR, am Bild zu prüfen. Dass der „neue Boden“ 1700 schon bestand,
+          folgt nur daraus, dass er 1705 erweitert wird; seit wann er steht, ist nicht belegt. Unterschied
+          1700/1710: Eingetragen ist der Zustand für das Stichjahr aus projekt.yaml (vor der Erweiterung);
+          der Zustand für 1710 steht unter alternativen.'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 13–14 (Scan 21–22)
+          aussage: '1705–1706: Der „neue Boden“ in der Kirche wird erweitert; Stuhlnummern auf dem neuen
+            Boden 363–368, auf der Norderseite 421–427 (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 9 (Scan 17)
+          aussage: '1702, nach dem Tod Herzog Friedrichs: in der Kirche werden „der Cantzel / der Altar
+            und der Herrschaftl. Boden“ schwarz bezogen (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 48 (Scan 56)
+          aussage: '12. Dez. 1713: „den obersten Orgel-Boden unterstützen“ (nur OCR)'
+        - id: Q0007
+          fundstelle: S. 59–61 (Scan 67–69)
+          aussage: '1716: Gestühle „auf dem Wester-Orgel-Boden“ (nur OCR)'
+        autor: *id004
         erfasst_am: 2026-11-16
     orgel:
       wert:
@@ -1844,43 +1890,67 @@ feature:
       historie: []
     buecherschrank:
       wert:
-        vorhanden: null
+        vorhanden: true
         belegt_ab: 1708
         ort: unter dem Turm
         farbe: grün angestrichen
       text: 1708 schließen die Kirchenvorsteher einen Vertrag über den „grün angestrichenen Bücher-Schrancken
         unter dem Thurm in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg; die Witwe zahlt,
-        „so offt Sie oder Ihr Diener hier zu Marckte kommen“). Bei Stichjahr 1710 steht der Schrank. Ob
-        er 1700 schon dort stand, sagt die Quelle nicht; deshalb ist vorhanden für das Stichjahr aus projekt.yaml
-        null.
+        „so offt Sie oder Ihr Diener hier zu Marckte kommen“). Im Stichjahr steht der Schrank.
       belegstufe: wahrscheinlich
-      begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Der Vertrag datiert vom 18. Juni
-        1708; für 1700 gibt es keinen Beleg. Der Zustand für 1710 steht unter alternativen.'
+      begruendung: Nur OCR, am Bild zu prüfen. Vertrag vom 18. Juni 1708 (Q0007 S. 16–17); ein Abbau bis
+        1710 ist nicht berichtet. Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert;
+        der für 1700 steht unter alternativen.
       quellen:
       - id: Q0007
         fundstelle: S. 16–17 (Scan 24–25)
         aussage: Vertrag vom 18. Juni 1708 über den „grün angestrichenen Bücher-Schrancken unter dem Thurm
           in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg) (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
+      historie:
       - wert:
-          vorhanden: true
+          vorhanden: null
           belegt_ab: 1708
           ort: unter dem Turm
           farbe: grün angestrichen
-        text: 'Zustand bei Stichjahr 1710: Bücherschrank unter dem Turm vorhanden.'
+        text: 1708 schließen die Kirchenvorsteher einen Vertrag über den „grün angestrichenen Bücher-Schrancken
+          unter dem Thurm in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg; die Witwe zahlt,
+          „so offt Sie oder Ihr Diener hier zu Marckte kommen“). Bei Stichjahr 1710 steht der Schrank.
+          Ob er 1700 schon dort stand, sagt die Quelle nicht; deshalb ist vorhanden für das Stichjahr
+          aus projekt.yaml null.
         belegstufe: wahrscheinlich
-        begruendung: Vertrag vom 18. Juni 1708 (Q0007 S. 16–17); nur OCR, am Bild zu prüfen.
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Der Vertrag datiert vom 18. Juni
+          1708; für 1700 gibt es keinen Beleg. Der Zustand für 1710 steht unter alternativen.'
         quellen:
         - id: Q0007
           fundstelle: S. 16–17 (Scan 24–25)
           aussage: Vertrag vom 18. Juni 1708 über den „grün angestrichenen Bücher-Schrancken unter dem
             Thurm in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg) (nur OCR)
-        autor: {typ: ki, name: claude-fable-5-2}
+        autor: &id005 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert:
+          vorhanden: null
+          belegt_ab: 1708
+          ort: unter dem Turm
+          farbe: grün angestrichen
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Nur OCR, am Bild zu prüfen. Unterschied 1700/1710: Der Vertrag datiert vom 18. Juni
+          1708; für 1700 gibt es keinen Beleg. Der Zustand für 1710 steht unter alternativen.'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 16–17 (Scan 24–25)
+          aussage: Vertrag vom 18. Juni 1708 über den „grün angestrichenen Bücher-Schrancken unter dem
+            Thurm in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg) (nur OCR)
+        autor: *id005
         erfasst_am: 2026-11-16
     ausstattung:
       wert:

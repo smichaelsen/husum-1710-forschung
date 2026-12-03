@@ -180,47 +180,87 @@ feature:
       widersprueche: []
       historie: []
     zustand:
-      wert: intakt
-      text: 'Im früheren Kandidatenjahr ist der Porrenkooger Deich nach den Quellen unbeschädigt: Der
-        erste gemeldete Bruch fällt auf Anfang 1702. Im späteren Kandidatenjahr liegt der Deich mitten
-        im Zeitraum 1703–1718, in dem er „grossen Schaden gelitten und durchgebrochen“ ist; ob er in jenem
-        Jahr gerade offen lag oder notdürftig geschlossen war, sagt keine Quelle. Der „halbe Mond“ (Ausweichdeich)
-        wurde erst im Sommer 1719 geschlagen und gehört zu keinem der beiden Jahre. Die Häuser auf dem
-        Deich bei der Kleikuhle standen bis 1718 (siehe GEL-0005).'
+      wert: beschädigt, zeitweise gebrochen
+      text: Im Stichjahr liegt der Porrenkooger Deich mitten im Zeitraum 1703–1718, in dem er „grossen
+        Schaden gelitten und durchgebrochen“ ist; ob er 1710 gerade offen lag oder notdürftig geschlossen
+        war, sagt keine Quelle. Der erste gemeldete Bruch fällt auf Anfang 1702. Der „halbe Mond“ (Ausweichdeich)
+        wurde erst im Sommer 1719 geschlagen. Die Häuser auf dem Deich bei der Kleikuhle standen bis 1718
+        (siehe GEL-0005).
       belegstufe: wahrscheinlich
-      begruendung: 'Der Wert gilt für das Stichjahr laut projekt.yaml. Dass der Deich vor 1702 intakt
-        war, ist nicht direkt gesagt, sondern daraus gefolgert, dass Laß Schäden erst ab 1702/1703 meldet;
-        der Durchbruch Anfang 1702 ist zudem nur OCR, am Bild zu prüfen. Die Schadenszeit 1703–1718 und
-        der halbe Mond 1719 sind am Bild geprüft (Q0008). Unterschied zwischen den Kandidatenjahren: früheres
-        Jahr „intakt“, späteres Jahr „beschädigt, zeitweise gebrochen“.'
+      begruendung: Q0008 nennt für 1703–1718 große Schäden und Durchbrüche (am Bild geprüft), aber nicht
+        den Zustand in einem einzelnen Jahr. Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der
+        Hauptwert; der für 1700 steht unter alternativen.
       quellen:
-      - id: Q0007
-        fundstelle: S. 6 (Scan 14)
-        aussage: Ende 1701 Salzwasser stark gestiegen; Anfang 1702 schwerer Sturm, der Purrenkoog bricht
-          durch (nur OCR)
       - id: Q0008
         fundstelle: S. 3 (Scan 5), Fußnote c
         aussage: Der Deich des Porrenkoogs hat „Anno 1703–1718. grossen Schaden gelitten und durchgebrochen“;
           1719 im Sommer wurde „der halbe Mond geschlagen“
       - id: Q0007
+        fundstelle: S. 6 (Scan 14)
+        aussage: Ende 1701 Salzwasser stark gestiegen; Anfang 1702 schwerer Sturm, der Purrenkoog bricht
+          durch (nur OCR)
+      - id: Q0007
         fundstelle: S. 68 (Scan 76)
         aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
           / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
-      - wert: beschädigt, zeitweise gebrochen
-        text: 'Zustand im späteren Kandidatenjahr: innerhalb der Schadenszeit 1703–1718.'
+      historie:
+      - wert: intakt
+        text: 'Im früheren Kandidatenjahr ist der Porrenkooger Deich nach den Quellen unbeschädigt: Der
+          erste gemeldete Bruch fällt auf Anfang 1702. Im späteren Kandidatenjahr liegt der Deich mitten
+          im Zeitraum 1703–1718, in dem er „grossen Schaden gelitten und durchgebrochen“ ist; ob er in
+          jenem Jahr gerade offen lag oder notdürftig geschlossen war, sagt keine Quelle. Der „halbe Mond“
+          (Ausweichdeich) wurde erst im Sommer 1719 geschlagen und gehört zu keinem der beiden Jahre.
+          Die Häuser auf dem Deich bei der Kleikuhle standen bis 1718 (siehe GEL-0005).'
         belegstufe: wahrscheinlich
-        begruendung: Q0008 nennt für 1703–1718 große Schäden und Durchbrüche (am Bild geprüft), aber nicht
-          den Zustand in einem einzelnen Jahr.
+        begruendung: 'Der Wert gilt für das Stichjahr laut projekt.yaml. Dass der Deich vor 1702 intakt
+          war, ist nicht direkt gesagt, sondern daraus gefolgert, dass Laß Schäden erst ab 1702/1703 meldet;
+          der Durchbruch Anfang 1702 ist zudem nur OCR, am Bild zu prüfen. Die Schadenszeit 1703–1718
+          und der halbe Mond 1719 sind am Bild geprüft (Q0008). Unterschied zwischen den Kandidatenjahren:
+          früheres Jahr „intakt“, späteres Jahr „beschädigt, zeitweise gebrochen“.'
         quellen:
+        - id: Q0007
+          fundstelle: S. 6 (Scan 14)
+          aussage: Ende 1701 Salzwasser stark gestiegen; Anfang 1702 schwerer Sturm, der Purrenkoog bricht
+            durch (nur OCR)
         - id: Q0008
           fundstelle: S. 3 (Scan 5), Fußnote c
           aussage: Der Deich des Porrenkoogs hat „Anno 1703–1718. grossen Schaden gelitten und durchgebrochen“;
             1719 im Sommer wurde „der halbe Mond geschlagen“
-        autor: {typ: ki, name: claude-fable-5-2}
+        - id: Q0007
+          fundstelle: S. 68 (Scan 76)
+          aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+            / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+        autor: &id001 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: intakt
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Der Wert gilt für das Stichjahr laut projekt.yaml. Dass der Deich vor 1702 intakt
+          war, ist nicht direkt gesagt, sondern daraus gefolgert, dass Laß Schäden erst ab 1702/1703 meldet;
+          der Durchbruch Anfang 1702 ist zudem nur OCR, am Bild zu prüfen. Die Schadenszeit 1703–1718
+          und der halbe Mond 1719 sind am Bild geprüft (Q0008). Unterschied zwischen den Kandidatenjahren:
+          früheres Jahr „intakt“, späteres Jahr „beschädigt, zeitweise gebrochen“.'
+        quellen:
+        - id: Q0007
+          fundstelle: S. 6 (Scan 14)
+          aussage: Ende 1701 Salzwasser stark gestiegen; Anfang 1702 schwerer Sturm, der Purrenkoog bricht
+            durch (nur OCR)
+        - id: Q0008
+          fundstelle: S. 3 (Scan 5), Fußnote c
+          aussage: Der Deich des Porrenkoogs hat „Anno 1703–1718. grossen Schaden gelitten und durchgebrochen“;
+            1719 im Sommer wurde „der halbe Mond geschlagen“
+        - id: Q0007
+          fundstelle: S. 68 (Scan 76)
+          aussage: '25. Febr. 1718: „einige Häuser so auf dem Purrenkooger Teich bey der Kley-Kuhle stunden
+            / wurden von dem abgetriebenen Eyß weggespület / so aber nicht wieder erbauet sind.“'
+        autor: *id001
         erfasst_am: 2026-11-16

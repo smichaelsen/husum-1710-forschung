@@ -300,36 +300,54 @@ feature:
       widersprueche: []
       historie: []
     zustand:
-      wert: null
+      wert:
+        verfall: true
+        belegt_ab: 1702
       text: 'Haupt (nach Vernon): „Der Schlossgarten war 1702 im Verfall …, aber noch lange sehenswert.“
-        1702 liegt zwischen den Stichjahr-Kandidaten. Für 1700 ist der Zustand nicht beschrieben (null);
-        für 1710 siehe alternativen. Welcher Garten (Insel oder großer Garten) gemeint ist, sagt die Stelle
-        nicht.'
+        Im Stichjahr ist der Garten demnach im Verfall, bleibt aber sehenswert. Welcher Garten (Insel
+        oder großer Garten) gemeint ist, sagt die Stelle nicht.'
       belegstufe: wahrscheinlich
-      begruendung: 'Q0011 S. 464 am Bild gelesen; Haupt zitiert Vernon (Reisen 342), der nicht im Register
-        steht. Unterschied 1700/1710 nach E-031: Wert für das Stichjahr aus projekt.yaml, der andere Zustand
-        unter alternativen.'
+      begruendung: Q0011 S. 464 am Bild gelesen; Haupt zitiert Vernon (Reisen 342), der nicht im Register
+        steht. Ob der Verfall 1710 andauerte, sagt die Stelle nicht („noch lange sehenswert“). Seit E-036
+        (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert; der für 1700 steht unter alternativen.
       quellen:
       - id: Q0011
         fundstelle: S. 464 (n495)
         aussage: „Der Schlossgarten war 1702 im Verfall (Vernon, Reisen 342), aber noch lange sehenswert.“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
-      - wert:
-          verfall: true
-          belegt_ab: 1702
-        text: 'Zustand bei Stichjahr 1710: Der Garten ist seit spätestens 1702 im Verfall, bleibt aber
-          sehenswert.'
+      historie:
+      - wert: null
+        text: 'Haupt (nach Vernon): „Der Schlossgarten war 1702 im Verfall …, aber noch lange sehenswert.“
+          1702 liegt zwischen den Stichjahr-Kandidaten. Für 1700 ist der Zustand nicht beschrieben (null);
+          für 1710 siehe alternativen. Welcher Garten (Insel oder großer Garten) gemeint ist, sagt die
+          Stelle nicht.'
         belegstufe: wahrscheinlich
-        begruendung: Q0011 S. 464 nach Vernon; ob der Verfall 1710 andauerte, sagt die Stelle nicht („noch
-          lange sehenswert“).
+        begruendung: 'Q0011 S. 464 am Bild gelesen; Haupt zitiert Vernon (Reisen 342), der nicht im Register
+          steht. Unterschied 1700/1710 nach E-031: Wert für das Stichjahr aus projekt.yaml, der andere
+          Zustand unter alternativen.'
         quellen:
         - id: Q0011
           fundstelle: S. 464 (n495)
           aussage: „Der Schlossgarten war 1702 im Verfall (Vernon, Reisen 342), aber noch lange sehenswert.“
-        autor: {typ: ki, name: claude-opus-5-5}
+        autor: &id001 {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: null
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Q0011 S. 464 am Bild gelesen; Haupt zitiert Vernon (Reisen 342), der nicht im Register
+          steht. Unterschied 1700/1710 nach E-031: Wert für das Stichjahr aus projekt.yaml, der andere
+          Zustand unter alternativen.'
+        quellen:
+        - id: Q0011
+          fundstelle: S. 464 (n495)
+          aussage: „Der Schlossgarten war 1702 im Verfall (Vernon, Reisen 342), aber noch lange sehenswert.“
+        autor: *id001
         erfasst_am: 2026-11-17

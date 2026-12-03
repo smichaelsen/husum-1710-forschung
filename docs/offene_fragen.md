@@ -5,8 +5,9 @@ abgehakt und mit Datum und Ergebnis versehen, nicht gelöscht.
 
 ## 1. Grundsatzentscheidungen
 
-- [ ] **Stichjahr 1700 oder 1710.** Vorläufig 1700 (`projekt.yaml`). Die Entscheidung
+- [x] **Stichjahr 1700 oder 1710.** Vorläufig 1700 (`projekt.yaml`). Die Entscheidung
       soll fallen, sobald erste Karten und Stadtansichten vorliegen.
+      **Entschieden 2026-12-03: 1710** (E-036). Zustände für 1700 stehen unter `alternativen`.
 - [ ] **Belegstufen-Skala:** Wechsel auf Apollonio et al., in welcher Feinheit
       (7, 5 oder 3)? Die Stufentexte und das Flussdiagramm müssen aus den Grafiken des
       Papers übertragen werden.
@@ -143,6 +144,9 @@ schwersten oder sind am unsichersten:
 
 ## 4. Unterschiede zwischen 1700 und 1710
 
+**Stand 2026-12-03:** Stichjahr ist 1710 (E-036). Die Einträge bleiben als Nachweis, welche
+Attribute umgestellt wurden; Hauptwert ist jetzt jeweils der Zustand 1710.
+
 Hierher gehören Attribute, die sich zwischen den beiden Kandidaten nachweislich
 unterscheiden. Bisher ist keines belegt. Hinweise aus CLAUDE.md, die noch eine Quelle
 brauchen:
@@ -242,12 +246,14 @@ Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerp
 
 ### Widerspruch zu CLAUDE.md
 
-- [ ] **Amtmann 1710 ist nicht Bassewitz.** Q0008 (Scan 63–64, am Bild geprüft) führt
+- [x] **Amtmann 1710 ist nicht Bassewitz.** Q0008 (Scan 63–64, am Bild geprüft) führt
       Bassewitz als Amtmann 1711–1713, davor 1711 ein halbes Jahr Bannier, davor Graf
       Reventlow (ab 1684) und Landrat von Wohnsfleth ohne Jahre. Q0007 belegt Bassewitz
       erst am 21.7.1712. Wer 1700 und 1710 amtierte, ist offen (GEB-0002 `amtmann`,
       PER-0069 bis PER-0072). Das Argument für 1710 in `CLAUDE.md` („Bassewitz residiert
       als Amtmann im Schloss“) ist durch die registrierten Quellen nicht gedeckt.
+      **Erledigt 2026-12-03:** CLAUDE.md korrigiert (E-036); wer 1710 Amtmann war, bleibt offen
+      (GEB-0002 `amtmann`).
 - [x] Krafft als Archidiakon 1710: bestätigt (eingeführt 24.6.1709; Q0005, Q0007).
       1700 ist Joachim Giese Archidiakon.
 
@@ -262,7 +268,7 @@ Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerp
   Diakonatshaus 1709 repariert; Hohes Gericht 1707/08 verbessert.
 - Befestigung: Schanze beim Finckenteich (GEL-0010) am 11.4.1700 geschleift; Graben
   Husum–Nordhusum (WAS-0010) im Frühjahr 1700 angelegt. **Für Stichjahr 1700 braucht es
-  einen Stichtag im Jahr.** Für 1710: Schanze weg, Graben unbelegt.
+  einen Stichtag im Jahr.** (Entfällt mit Stichjahr 1710, E-036.) Für 1710: Schanze weg, Graben unbelegt.
 - Deich am Porrenkoog: 1700 intakt, ab 1702 mehrfach gebrochen (WAS-0004).
 - Erst nach 1710, also in keinem der beiden Jahre: Galgen vor den Toren (1711),
   Schlagbäume (1712), Feuerspritze (1712), Wachthaus am Schrang (1719).
@@ -365,8 +371,9 @@ Eingetragen von claude-opus-5-5.
       Eichenschwelle“ (Neustadt). Belegstufe des Typs `historisch_erfunden` →
       `wahrscheinlich`. Bitte freigeben.
       **Entschieden 2026-12-03 (E-034):** freigegeben, ohne „Kellerhals“ (keine Fundstelle).
-- [ ] **Gartenzustand 1700/1710:** GEL-0001 `zustand` ist für 1700 null, für 1710
+- [x] **Gartenzustand 1700/1710:** GEL-0001 `zustand` ist für 1700 null, für 1710
       „Verfall seit 1702“ (Haupt nach Vernon). Bei einem Wechsel des Stichjahrs umstellen.
+      **Erledigt 2026-12-03:** auf 1710 umgestellt (E-036).
 - [ ] **Q0009, Scan 113:** soll das unkolorierte, schärfere Exemplar Q0001 als Grundlage
       der Georeferenzierung ablösen? (Platte identisch, Versatz etwa x + 4000, y + 400.)
 

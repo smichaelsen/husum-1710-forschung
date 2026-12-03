@@ -12,11 +12,9 @@ person:
         fundstelle: S. 365 (Scan 401)
         aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
           eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -33,11 +31,9 @@ person:
       - id: Q0007
         fundstelle: S. 84 (Scan 92)
         aussage: '1722: Wenzel Springfels Schreib- und Rechenmeister (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -52,11 +48,9 @@ person:
         fundstelle: S. 365 (Scan 401)
         aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
           eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -84,11 +78,9 @@ person:
       - id: Q0007
         fundstelle: S. 23–24 (Scan 31–32)
         aussage: Verbot der „Klip-Schulen“, Befehl des Rats vom 5. Sept. 1710, verkündet 7. Sept.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -101,32 +93,43 @@ person:
         fundstelle: S. 365 (Scan 401)
         aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
           eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: false
+      wert: true
       text: '1700: nein; kam erst 1703 nach Husum. 1710: ja, hält seit 1703 eine Privatschule (durchgehender
         Aufenthalt bis 1722 nicht ausdrücklich gesagt; Klippschulverbot Sept. 1710).'
-      belegstufe: gesichert
+      belegstufe: wahrscheinlich
       begruendung: '1700 ist durch „Anno 1703. kam er anhero“ ausgeschlossen. Für 1710 ist die Kontinuität
         zwischen 1703 und 1722 gefolgert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
-        (bei Erfassung 1700). Kandidat 1700: false, Belegstufe gesichert. Kandidat 1710: true, Belegstufe
+        (seit 2026-12-03: 1710). Kandidat 1700: false, Belegstufe gesichert. Kandidat 1710: true, Belegstufe
         wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs
         umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 365 (Scan 401)
         aussage: „XIII. Wentzel Springfels“, geboren 1676 in Kiel; „Anno 1703. kam er anhero, und hielt
           eine Privat-Schule im rechnen und schreiben“; 27. März 1722 Schreib- und Rechenmeister.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: false
+        text: '1700: nein; kam erst 1703 nach Husum. 1710: ja, hält seit 1703 eine Privatschule (durchgehender
+          Aufenthalt bis 1722 nicht ausdrücklich gesagt; Klippschulverbot Sept. 1710).'
+        belegstufe: gesichert
+        begruendung: '1700 ist durch „Anno 1703. kam er anhero“ ausgeschlossen. Für 1710 ist die Kontinuität
+          zwischen 1703 und 1722 gefolgert. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
+          (bei Erfassung 1700). Kandidat 1700: false, Belegstufe gesichert. Kandidat 1710: true, Belegstufe
+          wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs
+          umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

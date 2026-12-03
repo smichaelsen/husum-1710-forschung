@@ -19,11 +19,9 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Sub-Rector L. Brodersen aus Ulvesbüll.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -44,11 +42,9 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Sub-Rector L. Brodersen aus Ulvesbüll.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -68,11 +64,9 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Subrektoren: „Laurent. Brodersen aus Ulvesb.“ 1704 † 1732.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -97,11 +91,9 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Sub-Rector L. Brodersen aus Ulvesbüll.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -115,11 +107,9 @@ person:
         aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
           Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
           vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -148,23 +138,21 @@ person:
         aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
           Hansen und Cathrina; Schüler der Husumer Schule, 1697 nach Kiel; „Anno 1704. anhero zum Sub-Rectorat
           vociret“; Ehe mit Elsabe, ältester Tochter des verstorbenen Nummen Nummensen.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: false
+      wert: true
       text: '1700: nein; 1697 zum Studium nach Kiel, erst 1704 „anhero“ berufen. Aufenthalt 1700 nicht
         genannt. 1710: ja, Subrektor (seit 1704).'
-      belegstufe: wahrscheinlich
+      belegstufe: gesichert
       begruendung: 'Für 1700 aus „anhero vociret“ gefolgert. Wert und Belegstufe gelten für das Stichjahr
-        aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe wahrscheinlich. Kandidat
+        aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: false, Belegstufe wahrscheinlich. Kandidat
         1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
         dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 357 (Scan 393)
         aussage: „VI. Laurentius Brodersen“, Eiderstedter, geboren Sept. 1674 zu Ulvesbüll; Eltern Broder
@@ -173,10 +161,22 @@ person:
       - id: Q0006
         fundstelle: S. 15 (Scan 17)
         aussage: 'Liste der Subrektoren: „Laurent. Brodersen aus Ulvesb.“ 1704 † 1732.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: false
+        text: '1700: nein; 1697 zum Studium nach Kiel, erst 1704 „anhero“ berufen. Aufenthalt 1700 nicht
+          genannt. 1710: ja, Subrektor (seit 1704).'
+        belegstufe: wahrscheinlich
+        begruendung: 'Für 1700 aus „anhero vociret“ gefolgert. Wert und Belegstufe gelten für das Stichjahr
+          aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe wahrscheinlich. Kandidat
+          1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
+          dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

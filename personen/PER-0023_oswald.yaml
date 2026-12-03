@@ -12,11 +12,9 @@ person:
         fundstelle: S. 250 (Scan 286)
         aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
           im Amt (nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -31,11 +29,9 @@ person:
         fundstelle: S. 250 (Scan 286)
         aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
           im Amt (nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -50,11 +46,9 @@ person:
         fundstelle: S. 250 (Scan 286)
         aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
           im Amt (nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -76,11 +70,9 @@ person:
       - id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: '1708: „Osewaldische Gestülte“ aus 4 Stellen (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -93,24 +85,22 @@ person:
         fundstelle: S. 250 (Scan 286)
         aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
           im Amt (nur OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: null
+      wert: false
       text: '1700: offen; 1705 als Bürgermeister im Amt gestorben, Amtsbeginn nicht genannt. Möglicher
         Bürgermeister des Jahres. 1710: nein, gestorben 1705.'
-      belegstufe: erfunden
+      belegstufe: wahrscheinlich
       begruendung: 'Das Sterbejahr ist nur OCR. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
-        (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: false,
+        (seit 2026-12-03: 1710). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: false,
         Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses
         Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden:
         es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
-      quellen:
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 250 (Scan 286)
         aussage: Bürgermeister Friedrich Oswald, gestorben 1705 im Amt; Simon Petersen, gestorben 1712
@@ -118,10 +108,23 @@ person:
       - id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: '1708: „Osewaldische Gestülte“ aus 4 Stellen (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: null
+        text: '1700: offen; 1705 als Bürgermeister im Amt gestorben, Amtsbeginn nicht genannt. Möglicher
+          Bürgermeister des Jahres. 1710: nein, gestorben 1705.'
+        belegstufe: erfunden
+        begruendung: 'Das Sterbejahr ist nur OCR. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml
+          (bei Erfassung 1700). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: false,
+          Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses
+          Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe
+          erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

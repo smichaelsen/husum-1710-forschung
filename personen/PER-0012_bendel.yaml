@@ -15,11 +15,9 @@ person:
       - id: Q0007
         fundstelle: S. 13 (Scan 21)
         aussage: '1706: Thomas Bendel Con-Rector (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -39,11 +37,9 @@ person:
       - id: Q0007
         fundstelle: S. 13 (Scan 21)
         aussage: '1706: Thomas Bendel Con-Rector (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -63,11 +59,9 @@ person:
         fundstelle: S. 353–354 (Scan 389–390)
         aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
           Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -93,11 +87,9 @@ person:
         fundstelle: S. 106 (Scan 114)
         aussage: Conrector Bendel und Subrektor Brodersen als Lehrer des 1709 geborenen Broder Timm (nur
           OCR).
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 14 (Scan 16)
@@ -111,10 +103,8 @@ person:
           1669–1705 bei Dassovius, 1706 † 1723 bei Kistner; Bendel fehlt in der geprüften Zeile. Das spricht
           für eine verschobene Zeile in Laß'' Druck, ist aber eine Vermutung des Bearbeiters. Laß selbst
           verweist für Schulbediente auf Krafft (Q0006, S. 146).'
-        autor:
-          typ: ki
-          name: claude-fable-5-2
-        erfasst_am: '2026-11-16'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
       historie: []
     stand:
       wert: Schulbedienter
@@ -126,11 +116,9 @@ person:
         fundstelle: S. 353–354 (Scan 389–390)
         aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
           Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -150,11 +138,9 @@ person:
         fundstelle: S. 353–354 (Scan 389–390)
         aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
           Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -173,30 +159,39 @@ person:
         fundstelle: S. 96 (Scan 98)
         aussage: 'Zustand 1750: „Die Herren Rector & Conrector haben freye Häuser. Die Herren Subrector
           & Cantor nicht“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: false
+      wert: true
       text: '1700: nein; seit 1698 Konrektor in Hadersleben. 1710: ja, Konrektor (seit 1706).'
       belegstufe: gesichert
       begruendung: 'Krafft nennt Hadersleben 1698 und acht Jahre dort; am Bild geprüft. Wert und Belegstufe
-        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: false, Belegstufe
         gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur
         wert und belegstufe dieses Attributs umzustellen.'
-      quellen:
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 353–354 (Scan 389–390)
         aussage: 1698 Konrektor in Hadersleben; „Nach Verfliessung 8. Jahren wurd er 1706. anhero zum
           Con-Rectorat vociret“; gestorben 27. April 1723 „im 79sten Jahr“, unverheiratet.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: false
+        text: '1700: nein; seit 1698 Konrektor in Hadersleben. 1710: ja, Konrektor (seit 1706).'
+        belegstufe: gesichert
+        begruendung: 'Krafft nennt Hadersleben 1698 und acht Jahre dort; am Bild geprüft. Wert und Belegstufe
+          gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: false, Belegstufe
+          gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind
+          nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

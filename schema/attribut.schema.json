@@ -52,6 +52,11 @@
           "type": "string",
           "minLength": 1,
           "description": "Was genau die Quelle an dieser Stelle zeigt oder sagt."
+        },
+        "bezugszeit": {
+          "type": "string",
+          "pattern": "^\\d{3,4}(-\\d{3,4})?$",
+          "description": "Optional (E-036): Zeit, auf die sich gerade diese Stelle bezieht, wenn sie von der bezugszeit der Quelle im Register abweicht (z. B. Laß' „jetzo annoch“ = 1750 in einem Band mit Bezugszeit 1089–1700). Regel 9 wertet sie statt der Registerangabe aus."
         }
       },
       "x-cidoc-crm": "E31 Document / E73 Information Object; Fundstelle als Teil (P106 is composed of); Aussage als I4 Proposition Set"

@@ -12,11 +12,9 @@ person:
         fundstelle: S. 168 (Scan 170)
         aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
           Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -36,11 +34,9 @@ person:
         fundstelle: S. 141 (Scan 143)
         aussage: '1692: Baumeister Friedrich Jensen setzt „ein neuer Windfang inwendig bey der Norder
           Kirch-Thür“.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -52,11 +48,9 @@ person:
       begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
         (Regeln 2 und 6).
       quellen: []
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -81,11 +75,9 @@ person:
         fundstelle: S. 141 (Scan 143)
         aussage: '1692: neuer Windfang bei der Norder Kirch-Thür, über dem Begräbnis des Perlstickers
           Peter Nickelsen.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -99,24 +91,22 @@ person:
         fundstelle: S. 168 (Scan 170)
         aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
           Galenbeck; 1699 Peter Thomsen; 1700 Nummen Nummensen; 1701 Pet. Nickelsen Perlsticker.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: null
       text: '1700: ja; 1701 Kirchgeschworener, als Perlsticker schon 1692 genannt. 1710: offen.'
-      belegstufe: wahrscheinlich
+      belegstufe: erfunden
       begruendung: 'Für 1700 selbst keine Nennung; das Jahr liegt zwischen 1692 und 1701. Wert und Belegstufe
-        gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+        gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe
         wahrscheinlich. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs
         sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
         dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch
         nichts behauptet.'
-      quellen:
+      quellen: &id001
       - id: Q0006
         fundstelle: S. 168 (Scan 170)
         aussage: 'Bestattungen mit Glockengeld je Jahr, mit dem Kirchgeschworenen des Jahres: 1698 Friedr.
@@ -125,10 +115,23 @@ person:
         fundstelle: S. 141 (Scan 143)
         aussage: '1692: neuer Windfang bei der Norder Kirch-Thür, über dem Begräbnis des Perlstickers
           Peter Nickelsen.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja; 1701 Kirchgeschworener, als Perlsticker schon 1692 genannt. 1710: offen.'
+        belegstufe: wahrscheinlich
+        begruendung: 'Für 1700 selbst keine Nennung; das Jahr liegt zwischen 1692 und 1701. Wert und Belegstufe
+          gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe
+          wahrscheinlich. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel des Stichjahrs
+          sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null) trägt nach
+          dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber
+          auch nichts behauptet.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

@@ -16,11 +16,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -37,11 +35,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -60,11 +56,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -86,11 +80,9 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -104,11 +96,9 @@ person:
         aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
           hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
           Er hinterließ eine Witwe ohne Kinder“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -125,11 +115,9 @@ person:
         aussage: „XIX. Christianus Prætorius“, „Gebürtig aus Lügum im Tunderischen Amt“; „zum Rectorat
           hieselbst Anno 1688. vociret“; „Er starb endlich 1712., nachdem er 24. Jahr das Rectorat verwaltet.
           Er hinterließ eine Witwe ohne Kinder“.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     wohnort:
@@ -152,11 +140,9 @@ person:
         fundstelle: S. 28 (Scan 30)
         aussage: 'Einschub zur Urkunde von 1477: die Hofstelle „zwische de Wedeme und des verschreven
           Kalandes Huse“ „muß des Herrn Rectoris hoff seyn“ (nur OCR).'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -164,7 +150,7 @@ person:
       text: '1700: ja, Rektor (1688–1712). 1710: ja, Rektor (bis zum Tod 1712).'
       belegstufe: gesichert
       begruendung: 'Amtszeit in zwei am Bild geprüften Quellen übereinstimmend. Wert und Belegstufe gelten
-        für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert.
+        für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe gesichert.
         Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und
         belegstufe dieses Attributs umzustellen.'
       quellen:
@@ -176,10 +162,8 @@ person:
       - id: Q0006
         fundstelle: S. 13 (Scan 15)
         aussage: 'Liste der Rektoren: „Christ. Prætorius“ 1688 † 1712.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []

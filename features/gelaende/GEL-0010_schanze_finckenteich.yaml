@@ -8,48 +8,83 @@ feature:
     Die Existenz hängt vom Stichjahr und vom Stichtag ab.
   attribute:
     existenz_stichjahr:
-      wert: true
-      text: 'Die Schanze wurde 1696 begonnen und bestand bis zum 11. April 1700; an diesem Tag wurde sie
-        beschossen, geräumt, eingenommen und „demoliret“. Für das frühere Kandidatenjahr gilt deshalb:
-        vorhanden bis zum 11. April, danach geschleift. Für das spätere Kandidatenjahr: nicht mehr vorhanden;
-        ob Reste (Wälle, Gräben) sichtbar blieben, sagt keine Quelle.'
+      wert: false
+      text: Die Schanze wurde 1696 begonnen und am 11. April 1700 beschossen, geräumt, eingenommen und
+        „demoliret“. Im Stichjahr besteht sie nicht mehr; ob Reste (Wälle, Gräben) sichtbar blieben, sagt
+        keine Quelle.
       belegstufe: wahrscheinlich
-      begruendung: 'Beide Stellen in Q0006 sind nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
-        Der Wert true gilt für das Stichjahr laut projekt.yaml und nur für einen Stichtag vor dem 11.
-        April; die Projektleitung muss den Stichtag festlegen. Unterschied zwischen den Kandidatenjahren:
-        im früheren Jahr vorhanden (bis April), im späteren geschleift. Die „2 Husumer Schanzen“ von 1645
-        sind nicht verortet und werden nicht gleichgesetzt.'
+      begruendung: Nach Q0006 S. 145 am 11. April 1700 „eingenommen und demoliret“ (nur OCR, am Bild zu
+        prüfen); ein Wiederaufbau ist nicht berichtet. Die „2 Husumer Schanzen“ von 1645 sind nicht verortet
+        und werden nicht gleichgesetzt. Seit E-036 (Stichjahr 1710) ist der Zustand für 1710 der Hauptwert;
+        der für 1700 steht unter alternativen.
       quellen:
-      - id: Q0006
-        fundstelle: S. 143 (Scan 145)
-        aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
       - id: Q0006
         fundstelle: S. 145 (Scan 147)
         aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
           und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
           OCR)'
       - id: Q0006
+        fundstelle: S. 143 (Scan 145)
+        aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
+      - id: Q0006
         fundstelle: S. 111 (Scan 113)
         aussage: '1645: „die 2 Husumer Schanzen“ von den Schweden eingenommen; Lage nicht genannt'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
-      alternativen:
-      - wert: false
-        text: 'Stichtag nach dem 11. April des früheren Kandidatenjahrs oder späteres Kandidatenjahr:
-          Schanze geschleift.'
+      historie:
+      - wert: true
+        text: 'Die Schanze wurde 1696 begonnen und bestand bis zum 11. April 1700; an diesem Tag wurde
+          sie beschossen, geräumt, eingenommen und „demoliret“. Für das frühere Kandidatenjahr gilt deshalb:
+          vorhanden bis zum 11. April, danach geschleift. Für das spätere Kandidatenjahr: nicht mehr vorhanden;
+          ob Reste (Wälle, Gräben) sichtbar blieben, sagt keine Quelle.'
         belegstufe: wahrscheinlich
-        begruendung: Nach Q0006 am 11. April 1700 „eingenommen und demoliret“ (nur OCR, am Bild zu prüfen);
-          ein Wiederaufbau ist nicht berichtet.
+        begruendung: 'Beide Stellen in Q0006 sind nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+          Der Wert true gilt für das Stichjahr laut projekt.yaml und nur für einen Stichtag vor dem 11.
+          April; die Projektleitung muss den Stichtag festlegen. Unterschied zwischen den Kandidatenjahren:
+          im früheren Jahr vorhanden (bis April), im späteren geschleift. Die „2 Husumer Schanzen“ von
+          1645 sind nicht verortet und werden nicht gleichgesetzt.'
         quellen:
+        - id: Q0006
+          fundstelle: S. 143 (Scan 145)
+          aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
         - id: Q0006
           fundstelle: S. 145 (Scan 147)
           aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
             und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
             OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
+        - id: Q0006
+          fundstelle: S. 111 (Scan 113)
+          aussage: '1645: „die 2 Husumer Schanzen“ von den Schweden eingenommen; Lage nicht genannt'
+        autor: &id001 {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
+          übernommen'
+      alternativen:
+      - wert: true
+        text: Zustand bei Stichjahr 1700 (bis 2026-12-03 Hauptwert).
+        belegstufe: wahrscheinlich
+        begruendung: 'Beide Stellen in Q0006 sind nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
+          Der Wert true gilt für das Stichjahr laut projekt.yaml und nur für einen Stichtag vor dem 11.
+          April; die Projektleitung muss den Stichtag festlegen. Unterschied zwischen den Kandidatenjahren:
+          im früheren Jahr vorhanden (bis April), im späteren geschleift. Die „2 Husumer Schanzen“ von
+          1645 sind nicht verortet und werden nicht gleichgesetzt.'
+        quellen:
+        - id: Q0006
+          fundstelle: S. 143 (Scan 145)
+          aussage: '1696: Bau der Schanze beim Fincken-Teiche begonnen (nur OCR)'
+        - id: Q0006
+          fundstelle: S. 145 (Scan 147)
+          aussage: '11. April 1700: die Husumer Schanze beim Fincken-Hause beschossen, geräumt, „eingenommen
+            und demoliret“; Fußnote y: Lieferungen von Noteimern, Pulver und Kugeln an die Schanze (nur
+            OCR)'
+        - id: Q0006
+          fundstelle: S. 111 (Scan 113)
+          aussage: '1645: „die 2 Husumer Schanzen“ von den Schweden eingenommen; Lage nicht genannt'
+        autor: *id001
         erfasst_am: 2026-11-16
     name_stichjahr:
       wert: Husumer Schanze beim Fincken-Hause

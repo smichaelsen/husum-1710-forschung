@@ -15,11 +15,9 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     name_normiert:
@@ -39,11 +37,9 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     lebensdaten:
@@ -66,11 +62,9 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     beruf:
@@ -96,11 +90,9 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     stand:
@@ -113,11 +105,9 @@ person:
         fundstelle: S. 283 (Scan 319)
         aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
           worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     familie:
@@ -138,22 +128,20 @@ person:
         fundstelle: S. 283 (Scan 319)
         aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
           worden“; 1684 Ehe mit Clara Nicolain; 12 Kinder.
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-11-16
       widersprueche: []
       historie: []
     anwesend_stichjahr:
-      wert: true
+      wert: false
       text: '1700: ja, Diakon (1687–1706). 1710: nein, gestorben 10. März 1706.'
       belegstufe: gesichert
       begruendung: 'Amtszeit und Sterbedatum am Bild geprüft. Wert und Belegstufe gelten für das Stichjahr
-        aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710:
-        false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses
-        Attributs umzustellen.'
-      quellen:
+        aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true, Belegstufe gesichert. Kandidat
+        1710: false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
+        dieses Attributs umzustellen.'
+      quellen: &id001
       - id: Q0005
         fundstelle: S. 283 (Scan 319)
         aussage: 1686 zum hiesigen Diakon gewählt, „ob er wol allererst 1687. in der Woche vor Oculi introduciret
@@ -165,10 +153,21 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
-      autor:
-        typ: ki
-        name: claude-fable-5-2
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: '2026-11-16'
+      erfasst_am: 2026-12-03
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Diakon (1687–1706). 1710: nein, gestorben 10. März 1706.'
+        belegstufe: gesichert
+        begruendung: 'Amtszeit und Sterbedatum am Bild geprüft. Wert und Belegstufe gelten für das Stichjahr
+          aus projekt.yaml (bei Erfassung 1700). Kandidat 1700: true, Belegstufe gesichert. Kandidat 1710:
+          false, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses
+          Attributs umzustellen.'
+        quellen: *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)
