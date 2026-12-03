@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0114
+  merkmal: Klempner 1710 (Steuersetzungsregister der Generalvisitation)
+  berufsgruppe: Klempner
+  wert: 0
+  einheit: betriebe
+  bezugsjahr: 1710
+  raum: Stadt Husum
+  belegstufe: gesichert
+  begruendung: 'Momsen: 1710 gab es in Husum noch keinen Klempner (LAS Abt. 7 Nr. 338, V-109); am Bild
+    gelesen. Bezugsjahr = Stichjahr. Für den NPC-Generator: kein Klempner 1710.'
+  quellen:
+  - id: Q0028
+    fundstelle: S. 129–130 mit S. 130 Anm. 1, am Bild
+    aussage: '„Dieses Handwerk war 1769 noch verhältnismäßig jung. 1710 gab es in Husum noch keinen, 1743
+      erst 1 Klempner.“ (Anm. 1: LAS, Abt. 7, Nr. 338)'
+    bezugszeit: '1710'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: Nur über Momsen vermittelt; Blechner im Nebenberuf wären im Register möglicherweise nicht
+    als Klempner erfasst.
+  widersprueche: []
+  historie: []

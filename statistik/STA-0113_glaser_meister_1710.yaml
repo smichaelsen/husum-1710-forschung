@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0113
+  merkmal: Glasermeister 1710 (Steuersetzungsregister der Generalvisitation)
+  berufsgruppe: Glaser
+  wert: 8
+  einheit: betriebe
+  bezugsjahr: 1710
+  raum: Stadt Husum
+  belegstufe: gesichert
+  begruendung: Momsen zitiert das Steuersetzungsregister der Generalvisitation von 1710 (LAS Abt. 7 Nr.
+    338, V-109) mit 8 Glasermeistern; am Bild gelesen. Bezugsjahr = Stichjahr. Gezählt sind Meister, keine
+    Gesellen. Sekundäre Wiedergabe der Akte; die Akte selbst ist nicht eingesehen.
+  quellen:
+  - id: Q0028
+    fundstelle: S. 124 mit Anm. 3, am Bild
+    aussage: '„das Steuersetzungsregister der Generalvisitation von 1710 noch 8 Meister“ (Glaser; Anm.
+      3: LAS, Abt. 7, Nr. 338)'
+    bezugszeit: '1710'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: Nur über Momsen vermittelt; ob das Register alle Meister erfasst, ist ungeprüft.
+  widersprueche: []
+  historie: []

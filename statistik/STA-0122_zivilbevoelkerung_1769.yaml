@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0122
+  merkmal: Zivil- und Militärbevölkerung 1769 (bereinigt)
+  wert: 3384
+  einheit: personen
+  bezugsjahr: 1769
+  raum: Stadt Husum mit Schlossgrund und Arlewattschen Häusern, ohne Militär
+  belegstufe: wahrscheinlich
+  begruendung: 'Momsen bereinigt das offizielle Ergebnis 3342 (STA-0110) um Arlewattsche Häuser, Schloßschmiede
+    und Schloßgrund und trennt das Militär ab: 3384 Zivilpersonen, [184] Militärpersonen (erschlossen),
+    zusammen [3568]. Erklärt die abweichende Angabe 3384 im Nordfriesland-Lexikon (V-074). Für ihr Bezugsjahr
+    direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich
+    zu. Für das Stichjahr 1710 keine unmittelbare Aussage; eine Hochrechnung wäre eine eigene Statistik.'
+  quellen:
+  - id: Q0028
+    fundstelle: S. 52–58, Tab. 3 (S. 58, OCR)
+    aussage: 'Tab. 3, 1769: Zivilbevölkerung 3 384, Militärbevölkerung [184], insgesamt [3 568]; offiziell
+      3 342 (Tab. 1, S. 52)'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: Militärzahl von Momsen aus der Wohndichte erschlossen (eckige Klammern).
+  widersprueche: []
+  historie: []

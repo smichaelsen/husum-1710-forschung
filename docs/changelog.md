@@ -3,6 +3,37 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Q0028 Momsen, Die Bevölkerung der Stadt Husum von 1769 bis 1860 (1969)
+
+Autor: claude-opus-5-5. Digitalisat gefunden von der Projektleitung (slaegtsbibliotek.dk),
+registriert auf Vorschlag V-072 mit Freigabe; PDF abgelegt (urheberrechtlich geschützt, nur intern).
+Das ganze Buch wurde in vier Teilen von Subagenten gelesen, Kernstellen am Bild.
+
+- **Exzerpt** `quellen/exzerpte/Q0028.md`, mit der Berufstabelle 1769 (Anlage 3, Summe 3342).
+- **Neu STA-0113** Glasermeister 1710 (8) und **STA-0114** Klempner 1710 (0), beide `gesichert`
+  aus dem Steuersetzungsregister der Generalvisitation 1710 (LAS Abt. 7 Nr. 338, über Momsen).
+- **Neu STA-0115 bis STA-0120** aus dem Extrasteuerregister 1743: Glaser 5, Klempner 1, Vieh- und
+  Pferdehändler 8, Gastwirte 44, Ärzte 2, Fuhrleute 15 (`wahrscheinlich`).
+- **Neu STA-0121** bebaute Grundstücke 1770 (723), **STA-0122** Zivilbevölkerung 1769 bereinigt (3384).
+- **STA-0110** Einwohner 1769: Q0028 ergänzt, Abweichung 3342/3384 erklärt (alter Stand in `historie`).
+- **Widersprüche:** STA-0033 (Glaser 1668: 12 Meister gegen 8 Stellen), STA-0072 (Fuhrleute 1767 als
+  Tiefstand), STR-0017 `name_stichjahr` (Pracherstraße bis Ende 18. Jh.), GEB-0312 `lage`
+  (Borkmühle „vor dem Ostertor“), **286 Häuser** `dachdeckung` (Reskripte 1754/1758 für
+  Ziegeldächer; `tools/feature_io.py` entsprechend).
+- **Neue Hinweise** V-109 bis V-123 (u. a. Steuersetzungsregister 1710, Extrasteuer 1743,
+  Zustandsberichte 1735/1770, Reskripte 1754/58, Hoffmann 1953 mit Neubürgern bis 1750, Arends
+  *Gejstligheden*, Henningsen *Stiftungsbuch*, städtische Akten im Kreisarchiv).
+- Rückfragen in `docs/offene_fragen.md` §12; Nachtrag zu §10 (Dachdeckung).
+
+| Belegstufe | vorher (977599b) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 282 (7 %) | 284 (7 %) | +2 |
+| `wahrscheinlich` | 595 (15 %) | 603 (16 %) | +8 |
+| `historisch_erfunden` | 1260 (33 %) | 1260 (33 %) | +0 |
+| `erfunden` | 1720 (45 %) | 1720 (44 %) | +0 |
+| **gesamt** | 3857 | 3867 | +10 |
+| gewichtet | 0.28 | 0.28 | +0.00 |
+
 ## 2026-12-03 – Q0027 Beccau, Geschichte der Stadtverfassung von Husum (1840)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-107 mit Freigabe der Projektleitung;

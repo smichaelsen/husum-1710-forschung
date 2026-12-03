@@ -82,7 +82,9 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   ummauerter Kirchhof) und Schloss vor 1650, den Markt westlich der Kirche, giebelständige
   Häuser mit Treppengiebeln und den Plankenzaun am Südrand. Für das Stichjahr höchstens
   `wahrscheinlich`, nur bei Kontinuität.
-  Für Nr. 5 (Einwohner, Berufe) außerdem Momsen 1969 (V-072) am Samstag holen.
+  Für Nr. 5 (Einwohner, Berufe) außerdem Momsen 1969 (V-072). **Erledigt 2026-12-03:** als
+  Digitalisat gefunden und registriert (Q0028); Ausleihe entfällt (Projektleitung hat ihn von der
+  Merkliste genommen).
 - **Nr. 5, Stand 2026-12-03:** Laß nennt für 1690–1720 keine Häuser- oder Einwohnerzahl
   (Volltextsuche Q0006–Q0008). Das Mandat zur Haustaxierung vom 14.11.1710 ist am Bild
   bestätigt (Q0007 S. 24). Die städtischen Schatzungs- und Bürgerbücher um 1700 liegen im
@@ -505,3 +507,32 @@ Eingetragen von claude-opus-5-5.
       in Rödemis „das Kanzelleigut Rödemishof“ unter den ansehnlichen Landstellen. Der Name ist
       damit 1839 als Kanzleigut belegt und hängt nicht an der Kaserne.
 
+
+## 12. Rückfragen aus Q0028 (Momsen 1969, 2026-12-04)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Berufsverteilung für den NPC-Generator.** Momsen liefert die vollständige Berufstabelle 1769
+      (Anlage 3, am Bild gelesen, Summe 3342; im Exzerpt Q0028). Für Gastwirte, Vieh- und
+      Pferdehändler und Fuhrleute hält er 1769 für einen seuchenbedingten Tiefstand; für sie gibt es
+      Zahlen von 1743 (STA-0117, -0118, -0120). Für 1710 selbst nur Glaser (8) und Klempner (0).
+      Vorschlag: die Tabelle 1769 als **eine** Statistik je Berufsgruppe anlegen (etwa 80 Einträge,
+      `wahrscheinlich` für 1769) und eine Hochrechnung auf 1710 als eigene Statistik
+      (`historisch_erfunden`), mit 1743 statt 1769 für die genannten drei Berufe und ohne Gewerbe, die
+      erst nach 1710 entstanden (Zuckersieder, Fabriken). Einverstanden, oder lieber erst nach dem
+      Kreisarchiv (Schatzungen 1702/1713) und dem Landesarchiv (Steuerrolle 1710, V-079/V-109)?
+- [ ] **Hochrechnung der Einwohnerzahl 1710** (zurückgestellt, §9): Jetzt vorhanden sind 723 bebaute
+      Grundstücke 1770 (STA-0121), Personen je Gebäude um 1769 (rund 4,8 nach Momsen S. 57), Sterbe-
+      und Geburtenziffern 1765–74 (30,4 ‰ und 28,9 ‰) und Momsens Annahme eines Rückgangs im 17. und
+      frühen 18. Jh. (S. 31). Die Häuserzahl 1710 fehlt weiter (Haustaxierung 1710, V-058). Soll die
+      Hochrechnung jetzt mit großer Spanne angestellt werden oder weiter warten?
+- [ ] **Fischerstraße oder Pracherstraße 1710?** Momsen: „hieß bis zum Ende des 18. Jahrhunderts
+      Pracherstraße“ (S. 36, ohne Beleg); Laß 1752: „Fischer-Strasse“. Eingetragen als Widerspruch bei
+      STR-0017, Wert unverändert. Soll für die Beschilderung im Modell „Pracherstraße“ gelten?
+- [ ] **Norder Tor = Ostertor?** Laß 1752 setzt die Borkmühle „vor dem Norder-Thor“, Momsen 1769 „vor
+      dem Ostertor“, mit demselben Eigentümer Erichsen. Das spricht dafür, dass GEB-0305 (Norder Thor)
+      und GEB-0306 (Oster Thor) dasselbe Tor sein könnten oder dicht beieinander lagen. Am Bild der
+      Tafeln und bei Laß prüfen.
+- [ ] **Arlewattsche Häuser in der Fischerstraße:** Amtsgrund innerhalb der Stadt (Momsen S. 37, 258).
+      Als eigenes Feature anlegen? Für 1710 nicht belegt (Gut erst 1772 parzelliert, Zugehörigkeit
+      „ursprünglich“).

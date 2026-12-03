@@ -1,0 +1,30 @@
+statistik:
+  id: STA-0121
+  merkmal: Bebaute Grundstücke 1770 (Bericht über den Zustand der Stadt)
+  wert: 723
+  einheit: gebaeude
+  bezugsjahr: 1770
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 'Magistratsbericht über den Zustand der Stadt vom 17.8.1770 (StA Husum Nr. 1596, S. 125/26;
+    V-111): 723 bebaute Grundstücke bzw. Gebäude, davon 9 im Besitz von Militärpersonen und 29 mit Einquartierung.
+    Stimmig mit Pontoppidan 1767 „omtrent 735“ (STA-0048). 1860: 740 Anwesen. Momsen hält die bebaute
+    Fläche 1769–1860 für unverändert; über 1710 sagt er nichts. Für ihr Bezugsjahr direkt belegt; tools/validate.py
+    lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr 1710 keine
+    unmittelbare Aussage; eine Hochrechnung wäre eine eigene Statistik.'
+  quellen:
+  - id: Q0028
+    fundstelle: S. 32 (OCR); S. 57 (vom Subagenten am Bild geprüft)
+    aussage: '„Die Zahl der bebauten Grundstücke betrug im Jahre 1770, nach einem Bericht des Magistrats
+      über den Zustand der Stadt, 723, im Jahre 1860, nach der Gebäudezählung dieses Jahres, aber erst
+      740 Anwesen.“ S. 57: von 723 Gebäuden „9 Gebäude Militärpersonen“, 29 „durch Einquartirung aus der
+      Guarnison besezet“.'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: Was als Grundstück zählt (Buden, Hinterhäuser), ist offen; Schlossgrund vermutlich nicht
+    enthalten.
+  widersprueche: []
+  historie: []

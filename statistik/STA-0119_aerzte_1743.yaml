@@ -1,0 +1,26 @@
+statistik:
+  id: STA-0119
+  merkmal: Ärzte 1743 (Extrasteuerregister)
+  berufsgruppe: Ärzte
+  wert: 2
+  einheit: personen
+  bezugsjahr: 1743
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: Vom Subagenten am Bild gelesen. Gemeint sind studierte Ärzte, nicht Barbiere. Für ihr Bezugsjahr
+    direkt belegt; tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich
+    zu. Für das Stichjahr 1710 keine unmittelbare Aussage; eine Hochrechnung wäre eine eigene Statistik.
+    Das Extrasteuerregister 1743 (LAS Abt. 163, Amtsrechnungen Amt Husum 1744, Beilagen; V-110) ist die
+    Berufsquelle, die dem Stichjahr nach 1710 am nächsten liegt; Momsen zitiert daraus nur Einzelzahlen.
+  quellen:
+  - id: Q0028
+    fundstelle: S. 137 Anm. 1 (am Bild)
+    aussage: „Das Extrasteuerregister des Jahres 1743 nennt bereits 2 Ärzte (LAS, Abt. 163, Amtsrechnungen,
+      Amt Husum, 1744), dasjenige des Jahres 1789 bereits 3“
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  widersprueche: []
+  historie: []

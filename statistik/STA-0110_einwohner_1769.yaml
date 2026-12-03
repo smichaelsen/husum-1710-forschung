@@ -6,20 +6,43 @@ statistik:
   bezugsjahr: 1769
   raum: Gemeinde Husum (Stadt und Schlossgrund)
   belegstufe: wahrscheinlich
-  begruendung: Jensen 1840 nennt für 1769 3342 Seelen, am Bild gelesen; 1769 war eine amtliche Zählung
-    (Hinweis V-074). Das Nordfriesland-Lexikon (V-074, unregistriert) nennt 3384; welche Zahl die Zählung
-    wiedergibt, klärt vermutlich Momsen (V-072). Pontoppidan (Q0012, STA-0049) zählt 1767 etwa 2640 über
-    12 Jahre; beides passt zusammen, wenn Kinder unter 12 rund ein Fünftel ausmachten. tools/validate.py
-    lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr 1710 keine
-    Aussage; eine Hochrechnung wäre eine eigene Statistik (zurückgestellt, offene_fragen Abschnitt 9).
+  begruendung: Jensen 1840 nennt für 1769 3342 Seelen, am Bild gelesen; Momsen (Q0028) bestätigt 3342
+    als offizielles Ergebnis des Magistrats und bereinigt es auf 3384 Zivil- und [184] Militärpersonen
+    (STA-0122); das erklärt die Angabe 3384 im Nordfriesland-Lexikon (V-074). Pontoppidan (Q0012, STA-0049)
+    zählt 1767 etwa 2640 über 12 Jahre; beides passt zusammen, wenn Kinder unter 12 rund ein Fünftel
+    ausmachten. tools/validate.py lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für
+    das Stichjahr 1710 keine Aussage; eine Hochrechnung wäre eine eigene Statistik (zurückgestellt, offene_fragen
+    Abschnitt 9).
   quellen:
   - id: Q0025
     fundstelle: S. 574 (n597), am Bild
     aussage: '„1840: 3838 Seelen. 1835 waren 3882. 1803: 3658, 1769: 3342. 1797 zählte man 843 Familien.“
       (Gemeinde Husum einschließlich Schlossgrund und Obergerichts-Eingesessene)'
+  - id: Q0028
+    fundstelle: S. 52, Tab. 1 (OCR); S. 58, Tab. 3 (OCR)
+    aussage: 'Offizielles Ergebnis 1769: 3 342 Einwohner. Bereinigt (ohne Arlewattsche Häuser und
+      Schloßschmiede, mit Schloßgrund): 3 384 Zivil- und [184] Militärpersonen.'
   autor: {typ: ki, name: claude-opus-5-5}
   pruefstatus: ungeprueft
   erfasst_am: 2026-12-03
-  unsicherheit: 'Sekundärangabe von 1840; abweichende Angabe 3384 (V-074). Umfang: mit Schlossgrund.'
+  unsicherheit: 'Offizielle Zahl des Magistrats; Momsen (Q0028) bereinigt auf 3384 Zivilpersonen
+    plus [184] Militär (STA-0122). Damit ist die abweichende Angabe 3384 (V-074) erklärt.'
   widersprueche: []
-  historie: []
+  historie:
+  - wert: 3342
+    belegstufe: wahrscheinlich
+    begruendung: Jensen 1840 nennt für 1769 3342 Seelen, am Bild gelesen; 1769 war eine amtliche Zählung
+      (Hinweis V-074). Das Nordfriesland-Lexikon (V-074, unregistriert) nennt 3384; welche Zahl die Zählung
+      wiedergibt, klärt vermutlich Momsen (V-072). Pontoppidan (Q0012, STA-0049) zählt 1767 etwa 2640 über
+      12 Jahre; beides passt zusammen, wenn Kinder unter 12 rund ein Fünftel ausmachten. tools/validate.py
+      lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr 1710 keine
+      Aussage; eine Hochrechnung wäre eine eigene Statistik (zurückgestellt, offene_fragen Abschnitt 9).
+    quellen:
+    - id: Q0025
+      fundstelle: S. 574 (n597), am Bild
+      aussage: '„1840: 3838 Seelen. 1835 waren 3882. 1803: 3658, 1769: 3342. 1797 zählte man 843 Familien.“
+        (Gemeinde Husum einschließlich Schlossgrund und Obergerichts-Eingesessene)'
+    autor: {typ: ki, name: claude-opus-5-5}
+    ersetzt_am: 2026-12-03
+    grund: 'Wert und Stufe unverändert. Begründung, Quellen und unsicherheit um Q0028 ergänzt; alte
+      unsicherheit: „Sekundärangabe von 1840; abweichende Angabe 3384 (V-074). Umfang: mit Schlossgrund.“'

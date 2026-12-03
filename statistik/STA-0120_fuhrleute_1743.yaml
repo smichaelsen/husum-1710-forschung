@@ -1,0 +1,28 @@
+statistik:
+  id: STA-0120
+  merkmal: Fuhrleute 1743 (Extrasteuerregister)
+  berufsgruppe: Fuhrleute
+  wert: 15
+  einheit: personen
+  bezugsjahr: 1743
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 15 Fuhrleute 1743, 9 im Jahr 1789, 17 im Jahr 1803; 1769 nur 7. Momsen erklärt den Tiefstand
+    um 1769 mit den Viehseuchen (Landwirte fuhren für städtische Auftraggeber). Vom Subagenten am Bild
+    gelesen (OCR „97“ = 9 mit Anmerkungsziffer 7). Für ihr Bezugsjahr direkt belegt; tools/validate.py
+    lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr 1710 keine
+    unmittelbare Aussage; eine Hochrechnung wäre eine eigene Statistik. Das Extrasteuerregister 1743 (LAS
+    Abt. 163, Amtsrechnungen Amt Husum 1744, Beilagen; V-110) ist die Berufsquelle, die dem Stichjahr
+    nach 1710 am nächsten liegt; Momsen zitiert daraus nur Einzelzahlen.
+  quellen:
+  - id: Q0028
+    fundstelle: S. 149 mit Anm. 6 und 7 (am Bild)
+    aussage: „1743 hatte es in Husum noch 15 Fuhrleute gegeben; 1789 gab es bereits wieder 9, 1803 dann
+      die genannten 17.“
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  widersprueche: []
+  historie: []

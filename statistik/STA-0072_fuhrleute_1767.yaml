@@ -26,5 +26,13 @@ statistik:
   pruefstatus: ungeprueft
   erfasst_am: '2026-12-03'
   unsicherheit: Bezugsjahr aus dem Zusammenhang (1767) erschlossen.
-  widersprueche: []
+  widersprueche:
+  - quelle: Q0028
+    fundstelle: S. 149 mit Anm. 6 und 7 (vom Subagenten am Bild geprüft)
+    aussage: '„1743 hatte es in Husum noch 15 Fuhrleute gegeben; 1789 gab es bereits wieder 9, 1803 dann
+      die genannten 17.“ 1769: 7. Erklärung: In den Jahrzehnten der Viehseuchen fuhren Landwirte der
+      Umgebung für städtische Auftraggeber.'
+    bewertung: 'Kein Widerspruch für 1767 selbst (6 passt zu 7 im Jahr 1769), aber die Zahlen um 1767/69
+      sind nach Momsen ein Tiefstand. Für 1710 ist 1743 (15, STA-0120) der bessere Anhalt.'
+    autor: {typ: ki, name: claude-opus-5-5}
   historie: []

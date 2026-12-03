@@ -82,7 +82,17 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0028
+        fundstelle: S. 36, Anm. 1, am Bild
+        aussage: '„Die Fischerstraße hieß bis zum Ende des 18. Jahrhunderts Pracherstraße, seit dem Ende
+          des 19. Jahrhunderts heißt sie Nordbahnhofstraße.“ Momsen benutzt sonst die Namen von 1862.'
+        bewertung: 'Momsen nennt keinen Beleg. Laß belegt 1752 „Fischer-Strasse“ (Q0008), 1561 standen
+          drei Namen nebeneinander (Q0006). Wahrscheinlich liefen „Fischer-“ und „Pracherstraße“ bis ins
+          18. Jahrhundert nebeneinander; um 1710 kann „Pracherstraße“ die übliche Form gewesen sein. Die
+          Baracke GEB-0320 („Pracherstraße, heute Nordbahnhofstraße“) liegt nach Momsens Gleichung in
+          dieser Straße. Wert unverändert, weil 1752 dem Stichjahr näher und am Bild belegt ist.'
+        autor: {typ: ki, name: claude-opus-5-5}
       historie: []
     verlauf:
       wert:

@@ -23,5 +23,14 @@ statistik:
   pruefstatus: ungeprueft
   erfasst_am: '2026-11-16'
   unsicherheit: Zielzahl der Reduktion unbekannt; die tatsächliche Zahl um 1700 kann niedriger liegen.
-  widersprueche: []
+  widersprueche:
+  - quelle: Q0028
+    fundstelle: S. 124 mit Anm. 3 und 4 (am Bild); S. 199 (vom Subagenten am Bild geprüft)
+    aussage: 'Steuersetzungsregister der Generalvisitation 1710: „noch 8 Meister“ (Glaser). Zünftebericht
+      1771: Glaseramt „eigentlich ein geschlossenes Amt“ mit „8 Meisterstellen“; „Nur die Barbiere und
+      Glaser bildeten seit alters sog. geschlossene Ämter.“'
+    bewertung: 'Kein harter Widerspruch: 1668 nennen die Amtsartikel 12 Meister und eine Verringerung auf
+      eine in der OCR ausgefallene Zahl. Momsens 8 Stellen könnten diese Zielzahl sein. 1710 waren nach
+      dem Register 8 Meister tätig (STA-0113). Die ausgefallene Zahl bei Laß am Bild prüfen.'
+    autor: {typ: ki, name: claude-opus-5-5}
   historie: []

@@ -1,0 +1,31 @@
+statistik:
+  id: STA-0117
+  merkmal: Vieh- und Pferdehändler 1743 (Extrasteuerregister)
+  berufsgruppe: Vieh- und Pferdehändler
+  wert: 8
+  einheit: personen
+  bezugsjahr: 1743
+  raum: Stadt Husum
+  belegstufe: wahrscheinlich
+  begruendung: 8 Vieh- und Pferdehändler 1743, davon 6 in der Neustadt (Tab. 65); außerdem handelten 4
+    Brauer und Brenner sowie 1 Schenkwirt nebenher mit Vieh oder Pferden. Momsen hält die Zahl 1769 (3)
+    wegen der Viehseuchen für außergewöhnlich niedrig; für 1710 ist 1743 der bessere Anhalt. Tab. 65 vom
+    Subagenten am Bild geprüft, Text S. 228/230 nur OCR. Für ihr Bezugsjahr direkt belegt; tools/validate.py
+    lässt bei bezugsjahr ungleich Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr 1710 keine
+    unmittelbare Aussage; eine Hochrechnung wäre eine eigene Statistik. Das Extrasteuerregister 1743 (LAS
+    Abt. 163, Amtsrechnungen Amt Husum 1744, Beilagen; V-110) ist die Berufsquelle, die dem Stichjahr
+    nach 1710 am nächsten liegt; Momsen zitiert daraus nur Einzelzahlen.
+  quellen:
+  - id: Q0028
+    fundstelle: S. 228, Tab. 47; S. 300, Tab. 65 (am Bild); S. 230
+    aussage: „Das Extrasteuerregister des Jahres 1743 nennt 8 Vieh- und Pferdehändler“; 1743 wohnten 6
+      in der Neustadt, 2 in der übrigen Stadt; zusätzlich „4 Brauer und Brenner sowie 1 Schenkwirt, die
+      zugleich mit Vieh oder Pferden handelten“
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  pruefstatus: ungeprueft
+  erfasst_am: '2026-12-03'
+  unsicherheit: Nebenberufliche Händler nicht mitgezählt.
+  widersprueche: []
+  historie: []

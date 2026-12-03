@@ -56,7 +56,16 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0028
+        fundstelle: S. 122 (OCR)
+        aussage: '„Die Schusterzunft besaß, mit wechselnden Miteigentümern, vor dem Ostertor eine Borkmühle
+          (Windmühle).“ Eigentümer 1769 u. a. Zimmermeister H. H. Erichsen (StA Husum Nr. 1538).'
+        bewertung: 'Vermutlich kein echter Widerspruch: Der Eigentümer H. H. Erichsen ist derselbe wie 1752
+          bei Laß; das „Norder-Thor“ bei Laß liegt am Ende von Norderstraße/Osterende, das Momsen nach den
+          Namen von 1769–1860 „Ostertor“ nennt. Neu ist der Antrieb (Windmühle), Bezugszeit 1769. Wert
+          unverändert; Gleichsetzung von Norder- und Ostertor am Bild der Tafeln prüfen.'
+        autor: {typ: ki, name: claude-opus-5-5}
       historie:
       - wert:
           referenzpunkt: null
