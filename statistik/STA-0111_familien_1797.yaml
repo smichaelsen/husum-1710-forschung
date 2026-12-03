@@ -1,0 +1,23 @@
+statistik:
+  id: STA-0111
+  merkmal: Familien 1797
+  wert: 843
+  einheit: haushalte
+  bezugsjahr: 1797
+  raum: Gemeinde Husum (Stadt und Schlossgrund)
+  belegstufe: wahrscheinlich
+  begruendung: 'Jensen 1840: „1797 zählte man 843 Familien“, am Bild gelesen (OCR las 845). Ob „Familien“
+    Haushalte im Sinn des NPC-Generators sind, ist offen. tools/validate.py lässt bei bezugsjahr ungleich
+    Stichjahr höchstens wahrscheinlich zu. Für das Stichjahr 1710 keine Aussage; eine Hochrechnung wäre
+    eine eigene Statistik (zurückgestellt, offene_fragen Abschnitt 9).'
+  quellen:
+  - id: Q0025
+    fundstelle: S. 574 (n597), am Bild
+    aussage: '„1840: 3838 Seelen. 1835 waren 3882. 1803: 3658, 1769: 3342. 1797 zählte man 843 Familien.“
+      (Gemeinde Husum einschließlich Schlossgrund und Obergerichts-Eingesessene)'
+  autor: {typ: ki, name: claude-opus-5-5}
+  pruefstatus: ungeprueft
+  erfasst_am: 2026-12-03
+  unsicherheit: Sekundärangabe; Zählweise unbekannt.
+  widersprueche: []
+  historie: []

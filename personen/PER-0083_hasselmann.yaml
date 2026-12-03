@@ -1,0 +1,118 @@
+person:
+  id: PER-0083
+  art: belegt
+  attribute:
+    name:
+      wert: Zacharias Hasselmann
+      text: 'Schreibung bei Jensen 1840: „Zacharias Hasselmann“.'
+      belegstufe: wahrscheinlich
+      begruendung: Nur eine Quelle von 1840 (Sekundärliteratur, Herkunft des Namens nicht angegeben);
+        am Bild gelesen.
+      quellen:
+      - &id001
+        id: Q0025
+        fundstelle: S. 584 (n607), am Bild
+        aussage: 'Rechelius: „Von 1705 an konnte er wegen Schwäche des Gedächtnisses und des Gesichtes
+          nicht mehr die Kanzel betreten; sein Vicarius war bis 1711 Zacharias Hasselmann, der Diac. zu
+          Oldenburg wurde.“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Hasselmann, Zacharias
+      text: 'Normierte Namensform: Hasselmann, Zacharias.'
+      belegstufe: wahrscheinlich
+      begruendung: Folgt der einzigen Schreibung; Setzung des Bearbeiters.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Geburts- und Sterbejahr unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Angabe in Q0025; kein Wert ohne Grundlage (Regeln 2 und 6).
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: Vicarius (des Hauptpastors Rechelius)
+        berufsgruppe: Geistlichkeit
+        von: '1705'
+        bis: '1711'
+        weitere:
+        - original: Diaconus zu Oldenburg
+          von: '1711'
+          bis: null
+      text: Vertreter (Vikar) des Hauptpastors Simon Rechelius (PER-0001), der ab 1705 nicht mehr predigen
+        konnte; bis 1711, danach Diakon in Oldenburg (welches Oldenburg, ist offen; vermutlich Oldenburg
+        in Holstein).
+      belegstufe: wahrscheinlich
+      begruendung: Jensen 1840 nennt Namen und Ende 1711; Krafft (Q0005, Zeitgenosse) bestätigt, dass
+        Rechelius die letzten sieben Jahre nicht mehr predigte, nennt aber keinen Vertreter. Beginn 1705
+        nach Jensen. Bezugszeit der Quelle nach dem Stichjahr (Regel 9). Die Deutung „Oldenburg in Holstein“
+        ist KI-Weltwissen und steht nur im Text.
+      quellen:
+      - *id001
+      - id: Q0005
+        fundstelle: S. 206 (Scan 242)
+        aussage: Rechelius konnte „aus Mangel des Gesichts und Gedächtnisses die letzten 7. Jahre die
+          Cantzel nicht mehr betreten“ (ohne Namen eines Vertreters).
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Geistlicher
+      text: 'Stand: Geistlicher.'
+      belegstufe: wahrscheinlich
+      begruendung: Aus dem Amt abgeleitet.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    wohnort:
+      wert:
+      - gebaeude: null
+        bezeichnung: Husum (Haus unbekannt)
+        von: '1705'
+        bis: '1711'
+      text: Wohnort in Husum während der Vikarszeit anzunehmen; das Haus ist unbekannt.
+      belegstufe: historisch_erfunden
+      begruendung: Ein Vikar des Hauptpastors musste in der Stadt predigen; dass er dort wohnte, ist eine
+        Herleitung, nicht belegt.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: '1710: ja, Vikar des Hauptpastors (1705–1711). 1700: nein, noch nicht im Amt (nach Q0025).'
+      belegstufe: wahrscheinlich
+      begruendung: 'Amtszeit 1705–1711 schließt 1710 ein; nur nach Jensen 1840 (Regel 9). Kandidat 1700:
+        false, wahrscheinlich.'
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-03
+      widersprueche: []
+      historie: []

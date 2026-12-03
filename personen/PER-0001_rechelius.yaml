@@ -122,7 +122,8 @@ person:
         Pastorat-Haus und Salarium bis zum Tod 1713. Vorher Diakon (gewählt 30. Dez. 1659, im Amt 1660–1665)
         und Archidiakon 1665–1685. Nach Krafft konnte er „die letzten 7. Jahre die Cantzel nicht mehr
         betreten“ und ließ die Predigten durch andere halten; 1709 hielt er bei Kraffts Einführung noch
-        eine kurze Rede.
+        eine kurze Rede. Nach Jensen (Q0025) predigte er von 1705 an nicht mehr; sein Vikar war bis 1711
+        Zacharias Hasselmann (PER-0083).
       belegstufe: gesichert
       begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
         Das Ende 1712 folgt aus 1685 plus 27 Jahren und dem Abschied „1712. gegen den Herbst“; Laß' Liste
@@ -144,11 +145,61 @@ person:
         fundstelle: S. 39 (Scan 47), Fußnote
         aussage: Rachelius nahm 1712 Abschied „im Pastorat-Hause gegen den Hrn. AmtMann von Bassewitz
           und den Hrn. Bürger Meister Friedrich Jensen“.
+      - id: Q0025
+        fundstelle: S. 584 (n607), am Bild
+        aussage: 'Rechelius: „Von 1705 an konnte er wegen Schwäche des Gedächtnisses und des Gesichtes
+          nicht mehr die Kanzel betreten; sein Vicarius war bis 1711 Zacharias Hasselmann, der Diac. zu
+          Oldenburg wurde.“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          original: Pastor (Haupt-Pastor)
+          berufsgruppe: Geistlichkeit
+          von: '1685'
+          bis: '1712'
+          weitere:
+          - original: Diaconus
+            von: '1660'
+            bis: '1665'
+          - original: Archi-Diaconus
+            von: '1665'
+            bis: '1685'
+        text: Hauptpastor an der Stadtkirche 1685 bis zum Abschied von der Kanzel im Herbst 1712; behielt
+          Pastorat-Haus und Salarium bis zum Tod 1713. Vorher Diakon (gewählt 30. Dez. 1659, im Amt 1660–1665)
+          und Archidiakon 1665–1685. Nach Krafft konnte er „die letzten 7. Jahre die Cantzel nicht mehr
+          betreten“ und ließ die Predigten durch andere halten; 1709 hielt er bei Kraffts Einführung noch
+          eine kurze Rede.
+        belegstufe: gesichert
+        begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+          Das Ende 1712 folgt aus 1685 plus 27 Jahren und dem Abschied „1712. gegen den Herbst“; Laß'
+          Liste führt ihn bis zum Tod 1713.
+        quellen:
+        - id: Q0005
+          fundstelle: S. 206 (Scan 242)
+          aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat
+            5. Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der
+            Kanzel „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im
+            85sten Jahre“.
+        - id: Q0006
+          fundstelle: S. 10 (Scan 12)
+          aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+        - id: Q0005
+          fundstelle: S. 223 (Scan 259)
+          aussage: '1709 bei Kraffts Einführung: „vom Haupt-Pastore Herrn Rechelio durch eine kurtze Rede,
+            wie es sein hohes fast 80-jähriges Alter zuließ“.'
+        - id: Q0007
+          fundstelle: S. 39 (Scan 47), Fußnote
+          aussage: Rachelius nahm 1712 Abschied „im Pastorat-Hause gegen den Hrn. AmtMann von Bassewitz
+            und den Hrn. Bürger Meister Friedrich Jensen“.
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Q0025 (Jensen) registriert: Name des Vertreters (Hasselmann) und Beginn 1705 ergänzt;
+          Wert unverändert'
     stand:
       wert: Geistlicher
       text: 'Stand: Geistlicher.'
@@ -226,8 +277,8 @@ person:
       historie: []
     anwesend_stichjahr:
       wert: true
-      text: '1700: ja, Hauptpastor (seit 1685). 1710: ja, Hauptpastor; predigt nach Krafft nicht mehr
-        selbst, wohnt im Pastorat-Haus.'
+      text: '1700: ja, Hauptpastor (seit 1685). 1710: ja, Hauptpastor; predigt seit 1705 nicht mehr selbst
+        (Vikar Hasselmann, PER-0083), wohnt im Pastorat-Haus.'
       belegstufe: gesichert
       begruendung: 'Amtszeit 1685–1712 und Tod 1713 schließen beide Jahre ein, am Bild geprüft. Wert und
         Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700: true,
@@ -246,4 +297,27 @@ person:
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: '1700: ja, Hauptpastor (seit 1685). 1710: ja, Hauptpastor; predigt nach Krafft nicht mehr
+          selbst, wohnt im Pastorat-Haus.'
+        belegstufe: gesichert
+        begruendung: 'Amtszeit 1685–1712 und Tod 1713 schließen beide Jahre ein, am Bild geprüft. Wert
+          und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700:
+          true, Belegstufe gesichert. Kandidat 1710: true, Belegstufe gesichert. Bei einem Wechsel des
+          Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.'
+        quellen:
+        - id: Q0005
+          fundstelle: S. 206 (Scan 242)
+          aussage: „Anno 1665. aber zum Archi-Diacono, und 1685. zum Pastore beruffen“; „das Diaconat
+            5. Jahr, das Archi-Diaconat 20. Jahr, und das Pastorat 27. Jahr verwaltet“; Abschied von der
+            Kanzel „1712. gegen den Herbst“; gestorben 1713 „in der Marter-Wochen“, „seines Alters im
+            85sten Jahre“.
+        - id: Q0006
+          fundstelle: S. 10 (Scan 12)
+          aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-03
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Text ergänzt (Vikar Hasselmann, Q0025); Wert und Belegstufe unverändert

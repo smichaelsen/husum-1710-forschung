@@ -98,8 +98,18 @@ def dachdeckung_attr(deckung: str) -> dict:
         "bewertung": "Voss' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige "
                      "Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach "
                      "der Darstellungsvorgabe des Haustyps.",
-        "autor": dict(KI)}]
+        "autor": dict(KI)}, PETERSEN_STROH]
     return a
+
+
+PETERSEN_STROH = {
+    "quelle": "Q0026", "fundstelle": "S. 248 (n249), am Bild",
+    "aussage": "1839 in den Hauptstraßen „auch reichlich viele sehr unansehnliche und schlechte Häuser, worunter "
+               "selbst mit Stroh gedeckte“.",
+    "bewertung": "Bezugszeit 1839, also lange nach dem Stichjahr; zeigt aber, dass es weiche Dächer in der Stadt "
+                 "auch nach 1754 noch gab. Stützt den Zweifel an Voss' „alle“. Wert unverändert (Darstellungsvorgabe "
+                 "des Haustyps).",
+    "autor": dict(KI)}
 
 
 def r1(x: float) -> float:

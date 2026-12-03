@@ -724,3 +724,41 @@ quellen:
     exzerpt: quellen/exzerpte/Q0024.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+  - id: Q0025
+    typ: sekundaerliteratur
+    titel: "H. N. A. Jensen: Versuch einer kirchlichen Statistik des Herzogthums Schleswig, Bd. 1, Flensburg: Kastrup 1840, Abschnitt Propstei Husum (S. 571–590)"
+    kurztitel: "Jensen, Kirchliche Statistik (1840)"
+    urheber: "Hans Nicolai Andreas Jensen"
+    datierung: "1840"
+    bezugszeit: "1527-1840"
+    standort: "Digitalisat archive.org (Google-Scan), https://archive.org/details/versucheinerkir01jensgoog (abgerufen 2026-12-03); Seitenbilder https://archive.org/download/versucheinerkir01jensgoog/page/n<N>_w1100.jpg. Im Scan sind Husum- und Tondern-Seiten verschränkt: S. 574 = n597, S. 575 = n608, S. 577 = n610, S. 584 = n607, S. 590 = n613, S. 594 = n617"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kirchliche Landesbeschreibung mit Predigerlisten und Einwohnerzahlen; stützt sich für
+      Husum auf Krafft 1723 (Q0005) und Laß (Q0006–Q0008), nennt als weitere Literatur
+      Beccau (V-107). Eigenständig: Zählungen 1769, 1803, 1835, 1840 und Familienzahl 1797;
+      Name des Vikars Zacharias Hasselmann (1705–1711). Bezugszeit nach dem Stichjahr, für
+      1710 höchstens wahrscheinlich (Regel 9). OCR-Lesefehler bei Zahlen nachgewiesen (843
+      statt 845, 1698 statt 1688): Zahlen nur am Bild verwenden. Gemeinfrei; keine Datei
+      abgelegt. Registriert auf Vorschlag V-050, Freigabe Projektleitung 2026-12-03.
+    exzerpt: quellen/exzerpte/Q0025.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03
+  - id: Q0026
+    typ: text
+    titel: "J. A. Petersen: Wanderungen durch das Herzogthum Schleswig, Holstein und Lauenburg, Abt. 3: Nordfriesland, Rendsburg 1839, Abschnitt Husum (S. 237–252)"
+    kurztitel: "Petersen, Wanderungen (1839)"
+    urheber: "J. A. Petersen"
+    datierung: "1839"
+    bezugszeit: "1839"
+    standort: "Digitalisat archive.org (Google-Scan, Exemplar BSB), https://archive.org/details/bub_gb_X9ZCAAAAcAAJ (abgerufen 2026-12-03); Seitenbilder https://archive.org/download/bub_gb_X9ZCAAAAcAAJ/page/n<N>_w1100.jpg (n = Druckseite + 1, geprüft für S. 248 und 252)"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Reisebeschreibung. Die Stadtgeschichte folgt Laß und ist kein unabhängiger Beleg;
+      eigene Beobachtungen von 1839 (Häuser mit Strohdach in der Stadt, Schloss nach dem
+      Rückbau 1752, Rödemis mit dem Kanzleigut Rödemishof). Bezugszeit lange nach dem
+      Stichjahr. Gemeinfrei (Public Domain Mark); keine Datei abgelegt. Registriert auf
+      Vorschlag V-051, Freigabe Projektleitung 2026-12-03.
+    exzerpt: quellen/exzerpte/Q0026.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-03

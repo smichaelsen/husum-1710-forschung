@@ -3,6 +3,32 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-03 – Q0025 Jensen, Kirchliche Statistik (1840); Q0026 Petersen, Wanderungen (1839)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-050 und V-051 mit Freigabe der
+Projektleitung; Digitalisate bei archive.org, keine Dateien abgelegt.
+
+- **Exzerpte** `quellen/exzerpte/Q0025.md`, `Q0026.md` (Kernstellen am Bild).
+- **Neu PER-0083** Zacharias Hasselmann, Vikar des Hauptpastors 1705–1711; 1710
+  `wahrscheinlich` anwesend.
+- **PER-0001** Rechelius: `beruf` und `anwesend_stichjahr` um den Vikar ergänzt (Text, Q0025;
+  Wert und Stufe unverändert, alter Stand in `historie`).
+- **Neu STA-0110** Einwohner 1769 (3342), **STA-0111** Familien 1797 (843), **STA-0112**
+  Einwohner 1803 (3658), je `wahrscheinlich` für ihr Bezugsjahr.
+- **286 Häuser** `dachdeckung`: Widerspruch aus Q0026 (Strohdächer 1839) ergänzt, Wert
+  unverändert; `tools/feature_io.py` (`dachdeckung_attr`) entsprechend.
+- Rödemishof: Kanzleigut 1839 (Q0026), Nachtrag in `docs/offene_fragen.md` §11.
+- Vorher gesichtet ohne Registrierung: Hansen 1770, Schröder 1853, Heimreich, Beccau 1854;
+  neue Hinweise V-107 (Beccau, Stadtverfassung) und V-108 (königliche Amtmänner).
+
+| Belegstufe | vorher (7bb680a) | nachher | Δ |
+|---|---|---|---|
+| `wahrscheinlich` | 587 | 595 | +8 |
+| `historisch_erfunden` | 1259 | 1260 | +1 |
+| `erfunden` | 1719 | 1720 | +1 |
+| **gesamt** | 3847 | 3857 | +10 |
+| gewichtet | 0.28 | 0.28 | +0.00 |
+
 ## 2026-12-03 – Q0023 Hielmcrone, Baracken; Q0024 Schumacher, Krach im Quartier
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-091 und V-093 mit Freigabe der
