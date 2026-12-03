@@ -478,4 +478,11 @@ Eingetragen von claude-opus-5-5.
 - [ ] **Einquartierung in Bürgerhäusern 1710:** Nach Q0024 lagen auch nach dem Barackenbau
       Soldaten in Bürgerhäusern. Für den NPC-Generator fehlt eine Zahl; Spur sind die Akten
       im Kreisarchiv (V-104).
+- [ ] **Rödemishof = Baracke Rödemis?** (Frage der Projektleitung 2026-12-03.) Nicht belegt.
+      Der heutige Wohnblock „Rödemishof“ führt seinen Namen laut einer Immobilienanzeige auf
+      ein ehemaliges Kanzleigut der Vogtei Rödemis zurück (unbelegt). Die Kaserne lebt dagegen
+      im Wegnamen „Bracken“ fort (OSM: Fußweg bei 54,4694 N, 9,0537 O, nahe dem
+      Therapiezentrum Rödemis). Zu klären: Lage des Rödemishofs (Adresse?), Lage und Geschichte
+      des Kanzleiguts, Lage der Baracke auf einer Karte vor 1850 (z. B. Jansen 1849, V-097;
+      Karte 1692, V-082).
 
