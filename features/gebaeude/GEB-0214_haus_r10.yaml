@@ -8,22 +8,36 @@ feature:
   beschreibung: Parametrisches Haus in der Häuserreihe R10 nach Q0001; Maße und Details erfunden.
   attribute:
     existenz_stichjahr:
-      wert: true
-      text: Haus in der Häuserreihe an der Nordseite (Norderstraße).
-      belegstufe: historisch_erfunden
-      begruendung: Q0001 zeigt an dieser Straßenseite eine Häuserreihe (Reihe R10 in gis/mejer_haeuserreihen.yaml).
-        Das einzelne Haus ist innerhalb der Reihe erfunden. Q0001 zeigt den Zustand 1651; Kontinuität
-        bis zum Stichjahr ist nicht belegt (Regel 9).
+      wert: false
+      text: 'Generiertes Reihenhaus entfällt: An dieser Stelle steht das datierte Haus GEB-0346.'
+      belegstufe: erfunden
+      begruendung: Das Reihenhaus war innerhalb der Reihe erfunden (E-026). Seine Stelle nimmt das nach
+        Q0031 datierte Haus GEB-0346 ein (E-038).
       quellen:
-      - &id001
-        id: Q0001
-        fundstelle: Q0001 entzerrt, E 503380–503650, N 6036660–6036760 (Reihe nördlich der Straße)
-        aussage: geschlossene Häuserreihe an der Nordseite der Norderſtraße, dahinter Gärten
+      - id: Q0031
+        fundstelle: S. 127, Obj.-Nr. 29412
+        aussage: datiertes Haus, siehe GEB-0346
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Haus in der Häuserreihe an der Nordseite (Norderstraße).
+        belegstufe: historisch_erfunden
+        begruendung: Q0001 zeigt an dieser Straßenseite eine Häuserreihe (Reihe R10 in gis/mejer_haeuserreihen.yaml).
+          Das einzelne Haus ist innerhalb der Reihe erfunden. Q0001 zeigt den Zustand 1651; Kontinuität
+          bis zum Stichjahr ist nicht belegt (Regel 9).
+        quellen:
+        - &id001
+          id: Q0001
+          fundstelle: Q0001 entzerrt, E 503380–503650, N 6036660–6036760 (Reihe nördlich der Straße)
+          aussage: geschlossene Häuserreihe an der Nordseite der Norderſtraße, dahinter Gärten
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Ersetzt durch das datierte Haus GEB-0346 (E-038)
     front:
       wert:
         strasse: STR-0003

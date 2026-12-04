@@ -597,7 +597,9 @@ feature:
         und Freitreppe (siehe raumaufteilung, alternativen). 1809–1812 wurde die einsturzgefährdete Front
         mit den drei Giebeln abgetragen; der Dachreiter stammt erst aus dieser Zeit. 1858 neugotische
         Fassade, die Haupt 1887 als „ganz neuartig gotisierend“ sah; Ende des 19. Jahrhunderts und 1970
-        weitere Fassaden. Folge für das Modell: Kein Bild nach 1809 zeigt den Bau des Stichjahrs.'
+        weitere Fassaden. Folge für das Modell: Kein Bild nach 1809 zeigt den Bau des Stichjahrs. Die
+        Denkmalliste 2022 (Q0031) nennt für 1702 ausdrücklich den Anbau der Freitreppe und das Aufsetzen
+        des Dachreiters (zum Dachreiter siehe widersprueche).'
       belegstufe: wahrscheinlich
       begruendung: Jahreszahlen nach Hielmcrone mit Belegen aus den Kämmereirechnungen (1702, 1809–1812);
         die Deutung der Arbeiten von 1702 ist eine Hypothese. Haupt (Q0011) nannte kein Jahr für die Überformung;
@@ -630,10 +632,26 @@ feature:
         fundstelle: S. 467 (n500)
         aussage: '„Innen Reste einer Ren.-Türeinrahmung mit korinthischen Säulen, etliche Ren.-Möbel und
           ein stattliches Bild: jüngstes Gericht, von 1628; manieristisch, von eigentümlich düsterer Färbung.“'
+      - &id003
+        id: Q0031
+        fundstelle: S. 115, Obj.-Nr. 3133
+        aussage: 'Altes Rathaus, Großstraße 27: „Kernbau von Peter van Mastricht, 1601, Anbau der Freitreppe
+          und Aufsetzen des Dachreiters von 1702, Umbaumaßnahmen in der Zweiten Hälfte des 19. Jh. sowie
+          im letzten Viertel des 20. Jh.“; heute „polygonaler Dachreiter“, „Freitreppe mit darunterliegendem
+          Kellerabgang“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0031
+        fundstelle: S. 115, Obj.-Nr. 3133
+        aussage: „Aufsetzen des Dachreiters von 1702“
+        bewertung: Hielmcrone (Q0016 S. 10) setzt den Dachreiter in den Umbau 1809–1812, und die Zeichnung
+          von 1768 zeigt nach ihm keinen. Die Denkmalliste nennt keine Belege und stützt sich für 1702
+          vermutlich auf Hielmcrones Kämmereirechnung; ob diese einen Dachreiter erwähnt, ist offen. Wert
+          unverändert, Rückfrage in docs/offene_fragen.md §13.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie:
       - wert:
         - jahr: null
@@ -858,6 +876,17 @@ feature:
           im Modell kein Dachreiter, bis Mejers Ansicht (Q0001/Q0009) am Rathaus geprüft ist.
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-12-04
+      - quelle: Q0031
+        fundstelle: S. 115, Obj.-Nr. 3133
+        aussage: „Anbau der Freitreppe und Aufsetzen des Dachreiters von 1702“
+        wert:
+          dachreiter: seit 1702
+        bewertung: Wäre die Angabe richtig, trüge das Rathaus 1710 einen Dachreiter. Dagegen stehen die
+          Zeichnung von 1768 ohne Dachreiter und Hielmcrones Datierung auf 1809–1812 (Q0016). Die Denkmalliste
+          ist eine Zusammenfassung ohne Belege. Nicht aufgelöst; im Modell weiter kein Dachreiter, bis
+          die Kämmereirechnung 1702 oder Mejers Ansicht geprüft ist.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     geschosse:
       wert:
@@ -893,7 +922,8 @@ feature:
         hinter der Arkade ist aufgegeben; darunter ein Gewölbekeller (Ratskeller nach vorn verlegt), darüber
         ein Untergeschoss mit Gerichtsstube (Kamin) und kleinerer Halle; Zugang über eine Freitreppe mit
         Sandsteinwangen unter der Arkade. Der große Saal im Obergeschoss bleibt (siehe Alternative für
-        den Zustand vor 1702).'
+        den Zustand vor 1702). Die Denkmalliste 2022 (Q0031) datiert die Freitreppe ebenfalls auf 1702,
+        vermutlich nach Hielmcrone und damit nicht unabhängig.'
       belegstufe: historisch_erfunden
       begruendung: Umfangreiche Baumaßnahmen 1702 sind durch die Kämmereirechnung belegt (nach Hielmcrone;
         auch Q0007 S. 10, nur OCR). Dass dabei Gewölbe und Freitreppe entstanden, ist eine Hypothese des
@@ -921,6 +951,7 @@ feature:
         fundstelle: S. 4–5
         aussage: 'Rückflügel: „Für den rückwärtigen Flügel wird man Kanzleiräume, Ratsstuben sowie Gefängniszellen
           annehmen können.“'
+      - *id003
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
@@ -964,7 +995,7 @@ feature:
           fundstelle: S. 4–5
           aussage: 'Rückflügel: „Für den rückwärtigen Flügel wird man Kanzleiräume, Ratsstuben sowie Gefängniszellen
             annehmen können.“'
-        autor: &id003 {typ: ki, name: claude-opus-5-5}
+        autor: &id004 {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-12-03
         ersetzt_am: 2026-12-03
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
@@ -1004,7 +1035,7 @@ feature:
           fundstelle: S. 4–5
           aussage: 'Rückflügel: „Für den rückwärtigen Flügel wird man Kanzleiräume, Ratsstuben sowie Gefängniszellen
             annehmen können.“'
-        autor: *id003
+        autor: *id004
         erfasst_am: 2026-12-03
     wappenfenster:
       wert:

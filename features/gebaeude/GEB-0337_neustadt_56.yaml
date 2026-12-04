@@ -20,6 +20,10 @@ feature:
         aussage: „Haus Nr. 56. Giebel geweißt. Windfedern. Maueranker B I 1675. Tür des 18. Jhdts., verändert.
           … Südlich anschließend kleinerer Giebel.“
         bezugszeit: 1675-1939
+      - id: Q0031
+        fundstelle: S. 126, Obj.-Nr. 6163
+        aussage: 'Neustadt 56: „Doppelhaus, ehem. Wohnhaus Theodor Storms; Nordbau bez. 1675; zwei zusammengebaute
+          Giebelhäuser“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
@@ -70,25 +74,52 @@ feature:
         strasse: null
         seite: Westseite
         herleitung: heute Neustadt 56 (OSM, way 399025258)
-      text: Westseite der Neustadt; heute Neustadt 56 (OSM, way 399025258).
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
-        für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass das
-        Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887 weichen
-        ab (Werner 1887 Nr. 30).'
+      text: Westseite der Neustadt; heute Neustadt 56 (OSM, way 399025258). Adresse durch die Denkmalliste
+        2022 bestätigt.
+      belegstufe: wahrscheinlich
+      begruendung: Die Denkmalliste 2022 (Q0031) beschreibt unter der heutigen Adresse dasselbe datierte
+        Haus wie Q0029 unter der Nummer von 1939; die Gleichsetzung der Nummern (E-038) ist damit für
+        dieses Haus bestätigt. Der Referenzpunkt ist der Schwerpunkt des heutigen Gebäudes (Q0003); spätere
+        Anbauten können ihn verschieben, daher nicht gesichert.
       quellen:
-      - id: Q0029
+      - &id001
+        id: Q0029
         fundstelle: S. 124 (PDF 131), am Bild
         aussage: „Haus Nr. 56. Giebel geweißt. Windfedern. Maueranker B I 1675. Tür des 18. Jhdts., verändert.
           … Südlich anschließend kleinerer Giebel.“
-      - id: Q0003
+      - &id002
+        id: Q0003
         fundstelle: way 399025258 (addr:street=Neustadt, addr:housenumber=56)
         aussage: heutiges Gebäude mit der Adresse Neustadt 56
+      - id: Q0031
+        fundstelle: S. 126, Obj.-Nr. 6163
+        aussage: 'Neustadt 56: „Doppelhaus, ehem. Wohnhaus Theodor Storms; Nordbau bez. 1675; zwei zusammengebaute
+          Giebelhäuser“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          referenzpunkt: [503042.7, 6036781.9]
+          adresse_1939: Neustadt 56
+          strasse: null
+          seite: Westseite
+          herleitung: heute Neustadt 56 (OSM, way 399025258)
+        text: Westseite der Neustadt; heute Neustadt 56 (OSM, way 399025258).
+        belegstufe: historisch_erfunden
+        begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
+          für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass
+          das Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887
+          weichen ab (Werner 1887 Nr. 30).'
+        quellen:
+        - *id001
+        - *id002
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hausnummer 1939 = heute durch Q0031 bestätigt (historisch_erfunden → wahrscheinlich)
       unsicherheit: ±10 m
     front:
       wert:

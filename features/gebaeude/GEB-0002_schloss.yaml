@@ -795,7 +795,9 @@ feature:
         verkauft. 1752 und 1753 beschreiben vermutlich dieselbe Maßnahme (Beginn und Bezug). Die Kapelle
         hielt sich bis um 1867. Folge für das Modell: In beiden Stichjahr-Kandidaten steht die vierflügelige
         Anlage (bautyp); der heutige Bau (Q0003) ist der 1752 verbliebene Hauptbau und gibt das Schloss
-        des Stichjahrs nicht wieder. Zwischen 1700 und 1710 ist kein Umbau genannt.'
+        des Stichjahrs nicht wieder. Zwischen 1700 und 1710 ist kein Umbau genannt. Die Denkmalliste 2022
+        (Q0031) bestätigt den Umbau 1751/52 durch Landbaumeister O. J. Müller und nennt den Westflügel
+        unter den abgebrochenen Teilen.'
       belegstufe: wahrscheinlich
       begruendung: Der Umbau von 1753 ist am Bild geprüft (Q0008 S. 266), der Rückbau 1752 bei Haupt (Q0011,
         am Bild gelesen, ohne Einzelbeleg), die Reparatur von 1721 nicht sicher (siehe dachdeckung). Haupts
@@ -823,6 +825,11 @@ feature:
       - id: Q0011
         fundstelle: S. 464 (n495)
         aussage: „Die Kapelle, welche der Grundr. im linken Flügel zeigt, hielt sich bis vor etwa 20 Jahren.“
+      - id: Q0031
+        fundstelle: S. 119, Obj.-Nr. 929
+        aussage: Schloss „1751/52 von Landbaumeister O. J. Müller zum Amtshaus umgebaut und dabei zahlreiche
+          baufällige Teile und nicht mehr benötige Nebengebäude, wie der Westflügel, abgebrochen“
+        bezugszeit: 1751-1752
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-17

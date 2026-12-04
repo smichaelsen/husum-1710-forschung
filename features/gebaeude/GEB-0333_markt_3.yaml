@@ -25,6 +25,11 @@ feature:
         fundstelle: S. 469 (n502)
         aussage: „Grosse Str. 1 und 2, neben dem Rathaus“ (Nummern von 1887), „mit Consolköpfen“; Fig.
           689
+      - id: Q0031
+        fundstelle: S. 121, Obj.-Nr. 3129
+        aussage: 'Markt 3: „ehem. Patrizierhaus; im Kern wohl 16. Jh., bez. 1605 und 1613; zweigeschossiger
+          Satteldachbau in Backsteinbauweise mit Stufengiebel und spitzbogigen Blendbögen, im Stil der
+          Spätgotik, Freitreppe mit reliefierten Beischlagwangen aus Sandstein“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
@@ -88,25 +93,54 @@ feature:
         seite: Nordseite
         herleitung: heute Markt 3 (OSM, „Ehemaliges Patrizierhaus“); östlich an Markt 1 angesetzt
       text: Nordseite der Markt; heute Markt 3 (OSM, „Ehemaliges Patrizierhaus“); östlich an Markt 1 angesetzt.
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
-        für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass das
-        Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887 weichen
-        ab (Werner 1887 Nr. 30).'
+        Adresse durch die Denkmalliste 2022 bestätigt.
+      belegstufe: wahrscheinlich
+      begruendung: Die Denkmalliste 2022 (Q0031) beschreibt unter der heutigen Adresse dasselbe datierte
+        Haus wie Q0029 unter der Nummer von 1939; die Gleichsetzung der Nummern (E-038) ist damit für
+        dieses Haus bestätigt. Der Referenzpunkt ist der Schwerpunkt des heutigen Gebäudes (Q0003); spätere
+        Anbauten können ihn verschieben, daher nicht gesichert.
       quellen:
-      - id: Q0029
+      - &id001
+        id: Q0029
         fundstelle: S. 122–123 (PDF 129–130), S. 122 OCR, S. 123 am Bild
         aussage: „Beide Häuser zusammen erbaut, Nr. 1 schmäler und mit kleinerem Staffelgiebel als Nr.
           3. … Um 1898 wurde der untere Teil der Fassade von Haus 3 (Haus Fuglsang) umgebaut, das Spitzbogenportal
           von der Mitte nach rechts verlegt …“
-      - id: Q0003
+      - &id002
+        id: Q0003
         fundstelle: node 3180804436 (addr:street=Markt, addr:housenumber=3)
         aussage: heutiges Gebäude mit der Adresse Markt 3
+      - id: Q0031
+        fundstelle: S. 121, Obj.-Nr. 3129
+        aussage: 'Markt 3: „ehem. Patrizierhaus; im Kern wohl 16. Jh., bez. 1605 und 1613; zweigeschossiger
+          Satteldachbau in Backsteinbauweise mit Stufengiebel und spitzbogigen Blendbögen, im Stil der
+          Spätgotik, Freitreppe mit reliefierten Beischlagwangen aus Sandstein“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          referenzpunkt: [503317.4, 6036623.5]
+          adresse_1939: Markt 3
+          strasse: null
+          seite: Nordseite
+          herleitung: heute Markt 3 (OSM, „Ehemaliges Patrizierhaus“); östlich an Markt 1 angesetzt
+        text: Nordseite der Markt; heute Markt 3 (OSM, „Ehemaliges Patrizierhaus“); östlich an Markt 1
+          angesetzt.
+        belegstufe: historisch_erfunden
+        begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
+          für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass
+          das Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887
+          weichen ab (Werner 1887 Nr. 30).'
+        quellen:
+        - *id001
+        - *id002
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hausnummer 1939 = heute durch Q0031 bestätigt (historisch_erfunden → wahrscheinlich)
       unsicherheit: ±10 m
     front:
       wert:

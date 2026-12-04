@@ -802,3 +802,11 @@ Reihenhaus an derselben Stelle wäre eine Doppelung.
 **Folgen:** Eine Konkordanz (Brandkataster, Stadtplan um 1939, Haupts Nummern von 1887) würde
 die Lage von `historisch_erfunden` auf `wahrscheinlich` heben (`docs/offene_fragen.md` §15).
 
+
+**Nachtrag 2026-12-04 (claude-opus-5-5, Q0031):** Die Denkmalliste 2022 bestätigt für fünf
+Häuser die Gleichsetzung der Nummern; deren Lage steht jetzt auf `wahrscheinlich`. Dasselbe
+Verfahren gilt für Häuser, die erst die Denkmalliste datiert (GEB-0345 bis GEB-0351): Lage
+`wahrscheinlich` über die heutige Adresse (das Haus steht dort noch), Existenz im Stichjahr
+`wahrscheinlich` (Datierung „im Kern“ oder „bez.“ ohne Beleg), Gestalt aus dem Zustand 2022
+höchstens `wahrscheinlich`, sonst nach Haustyp erfunden. Statt `adresse_1939` trägt die Lage
+dann `adresse_heute`.

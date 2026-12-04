@@ -3,6 +3,39 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Q0031 Denkmalliste Kreis Nordfriesland (2022)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-132 (Freigabe Projektleitung).
+
+- **Hausnummern bestätigt:** Für Markt 1, Markt 3, Neustadt 56, Norderstraße 21 und
+  Wasserreihe 21 beschreibt die Denkmalliste unter der heutigen Adresse dasselbe datierte Haus
+  wie Q0029 unter der Nummer von 1939. `lage` dieser fünf Häuser: historisch_erfunden →
+  wahrscheinlich (alter Wert in `historie`).
+- **Norderstraße 21 (GEB-0338):** Beischlagpfosten 1616 „seit dieser Zeit am heutigen
+  Standort“. `datierte_bauteile` und `existenz_stichjahr`: wahrscheinlich → gesichert.
+- **7 neue datierte Häuser GEB-0345 bis GEB-0351 (nach E-038):** Großstraße 21
+  (Schwan-Apotheke, bez. 1656), Norderstraße 3 (Kern 16. Jh.), Süderstraße 11 (um 1600),
+  Hohle Gasse 4 (Kern 17. Jh., Umbau 1712), Wasserreihe 31 (Kern 16. Jh.), Neustadt 26 (Kern
+  17. Jh.), Osterende 4 (Scharfrichterhaus, Kern 1593). Lage `wahrscheinlich` über die heutige
+  Adresse; Gestalt und Maße erfunden. Drei generierte Reihenhäuser entfallen dafür (GEB-0089,
+  GEB-0214, GEB-0257, `existenz_stichjahr: false` mit Historie).
+- **Rathaus (GEB-0004):** Freitreppe 1702 als weitere Quelle zu `umbauten` und
+  `raumaufteilung`; „Aufsetzen des Dachreiters von 1702“ als Widerspruch zu Hielmcrone
+  (1809–1812) unter `dachform` und `umbauten`. Modell weiter ohne Dachreiter.
+- **Kavalierhaus/Amtshaus (GEB-0321):** neues Attribut `bauzeit` („um 1630“ gegen Hielmcrones
+  „nach 1639/1659“), wahrscheinlich.
+- Weitere Belege: Schloss Umbau 1751/52 mit Abbruch des Westflügels (GEB-0002), Torhaus bez.
+  1612 (GEB-0003), Gasthauskirche 1563–65 (GEB-0006, Widerspruch 1566–77 gegen Voß 1566–71),
+  Stuckdecke Markt 1 (Widerspruch zur Datierung in Q0029).
+
+| Belegstufe | vorher (2a596ee) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 312 | 314 | +2 |
+| `wahrscheinlich` | 702 | 735 | +33 |
+| `historisch_erfunden` | 1341 | 1361 | +20 |
+| `erfunden` | 1815 | 1846 | +31 |
+| **gesamt** | 4170 | 4256 | +86 |
+
 ## 2026-12-04 – Datierte Bürgerhäuser aus Q0029 (E-038, Freigabe Projektleitung)
 
 Autor: claude-opus-5-5. Auf Rückfrage §13 angelegt.

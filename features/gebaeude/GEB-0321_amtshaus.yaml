@@ -36,6 +36,9 @@ feature:
         aussage: „Es ist deswegen anzunehmen, dass damals [nach 1639/1659] dieses Gebäude für die Amtsverwaltung
           neu errichtet wurde“; Stufengiebel, „der Gotik verpflichtet“; Nordgiebel ähnlich den Stufengiebeln
           des Gasthauses St. Jürgen von 1644
+      - id: Q0031
+        fundstelle: S. 126, Obj.-Nr. 2707
+        aussage: ehem. Kavaliershaus „um 1630, im Kern wohl älter“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
@@ -128,4 +131,37 @@ feature:
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
       widersprueche: []
+      historie: []
+    bauzeit:
+      wert:
+        jahr: null
+        angabe: um 1630, im Kern wohl älter (Denkmalliste); nach 1639/1659 (Hielmcrone)
+      text: 'Bauzeit unsicher: Die Denkmalliste 2022 datiert das Kavalierhaus „um 1630, im Kern wohl älter“,
+        Hielmcrone vermutet einen Neubau für die Amtsverwaltung nach 1639 oder 1659. Beide Angaben liegen
+        vor dem Stichjahr.'
+      belegstufe: wahrscheinlich
+      begruendung: Zwei Datierungen aus Stil und Baugeschichte, keine mit Bauinschrift oder Rechnung.
+        Dass der Bau 1710 stand, folgt aus beiden und aus dem Inventar 1735 (siehe existenz_stichjahr);
+        das genaue Jahr bleibt offen (null).
+      quellen:
+      - id: Q0031
+        fundstelle: S. 126, Obj.-Nr. 2707
+        aussage: ehem. Kavaliershaus, Neustadt 57, „auch Tönnnies´sches Haus genannt; um 1630, im Kern
+          wohl älter; freistehender, im Schlosspark liegender, zweigeschossiger Satteldachbau mit Stufengiebeln,
+          Zwerchhaus mit getrepptem Blendgiebel und Eingangsrisalit mit Zinnenkranz, roter Backstein“
+      - id: Q0020
+        fundstelle: S. 3
+        aussage: „Es ist deswegen anzunehmen, dass damals [nach 1639/1659] dieses Gebäude für die Amtsverwaltung
+          neu errichtet wurde“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche:
+      - quelle: Q0020
+        fundstelle: S. 3
+        aussage: Neubau nach 1639 oder 1659 vermutet
+        bewertung: Die Denkmalliste setzt den Bau etwas früher an (um 1630). Beides vor 1710; für das
+          Modell ohne Folge.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []

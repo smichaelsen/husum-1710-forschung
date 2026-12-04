@@ -253,6 +253,9 @@ feature:
           mit Portalrahmung in der Langseite, links ein niedriger Anbau mit Bogenöffnung und Walmdach;
           am Giebelfries Zeichen oder Ziffern, nicht lesbar'
       - *id004
+      - id: Q0031
+        fundstelle: S. 134, Obj.-Nr. 1417
+        aussage: 'ehem. Torhaus, sog. Cornilssches Haus, Schloßstraße 7: „bez. 1612“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04

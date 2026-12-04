@@ -276,6 +276,10 @@ feature:
         fundstelle: S. 116 (PDF 123), am Bild
         aussage: „1563 bis 1565 wurde hier die „Gasthauskirche“, 1566—71 das „Gasthaus zum Ritter St.
           Jürgen“ selbst errichtet.“
+      - id: Q0031
+        fundstelle: S. 131, Obj.-Nr. 4347
+        aussage: 'Gasthauskirche, Osterende 18: „Kirche im Kern von 1563-65, Bauteil nördlich der Kirche
+          von 1566-77, Anlage später erweitert, Kirchenumbau von 1897“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
@@ -342,6 +346,16 @@ feature:
           Q0006 S. 46–50) und mit Laß' eigener Nachricht vom Neubau nach 1571 (Q0006 S. 64 f.). Vermutlich
           ist der Umzug 1528 oder eine Instandsetzung um 1531 gemeint. Die Einträge oben (Q0011, Q0010,
           Q0029) bewerteten noch den alten Wert.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+      - quelle: Q0031
+        fundstelle: S. 131, Obj.-Nr. 4347
+        aussage: „Bauteil nördlich der Kirche von 1566-77“
+        wert:
+          gasthaus: 1566–1577
+        bewertung: Voß (Q0030 S. 61) nennt 1566–71 und den Einzug 1571. Die Denkmalliste nennt keine Belege;
+          1577 kann ein späterer Abschluss oder ein Lesefehler sein. Für das Stichjahr ohne Folge. Wert
+          unverändert.
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-12-04
       historie:

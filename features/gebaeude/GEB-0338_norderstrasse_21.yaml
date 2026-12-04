@@ -13,11 +13,10 @@ feature:
     existenz_stichjahr:
       wert: true
       text: Norderstraße 21 (1939), Haus Lather steht im Stichjahr. Es steht 1939 noch.
-      belegstufe: wahrscheinlich
-      begruendung: Datiert sind die Beischlagpfosten von 1616 mit den Namen Hermannus und Christina Lather;
-        Beischläge wurden versetzt (vgl. Markt 3). Haupt nennt 1887 „ähnliche [Beischlagpfosten] von 1616
-        vor einem Haus von 1582“ an „das. Nr. 24“ (nach dem Satzbau Norderstraße); das ist vermutlich
-        dasselbe Haus mit der Nummer von 1887. Dann stünde der Bau seit 1582.
+      belegstufe: gesichert
+      begruendung: 'Klammer nach E-033: Die Beischlagpfosten von 1616 stehen nach der Denkmalliste 2022
+        seit dieser Zeit am heutigen Standort, der Kern des Hauses stammt aus dem Anfang des 17. Jh. (Q0031);
+        das Haus ist 1939 beschrieben (Q0029). An dieser Stelle stand also 1710 ein Haus mit diesem Eingang.'
       quellen:
       - id: Q0029
         fundstelle: S. 124 (PDF 131), am Bild
@@ -28,11 +27,43 @@ feature:
         fundstelle: S. 469 (n502)
         aussage: '„das. Nr. 24“ (Nummer von 1887, Straße nach dem Satzbau Norderstraße): „ähnliche [Beischlagpfosten]
           von 1616 vor einem Haus von 1582“'
+      - id: Q0031
+        fundstelle: S. 128, Obj.-Nr. 3130
+        aussage: 'Norderstraße 21: „Zwei Beischlagpfosten … mit der Darstellung von Justicia und Caritas,
+          bez. 1616, seit dieser Zeit am heutigen Standort“; dazu Obj.-Nr. 29452 „Gasthaus; im Kern Anfang
+          17. Jh., historistischer Umbau von 1891“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Norderstraße 21 (1939), Haus Lather steht im Stichjahr. Es steht 1939 noch.
+        belegstufe: wahrscheinlich
+        begruendung: Datiert sind die Beischlagpfosten von 1616 mit den Namen Hermannus und Christina
+          Lather; Beischläge wurden versetzt (vgl. Markt 3). Haupt nennt 1887 „ähnliche [Beischlagpfosten]
+          von 1616 vor einem Haus von 1582“ an „das. Nr. 24“ (nach dem Satzbau Norderstraße); das ist
+          vermutlich dasselbe Haus mit der Nummer von 1887. Dann stünde der Bau seit 1582.
+        quellen:
+        - id: Q0029
+          fundstelle: S. 124 (PDF 131), am Bild
+          aussage: '„Haus Nr. 21. Zwei Beischlagpfosten von 1616. Renaissance, Beschlägwerk. … Jahreszahl
+            (ANNO 1616) … links steht: Noverca eruditionis negligentia doctor Hermannus Lather; rechts:
+            … F. Christina Lathers.“'
+        - id: Q0011
+          fundstelle: S. 469 (n502)
+          aussage: '„das. Nr. 24“ (Nummer von 1887, Straße nach dem Satzbau Norderstraße): „ähnliche [Beischlagpfosten]
+            von 1616 vor einem Haus von 1582“'
+        - id: Q0031
+          fundstelle: S. 128, Obj.-Nr. 3130
+          aussage: 'Norderstraße 21: „Zwei Beischlagpfosten … mit der Darstellung von Justicia und Caritas,
+            bez. 1616, seit dieser Zeit am heutigen Standort“; dazu Obj.-Nr. 29452 „Gasthaus; im Kern
+            Anfang 17. Jh., historistischer Umbau von 1891“'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Q0031: Beischlag seit 1616 am Ort, Kern Anfang 17. Jh. (wahrscheinlich → gesichert)'
     bauzeit:
       wert:
         jahr: 1582
@@ -65,25 +96,51 @@ feature:
         beschreibung: Renaissance, Beschlagwerk, Gerechtigkeit und Liebe zwischen Hermen, Wappen
       text: 'Datierte oder beschriebene Bauteile: beischlagpfosten „ANNO 1616; Hermannus Lather; Christina
         Lathers“.'
-      belegstufe: wahrscheinlich
-      begruendung: Beschrieben 1939 oder vor dem Abbruch; ob alle Teile 1710 schon oder noch an diesem
-        Haus saßen, ist nicht belegt (Beischläge, Kaminstürze und Portale wurden versetzt, Rokoko- und
-        Louis-XVI-Teile sind weggelassen).
+      belegstufe: gesichert
+      begruendung: 'Die Denkmalliste 2022 (Q0031) sagt ausdrücklich, die Beischlagpfosten von 1616 stünden
+        „seit dieser Zeit am heutigen Standort“. Damit entfällt der Zweifel, sie könnten versetzt sein.
+        Klammer nach E-033: 1616 am Ort, 1939 (Q0029) und 2022 (Q0031) beschrieben.'
       quellen:
-      - id: Q0029
+      - &id001
+        id: Q0029
         fundstelle: S. 124 (PDF 131), am Bild
         aussage: '„Haus Nr. 21. Zwei Beischlagpfosten von 1616. Renaissance, Beschlägwerk. … Jahreszahl
           (ANNO 1616) … links steht: Noverca eruditionis negligentia doctor Hermannus Lather; rechts:
           … F. Christina Lathers.“'
-      - id: Q0011
+      - &id002
+        id: Q0011
         fundstelle: S. 469 (n502)
         aussage: '„das. Nr. 24“ (Nummer von 1887, Straße nach dem Satzbau Norderstraße): „ähnliche [Beischlagpfosten]
           von 1616 vor einem Haus von 1582“'
+      - id: Q0031
+        fundstelle: S. 128, Obj.-Nr. 3130
+        aussage: 'Norderstraße 21: „Zwei Beischlagpfosten … mit der Darstellung von Justicia und Caritas,
+          bez. 1616, seit dieser Zeit am heutigen Standort“; dazu Obj.-Nr. 29452 „Gasthaus; im Kern Anfang
+          17. Jh., historistischer Umbau von 1891“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+        - bauteil: beischlagpfosten
+          jahr: 1616
+          inschrift: ANNO 1616; Hermannus Lather; Christina Lathers
+          beschreibung: Renaissance, Beschlagwerk, Gerechtigkeit und Liebe zwischen Hermen, Wappen
+        text: 'Datierte oder beschriebene Bauteile: beischlagpfosten „ANNO 1616; Hermannus Lather; Christina
+          Lathers“.'
+        belegstufe: wahrscheinlich
+        begruendung: Beschrieben 1939 oder vor dem Abbruch; ob alle Teile 1710 schon oder noch an diesem
+          Haus saßen, ist nicht belegt (Beischläge, Kaminstürze und Portale wurden versetzt, Rokoko- und
+          Louis-XVI-Teile sind weggelassen).
+        quellen:
+        - *id001
+        - *id002
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: 'Q0031: Beischlagpfosten seit 1616 am heutigen Standort (wahrscheinlich → gesichert)'
     lage:
       wert:
         referenzpunkt: [503508.3, 6036711.0]
@@ -91,26 +148,54 @@ feature:
         strasse: STR-0003
         seite: Nordseite
         herleitung: heute Norderstraße 21 (OSM, way 199483104)
-      text: Nordseite der Norderstraße; heute Norderstraße 21 (OSM, way 199483104).
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
-        für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass das
-        Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887 weichen
-        ab (Werner 1887 Nr. 30).'
+      text: Nordseite der Norderstraße; heute Norderstraße 21 (OSM, way 199483104). Adresse durch die
+        Denkmalliste 2022 bestätigt.
+      belegstufe: wahrscheinlich
+      begruendung: Die Denkmalliste 2022 (Q0031) beschreibt unter der heutigen Adresse dasselbe datierte
+        Haus wie Q0029 unter der Nummer von 1939; die Gleichsetzung der Nummern (E-038) ist damit für
+        dieses Haus bestätigt. Der Referenzpunkt ist der Schwerpunkt des heutigen Gebäudes (Q0003); spätere
+        Anbauten können ihn verschieben, daher nicht gesichert.
       quellen:
-      - id: Q0029
+      - &id003
+        id: Q0029
         fundstelle: S. 124 (PDF 131), am Bild
         aussage: '„Haus Nr. 21. Zwei Beischlagpfosten von 1616. Renaissance, Beschlägwerk. … Jahreszahl
           (ANNO 1616) … links steht: Noverca eruditionis negligentia doctor Hermannus Lather; rechts:
           … F. Christina Lathers.“'
-      - id: Q0003
+      - &id004
+        id: Q0003
         fundstelle: way 199483104 (addr:street=Norderstraße, addr:housenumber=21)
         aussage: heutiges Gebäude mit der Adresse Norderstraße 21
+      - id: Q0031
+        fundstelle: S. 128, Obj.-Nr. 3130
+        aussage: 'Norderstraße 21: „Zwei Beischlagpfosten … mit der Darstellung von Justicia und Caritas,
+          bez. 1616, seit dieser Zeit am heutigen Standort“; dazu Obj.-Nr. 29452 „Gasthaus; im Kern Anfang
+          17. Jh., historistischer Umbau von 1891“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          referenzpunkt: [503508.3, 6036711.0]
+          adresse_1939: Norderstraße 21
+          strasse: STR-0003
+          seite: Nordseite
+          herleitung: heute Norderstraße 21 (OSM, way 199483104)
+        text: Nordseite der Norderstraße; heute Norderstraße 21 (OSM, way 199483104).
+        belegstufe: historisch_erfunden
+        begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
+          für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass
+          das Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887
+          weichen ab (Werner 1887 Nr. 30).'
+        quellen:
+        - *id003
+        - *id004
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hausnummer 1939 = heute durch Q0031 bestätigt (historisch_erfunden → wahrscheinlich)
       unsicherheit: ±10 m
     front:
       wert:

@@ -562,7 +562,8 @@ Eingetragen von claude-opus-5-5.
       **Nachtrag 2026-12-04 (claude-opus-5-5):** Die Denkmalliste Nordfriesland 2022 nennt für
       Großstraße 27 „Anbau der Freitreppe und Aufsetzen des Dachreiters von 1702“ (V-132, S. 115).
       Danach hätte das Rathaus 1710 Dachreiter und Freitreppe; die Ansicht von 1768 widerspricht.
-      Nicht eingearbeitet, solange V-132 nicht registriert ist.
+      Seit der Registrierung als Q0031 als Widerspruch an GEB-0004 `dachform` eingetragen; Modell
+      weiter ohne Dachreiter. Klären ließe es die Kämmereirechnung 1702 (Q0016 Anm. 10).
 - [ ] **Feuerordnung 1550 („Lehmdeckung“):** Wortlaut fehlt. Wenn sie in einer gedruckten
       Verordnungssammlung steht, klärt sie die Dachdeckung des 16. Jahrhunderts.
 - [ ] **Kavalierhaus und Nordportal des Schlosses:** Q0029 beschreibt ein Kavalierhaus (Backstein,
@@ -608,6 +609,10 @@ Eingetragen von claude-opus-5-5.
       über Momsens Quartiertabelle (Q0028 S. 37–39) mit V-133 bis auf das Stichjahr zurückreichen.
       Vorschlag: V-132 registrieren (online, sofort nutzbar); beim Kreisarchiv-Besuch V-133,
       V-134 und die Häuserliste 1712 (V-137) ansehen.
+      **Stand 2026-12-04:** V-132 ist als Q0031 registriert und eingearbeitet; die Lage der fünf
+      Häuser steht auf `wahrscheinlich`. Für die übrigen 15 Häuser aus Q0029 bleibt die Frage
+      offen (Kreisarchiv-Besuch, Reihenfolge von der Projektleitung bestätigt: V-137, V-076,
+      V-133/V-134).
 - [ ] **Ersatz der Reihenhäuser:** 11 generierte Reihenhäuser (u. a. GEB-0077, -0080, -0093)
       sind ausgeschlossen, weil ein datiertes Haus ihre Stelle einnimmt. Einverstanden, oder sollen
       die datierten Häuser lieber zwischen die Reihenhäuser geschoben werden?
@@ -617,4 +622,25 @@ Eingetragen von claude-opus-5-5.
 - [ ] **Giebelformen im Modell:** Die Häuser tragen ein Attribut `giebel` (Staffelgiebel,
       Krüppelwalm, abgewalmt). Der Low-Fi-Build zeigt nur glatte Satteldächer. Sollen Staffelgiebel
       und Walme im Teilebaukasten ergänzt werden (Phase 3)?
+
+## 16. Rückfragen aus Q0031 (Denkmalliste Kreis Nordfriesland 2022, 2026-12-04)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Baugruppen mit altem Kern:** Hohle Gasse 3, 5, 10, 12 („im Kern 15. Jh.“), Hohle Gasse
+      2 und 6 („im Kern 16. Jh.“), Krämerstraße 2–14 („im Kern spätmittelalterlich“) und
+      Krämerstraße 8 (zwei spätmittelalterliche Häuser) sind nur als Gruppe datiert. Sollen sie
+      wie die Einzelhäuser als Features mit `existenz_stichjahr: wahrscheinlich` angelegt werden?
+      Hohle Gasse und Krämerstraße liegen im Modell neben den Mejer-Straßen; die Häuser würden
+      frei nach heutiger Adresse gesetzt.
+- [ ] **Harringhof (Osterhusumer Straße 47):** „ehem. Hofanlage der Hardesvögte in
+      Osterhusum; 1. Hälfte 17. Jh.“ Liegt rund 1 km östlich der Stadt. Als Feature aufnehmen?
+      Welcher Haustyp (Backstein-Wohnhaus eines Amtsträgers, kein Bauernhaus)?
+- [ ] **Schwan-Apotheke (GEB-0345):** Das Haus Großstraße 21 ist 1656 bezeichnet, die
+      Apothekenausstattung stammt aus dem 18. Jh. Q0022 nennt um 1710 nur die Ratsapotheke „am
+      Markt“ (GEB-0322) und eine zweite, 1682 mit ihr vereinigte Apotheke. War Großstraße 21 diese
+      zweite Apotheke? Ohne Beleg bleibt `nutzung` offen.
+- [ ] **Scharfrichterhaus (GEB-0351):** Die Nutzung 1710 steht auf `wahrscheinlich` (Klammer
+      1638 Scharfrichter, 1769 Scharfrichterhaus im Osterende). Momsen nennt 1769 zwei Häuser
+      (III 140–141, mit Fronerei). Einverstanden?
 

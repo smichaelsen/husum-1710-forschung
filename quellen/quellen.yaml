@@ -849,3 +849,27 @@ quellen:
     exzerpt: quellen/exzerpte/Q0030.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
+  - id: Q0031
+    typ: text
+    titel: "Landesamt für Denkmalpflege Schleswig-Holstein: Denkmalliste Kreis Nordfriesland, Stand 24.01.2022 (Liste der Kulturdenkmale nach § 8 DSchG SH), 366 S."
+    kurztitel: "Denkmalliste Kreis Nordfriesland (2022)"
+    urheber: "Landesamt für Denkmalpflege Schleswig-Holstein"
+    datierung: "2022"
+    bezugszeit: "2022"
+    standort: "PDF, Spiegel im Open-Data-Portal der Universität Kiel: https://opendataportal.lsh.uni-kiel.de/dataset/730777de-e69c-4c1c-a570-93c15008057f/resource/c24e38ee-3cea-41c1-bc9a-2f77de169db0/download/kreis-nordfriesland.pdf (abgerufen 2026-12-04; das Original bei opendata.schleswig-holstein.de hat Bot-Schutz). Husum S. 101–145, Fundstellen nach der Seitenzählung „Seite n von 366“ und Objektnummer"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Amtliche Liste der eingetragenen Kulturdenkmale mit Kurzbeschreibung, Datierung,
+      Begründung und Schutzumfang je Objekt (Objektnummer und heutige Adresse). Datierungen
+      („bez.“ = durch Inschrift oder Maueranker bezeichnet, „im Kern“ = ältester Bauteil)
+      sind summarisch und ohne Belege; sie stützen sich vermutlich zum Teil auf ältere
+      Inventare (Q0029) und Literatur (z. B. Q0016), sind also nicht immer unabhängig.
+      Ältere Einträge sind nur „Alteintragung“ ohne Beschreibung. Wichtig für das Projekt:
+      Die heutige Adresse bestätigt für datierte Häuser die Hausnummern von 1939 (Q0029).
+      Bezugszeit ist der Zustand 2022; für das Stichjahr nur über datierte Bauteile oder
+      Klammern (Regel 9, E-033). Amtliches Werk, frei nutzbar; keine Datei abgelegt
+      (Digitalisat dauerhaft). Registriert auf Vorschlag V-132, Freigabe Projektleitung
+      2026-12-04.
+    exzerpt: quellen/exzerpte/Q0031.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04

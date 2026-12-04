@@ -29,6 +29,10 @@ feature:
         fundstelle: S. 469 (n502)
         aussage: „Grosse Str. 1 und 2, neben dem Rathaus“ (Nummern von 1887), „mit Consolköpfen“; Fig.
           689
+      - id: Q0031
+        fundstelle: S. 121, Obj.-Nr. 6158
+        aussage: 'Markt 1: „Wohn- und Geschäftshaus; Ende 16. Jh.; zweigeschossiger Satteldachbau in Backsteinbauweise
+          mit Stufengiebel, im Stil der Spätgotik; im Inneren Balkendecke mit Stuck; 1. Drittel 17. Jh.“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
@@ -87,7 +91,17 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0031
+        fundstelle: S. 121, Obj.-Nr. 6158
+        aussage: „im Inneren Balkendecke mit Stuck; 1. Drittel 17. Jh.“
+        wert:
+          bauteil: stuckdecke
+          zeit: 1. Drittel 17. Jh.
+        bewertung: Q0029 datiert die Stuckdecke auf das Ende des 17. Jh., die Denkmalliste auf das erste
+          Drittel. Beides vor 1710; für das Stichjahr ohne Folge. Wert unverändert.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     lage:
       wert:
@@ -96,28 +110,54 @@ feature:
         strasse: null
         seite: Nordseite
         herleitung: heute Markt 1 (OSM)
-      text: Nordseite der Markt; heute Markt 1 (OSM).
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
-        für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass das
-        Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887 weichen
-        ab (Werner 1887 Nr. 30).'
+      text: Nordseite der Markt; heute Markt 1 (OSM). Adresse durch die Denkmalliste 2022 bestätigt.
+      belegstufe: wahrscheinlich
+      begruendung: Die Denkmalliste 2022 (Q0031) beschreibt unter der heutigen Adresse dasselbe datierte
+        Haus wie Q0029 unter der Nummer von 1939; die Gleichsetzung der Nummern (E-038) ist damit für
+        dieses Haus bestätigt. Der Referenzpunkt ist der Schwerpunkt des heutigen Gebäudes (Q0003); spätere
+        Anbauten können ihn verschieben, daher nicht gesichert.
       quellen:
-      - id: Q0029
+      - &id001
+        id: Q0029
         fundstelle: S. 122–123 (PDF 129–130), S. 122 OCR, S. 123 am Bild
         aussage: „Häuser Nr. 1 und 3, östlich an das Rathaus anschließend. Der heutige Bau aus dem Ende
           des 16. Jhdts., vom Stadtpräsidenten Gerhard Steding erbaut. Im 15. und 16. Jhdt. waren diese
           Grundstücke in landesherrschaftlichem Besitz, „Herrenhaus“. Bis 1522 befand sich hier die herzogliche
           Münze. Beide Häuser zusammen erbaut, Nr. 1 schmäler und mit kleinerem Staffelgiebel als Nr.
           3. … In Haus Nr. 1 im ersten Stock Stuckdecke vom Ende des 17. Jahrhunderts.“
-      - id: Q0003
+      - &id002
+        id: Q0003
         fundstelle: way 399030820 (addr:street=Markt, addr:housenumber=1)
         aussage: heutiges Gebäude mit der Adresse Markt 1
+      - id: Q0031
+        fundstelle: S. 121, Obj.-Nr. 6158
+        aussage: 'Markt 1: „Wohn- und Geschäftshaus; Ende 16. Jh.; zweigeschossiger Satteldachbau in Backsteinbauweise
+          mit Stufengiebel, im Stil der Spätgotik; im Inneren Balkendecke mit Stuck; 1. Drittel 17. Jh.“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          referenzpunkt: [503309.5, 6036621.6]
+          adresse_1939: Markt 1
+          strasse: null
+          seite: Nordseite
+          herleitung: heute Markt 1 (OSM)
+        text: Nordseite der Markt; heute Markt 1 (OSM).
+        belegstufe: historisch_erfunden
+        begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
+          für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass
+          das Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887
+          weichen ab (Werner 1887 Nr. 30).'
+        quellen:
+        - *id001
+        - *id002
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Hausnummer 1939 = heute durch Q0031 bestätigt (historisch_erfunden → wahrscheinlich)
       unsicherheit: ±10 m
     front:
       wert:
