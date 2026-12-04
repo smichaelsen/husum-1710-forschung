@@ -17,6 +17,16 @@ belegstufen:
   skala: vierstufig_v1           # Definition in schema/belegstufen.yaml
   datei: schema/belegstufen.yaml
 
+modellgebiet:
+  # Räumliche Abgrenzung des Modells (E-039): heutiges Stadtgebiet Husum einschließlich
+  # Schobüll, ohne Mildstedt. Projektgrenze, keine historische Aussage. Die Geometrie erzeugt
+  # tools/modellgrenze.py aus der Quelle nach gis/modellgrenze.geojson.
+  quelle: Q0032
+  osm_relation: 1405432
+  detailstufen:
+    kernstadt: "bebaute Stadt Husum 1710 (Feldmark und Stadtgrenze siehe GEL-0011): Gebäude einzeln, Straßen, Plätze"
+    umland: "übriges Modellgebiet: Dörfer und Höfe als Punkte, Wege, Deiche, Gewässer, Mühlen, Kirchen; Gelände grob"
+
 koordinaten:
   epsg: 25832                    # ETRS89 / UTM 32N
   einheit: meter

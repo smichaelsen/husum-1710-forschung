@@ -30,4 +30,5 @@ unity/.idea/
 # GIS: erzeugt (tools/gis_aktualisieren.sh)
 gis/husum1700.qgz
 gis/features.geojson
+gis/modellgrenze.geojson
 gis/georef/*_georef.*

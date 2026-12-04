@@ -3,6 +3,23 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Modellgebiet (E-039) und Q0032 OSM-Auszug Stadtgebiet
+
+Autor: claude-opus-5-5. Auf Anweisung der Projektleitung.
+
+- **Q0032 registriert:** OSM-Auszug des ganzen Stadtgebiets mit Gemeindegrenze (Relation
+  1405432), Datei `quellen/dateien/Q0032_osm_husum_stadtgebiet_2026-12-04.osm.gz`, Exzerpt.
+- **E-039:** Modellgrenze = heutiges Stadtgebiet Husum mit Schobüll, ohne Mildstedt;
+  `projekt.yaml` → `modellgebiet`; `tools/modellgrenze.py` erzeugt `gis/modellgrenze.geojson`
+  (25,77 km²). Alle bestehenden Features liegen innerhalb.
+- **Neues Attribut `jurisdiktion`** (Stadt oder Amt im Stichjahr), im Schema beschrieben.
+- **GEB-0352** Hof der Hardesvögte in Osterhusum (Harringhof) neu, nach Q0031 und Q0032; ohne
+  Grundriss, bis Haustyp und Gestalt geklärt sind.
+- Rückfragen in `docs/offene_fragen.md` §17 (Deichlinie 1710, Umland, Teilfläche, Nachtrag
+  `jurisdiktion`).
+- Belegstufen (vorher 54e1e06 → nachher): wahrscheinlich 735 → 740, historisch_erfunden
+  1361 → 1362, gesamt 4256 → 4262.
+
 ## 2026-12-04 – Q0031 Denkmalliste Kreis Nordfriesland (2022)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-132 (Freigabe Projektleitung).

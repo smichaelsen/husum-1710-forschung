@@ -279,6 +279,13 @@
     },
     "attributmenge": {
       "type": "object",
+      "properties": {
+        "jurisdiktion": {
+          "$ref": "#/$defs/attribut",
+          "description": "Zu welchem Rechtsbezirk der Ort im Stichjahr gehörte (E-039). Wert: stadt (Stadt Husum innerhalb der Stadtgrenze, GEL-0011), amt (Amt Husum, z. B. Dörfer, Höfe, Schlossgrund), sonstige (dann im text erläutern). Historische Aussage mit eigener Belegstufe; nicht zu verwechseln mit der heutigen Modellgrenze (projekt.yaml → modellgebiet).",
+          "x-cidoc-crm": "E53 Place P89 falls within E53 Place (Rechtsbezirk)"
+        }
+      },
       "propertyNames": {
         "pattern": "^[a-z][a-z0-9_]*$"
       },

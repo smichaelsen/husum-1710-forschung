@@ -810,3 +810,45 @@ Verfahren gilt für Häuser, die erst die Denkmalliste datiert (GEB-0345 bis GEB
 `wahrscheinlich` (Datierung „im Kern“ oder „bez.“ ohne Beleg), Gestalt aus dem Zustand 2022
 höchstens `wahrscheinlich`, sonst nach Haustyp erfunden. Statt `adresse_1939` trägt die Lage
 dann `adresse_heute`.
+
+## E-039 – Modellgebiet: heutiges Stadtgebiet Husum
+
+Datum: 2026-12-04. Autor: claude-opus-5-5. Status: **entschieden** durch die Projektleitung
+(2026-12-04, im Chat: „ich würde gerne grob das heutige stadtgebiet von Husum vorsehen, also
+inkl. Schobüll und dem damaligen Osterhusum, ohne Mildstedt“; Umsetzung nach Vorschlag von
+claude-opus-5-5 freigegeben: „lege das so an und registriere den entsprechenden OSM-Ausschnitt
+als Quelle“).
+
+**Problem:** Das Modell war räumlich nicht abgegrenzt. Faktisch reichte es so weit wie Mejers
+Stadtplan (Q0001) und der OSM-Auszug Q0003. Orte am Rand (Osterhusum, Harringhof, Wassermühle,
+Ziegeleien, Schobüll) ließen sich nicht eindeutig zuordnen.
+
+**Entscheidung:**
+- **Modellgrenze** ist das heutige Stadtgebiet der Stadt Husum (Gemeindeschlüssel 01054056)
+  einschließlich Schobüll, ohne Mildstedt. Die Geometrie stammt aus der OSM-Gemeindegrenze
+  (Q0032, Relation 1405432) und wird mit `tools/modellgrenze.py` nach
+  `gis/modellgrenze.geojson` (EPSG:25832, 25,77 km²) geschrieben. Einstellung in
+  `projekt.yaml` → `modellgebiet`.
+- Die Modellgrenze ist eine **Projektgrenze, keine historische Aussage**. Sie trägt keine
+  Belegstufe und erscheint im Modell nicht als Feature.
+- **Neues Attribut `jurisdiktion`** (in `schema/attribut.schema.json` beschrieben): zu welchem
+  Rechtsbezirk ein Ort im Stichjahr gehörte, mit eigener Belegstufe. Werte `stadt` (innerhalb
+  der Stadtgrenze, GEL-0011), `amt` (Amt Husum: Dörfer, Höfe, Schlossgrund und andere
+  Amtsgründe), `sonstige`. So wird nicht der Eindruck erweckt, Schobüll oder Osterhusum hätten
+  1710 zur Stadt gehört.
+- **Detailstufen:** Die bebaute Stadt wird wie bisher Gebäude für Gebäude modelliert. Im übrigen
+  Modellgebiet (Umland) zunächst nur Dörfer und Höfe als Punkte, Wege, Deiche, Gewässer,
+  Mühlen und Kirchen; das Gelände grob.
+
+**Begründung:** Die heutige Gemeindegrenze ist eindeutig, amtlich und nachprüfbar. Sie umfasst
+die Orte, die 1710 wirtschaftlich zur Stadt gehörten (Mühlen, Ziegeleien, Fennen, Höfe), ohne
+das Modell auf das ganze Amt auszudehnen. Die gestaffelten Detailstufen verhindern, dass auf
+rund 25 km² vor allem erfundene Flächen entstehen.
+
+**Folgen:**
+- Weite Teile im Westen sind später eingedeichte Köge; dort zeigt das Modell 1710 Watt oder
+  Vorland. Die Deichlinie von 1710 wird zur offenen Frage (`docs/offene_fragen.md` §17).
+- Erstes Feature des Umlands: GEB-0352, Hof der Hardesvögte in Osterhusum (Harringhof).
+- `jurisdiktion` wird für bestehende Features schrittweise nachgetragen, zuerst für Orte am
+  Stadtrand und Amtsgründe (Momsen, Q0028 S. 37, 44, 52).
+- Q0003 bleibt für die Innenstadt in Gebrauch; Verweise werden nicht umgestellt.

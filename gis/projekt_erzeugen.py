@@ -52,6 +52,15 @@ for teil, name in (("multipolygons", "Q0002 OSM Flächen"), ("lines", "Q0002 OSM
         lyr.setOpacity(0.5)
         projekt.addMapLayer(lyr)
 
+grenze = QgsVectorLayer(str(GIS / "modellgrenze.geojson"), "Modellgrenze (E-039, heutiges Stadtgebiet)", "ogr")
+if grenze.isValid():
+    s = QgsSymbol.defaultSymbol(grenze.geometryType())
+    s.symbolLayer(0).setStrokeColor(QColor("#c0392b"))
+    s.symbolLayer(0).setStrokeWidth(0.8)
+    s.symbolLayer(0).setFillColor(QColor(0, 0, 0, 0))
+    grenze.renderer().setSymbol(s)
+    projekt.addMapLayer(grenze)
+
 for geomtyp, name in (("Polygon", "Features Flächen"), ("LineString", "Features Linien"), ("Point", "Features Punkte")):
     lyr = QgsVectorLayer(f"{GIS / 'features.geojson'}|geometrytype={geomtyp}", name, "ogr")
     if not lyr.isValid():

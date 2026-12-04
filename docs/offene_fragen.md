@@ -633,9 +633,10 @@ Eingetragen von claude-opus-5-5.
       wie die Einzelhäuser als Features mit `existenz_stichjahr: wahrscheinlich` angelegt werden?
       Hohle Gasse und Krämerstraße liegen im Modell neben den Mejer-Straßen; die Häuser würden
       frei nach heutiger Adresse gesetzt.
-- [ ] **Harringhof (Osterhusumer Straße 47):** „ehem. Hofanlage der Hardesvögte in
-      Osterhusum; 1. Hälfte 17. Jh.“ Liegt rund 1 km östlich der Stadt. Als Feature aufnehmen?
-      Welcher Haustyp (Backstein-Wohnhaus eines Amtsträgers, kein Bauernhaus)?
+- [x] **Harringhof (Osterhusumer Straße 47):** Als GEB-0352 aufgenommen (E-039, Modellgebiet).
+      Noch offen: **Welcher Haustyp oder welche Gestalt?** (Backstein-Wohnhaus eines
+      Amtsträgers, kein Bauernhaus.) Bis dahin ohne Grundriss. OSM nennt `construction_year=1764`
+      (Widerspruch zu „1. Hälfte 17. Jh.“, unter `bauzeit`).
 - [ ] **Schwan-Apotheke (GEB-0345):** Das Haus Großstraße 21 ist 1656 bezeichnet, die
       Apothekenausstattung stammt aus dem 18. Jh. Q0022 nennt um 1710 nur die Ratsapotheke „am
       Markt“ (GEB-0322) und eine zweite, 1682 mit ihr vereinigte Apotheke. War Großstraße 21 diese
@@ -643,4 +644,21 @@ Eingetragen von claude-opus-5-5.
 - [ ] **Scharfrichterhaus (GEB-0351):** Die Nutzung 1710 steht auf `wahrscheinlich` (Klammer
       1638 Scharfrichter, 1769 Scharfrichterhaus im Osterende). Momsen nennt 1769 zwei Häuser
       (III 140–141, mit Fronerei). Einverstanden?
+
+## 17. Rückfragen zum Modellgebiet (E-039, 2026-12-04)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Deichlinie und Küste 1710:** Im Westen des Modellgebiets liegen später eingedeichte
+      Köge (Porrenkoog, Dockkoog, Bereich Finkhaushallig). Welche Quellen zeigen Deiche und
+      Vorland um 1710? Kandidaten: Mejers Landkarten bei Danckwerth 1652 (V-002), Karte von
+      Husum und Osterhusum 1692 (V-082), Feldmarkkarte 1849 (V-097).
+- [ ] **Dörfer und Höfe im Umland:** Schobüll, Halebüll, Hockensbüll, Lund, Osterhusum,
+      Rödemis, Nordhusum, Dreimühlen um 1710: Welche Quellen nennen Häuser- oder Hofzahlen
+      (Amtsrechnungen, Erdbücher des Amtes Husum im Landesarchiv)? Bis dahin nur als Orte.
+- [ ] **Kleine Teilfläche im Westen:** Die Gemeindegrenze hat eine zweite Fläche von 0,18 km²
+      im Watt vor Schobüll (Q0032). Gehört sie ins Modell, oder reicht die Hauptfläche?
+- [ ] **`jurisdiktion` nachtragen:** Für Amtsgründe in der Stadt (Schloss, Schlossgrund,
+      Fischerstraße, Arlewattsche Häuser nach Momsen) und für Orte am Stadtrand (Wassermühle
+      Osterhusum, Ziegeleien) als nächsten Schritt?
 

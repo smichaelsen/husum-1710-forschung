@@ -873,3 +873,27 @@ quellen:
     exzerpt: quellen/exzerpte/Q0031.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
+
+  - id: Q0032
+    typ: karte
+    titel: "OpenStreetMap-Auszug Stadtgebiet Husum mit Gemeindegrenze (Relation 1405432), Osterhusum, Rödemis und Schobüll (Stand 2026-12-04)"
+    kurztitel: "OSM Husum Stadtgebiet 2026"
+    urheber: "OpenStreetMap-Mitwirkende"
+    datierung: "2026"
+    bezugszeit: "2026"
+    standort: "OSM API 0.6, abgerufen 2026-12-04: https://api.openstreetmap.org/api/0.6/relation/1405432/full (Gemeindegrenze Stadt Husum, Version 34) und 24 Kacheln https://api.openstreetmap.org/api/0.6/map?bbox=… im Raster 6 × 4 über 8.958–9.103 O, 54.457–54.527 N; zu einer Datei zusammengeführt (je Element die höchste Version), gzip-komprimiert"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Heutiger Zustand, kein historischer Beleg. Grundlage der Modellgrenze (E-039,
+      `tools/modellgrenze.py`): Gemeindegrenze der Stadt Husum (amtlicher
+      Gemeindeschlüssel 01054056) einschließlich Schobüll, ohne Mildstedt. Dazu Straßen,
+      Gebäude, Gewässer und Adressen im ganzen Stadtgebiet als Lagebasis außerhalb von Q0003.
+      Für das Stichjahr belegt er nichts ohne Kontinuitätsbeleg (Regel 9). 108 270 Knoten,
+      19 373 Wege, 448 Relationen; jüngste Änderung im Auszug 2026-12-03T20:54:22Z. Lizenz
+      ODbL 1.0: Namensnennung „© OpenStreetMap-Mitwirkende“. Registriert auf Anweisung der
+      Projektleitung 2026-12-04 (E-039).
+      SHA-256 der Datei: 626f61873bc18a667cc5b977d1cdf75f432dfabb9d06a34477102ca2ab8ccbb2
+    dateien: [quellen/dateien/Q0032_osm_husum_stadtgebiet_2026-12-04.osm.gz]
+    exzerpt: quellen/exzerpte/Q0032.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04

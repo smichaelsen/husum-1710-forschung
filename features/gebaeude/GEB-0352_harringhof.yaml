@@ -1,0 +1,115 @@
+feature:
+  id: GEB-0352
+  typ: hof
+  name: Hof der Hardesvögte in Osterhusum (später Harringhof)
+  modell: landmarke
+  schema_version: 0.1
+  beschreibung: Hofanlage der Hardesvögte in Osterhusum, Wohnhaus aus Backstein, nach der Denkmalliste
+    1. Hälfte 17. Jh.; den Namen Harringhof trägt sie erst ab 1765. Erstes Feature des Umlands nach E-039.
+    Haustyp und Gestalt sind offen (docs/offene_fragen.md §16), daher noch kein Grundriss.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Die Hofanlage der Hardesvögte in Osterhusum besteht im Stichjahr.
+      belegstufe: wahrscheinlich
+      begruendung: Die Denkmalliste datiert die Anlage in die 1. Hälfte des 17. Jh. und nennt sie bis
+        1765 Hof der Hardesvögte (Q0031). Belege aus der Zeit selbst fehlen; OSM nennt für das heutige
+        Gebäude 1764 (siehe bauzeit).
+      quellen:
+      - &id001
+        id: Q0031
+        fundstelle: S. 104, Obj.-Nr. 41426
+        aussage: 'Harringhof, Osterhusumer Straße 47: „ehem. Hofanlage der Hardesvögte in Osterhusum;
+          1. Hälfte 17. Jh., ab 1765 Harringhof; Wohnhaus aus Backstein mit umgebendem Hausgarten und
+          nach Westen anschließender Hauskoppel“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    bauzeit:
+      wert:
+        jahr: null
+        angabe: 1. Hälfte 17. Jh.
+      text: 'Bauzeit: 1. Hälfte 17. Jh.'
+      belegstufe: wahrscheinlich
+      begruendung: Nach der Denkmalliste, ohne Beleg.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche:
+      - quelle: Q0032
+        fundstelle: way 225680996, Tag construction_year
+        aussage: construction_year=1764
+        wert:
+          jahr: 1764
+        bewertung: 'Freiwillige OSM-Angabe ohne Beleg. 1764/65 ging der Hof nach der Denkmalliste an Harring
+          über; das Jahr kann einen Umbau oder Besitzwechsel meinen. Stimmt 1764 als Baujahr, stand 1710
+          ein Vorgängerbau. Gewählt: Denkmalliste; das Wohnhaus wird ohnehin noch nicht modelliert.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: [504658.6, 6036673.8]
+        adresse_heute: Osterhusumer Straße 47
+        ort: Osterhusum
+        herleitung: Schwerpunkt des heutigen Wohnhauses (Q0032, way 225680996)
+      text: In Osterhusum, östlich der Stadt; heute Osterhusumer Straße 47.
+      belegstufe: wahrscheinlich
+      begruendung: Die Hofanlage ist nach der Denkmalliste unter dieser Adresse erhalten (Q0031); Referenzpunkt
+        aus Q0032. Ob das Wohnhaus 1710 an derselben Stelle der Hofanlage stand, ist nicht belegt.
+      quellen:
+      - *id001
+      - id: Q0032
+        fundstelle: way 225680996 (addr:street=Osterhusumer Straße, addr:housenumber=47)
+        aussage: heutiges Gebäude Osterhusumer Straße 47, Grundfläche etwa 300 m²; Tag construction_year=1764
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+      unsicherheit: ±30 m
+    nutzung:
+      wert: hof_der_hardesvoegte
+      text: Hof der Hardesvögte.
+      belegstufe: wahrscheinlich
+      begruendung: 'Klammer: Die Denkmalliste nennt die Anlage „ehem. Hofanlage der Hardesvögte“ und erst
+        „ab 1765 Harringhof“ (Q0031); für 1710 liegt also die Nutzung durch die Hardesvögte nahe. Welcher
+        Hardesvogt 1710 dort saß, ist offen.'
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    jurisdiktion:
+      wert: amt
+      text: Gehört zum Amt Husum, nicht zur Stadt.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Osterhusum war ein Dorf außerhalb der Stadtgrenze (GEL-0011), und der
+        Hardesvogt war ein Beamter des Amtes. Ein Beleg für die Zugehörigkeit im Stichjahr fehlt.'
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    material:
+      wert:
+        mauer: backstein
+      text: Backstein.
+      belegstufe: wahrscheinlich
+      begruendung: Q0031 beschreibt ein Wohnhaus aus Backstein (Zustand 2022); bei einer Datierung in
+        die 1. Hälfte des 17. Jh. naheliegend.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

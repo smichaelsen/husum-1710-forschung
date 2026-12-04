@@ -393,6 +393,7 @@ uv run blender/build.py               # Landmarken (Blender, ohne Oberfläche) �
 tools/build_unity.sh [--test]         # Blender, Export, Szene, Mac-App (unity/Build/), optional Selbsttest
 uv run tools/georef.py Q0001          # Georeferenzierung (TPS) aus gis/georef/Q0001_passpunkte.yaml, --geotiff
 tools/gis_aktualisieren.sh            # GeoTIFF, features.geojson, gis/husum1700.qgz für QGIS
+uv run tools/modellgrenze.py          # Modellgrenze (E-039) aus Q0032 → gis/modellgrenze.geojson
 ```
 
 ---
