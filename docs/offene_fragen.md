@@ -559,6 +559,10 @@ Eingetragen von claude-opus-5-5.
       werden? **Entschieden 2026-12-04: ja**, Voß wird als Q0030 registriert.
 - [ ] **Rathaus-Dachreiter:** Q0029 nennt ihn 1939 „alt“, die Ansichten von 1650 und 1768 (nach
       Hielmcrone) zeigen keinen. Im Modell vorerst ohne Dachreiter.
+      **Nachtrag 2026-12-04 (claude-opus-5-5):** Die Denkmalliste Nordfriesland 2022 nennt für
+      Großstraße 27 „Anbau der Freitreppe und Aufsetzen des Dachreiters von 1702“ (V-132, S. 115).
+      Danach hätte das Rathaus 1710 Dachreiter und Freitreppe; die Ansicht von 1768 widerspricht.
+      Nicht eingearbeitet, solange V-132 nicht registriert ist.
 - [ ] **Feuerordnung 1550 („Lehmdeckung“):** Wortlaut fehlt. Wenn sie in einer gedruckten
       Verordnungssammlung steht, klärt sie die Dachdeckung des 16. Jahrhunderts.
 - [ ] **Kavalierhaus und Nordportal des Schlosses:** Q0029 beschreibt ein Kavalierhaus (Backstein,
@@ -593,6 +597,17 @@ Eingetragen von claude-opus-5-5.
       Nummern von 1939 den heutigen entsprechen. Gibt es einen Stadtplan um 1939, ein
       Brandkataster oder ein Häuserbuch mit alten und neuen Nummern? Damit ließe sich die Lage
       auf `wahrscheinlich` heben. Haupts Nummern von 1887 weichen schon ab.
+      **Recherche 2026-12-04 (claude-opus-5-5):** Ein gedrucktes Häuserbuch für Husum ist nicht
+      bekannt. Gefunden wurden: (1) die **Denkmalliste Nordfriesland 2022** (V-132), deren
+      Datierungen für Neustadt 56, Wasserreihe 21, Markt 1, Markt 3 und Norderstraße 21 mit Q0029
+      übereinstimmen. Die Nummern von 1939 sind also für diese 5 Häuser die heutigen. (2) Im
+      Kreisarchiv die Akte **Häusernumerierung 1897–1907** (D2-4115, V-133): Damals wurde von
+      Quartier-Nummern auf Straßennummern umgestellt; das erklärt die Abweichung bei Haupt 1887.
+      (3) **Stadtplan 1900** von Stadtbaumeister Hillbrecht, 1:2500 (V-134), Hauseigentümer um
+      1900 und Adressbuch 1900 (V-135). (4) **Brandkataster ab 1760** nach Quartieren (V-136), die
+      über Momsens Quartiertabelle (Q0028 S. 37–39) mit V-133 bis auf das Stichjahr zurückreichen.
+      Vorschlag: V-132 registrieren (online, sofort nutzbar); beim Kreisarchiv-Besuch V-133,
+      V-134 und die Häuserliste 1712 (V-137) ansehen.
 - [ ] **Ersatz der Reihenhäuser:** 11 generierte Reihenhäuser (u. a. GEB-0077, -0080, -0093)
       sind ausgeschlossen, weil ein datiertes Haus ihre Stelle einnimmt. Einverstanden, oder sollen
       die datierten Häuser lieber zwischen die Reihenhäuser geschoben werden?
