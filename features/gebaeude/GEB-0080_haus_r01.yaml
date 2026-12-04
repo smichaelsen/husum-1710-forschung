@@ -8,22 +8,36 @@ feature:
   beschreibung: Parametrisches Haus in der Häuserreihe R01 nach Q0001; Maße und Details erfunden.
   attribute:
     existenz_stichjahr:
-      wert: true
-      text: Haus in der Häuserreihe an der Nordseite (Großstraße).
-      belegstufe: historisch_erfunden
-      begruendung: Q0001 zeigt an dieser Straßenseite eine Häuserreihe (Reihe R01 in gis/mejer_haeuserreihen.yaml).
-        Das einzelne Haus ist innerhalb der Reihe erfunden. Q0001 zeigt den Zustand 1651; Kontinuität
-        bis zum Stichjahr ist nicht belegt (Regel 9).
+      wert: false
+      text: 'Generiertes Reihenhaus entfällt: An dieser Stelle steht das datierte Haus GEB-0325.'
+      belegstufe: erfunden
+      begruendung: Das Reihenhaus war innerhalb der Reihe erfunden (E-026). Seine Stelle nimmt das nach
+        Q0029 datierte Haus GEB-0325 ein (E-038).
       quellen:
-      - &id001
-        id: Q0001
-        fundstelle: Q0001 entzerrt, E 503150–503240, N 6036605–6036630
-        aussage: geschlossene Häuserreihe an der Nordseite der Straße westlich der Nord-Süd-Straße
+      - id: Q0029
+        fundstelle: S. 120 (PDF 127), am Bild
+        aussage: datiertes Bürgerhaus, siehe GEB-0325
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Haus in der Häuserreihe an der Nordseite (Großstraße).
+        belegstufe: historisch_erfunden
+        begruendung: Q0001 zeigt an dieser Straßenseite eine Häuserreihe (Reihe R01 in gis/mejer_haeuserreihen.yaml).
+          Das einzelne Haus ist innerhalb der Reihe erfunden. Q0001 zeigt den Zustand 1651; Kontinuität
+          bis zum Stichjahr ist nicht belegt (Regel 9).
+        quellen:
+        - &id001
+          id: Q0001
+          fundstelle: Q0001 entzerrt, E 503150–503240, N 6036605–6036630
+          aussage: geschlossene Häuserreihe an der Nordseite der Straße westlich der Nord-Süd-Straße
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Ersetzt durch das datierte Haus GEB-0325 (E-038)
     front:
       wert:
         strasse: STR-0001

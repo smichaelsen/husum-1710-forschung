@@ -1,0 +1,315 @@
+feature:
+  id: GEB-0344
+  typ: wohnhaus
+  name: Hoyersches Haus (Harmen Hoyers Freihaus)
+  modell: parametrisch
+  schema_version: 0.1
+  seed: 2680899042
+  beschreibung: 'Bürgerhaus nach den Kunstdenkmälern des Kreises Husum (Q0029), Adresse 1939: Langenharmstraße/Neustadt.
+    Datierung: vor 1523. 1852 durch Brand zerstört. Seit 1606 im Besitz der Stadt, mit Weinkellern und
+    14 Buden auf der Neustadt (Q0006). Literatur: Pastor Schulz 1930 (V-129). Lage über die heutige Hausnummer
+    hergeleitet (E-038); Maße erfunden.'
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Hoyersches Haus (Harmen Hoyers Freihaus) steht im Stichjahr. Später 1852 durch Brand zerstört.
+      belegstufe: wahrscheinlich
+      begruendung: 'Das Haus ist 1523 und 1606 belegt (Q0006: Verkauf an die Stadt) und brannte 1852 ab
+        (Q0029, Q0011). Ob 1710 noch derselbe Bau stand, ist nicht belegt, aber bei einem städtischen
+        Freihaus naheliegend.'
+      quellen:
+      - id: Q0029
+        fundstelle: S. 122 (PDF 129), OCR
+        aussage: „LANGENHARMSTRASSE. Genannt nach Härmen Hoyer, in dessen einst hier an der Ecke zur Neustadt
+          gelegenem stattlichen Hause dem Herzog Friedrich I. 1523 die Königskrone angetragen wurde. …
+          Das Haus wurde 1852 durch Brand zerstört.“
+      - id: Q0011
+        fundstelle: S. 469 (n502)
+        aussage: „Herman Hoyers Haus“ „am Westende der Grossen Strasse“, „1852 verbrannt“; dort wurde
+          „1523 dem Herzog Friedrich gegen Christian II. die Krone angetragen“
+      - id: Q0006
+        fundstelle: S. 80 (Scan 82), am Bild
+        aussage: 1606 kauft die Stadt „Harmen Hoiers Frey-Hauß, nebst den dazu gehörigen freien Wein-Kellern
+          und 14 Buden auf der Neustadt mit Hof und Garten“ für 5000 Rthlr.
+        bezugszeit: '1606'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    bauzeit:
+      wert:
+        jahr: null
+        angabe: vor 1523
+      text: 'Bauzeit: vor 1523.'
+      belegstufe: wahrscheinlich
+      begruendung: Nach Q0029.
+      quellen:
+      - id: Q0029
+        fundstelle: S. 122 (PDF 129), OCR
+        aussage: „LANGENHARMSTRASSE. Genannt nach Härmen Hoyer, in dessen einst hier an der Ecke zur Neustadt
+          gelegenem stattlichen Hause dem Herzog Friedrich I. 1523 die Königskrone angetragen wurde. …
+          Das Haus wurde 1852 durch Brand zerstört.“
+      - id: Q0011
+        fundstelle: S. 469 (n502)
+        aussage: „Herman Hoyers Haus“ „am Westende der Grossen Strasse“, „1852 verbrannt“; dort wurde
+          „1523 dem Herzog Friedrich gegen Christian II. die Krone angetragen“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: [503104.0, 6036580.0]
+        adresse_1939: Langenharmstraße/Neustadt
+        strasse: null
+        seite: Ecke
+        herleitung: 'geschätzt: Ecke Langenharmstraße/Neustadt am Westende der Großstraße (heute etwa
+          Neustadt 2–4, nicht im OSM-Auszug)'
+      text: Ecke Langenharmstraße/Neustadt am Westende der Großstraße; Punkt geschätzt (heute etwa Neustadt
+        2–4, nicht im OSM-Auszug).
+      belegstufe: historisch_erfunden
+      begruendung: Q0029 nennt die Ecke der Langenharmstraße zur Neustadt, Haupt das Westende der Großen
+        Straße; beides passt zusammen. Der Punkt ist innerhalb dieser Ecke geschätzt (E-038); Grundstück
+        und Ausdehnung des Freihauses (mit 14 Buden, Hof und Garten) sind unbekannt.
+      quellen:
+      - id: Q0029
+        fundstelle: S. 122 (PDF 129), OCR
+        aussage: „LANGENHARMSTRASSE. Genannt nach Härmen Hoyer, in dessen einst hier an der Ecke zur Neustadt
+          gelegenem stattlichen Hause dem Herzog Friedrich I. 1523 die Königskrone angetragen wurde. …
+          Das Haus wurde 1852 durch Brand zerstört.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche:
+      - quelle: Q0011
+        fundstelle: S. 469 (n502)
+        aussage: Hoyers Haus lag „am Westende der Grossen Strasse“.
+        bewertung: 'Kein echter Widerspruch: Die Ecke Langenharmstraße/Neustadt liegt am Westende der
+          Großen Straße. Laß (Q0006 S. 80) nennt die 14 Buden des Freihauses „auf der Neustadt“. Gewählt:
+          Ecke am Westende.'
+        autor: {typ: ki, name: claude-opus-5-5}
+      historie: []
+      unsicherheit: ±40 m
+    front:
+      wert:
+        strasse: null
+        azimut_grad: 68.6
+      text: Front zur Langenharmstraße (Ecke).
+      belegstufe: historisch_erfunden
+      begruendung: Straßenseite aus der Hausnummer (gerade und ungerade Seite wie heute) und Q0029; Ausrichtung
+        nach dem modellierten Straßenverlauf oder, wo keiner modelliert ist, nach den heutigen Nachbarhäusern
+        (Q0003).
+      quellen:
+      - id: Q0029
+        fundstelle: S. 122 (PDF 129), OCR
+        aussage: „LANGENHARMSTRASSE. Genannt nach Härmen Hoyer, in dessen einst hier an der Ecke zur Neustadt
+          gelegenem stattlichen Hause dem Herzog Friedrich I. 1523 die Königskrone angetragen wurde. …
+          Das Haus wurde 1852 durch Brand zerstört.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    grundriss:
+      wert:
+        polygon:
+        - [503112.4, 6036579.8]
+        - [503110.0, 6036585.9]
+        - [503095.6, 6036580.2]
+        - [503098.0, 6036574.1]
+      text: Rechteckiger Grundriss, Front an der Straße.
+      belegstufe: erfunden
+      begruendung: Breite und Tiefe per Seed innerhalb der Haustyp-Grenzen gezogen; der heutige Grundriss
+        (Q0003) wird nicht übernommen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+      unsicherheit: Lage siehe lage; Breite und Tiefe erfunden
+    haustyp:
+      wert: buergerhaus_giebel
+      text: Haustyp Giebelständiges Bürgerhaus.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Lage an einer Hauptstraße oder am Markt und ein datiertes Bauteil aus
+        Stein sprechen für ein Bürgerhaus; den Giebel beschreibt Q0029 nicht.'
+      quellen:
+      - id: Q0029
+        fundstelle: S. 122 (PDF 129), OCR
+        aussage: „LANGENHARMSTRASSE. Genannt nach Härmen Hoyer, in dessen einst hier an der Ecke zur Neustadt
+          gelegenem stattlichen Hause dem Herzog Friedrich I. 1523 die Königskrone angetragen wurde. …
+          Das Haus wurde 1852 durch Brand zerstört.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    stellung:
+      wert: giebel
+      text: Giebelständig.
+      belegstufe: historisch_erfunden
+      begruendung: Folgt aus dem Haustyp; unbelegt.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    geschosse:
+      wert: 2
+      text: 2 Geschosse.
+      belegstufe: erfunden
+      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+      unsicherheit: ±1 Geschoss
+    traufhoehe_m:
+      wert: 6.4
+      text: Traufhöhe etwa 6.4 m.
+      belegstufe: erfunden
+      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+      unsicherheit: ±2 m
+    dach:
+      wert:
+        form: satteldach
+        neigung_grad: 51
+        firstrichtung_grad: 68.6
+      text: Satteldach, 51° Neigung.
+      belegstufe: erfunden
+      begruendung: Neigung per Seed; Firstrichtung aus der Stellung zur Straße.
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+      unsicherheit: Neigung ±10°
+    dachdeckung:
+      wert: ziegel
+      text: Ziegeldach.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung nach E-037: Nach den Bränden 1540 und 1549 wurden laut Voss binnen vier
+        Jahren „alle Strohdächer entfernt und Ziegeldächer an ihre Stelle gesetzt“ (Q0022, ohne Beleg
+        an der Stelle). Das Reskript von 1754 setzt aber noch weiche Dächer voraus (siehe widersprueche).
+        Für das einzelne Haus und das Stichjahr nicht belegt; bei kleinen Häusern ist Reet oder Stroh
+        möglich.'
+      quellen:
+      - id: Q0022
+        fundstelle: S. 6 (Scan 14)
+        aussage: nach dem Brand 1549 „innerhalb 4 Jahren … alle Strohdächer entfernt und Ziegeldächer
+          an ihre Stelle gesetzt“
+        bezugszeit: 1549-1553
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche:
+      - quelle: Q0008
+        fundstelle: S. 281 (Scan 309), nur OCR
+        aussage: 'Reskript 1754: wer es vermag, soll sein Gebäude „mit Dach Ziegeln“ belegen; neue Wohnungen
+          und Ställe nur mit Ziegeldach. Weiche Dächer gab es also 1754 noch.'
+        bewertung: 'Voss'' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige
+          Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach
+          der Darstellungsvorgabe des Haustyps.'
+        autor: {typ: ki, name: claude-opus-5-5}
+      - quelle: Q0026
+        fundstelle: S. 248 (n249), am Bild
+        aussage: 1839 in den Hauptstraßen „auch reichlich viele sehr unansehnliche und schlechte Häuser,
+          worunter selbst mit Stroh gedeckte“.
+        bewertung: Bezugszeit 1839, also lange nach dem Stichjahr; zeigt aber, dass es weiche Dächer in
+          der Stadt auch nach 1754 noch gab. Stützt den Zweifel an Voss' „alle“. Wert unverändert (Darstellungsvorgabe
+          des Haustyps).
+        autor: {typ: ki, name: claude-opus-5-5}
+      - quelle: Q0028
+        fundstelle: S. 124, am Bild
+        aussage: „1754 und 1758 drangen königliche Reskripte darauf, daß in Husum möglichst alle Wohnhäuser
+          mit Ziegeln gedeckt würden“ (LAS Abt. 10 Nr. 299); „1860 besaßen von den 1 418 Gebäuden und
+          Nebengebäuden der Stadt nur noch 4 ein Strohdach.“
+        bewertung: Bestätigt das Reskript von 1754 aus Q0008 (dort nur OCR) aus einer unabhängigen Aktenstelle
+          und ergänzt ein zweites von 1758. Weiche Dächer gab es in der Stadt also um 1754 noch in nennenswerter
+          Zahl; ihr Anteil 1710 ist unbekannt. Wert unverändert (Darstellungsvorgabe des Haustyps), Zweifel
+          an Voss' „alle“ verstärkt.
+        autor: {typ: ki, name: claude-opus-5-5}
+      - quelle: Q0029
+        fundstelle: S. 102–103 (PDF 109–110), am Bild
+        aussage: „Schwere Brände 1540 und 1549 veränderten das Stadtbild; 1550 wird durch herzogliche
+          Feuerordnung für Husum das Strohdach verboten, stattdessen Lehmdeckung. Backstein-Brandmauer
+          verdrängt den Fachwerkbau.“
+        bewertung: Bestätigt ein Strohdachverbot nach den Bränden, nennt als Ersatz aber „Lehmdeckung“,
+          nicht Ziegel wie Voss. Gemeint ist vielleicht ein mit Lehm verstrichenes Weichdach als Brandschutz;
+          die Feuerordnung selbst ist nicht zitiert und liegt nicht vor. Zusammen mit den Reskripten 1754/1758
+          zeigt das, dass die Ziegeldeckung lange nicht durchgesetzt war. Wert unverändert (Darstellungsvorgabe
+          des Haustyps).
+        autor: {typ: ki, name: claude-opus-5-5}
+      - quelle: Q0030
+        fundstelle: S. 85–87 (PDF 95–97), am Bild
+        aussage: Auf die Fennen des Gasthauses „kamen häufig die Besitzer der Strohdachhäuser hierher,
+          um sich für ihre Dachfirst auf Gasthausgrund die nötigen Soden zu stechen.“ Mandat von Bürgermeister
+          und Rat vom 29. April 1693 gegen die „Abstechung der Soden“ auf der Lämmerfenne, bei 10 Rthlr.
+          Strafe.
+        bewertung: 'Nächster Hinweis auf weiche Dächer beim Stichjahr: Das Mandat von 1693 setzt so viel
+          Sodenstechen voraus, dass der Rat es verbieten musste. Dass die Soden für Strohdachfirste gebraucht
+          wurden, ist Voss'' Erläuterung; das Mandat nennt nur das Sodenstechen. Wert unverändert (Darstellungsvorgabe
+          des Haustyps); der Zweifel an Voss'' „alle Strohdächer entfernt“ (Q0022) wird stärker.'
+        autor: {typ: ki, name: claude-opus-5-5}
+      historie: []
+    material:
+      wert:
+        mauer: backstein
+      text: Massiv gemauert (Backstein).
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung nach E-035: 1767 waren alle Häuser Husums gemauert (Q0012), 1652 schon
+        viele (Q0009), um 1730 war die Stadt „mit schönen steinern Häusern recht wohl bebauet“ (Q0021);
+        1652 und 1730 klammern das Stichjahr ein (E-033), betreffen aber die Stadt allgemein. Der Haustyp
+        ist als Massivbau beschrieben (Material des Typs wahrscheinlich). Für das einzelne Haus und das
+        Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern möglich.'
+      quellen:
+      - id: Q0009
+        fundstelle: S. 139, re. Sp. unten
+        aussage: nach dem Brand von 1547 „viele grosse steinern Häuser von newen wiederumb auffgeführet“
+      - id: Q0011
+        fundstelle: S. 468/469 (n501, n502)
+        aussage: massive Giebel, Stromschichten, Blenden, Sandstein für Zierteile (Bestand 1887)
+      - id: Q0012
+        fundstelle: S. 786 (PDF 307)
+        aussage: „alle Husene opførte af Grundmuur“, etwa 735 Häuser im Jahr 1767
+      - id: Q0015
+        fundstelle: S. 276
+        aussage: zahlreiche steinerne Bürgerhäuser um Markt und Kirche
+      - id: Q0021
+        fundstelle: S. 295, Randnotiz „Gebäude“
+        aussage: 'um 1730: die Stadt sei „mit schönen steinern Häusern recht wohl bebauet“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    eigentuemer:
+      wert: Stadt Husum (seit 1606)
+      text: Seit 1606 gehört das Freihaus mit Weinkellern und 14 Buden der Stadt.
+      belegstufe: wahrscheinlich
+      begruendung: Kauf 1606 belegt (Q0006); ein Weiterverkauf bis 1710 ist nicht überliefert, aber auch
+        nicht ausgeschlossen (Regel 9).
+      quellen:
+      - id: Q0006
+        fundstelle: S. 80 (Scan 82), am Bild
+        aussage: 1606 kauft die Stadt „Harmen Hoiers Frey-Hauß, nebst den dazu gehörigen freien Wein-Kellern
+          und 14 Buden auf der Neustadt mit Hof und Garten“ für 5000 Rthlr.
+        bezugszeit: '1606'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

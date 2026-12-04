@@ -138,6 +138,9 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-126 | F. Posselt: „Das Rathaus in Schleswig-Holstein“, *Schleswig-Holsteinischer Kunstkalender* 1915, S. 11–19 (Abb. Joseph vor Pharao S. 15) | Rathaus (GEB-0004), Zustand vor 1915 | Q0029, S. 119–120 | offen |
 | V-127 | Theodor Riewerts: „Das ehemalige Pfortenhaus des Schlosses zu Husum“, *Kieler Neueste Nachrichten*, 20.8.1931 | Torhaus des Schlosses (GEB-0003), Portalfiguren | Q0029, S. 135 | offen; geringe Priorität |
 | V-128 | Johannes Biernatzki: „Das Husumer Schloß und seine Kunstschätze“, *Jahrbuch für die Kreise Husum und Eiderstedt* 2 (1891), S. 99–110; Peter Hirschfeld: *Schleswig-Holsteinische Schlösser und Herrensitze im 16. und 17. Jahrhundert*, Kiel 1929, S. 64–66 | Schloss (GEB-0002): Bau vor dem Umbau 1752, Ausstattung | Q0029, S. 127 | offen |
+| V-129 | Pastor Schulz: „Das Hoyersche Haus in Husum“, *Jahrbuch des Nordfriesischen Vereins* 1930, S. 81–88 | Hoyersches Haus (GEB-0344): Lage, Gestalt, Besitz bis 1852 | Q0029, S. 122 | offen |
+| V-130 | P. Suhr: *Der Backsteingiebel* (Erscheinungsort und -jahr ungeprüft), S. 21 zu Haus Werner | Giebelformen der Husumer Bürgerhäuser (GEB-0330 u. a.) | Q0029, S. 121 | offen; geringe Priorität |
+| V-131 | Zetzsche (Titel ungeprüft), Tafeln 6 und 26 mit Husumer Haustüren | Türen der Bürgerhäuser, meist 18./19. Jh. | Q0029, S. 121–126 | offen; geringe Priorität (Türen meist nach 1710) |
 
 ## Vorschlag Registereintrag zu V-072 (Momsen, Bevölkerung der Stadt Husum 1769–1860, 1969) (erledigt)
 
@@ -715,7 +718,7 @@ Q0013, weil anderer Blickpunkt und andere Zeichnung. Vorschlag: unverändert abl
 
 ## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
 
-Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-129**.
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-132**.
 
 **Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) ~~PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen~~ entfällt (Entscheidung 2026-12-02, siehe unten); (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
 

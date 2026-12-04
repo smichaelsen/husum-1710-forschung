@@ -3,6 +3,31 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Datierte Bürgerhäuser aus Q0029 (E-038, Freigabe Projektleitung)
+
+Autor: claude-opus-5-5. Auf Rückfrage §13 angelegt.
+
+- **20 neue Häuser GEB-0325 bis GEB-0344:** Großstraße 9 (1582), 10, 15, 16, 17 (1685?),
+  18 (Haus Werner, 1624), 30 (1635); Markt 1 und 3, 17 (1625), 19 (Beischläge 1605), 30 (1606);
+  Neustadt 56 (1675); Norderstraße 21 (Beischläge 1616); Osterende 46 (1701); Süderstraße 46
+  (1693), 49 (Kaminsturz 1585); Wasserreihe 21 (1594); Westerende 18 (1692); Hoyersches Haus
+  (1523–1852). Existenz bei fest sitzenden Jahreszahlen `gesichert` (Klammer, E-033, 10 Häuser),
+  sonst `wahrscheinlich`; Lage `historisch_erfunden` über die heutige Hausnummer (Q0003).
+- **11 generierte Reihenhäuser** ausgeschlossen (`existenz_stichjahr: false`, Historie), weil ein
+  datiertes Haus ihren Grundriss übernimmt.
+- Exzerpt Q0029: Bürgerhaus-Tabelle am Bild nachgelesen (Markt 17 statt „13 oder 19“,
+  Großstraße 32 statt 72), Abgleich mit Haupts Nummern von 1887.
+- Neue Entscheidung E-038, Rückfragen §15, Vorschläge V-129 bis V-131.
+
+| Belegstufe | vorher (f761952) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 292 (7 %) | 312 (7 %) | +20 |
+| `wahrscheinlich` | 616 (16 %) | 702 (17 %) | +86 |
+| `historisch_erfunden` | 1266 (32 %) | 1341 (32 %) | +75 |
+| `erfunden` | 1722 (44 %) | 1815 (44 %) | +93 |
+| **gesamt** | 3896 | 4170 | +274 |
+| gewichtet | 0.29 | 0.29 | +0.01 |
+
 ## 2026-12-04 – Q0030 Voß, Chronik des Gasthauses zum Ritter St. Jürgen (1902)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-034 mit Freigabe der Projektleitung; Digitalisat

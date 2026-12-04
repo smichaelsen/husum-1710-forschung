@@ -541,7 +541,7 @@ Eingetragen von claude-opus-5-5.
 
 Eingetragen von claude-opus-5-5.
 
-- [ ] **Datierte Bürgerhäuser als eigene Features?** Q0029 nennt Häuser mit Mauerankern oder
+- [x] **Datierte Bürgerhäuser als eigene Features?** Q0029 nennt Häuser mit Mauerankern oder
       Inschriften vor 1710 (Liste im Exzerpt Q0029): Großstraße 9 (1582), 18 (um 1570, Wetterfahne
       1624), 30 (1635), 17 (1685?); Markt 1/3 (Beischläge 1605), Markt 30 (1606), ein Haus am Markt
       mit 1625; Neustadt 56 (1675); Norderstraße 21 (Beischläge 1616); Osterende 46 (1701);
@@ -549,7 +549,8 @@ Eingetragen von claude-opus-5-5.
       abgewalmt). Sie sind die einzigen Häuser, deren Bestand 1710 am Bau belegt ist. Vorschlag: als
       `buergerhaus_giebel` mit Haustyp `gesichert` anlegen. Dafür fehlt die Zuordnung der Hausnummern
       von 1939 zu Koordinaten (Kataster oder Stadtplan um 1939). Liegt so ein Plan vor, oder sollen die
-      Häuser zunächst ohne Geometrie angelegt werden?
+      Häuser zunächst ohne Geometrie angelegt werden? **Entschieden 2026-12-04: ja**, auch wenn die Lage zunächst
+      nur `historisch_erfunden` ist. Angelegt als GEB-0325 bis GEB-0344 (E-038).
 - [x] **Grenzsteine 1609** (HA unter Krone, „IAH 1609“, bei Feldbergstraße 2 und an der Schleswiger
       Chaussee): als Features (GEL) anlegen? Sie markieren vermutlich die Grenze des Schlossbezirks oder
       des Stadtfelds. **Entschieden 2026-12-04: ja**, angelegt als GEL-0012 und GEL-0013.
@@ -583,4 +584,22 @@ Eingetragen von claude-opus-5-5.
       Reet- oder Strohdächer zu geben. Haustyp-Vorgabe ändern (Entscheidung, E-037 betroffen)?
 - [ ] **Ziegeleien, Hopfenhof, Schützenhof** (Voß S. 58–60, Lage relativ zu Kirchhof und Mönckeweg) als
       Gelände-Features anlegen? Ob sie 1710 noch bestanden, sagt Voß nicht.
+
+## 15. Rückfragen zu den datierten Bürgerhäusern (E-038, 2026-12-04)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Konkordanz der Hausnummern:** Die Lage der 20 Häuser hängt an der Annahme, dass die
+      Nummern von 1939 den heutigen entsprechen. Gibt es einen Stadtplan um 1939, ein
+      Brandkataster oder ein Häuserbuch mit alten und neuen Nummern? Damit ließe sich die Lage
+      auf `wahrscheinlich` heben. Haupts Nummern von 1887 weichen schon ab.
+- [ ] **Ersatz der Reihenhäuser:** 11 generierte Reihenhäuser (u. a. GEB-0077, -0080, -0093)
+      sind ausgeschlossen, weil ein datiertes Haus ihre Stelle einnimmt. Einverstanden, oder sollen
+      die datierten Häuser lieber zwischen die Reihenhäuser geschoben werden?
+- [ ] **Belegstufe bei versetzbaren Bauteilen:** Häuser, die nur über Beischläge oder einen
+      Kaminsturz datiert sind (Markt 19, Norderstraße 21, Süderstraße 49), stehen auf
+      `wahrscheinlich`. Einverstanden?
+- [ ] **Giebelformen im Modell:** Die Häuser tragen ein Attribut `giebel` (Staffelgiebel,
+      Krüppelwalm, abgewalmt). Der Low-Fi-Build zeigt nur glatte Satteldächer. Sollen Staffelgiebel
+      und Walme im Teilebaukasten ergänzt werden (Phase 3)?
 

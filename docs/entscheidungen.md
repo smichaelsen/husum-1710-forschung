@@ -758,3 +758,47 @@ für die Deckung Quellen gibt.
 **Begründung:** Belegstufen gelten je Attribut. Ein besser belegter Teil soll nicht von
 einem zufällig gestreuten Teil im selben Attribut nach unten gezogen werden.
 
+## E-038 – Datierte Bürgerhäuser als eigene Features, Lage über heutige Hausnummern
+
+Datum: 2026-12-04. Autor: claude-opus-5-5. Status: **entschieden** durch die Projektleitung
+(2026-12-04, im Chat: „Datierte Bürgerhäuser: Sehr wertvoll, bitte als features aufnehmen. auch
+wenn wir deren genaue Lage vermutlich erstmal nur „historisch erfinden“ können.“). Die
+Umsetzung im Einzelnen (Ersatz der Reihenhäuser, Belegstufen) ist ein Vorschlag von
+claude-opus-5-5 und liegt der Projektleitung zur Prüfung vor.
+
+**Problem:** Q0029 (1939) nennt Bürgerhäuser mit Jahreszahlen vor 1710 nach der
+Hausnummerierung von 1939. Eine Konkordanz der Nummern von 1939 zu Grundstücken um 1710 liegt
+nicht vor. An den Hauptstraßen stehen im Modell schon generierte Reihenhäuser (E-026).
+
+**Entscheidung:**
+- 20 Häuser als eigene Features GEB-0325 bis GEB-0344, Haustyp `buergerhaus_giebel`.
+  Aufgenommen ist jedes Haus mit einer Jahreszahl vor 1710 am Bau (Maueranker, Wappen,
+  Wetterfahne, Beischlag, Kaminsturz) oder einer Stildatierung vor 1700 in Q0029, dazu das
+  Hoyersche Haus (1523 bis 1852). Nicht aufgenommen: undatierte Häuser (Großstraße 13,
+  Markt 6, Markt 8), Häuser mit Jahreszahlen nach 1710 (Hohlegasse 4: 1712).
+- **Lage `historisch_erfunden`:** Die Hausnummer von 1939 wird der heutigen gleichgesetzt; der
+  Punkt ist der Schwerpunkt des heutigen Gebäudes mit dieser Adresse im OSM-Auszug (Q0003) oder
+  zwischen Nachbarnummern interpoliert. Bestätigt ist die Gleichsetzung nur für Haus Werner
+  (Großstraße 18 in Q0029 und OSM). Haupts Nummern von 1887 weichen ab (Werner 1887 Nr. 30).
+- **Ersatz von Reihenhäusern:** Liegt an der Stelle ein generiertes Reihenhaus nach Mejer, übernimmt
+  das datierte Haus dessen Grundriss und Front; das Reihenhaus bekommt
+  `existenz_stichjahr: false` (Regel 7, alter Wert in der Historie). Betroffen: 11 Häuser.
+  An Straßen ohne Reihen (Neustadt, Osterende, Wasserreihe, Westerende, Markt) wird ein
+  Rechteck nach Seed gesetzt, ausgerichtet an der modellierten Straße oder an den heutigen
+  Nachbarhäusern.
+- **Belegstufen:** `existenz_stichjahr` ist `gesichert`, wenn eine Jahreszahl fest am Bau sitzt
+  (Maueranker, Wappen über dem Portal, Wetterfahne) und der Bau 1939 noch stand oder erst
+  nach 1710 abgebrochen wurde (Klammer, E-033). Bei versetzbaren Teilen (Beischläge,
+  Kaminstürze, Portale) und bei Stildatierungen gilt `wahrscheinlich`. Giebel, Stellung und
+  Haustyp sind `wahrscheinlich` (beschrieben ist der Zustand 1939 oder vor dem Abbruch),
+  Maße bleiben `erfunden`.
+- Neue Attribute: `bauzeit` (Jahr und Angabe), `datierte_bauteile`, `giebel` (Form und
+  Beschreibung; der Low-Fi-Build zeigt sie noch nicht), `lage.wert.adresse_1939`.
+
+**Begründung:** Die Maueranker sind die einzigen Befunde am Bau, die den Bestand einzelner
+Häuser im Stichjahr belegen. Ihre Lage ist unsicher, ihre Existenz nicht. Ein generiertes
+Reihenhaus an derselben Stelle wäre eine Doppelung.
+
+**Folgen:** Eine Konkordanz (Brandkataster, Stadtplan um 1939, Haupts Nummern von 1887) würde
+die Lage von `historisch_erfunden` auf `wahrscheinlich` heben (`docs/offene_fragen.md` §15).
+
