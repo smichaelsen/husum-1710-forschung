@@ -252,6 +252,27 @@ feature:
           aufgelöst, siehe den Eintrag zu Q0011.
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-11-17
+      - quelle: Q0029
+        fundstelle: S. 116 (PDF 123), am Bild
+        aussage: „König Friedrich I. [stellte] dem Stift 1528 das von den Franziskanern verlassene Kloster
+          … zur Verfügung“; das Stift „mußte das Kloster räumen, als Herzog Adolf I. die Gebäude 1571
+          abreißen ließ“; „Die Stiftung erhielt ein neues Haus, und zwar an der Stelle, die sie im Mittelalter
+          innegehabt hatte, in der Norderstraße. 1563 bis 1565 wurde hier die „Gasthauskirche“, 1566—71
+          das „Gasthaus zum Ritter St. Jürgen“ selbst errichtet.“ Schrifttum u. a. Voß, Chronik des Gasthauses
+          (1902)
+        wert:
+          gasthauskirche: 1563–1565
+          gasthaus: 1566–1571
+          stift_im_kloster: 1528–1571
+        bewertung: 'Q0029 folgt wohl Voß (1902, V-034), der aus den Akten des Gasthauses arbeitete, und
+          gibt eine geschlossene Folge: 1528 Umzug ins Kloster, 1563–71 Neubau in der Norderstraße, 1571
+          Abbruch des Klosters. Das deckt Haupts und Thurahs 1571 (siehe oben) und erklärt Kraffts 1531
+          vielleicht als Verwechslung mit dem Umzug von 1528. Q0005, Q0006 und Q0008 sind aber älter und
+          nennen 1531 übereinstimmend. Nicht aufgelöst; der Wert bleibt 1531, bis Voß (V-034, Digitalisat
+          vorhanden) gelesen ist. Für das Stichjahr ändert sich nichts: In beiden Fällen steht das Gasthaus
+          1710.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     kapelle:
       wert:
@@ -457,6 +478,11 @@ feature:
           gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
           werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
           Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
+      - id: Q0029
+        fundstelle: S. 116 (PDF 123), am Bild
+        aussage: Uhrzifferblatt im Giebelgeschoss rechts, Glocke oben im rechten Giebel (Renaissance-Front
+          vor 1878)
+        bezugszeit: 1666-1878
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -505,6 +531,9 @@ feature:
         fundstelle: S. 106 (Scan 108)
         aussage: '1637: Für Begräbnisse „aufm Kloster-Kirchhof“ erhält das Gasthaus Gebühren, „wogegen
           der Vorsteher … die Mauren das Glocken-Hauß etc. im Stande hält“ (am Bild geprüft)'
+      - id: Q0029
+        fundstelle: S. 116 (PDF 123), am Bild
+        aussage: „1658 wird auf dem Gasthauskirchhofe ein neues Glockenhaus gebaut.“
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -566,32 +595,90 @@ feature:
     fassade_details:
       wert:
         art: Renaissance-Doppelschauseite
-        giebel: zwei gleich große Staffelgiebel nebeneinander mit Lisenen und turmartigen Aufsätzen mit
-          Haube
+        putz: weiß verputzt
+        giebel: 'zwei Treppengiebel nebeneinander: rechts der höhere Giebel des langgestreckten Haupttrakts,
+          links der des kürzeren Nebentrakts'
+        giebel_neu_aufgefuehrt: 1665–1666
         geschosse_front: 2
-        portal: in der Mitte
+        erdgeschoss: Rustikagliederung, durch Pilaster in sechs Achsen geteilt; auf der Seite des Haupttrakts
+          ein vermauerter Eingang mit geradem Sturz zwischen zwei Fenstern, anschließend ein rundbogiges
+          Durchfahrtstor, eine Achse ohne Öffnung, in der letzten ein niedrigerer Eingang mit Holzladen
+        obergeschoss: konsolenartige Vorsprünge über den Pilastern, rechteckige Wappentafel über der Durchfahrt,
+          rechts drei, links zwei Fenster
+        giebelgeschoss: schlichte Pilaster, rechts das Zifferblatt einer Uhr
+        glocke: oben im rechten, höheren Giebel
         seitenfluegel: lang, mit Schornsteinen
         ersetzt: 1878
-      text: 'Haupt: Das Gasthaus „hat eine schöne Ren.-Doppelschauseite gehabt (Fig. 681), welche 1878
-        durch eine gotische ersetzt ist.“ Fig. 681 (nach Trap, vor 1878) zeigt zwei gleich große Staffelgiebel
-        nebeneinander mit Lisenen, Fenstern oder Blenden und turmartigen Aufsätzen mit Haube (auf einem
-        eine Wetterfahne), dazwischen eine Dachkehle; eine zweigeschossige Front mit regelmäßigen Fensterreihen
-        und einem Portal in der Mitte; rechts einen langen Seitenflügel mit Schornsteinen. Staffel- und
-        Achsenzahlen sind nicht sicher zählbar. Ein Baujahr der Schauseite nennt Haupt nicht.'
+      text: Die Renaissance-Schauseite (bis 1878) war weiß verputzt und fasste die Giebel des langen Haupttrakts
+        (rechts, höher) und des kürzeren Nebentrakts (links) zusammen; beide Giebel waren Treppengiebel.
+        Im Erdgeschoss Rustika und sechs Pilasterachsen mit einem rundbogigen Durchfahrtstor, darüber
+        eine Wappentafel; im Giebelgeschoss rechts ein Uhrzifferblatt, oben im rechten Giebel eine Glocke.
+        Der Giebel wurde 1665–66 abgebrochen und „ganz neu wieder aufgeführt“ (Q0029 nach Voß S. 115),
+        1839 repariert, 1878 durch die neugotische Front ersetzt.
       belegstufe: wahrscheinlich
-      begruendung: Zustand vor 1878 nach Q0011 (am Bild gelesen). Haupt nennt die Front „Ren.“; eine Renaissance-Front
-        ist mit einem Bau von 1531 oder 1571 vereinbar und bestand dann im Stichjahr. Das ist eine stilistische
-        Herleitung, kein Beleg; daher höchstens wahrscheinlich (Regel 9).
+      begruendung: Q0029 S. 116 (am Bild geprüft) beschreibt die Front nach Grelstorffs Album ausführlich;
+        das geht über Haupts kleine Fig. 681 (Q0011) hinaus, deren Ablesung „zwei gleich große Giebel“
+        und „Portal in der Mitte“ nun als Widerspruch steht. Die Giebel sind 1665–66 neu aufgeführt, also
+        vor dem Stichjahr; die Front bestand bis 1878. Höchstens wahrscheinlich, weil die Reparatur 1839
+        Einzelheiten verändert haben kann und keine Ansicht das Stichjahr zeigt (Regel 9).
       quellen:
-      - id: Q0011
+      - &id003
+        id: Q0011
         fundstelle: S. 460 (n491), Text und Fig. 681 „* Alte Schauseite des Gasthauses (Trap).“
         aussage: 'Das Gasthaus „hat eine schöne Ren.-Doppelschauseite gehabt (Fig. 681), welche 1878 durch
           eine gotische ersetzt ist.“ Fig. 681: zwei gleich große Staffelgiebel nebeneinander mit Lisenen
           und turmartigen Aufsätzen mit Haube (auf einem eine Wetterfahne), dazwischen eine Dachkehle;
           zweigeschossige Front mit regelmäßigen Fensterreihen, Portal in der Mitte unten, rechts ein
           langer Seitenflügel mit Schornsteinen'
+      - id: Q0029
+        fundstelle: S. 116 (PDF 123), am Bild
+        aussage: „1665—66 wird der Giebel des „Gasthauses“ abgebrochen (beide Giebel?) und ganz neu wieder
+          aufgeführt (Voß, S. 115).“ „Die Renaissance-Fassade war weiß verputzt, hatte im Erdgeschoß Rustikagliederung,
+          durch Pilaster in sechs Achsen geteilt“; „rundbogiges Durchfahrtstor“; „über der Durchfahrt
+          rechteckige Wappentafel, rechts drei, links zwei Fenster“; „Das folgende Stockwerk, schon in
+          die beiden Treppengiebel übergehend, war durch schlichte Pilaster gegliedert, die rechts das
+          Zifferblatt einer Uhr einschlossen. Im rechten, höheren Giebel war oben eine Glocke aufgehängt.“
+        bezugszeit: 1666-1878
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
-      widersprueche: []
-      historie: []
+      erfasst_am: 2026-12-04
+      widersprueche:
+      - quelle: Q0011
+        fundstelle: S. 460 (n491), Fig. 681
+        aussage: 'Abbildung der alten Schauseite (nach Trap): zwei Staffelgiebel nebeneinander, die die
+          KI als gleich groß gelesen hat; Portal in der Mitte unten'
+        wert:
+          giebel: zwei gleich große Staffelgiebel nebeneinander mit Lisenen und turmartigen Aufsätzen
+            mit Haube
+          portal: in der Mitte
+        bewertung: Die kleine Abbildung lässt die Giebelhöhen und die Lage der Öffnungen nicht sicher
+          erkennen. Q0029 beschreibt nach Grelstorffs Album ausdrücklich einen höheren rechten Giebel
+          und ein Durchfahrtstor; gewählt ist Q0029.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+      historie:
+      - wert:
+          art: Renaissance-Doppelschauseite
+          giebel: zwei gleich große Staffelgiebel nebeneinander mit Lisenen und turmartigen Aufsätzen
+            mit Haube
+          geschosse_front: 2
+          portal: in der Mitte
+          seitenfluegel: lang, mit Schornsteinen
+          ersetzt: 1878
+        text: 'Haupt: Das Gasthaus „hat eine schöne Ren.-Doppelschauseite gehabt (Fig. 681), welche 1878
+          durch eine gotische ersetzt ist.“ Fig. 681 (nach Trap, vor 1878) zeigt zwei gleich große Staffelgiebel
+          nebeneinander mit Lisenen, Fenstern oder Blenden und turmartigen Aufsätzen mit Haube (auf einem
+          eine Wetterfahne), dazwischen eine Dachkehle; eine zweigeschossige Front mit regelmäßigen Fensterreihen
+          und einem Portal in der Mitte; rechts einen langen Seitenflügel mit Schornsteinen. Staffel-
+          und Achsenzahlen sind nicht sicher zählbar. Ein Baujahr der Schauseite nennt Haupt nicht.'
+        belegstufe: wahrscheinlich
+        begruendung: Zustand vor 1878 nach Q0011 (am Bild gelesen). Haupt nennt die Front „Ren.“; eine
+          Renaissance-Front ist mit einem Bau von 1531 oder 1571 vereinbar und bestand dann im Stichjahr.
+          Das ist eine stilistische Herleitung, kein Beleg; daher höchstens wahrscheinlich (Regel 9).
+        quellen:
+        - *id003
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet

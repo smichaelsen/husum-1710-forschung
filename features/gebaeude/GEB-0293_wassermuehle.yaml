@@ -176,6 +176,9 @@ feature:
         fundstelle: S. 23 (Scan 25)
         aussage: '1413: „die Wasser-Mühle zu Husum“ soll von Dithmarschern abgebrannt worden sein (nur
           OCR)'
+      - id: Q0029
+        fundstelle: S. 127 (PDF 134), am Bild
+        aussage: „1587 Bau durch Herzog Friedrich II. (Heimreich). 1615 wesentliche Reparaturen.“
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -255,3 +258,70 @@ feature:
         ersetzt_am: 2026-11-17
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
+    dachdeckung:
+      wert: reet
+      text: 'Reetdach: Die Mühle war bis zum Umbau 1867 „retgedeckt“ (Q0029).'
+      belegstufe: wahrscheinlich
+      begruendung: Q0029 S. 127 (am Bild geprüft) belegt das Reetdach bis 1867, ohne Anfangsjahr. Der
+        Bau stammt von 1587 (1615 repariert); Kontinuität bis 1867 ist wahrscheinlich, aber nicht belegt
+        (Regel 9). Q0029 nennt seine Grundlage nicht, vermutlich Schulz/Clausen 1927 (V-117).
+      quellen:
+      - id: Q0029
+        fundstelle: S. 127 (PDF 134), am Bild
+        aussage: „Ehemals Königliche Mühle, zu der im 18. Jahrhundert vier, im 19. drei Windmühlen gehörten.“
+          „1587 Bau durch Herzog Friedrich II. (Heimreich). 1615 wesentliche Reparaturen. Das Mauerwerk
+          der unteren Geschosse des heutigen langgestreckten Mühlenhauses alt. Die Mühle hatte zwei oberschlächtige
+          Wasserräder. Diese wurden vor 1850 durch Turbinen ersetzt, die bis 1866 bestanden. 1867 Umbau
+          zur Dampfmühle, Erhöhung der bis dahin retgedeckten Mühle um ein Stockwerk.“
+        bezugszeit: 1587-1867
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    wasserraeder:
+      wert:
+        anzahl: 2
+        art: oberschlächtig
+      text: Zwei oberschlächtige Wasserräder, vor 1850 durch Turbinen ersetzt (Q0029).
+      belegstufe: wahrscheinlich
+      begruendung: Q0029 S. 127 (am Bild geprüft) beschreibt den Zustand vor dem Einbau der Turbinen (vor
+        1850) ohne Anfangsjahr. Für 1710 nicht eigens belegt; daher wahrscheinlich (Regel 9).
+      quellen:
+      - id: Q0029
+        fundstelle: S. 127 (PDF 134), am Bild
+        aussage: „Ehemals Königliche Mühle, zu der im 18. Jahrhundert vier, im 19. drei Windmühlen gehörten.“
+          „1587 Bau durch Herzog Friedrich II. (Heimreich). 1615 wesentliche Reparaturen. Das Mauerwerk
+          der unteren Geschosse des heutigen langgestreckten Mühlenhauses alt. Die Mühle hatte zwei oberschlächtige
+          Wasserräder. Diese wurden vor 1850 durch Turbinen ersetzt, die bis 1866 bestanden. 1867 Umbau
+          zur Dampfmühle, Erhöhung der bis dahin retgedeckten Mühle um ein Stockwerk.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    zugehoerige_windmuehlen:
+      wert:
+        anzahl_18_jh: 4
+        anzahl_19_jh: 3
+        features: null
+      text: Zur (später königlichen) Wassermühle gehörten im 18. Jahrhundert vier Windmühlen, im 19. drei
+        (Q0029). Ob es die vier Windmühlen GEB-0294 bis GEB-0297 sind, sagt die Quelle nicht.
+      belegstufe: wahrscheinlich
+      begruendung: Q0029 S. 127 (am Bild geprüft) nennt nur das Jahrhundert. Dass die Zahl schon 1710
+        galt, ist nicht belegt; die Zuordnung zu den vier Windmühlen des Modells ist eine Vermutung (features
+        null). Daher wahrscheinlich.
+      quellen:
+      - id: Q0029
+        fundstelle: S. 127 (PDF 134), am Bild
+        aussage: „Ehemals Königliche Mühle, zu der im 18. Jahrhundert vier, im 19. drei Windmühlen gehörten.“
+          „1587 Bau durch Herzog Friedrich II. (Heimreich). 1615 wesentliche Reparaturen. Das Mauerwerk
+          der unteren Geschosse des heutigen langgestreckten Mühlenhauses alt. Die Mühle hatte zwei oberschlächtige
+          Wasserräder. Diese wurden vor 1850 durch Turbinen ersetzt, die bis 1866 bestanden. 1867 Umbau
+          zur Dampfmühle, Erhöhung der bis dahin retgedeckten Mühle um ein Stockwerk.“
+        bezugszeit: 1700-1799
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

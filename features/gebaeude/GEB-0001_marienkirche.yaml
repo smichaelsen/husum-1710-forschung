@@ -385,6 +385,19 @@ feature:
           beruht; Haupts Urteil ist ein Einwand ohne erkennbare Grundlage.'
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-11-17
+      - quelle: Q0029
+        fundstelle: S. 105 (PDF 112), nur OCR; Abb. 15 (PDF 111) am Bild
+        aussage: „Langhaus als Pseudobasilika mit Schleppdach, Fenster in den Seitenschiffen. Chor vierjochig,
+          mit Fenstern im Obergaden und mit Seitenschiffen, polygonaler Schluß.“ Deutung des Holzschnitts
+          aus Holmers Feuerpredigt 1669 (Holzstock im Husumer Museum)
+        wert: Langhaus als Pseudobasilika mit Schleppdach; Chor basilikal, vierjochig, polygonaler Schluss
+        bewertung: 'Q0029 deutet den Holzschnitt von 1669 als Pseudobasilika, also ein überhöhtes Mittelschiff
+          ohne Obergadenfenster unter einem bis über die Seitenschiffe gezogenen Dach. Das deckt sich
+          mit Haupts „Basilika ohne Oberlicht“ (Q0011) und sieht von außen so aus wie die Halle aus Q0004:
+          ein großes Dach, keine Obergadenfenster am Langhaus. Das Innere zeigt keine Ansicht. Nicht aufgelöst;
+          der Wert bleibt, weil sich am Außenbau nichts ändert. Den basilikalen Chor bestätigt Q0029.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie:
       - wert: gotische Hallenkirche
         text: Gotische Kirche, vermutlich als Hallenkirche angelegt.
@@ -532,6 +545,11 @@ feature:
         aussage: „die im Jahre 1604 erfolgte Erneuerung des Kirchthurmes, der eine Höhe von 335 Fuß bekam,
           erforderte viel Schmiedearbeit“ (nach den Amtsrechnungen; Höhe vermutlich nach Laß)
         bezugszeit: '1604'
+      - id: Q0029
+        fundstelle: S. 104 (PDF 111), nur OCR
+        aussage: '„Die Spitze des 92,90 m hohen Turmes 1602 vom Sturm zerstört, neue Turmspitze 1604 von
+          Jürgen Bahrenburg aus Stade, durch Blitz 1669 zerstört, neue Turmbedachung erst 1731.“ Stützt:
+          keine Spitze im Stichjahr. Nicht unabhängig von Haupt (Q0011 S. 455), Meterwert wie dort'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-17
@@ -868,6 +886,12 @@ feature:
         aussage: 'Südansicht nach Trap: Westturm mit hohem, spitzem, schlankem Helm (Zustand mit Spitze,
           also vor 1669), Langhaus unter einem hohen Satteldach, Chor mit Obergaden, niedrigerem Seitenschiff
           mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
+      - id: Q0029
+        fundstelle: S. 105 (PDF 112), nur OCR; Abb. 15 (PDF 111, Holzschnitt 1669) am Bild
+        aussage: 'Nach Holmers Holzschnitt von 1669: „An der Grenze von Langhaus und Chor Dachreiter in
+          Form einer barocken Laterne.“ Die Abbildung zeigt eine Laterne mit Zwiebelhaube auf dem First
+          am Chorbogen'
+        bezugszeit: '1669'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
@@ -1185,6 +1209,10 @@ feature:
         fundstelle: S. 37 (Scan 39)
         aussage: 1500 ließ Herzog Friedrich „die Spitze des Thurms richten, und mit kupfern Dach bedecken“
           (nur OCR)
+      - id: Q0029
+        fundstelle: S. 104 (PDF 111), nur OCR
+        aussage: „neue Turmbedachung erst 1731“; ein Verdeck nach 1669 erwähnt Q0029 nicht (wie Q0008,
+          nach Haupt)
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

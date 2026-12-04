@@ -70,6 +70,10 @@ person:
       - id: Q0007
         fundstelle: S. 17 (Scan 25)
         aussage: '1708: „Osewaldische Gestülte“ aus 4 Stellen (nur OCR).'
+      - id: Q0029
+        fundstelle: S. 120 (PDF 127), am Bild
+        aussage: Wappenscheibe „Fridrich Oswalt Burgemeister (1705)“; Glasfenster mit sechs Wappenscheiben,
+          bei Q0029 unter Rathaus geführt (GEB-0004 wappenfenster)
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

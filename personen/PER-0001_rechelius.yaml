@@ -90,6 +90,10 @@ person:
       - id: Q0006
         fundstelle: S. 10 (Scan 12)
         aussage: 'Liste der Hauptpastoren: „Simon Rechelius, Husum.“ 1685 † 1713.'
+      - id: Q0029
+        fundstelle: S. 118 (PDF 125), nur OCR
+        aussage: 'Bildnis im Gasthaus St. Jürgen: „Simon Rechelius Husumensis ministravit ecclesiae patriae
+          annis 52 … natus Ano 1628 obiit, Ano 1713, pictus anno 1689“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

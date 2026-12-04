@@ -804,3 +804,25 @@ quellen:
     exzerpt: quellen/exzerpte/Q0028.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
+  - id: Q0029
+    typ: sekundaerliteratur
+    titel: "Heinrich Brauer, Wolfgang Scheffler, Hans Weber: Die Kunstdenkmäler des Kreises Husum (Die Kunstdenkmäler der Provinz Schleswig-Holstein, [Bd. 1]), hg. von Ernst Sauermann, Berlin: Deutscher Kunstverlag 1939; Stadt Husum S. 100–136"
+    kurztitel: "Kunstdenkmäler Kreis Husum (1939)"
+    urheber: "Heinrich Brauer, Wolfgang Scheffler, Hans Weber"
+    datierung: "1939"
+    bezugszeit: "1431-1939"
+    standort: "Digitalisat UB Heidelberg, https://doi.org/10.11588/diglit.66536 (PDF mit OCR, abgerufen von der Projektleitung 2026-12-04); im Textteil PDF-Seite = Druckseite + 7, im Schrifttum und Bildteil + 9. Druck: Stadtbibliothek Husum MAGAZIN SH 486 K"
+    zuverlaessigkeit: hoch
+    anmerkung: >
+      Amtliches Inventar der Bau- und Kunstdenkmäler mit Baugeschichte, Beschreibung und
+      Fotos; für Husum: ehemalige Marienkirche, Gasthaus St. Jürgen, Rathaus, Bürgerhäuser
+      Straße für Straße (mit Mauerankerdaten und Beischlägen), Grenzsteine 1609,
+      Wassermühle Osterhusum, Schloss mit Torhaus und Kavalierhaus. Für die Zeit um 1710
+      wertvoll, wo Bauten mit Datum vor 1710 beschrieben sind; Zustand 1939 und die
+      Geschichtsangaben sind Sekundärwissen (meist nach Laß, Haupt, Voß). OCR mit
+      Zahlenfehlern (3 als 9, 5 als ß): Zahlen nur am Bild verwenden. Urheberrechtlich
+      vermutlich noch geschützt; keine Datei abgelegt (DOI dauerhaft, 279 MB).
+      Registriert auf Vorschlag V-018, Freigabe Projektleitung 2026-12-04.
+    exzerpt: quellen/exzerpte/Q0029.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04

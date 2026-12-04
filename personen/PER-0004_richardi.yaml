@@ -62,6 +62,10 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Pet. Richardi“ 1687 † 1706.'
+      - id: Q0029
+        fundstelle: S. 119 (PDF 126), am Bild
+        aussage: 'Bildnis 1706 von J. C. Aeyerschettel: „H. Petrus Richardi natus 1658 den. 1706 Ministerii
+          28 Jahr.“ (nur Jahre)'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

@@ -27,7 +27,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-015 | Größerer OSM-Auszug für ganz Husum (Schloss, Mühlenteich, Osterhusum, Nordhusum) | weitere Passpunkte für Q0001, Lagebasis außerhalb des Marktbereichs | Georeferenzierung 2026-11-15 | registriert als Q0003 (2026-11-15) |
 | V-016 | Stich „Den gamle Kirke i Husum (nedrevet 1807.)“, 19. Jh., Urheber und Publikation unbekannt; ausgestellt im Theodor-Storm-Haus Husum. Foto: [Wikimedia Commons, File:Husum_alte_Marienkirche.jpg](https://commons.wikimedia.org/wiki/File:Husum_alte_Marienkirche.jpg) (Klaaschwotzer, 2013, CC0) | Südansicht der alten Marienkirche: Westturm mit Helm und Laterne, Hallenlanghaus, basilikaler Chor, Dachreiter, Fenster, Portale, Strebepfeiler. Bezugszeit „vor 1807“, genauer unbekannt | Recherche 2026-11-15 | registriert als Q0004 (2026-11-15) |
 | V-017 | Johann Laß: *Sammlung husumscher Nachrichten*, Fortsetzung, Flensburg: Holwein 1752 (BSB: „1752 = Bd. 2“; ob „Zweyte Fortsetzung“, am Titelblatt zu prüfen). Digitalisat: [MDZ bsb10363162](https://www.digitale-sammlungen.de/de/view/bsb10363162) (BSB 4 Hols. 37-1089/1752), Lizenz NoC-NC, Volltext (OCR). S. 14–16 bestätigt (Scan 24–26) | Turmhöhen 1602–1731 (S. 15, am Scan geprüft: 324 → 1602 −84 → 1604 +95 = 335 → 1669 −95 = 240 → 1731 +12 = 252 Fuß, Kupferdeckung); Geistliche und Gottesdienstordnung S. 15–16 | Wikipedia, Artikel Marienkirche (Husum); Digitalisat gefunden 2026-11-15 | registriert als Q0008 (2026-11-15) |
-| V-018 | Heinrich Brauer (Red.), Wolfgang Scheffler, Hans Weber: *Die Kunstdenkmäler des Kreises Husum* (Die Kunstdenkmäler des Landes Schleswig-Holstein, Bd. 1), Berlin: Deutscher Kunstverlag 1939, 294 S., 370 Fotos; S. 103–115 laut Wikipedia (ungeprüft). Stadtbibliothek Husum MAGAZIN SH 486 K. Online nur das Inhaltsverzeichnis: [DDB](https://www.deutsche-digitale-bibliothek.de/item/EZJRA6QKFEGG7XIN6CYHCT6UVVAXQWK4) | Baubeschreibung der alten Kirche, vermutlich mit Rekonstruktion bzw. Grundriss; Schloss, Bürgerhäuser | Wikipedia; Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste der Projektleitung) |
+| V-018 | Heinrich Brauer (Red.), Wolfgang Scheffler, Hans Weber: *Die Kunstdenkmäler des Kreises Husum* (Die Kunstdenkmäler des Landes Schleswig-Holstein, Bd. 1), Berlin: Deutscher Kunstverlag 1939, 294 S., 370 Fotos; S. 103–115 laut Wikipedia (ungeprüft). Stadtbibliothek Husum MAGAZIN SH 486 K. **Volldigitalisat UB Heidelberg**, DOI [10.11588/diglit.66536](https://doi.org/10.11588/diglit.66536) (PDF mit OCR, 462 S.; Hinweis der Projektleitung 2026-12-04). Stadt Husum S. 100–136 (PDF-Seite = Druckseite + 7), Bilder ab S. 295 | Baubeschreibung der alten Kirche, vermutlich mit Rekonstruktion bzw. Grundriss; Schloss, Bürgerhäuser | Wikipedia; Katalog Stadtbibliothek Husum 2026-11-15 | **registriert als Q0029** (2026-12-04); von der Ausleihliste genommen |
 | V-019 | Uwe Iben: „Die alte St.-Marien-Kirche in Husum“, in: *Häuser und Plätze in Husum*, S. 1–8 | Baufälligkeit, Abbruch, Fundament, Georadarmessung 2006 (Lage und Achse der alten Kirche) | Wikipedia | offen |
 | V-020 | Horst Appuhn: *Sankt Marien in Husum*, Husum: Jebens 1953, 32 S. Stadtbibliothek Husum SH 487 Hus | Baugeschichte | Wikipedia; Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
 | V-021 | Georg Dehio: *Handbuch der deutschen Kunstdenkmäler. Hamburg, Schleswig-Holstein*, München 1994, S. 335–352; Dietrich Ellger in Reclams Kunstführer Bd. 5, 1971, S. 332. Stadtbibliothek Husum hat nur die Ausgabe München: Dt. Kunstverlag 2009 (ISBN 978-3-422-03120-3), KU 190 H; Seitenzahlen dort abweichend | Kurzbeschreibung, Einordnung | Wikipedia; Katalog Stadtbibliothek Husum 2026-11-15 | offen (Ausgabe 2009 auf Merkliste) |
@@ -133,6 +133,11 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-121 | „Nachrichten von der Stadt Husum“, in: *Schleswig-Holsteinische Provinzialberichte* 12:1 (1798), S. 282–301 | Ursprüngliche Quelle der Meisterzahlen 1797 (STA-0100 bis STA-0109, bisher nur über Voss, Q0022); Quartiersordnung, Brunnenmeister, Deputierte | Momsen 1969 (Q0028), Subagenten-Auswertung 2026-12-03 (S. 146, 289) | offen; Digitalisat der Provinzialberichte suchen (gemeinfrei) |
 | V-122 | G. Carstens: „Das Gut Arlewatt im 18. Jahrhundert“, *Jahrbuch des Nordfriesischen Instituts* 6 (1959/60), S. 152–158 | Arlewattsche Häuser in der Fischerstraße (Amtsgrund innerhalb der Stadt, Gut 1772 parzelliert); ob schon 1710 | Momsen 1969 (Q0028), Subagenten-Auswertung 2026-12-03 (S. 37, 44, 258) | offen |
 | V-123 | **Städtische Akten im Kreisarchiv Nordfriesland** (Signaturen „StA Husum“ nach Momsen, Stand 1960er, am Findbuch zu prüfen): Kämmereirechnungen mit Beilagen Nr. 649–941 und 1957–2092 (Neubürger ab 1763 in Nr. 838–941; ältere Nummern vielleicht vor 1763, ergänzt V-057); Brandkataster 1769 Nr. 1538; Brandkataster und Meßprotokolle Nr. 1479 a/b, 1537–1591 b; Haussteuer-Meßprotokoll 1803 Nr. 1479 b (Maße und Taxwert aller Gebäude); Kopiebücher des Magistrats Nr. 1595–1604 (u. a. Nr. 1596 S. 125 Zustand 1770, S. 347–350 Zünfte 1771; Nr. 1597 S. 580 Krammärkte); Zähllisten Nr. 1279–1283; Quartier- und Hausnummernkonkordanz (Momsen S. 37–39) | Brandkataster 1769 und Meßprotokoll 1803 geben Hausgrößen je Hausnummer: über die Quartiernummern (Momsen S. 37–39, 316) auf Parzellen übertragbar; für 1710 höchstens `wahrscheinlich` | Momsen 1969 (Q0028), Subagenten-Auswertung 2026-12-03 | offen; für den Kreisarchiv-Besuch, nach V-075/V-076 |
+| V-124 | Julius Grelstorff: Album mit Fassadenansichten und Aquarelle Husumer Bauten (19. Jh.), Husumer Museum (heute Museumsverbund Nordfriesland, ungeprüft); Gemälde des Gasthaus-Inneren, sign. „Jul. Grelstorff 1878“, im Gasthaus | Abgegangene Bauten vor ihrem Abbruch: Renaissance-Front des Gasthauses (GEB-0006, vor 1878), Gelehrtenschule (GEB-0005, vor 1873), Großstraße 9 und 13, Markt 8 | Kunstdenkmäler Kreis Husum (Q0029), S. 116, 119, 120, 123, 124 | offen; beim Museum anfragen |
+| V-125 | Hans Jacob Witt (Drechsler): Aufriss der Marienkirche und Schnitte durch den Turm, 1773; zwei Entwürfe zur Kirchturmspitze, 1760; Propsteiarchiv Husum | Gestalt der alten Kirche nach 1731, Turmabschluss und Turmmaße (GEB-0001) | Q0029, S. 104 | offen; Verbleib des Propsteiarchivs prüfen (Kirchenkreis Nordfriesland oder Landeskirchliches Archiv Kiel) |
+| V-126 | F. Posselt: „Das Rathaus in Schleswig-Holstein“, *Schleswig-Holsteinischer Kunstkalender* 1915, S. 11–19 (Abb. Joseph vor Pharao S. 15) | Rathaus (GEB-0004), Zustand vor 1915 | Q0029, S. 119–120 | offen |
+| V-127 | Theodor Riewerts: „Das ehemalige Pfortenhaus des Schlosses zu Husum“, *Kieler Neueste Nachrichten*, 20.8.1931 | Torhaus des Schlosses (GEB-0003), Portalfiguren | Q0029, S. 135 | offen; geringe Priorität |
+| V-128 | Johannes Biernatzki: „Das Husumer Schloß und seine Kunstschätze“, *Jahrbuch für die Kreise Husum und Eiderstedt* 2 (1891), S. 99–110; Peter Hirschfeld: *Schleswig-Holsteinische Schlösser und Herrensitze im 16. und 17. Jahrhundert*, Kiel 1929, S. 64–66 | Schloss (GEB-0002): Bau vor dem Umbau 1752, Ausstattung | Q0029, S. 127 | offen |
 
 ## Vorschlag Registereintrag zu V-072 (Momsen, Bevölkerung der Stadt Husum 1769–1860, 1969) (erledigt)
 
@@ -710,7 +715,7 @@ Q0013, weil anderer Blickpunkt und andere Zeichnung. Vorschlag: unverändert abl
 
 ## Stand und nächste Schritte der Recherche (Übergabe 2026-11-16)
 
-Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-124**.
+Für die nächste Session zur Literatur- und Quellenrecherche. Nächste freie Nummer: **V-129**.
 
 **Stand 2026-11-16 (claude-fable-5-2):** Schritte 1 und 2 sind erledigt (Exzerpte Q0005 bis Q0008 erweitert; Lücken stehen jeweils im Exzerpt). Schritt 3 ist erledigt: Danckwerth liegt bei der ULB Halle (V-002). Schritt 6 teilweise: V-045 bis V-054. Neu zu tun: (a) Q0009 (Danckwerth), Q0010 (Thurah), Q0011 (Haupt) sind registriert, Dateien liegen ab: Exzerpte anlegen und einarbeiten; (b) ~~PDF-Auszüge der neu zitierten Scans von Q0005 bis Q0008 nachladen~~ entfällt (Entscheidung 2026-12-02, siehe unten); (c) im Orca-Browser suchen, was Bot-Schutz hat: Fotothek/SLUB, DDB, KB Kopenhagen (Pontoppidan Bd. 7, Karten), AKVZ (Volkszählung 1769/1803), husumer-stadtgeschichte.de.
 
@@ -784,6 +789,12 @@ Archivspuren V-109 bis V-113, vor allem das **Steuersetzungsregister der General
 Husum-Literatur zu durchsuchen (dänische Lokal- und Personalgeschichte). Momsen ist von der Ausleihliste
 der Projektleitung genommen (2026-12-03).
 
+**Stand 2026-12-04, Kunstdenkmäler (claude-opus-5-5):** Die Projektleitung hat die *Kunstdenkmäler des
+Kreises Husum* (1939, V-018) als PDF geliefert und von der Ausleihliste genommen; registriert als Q0029.
+Daraus neue Hinweise V-124 bis V-128, vor allem Grelstorffs Album und Aquarelle im Museum (V-124) und
+Witts Aufriss der Kirche 1773 im Propsteiarchiv (V-125). Voß 1902 (V-034) ist jetzt vordringlich, weil
+Q0029 nach ihm die Bauzeit des Gasthauses anders angibt.
+
 ### Nächste Schritte, nach Nutzen geordnet
 
 1. **Krafft (Q0005) für das Stichjahr auswerten.** Bisher sind nur Gliederung und
@@ -811,7 +822,7 @@ der Projektleitung genommen (2026-12-03).
    Quellenrecherche“ (Liste Nr. 830 im Konto der Projektleitung,
    https://sb-husum.lmscloud.net/cgi-bin/koha/opac-shelves.pl?op=view&shelfnumber=830),
    23 Titel, siehe V-018, V-020, V-021, V-025 bis V-040. Wichtigste: Kunstdenkmäler 1939
-   (V-018, nur Inhaltsverzeichnis online), Geschichte Husums 2003 (V-025), Beiträge Heft 16
+   (V-018, seit 2026-12-04 als Q0029 registriert), Geschichte Husums 2003 (V-025), Beiträge Heft 16
    (Torhaus, Kupferstecher von Q0001) und Heft 17 (V-028), Schloss vor Husum 1990 (V-029).
    Giese 1998 und Iben 2013 sind seit 15.10.2024 ausgeliehen (vermutlich verschollen).
    Für gelieferte Scans/Fotos: Registereintrag vorschlagen, nach Freigabe Exzerpt.

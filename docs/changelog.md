@@ -3,6 +3,47 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Q0029 Die Kunstdenkmäler des Kreises Husum (1939)
+
+Autor: claude-opus-5-5. PDF von der Projektleitung geliefert (UB Heidelberg, DOI
+10.11588/diglit.66536), registriert auf Vorschlag V-018 mit Freigabe; keine Datei abgelegt.
+Abschnitt Stadt Husum (S. 100–136) ganz gelesen, alle eingearbeiteten Stellen außer S. 104/105,
+114, 118 und 129 am Bild.
+
+- **Exzerpt** `quellen/exzerpte/Q0029.md`, mit Liste der datierten Bürgerhäuser bis 1710.
+- **GEB-0003 Torhaus:** Maueranker „A 612“ am Ostgiebel → `bauzeit` und `existenz_stichjahr`
+  `wahrscheinlich` → `gesichert` (Klammer 1612/1887/1939, E-033); `lage` `historisch_erfunden` →
+  `wahrscheinlich` (Südseite des westlichen Vorplatzes); `bautyp` ergänzt (vier Giebel, runde
+  Durchfahrt, Südportal).
+- **GEB-0006 Gasthaus:** `fassade_details` neu nach Grelstorffs Album (Treppengiebel, rechter höher,
+  Durchfahrtstor, Uhr, Glocke; Giebel 1665–66 neu), Haupts Abbildung als Widerspruch; `bauzeit`
+  Widerspruch 1563–71 (nach Voß) gegen 1531.
+- **GEB-0005 Lateinschule:** `lage` genauer (Garten Norderstraße 2, Schmalseite zur Süderstraße),
+  neu `bautyp` (Backstein, Treppengiebel).
+- **GEB-0293 Wassermühle:** neu `dachdeckung` (Reet), `wasserraeder` (zwei oberschlächtige),
+  `zugehoerige_windmuehlen` (vier im 18. Jh.).
+- **GEB-0004 Rathaus:** neu `wappenfenster` (Scheiben 1704/1705); Widersprüche zu `dachform`
+  (Dachreiter) und `ausstattung` (Stifter „Lavt“).
+- **GEB-0001 Kirche:** Holzschnitt 1669 bei `dachreiter`; Pseudobasilika als Widerspruch bei
+  `bautyp`; `turm`, `turm_abschluss` ergänzt. **GEB-0002 Schloss:** `tuerme` ergänzt, Widerspruch
+  bei `geschosse` (Flügel ursprünglich dreigeschossig).
+- **286 Häuser** `dachdeckung`: Widerspruch Feuerordnung 1550 („Lehmdeckung“); `tools/feature_io.py`
+  entsprechend. Der Momsen-Eintrag ist dabei nur neu umbrochen.
+- **Personen:** PER-0007 Carstens Todesdatum 14.2.1740 (Bildnisinschrift); Belege aus Bildnissen
+  und Epitaph bei PER-0001, -0003, -0004; Wappenscheiben 1705 bei PER-0021, -0023, -0025, -0030,
+  -0033.
+- **Neue Hinweise** V-124 bis V-128 (Grelstorff, Witt 1773, Posselt, Riewerts, Biernatzki/Hirschfeld).
+- Rückfragen in `docs/offene_fragen.md` §13 (u. a. datierte Bürgerhäuser als Features).
+
+| Belegstufe | vorher (7b42375) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 284 (7 %) | 286 (7 %) | +2 |
+| `wahrscheinlich` | 603 (16 %) | 607 (16 %) | +4 |
+| `historisch_erfunden` | 1260 (33 %) | 1259 (33 %) | -1 |
+| `erfunden` | 1720 (44 %) | 1720 (44 %) | +0 |
+| **gesamt** | 3867 | 3872 | +5 |
+| gewichtet | 0.28 | 0.28 | +0.00 |
+
 ## 2026-12-04 – Q0028 Momsen, Die Bevölkerung der Stadt Husum von 1769 bis 1860 (1969)
 
 Autor: claude-opus-5-5. Digitalisat gefunden von der Projektleitung (slaegtsbibliotek.dk),

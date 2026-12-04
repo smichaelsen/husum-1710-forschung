@@ -59,42 +59,64 @@ feature:
     lage:
       wert:
         referenzpunkt: null
-        beschreibung: am Markt, im 4. Stadtquartier (Süderstraße, Krämerstraße, einige Häuser am Markt)
-      text: Pontoppidan zählt 1781 „begge Skolerne“ (die Lateinschule und die Freischule) zum 4. Quartier,
+        beschreibung: im Garten des Grundstücks Norderstraße 2 (Hausnummer 1939), mit der Schmalseite
+          an der Süderstraße, neben der Marienkirche; 4. Stadtquartier
+      text: 'Pontoppidan zählt 1781 „begge Skolerne“ (die Lateinschule und die Freischule) zum 4. Quartier,
         zu dem auch „nogle Huse ved Torvet“ gehören. Das Schulgebäude ist nach ihm dasselbe, das um 1531
         errichtet wurde; also stand die Schule im Stichjahr an derselben Stelle. In der Ansicht (Tafel
         bei S. 772) bezeichnet er mit „4. Latinsk Skole“ ein Haus zwischen Schloss und Kirche; die Tafel
         ist aber nach Mejer 1651 gezeichnet, die Zuordnung stammt von Pontoppidan. Ein genauer Standort
-        ist nicht belegt.
+        ist nicht belegt. Q0029 nennt den Standort genauer: im Garten des Grundstücks Norderstraße 2,
+        mit der Schmalseite an der Süderstraße; das Gebäude stand bis zum Abbruch 1873, „neben der Marienkirche“.'
       belegstufe: wahrscheinlich
       begruendung: Q0012 S. 774 (Quartierliste, am Bild geprüft) belegt die Lage 1781 im 4. Quartier;
         S. 782 (am Bild geprüft) nennt das Gebäude von 1531, was zusammen mit Q0006 S. 95 (um 1531, am
         Bild geprüft) Kontinuität des Gebäudes vom 16. Jahrhundert bis 1781 ergibt. Dass „begge Skolerne“
         die Lateinschule einschließt, ist eine Deutung (Pontoppidan beschreibt S. 782 Lateinschule und
         Freischule). Der Punkt innerhalb des Quartiers ist unbekannt (referenzpunkt null). Daher wahrscheinlich,
-        nicht gesichert.
+        nicht gesichert. Q0029 (S. 124 und S. 102, am Bild geprüft) nennt das Grundstück Norderstraße
+        2 nach der Hausnummerierung von 1939; das Gebäude von um 1530 stand dort bis 1873. Zusammen mit
+        Q0012 (Gebäude von 1531 noch 1781) ist der Standort für das Stichjahr wahrscheinlich. Ein Referenzpunkt
+        fehlt, bis das Grundstück Norderstraße 2 im Kataster verortet ist.
       quellen:
-      - id: Q0012
+      - &id001
+        id: Q0012
         fundstelle: S. 774 (PDF 295)
         aussage: 'Sechs Quartiere (Stand 1781): 1. „den store Gade med Raadhuset“; 2. „Nørregade“; 3.
           „Østerende med Klosteret“; 4. „Syndergade, Kræmmergade (tilforn Vandgade) østen fra Skibsbroen
           til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
           Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
           „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
-      - id: Q0012
+      - &id002
+        id: Q0012
         fundstelle: S. 782 (PDF 303)
         aussage: „Den latinske Skoles Bygning blev opført ved Aaret 1531“ (am Bild geprüft)
-      - id: Q0012
+      - &id003
+        id: Q0012
         fundstelle: Tafel „HUSUM“, Ansicht bei S. 772 (PDF 293), Ziffer 4 bei px x 1962, y 1062 (300 dpi)
         aussage: '„4. Latinsk Skole“: Giebelhaus zwischen Schloss (3) und Kirche (1); Bildvorlage nach
           Mejer 1651'
-      - id: Q0006
+      - &id004
+        id: Q0006
         fundstelle: S. 95 (Scan 97)
         aussage: „Circa 1531 wurde das hiesige Schul-Gebäude aufgeführet“ (am Bild geprüft)
+      - &id005
+        id: Q0029
+        fundstelle: S. 124 (PDF 131), am Bild
+        aussage: 'Norderstraße Haus Nr. 2: „Im Garten dieses Grundstückes, mit der Schmalseite an die
+          Süderstraße grenzend, lag die alte Gelehrtenschule, ein nicht großer Backsteinbau mit Treppengiebel
+          (vgl. Aquarell von Grelstorff). Erbaut um 1530, abgerissen 1873 (Neubau des Gymnasiums in der
+          Süderstraße 1867).“'
+        bezugszeit: 1530-1873
+      - id: Q0029
+        fundstelle: S. 102 (PDF 109), am Bild
+        aussage: „das Schulgebäude neben der Marienkirche wurde 1531 bezogen.“
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: 2026-12-04
       widersprueche: []
+      unsicherheit: Lage auf das Grundstück Norderstraße 2 (Zählung 1939) genau; Grundstücksgrenzen 1710
+        und Koordinate offen.
       historie:
       - wert: null
         text: Lage unbekannt.
@@ -107,7 +129,32 @@ feature:
         ersetzt_am: 2026-12-03
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
-      unsicherheit: Lage nur auf das 4. Quartier genau; Standort am Markt oder an der Süderstraße offen.
+      - wert:
+          referenzpunkt: null
+          beschreibung: am Markt, im 4. Stadtquartier (Süderstraße, Krämerstraße, einige Häuser am Markt)
+        text: Pontoppidan zählt 1781 „begge Skolerne“ (die Lateinschule und die Freischule) zum 4. Quartier,
+          zu dem auch „nogle Huse ved Torvet“ gehören. Das Schulgebäude ist nach ihm dasselbe, das um
+          1531 errichtet wurde; also stand die Schule im Stichjahr an derselben Stelle. In der Ansicht
+          (Tafel bei S. 772) bezeichnet er mit „4. Latinsk Skole“ ein Haus zwischen Schloss und Kirche;
+          die Tafel ist aber nach Mejer 1651 gezeichnet, die Zuordnung stammt von Pontoppidan. Ein genauer
+          Standort ist nicht belegt.
+        belegstufe: wahrscheinlich
+        begruendung: Q0012 S. 774 (Quartierliste, am Bild geprüft) belegt die Lage 1781 im 4. Quartier;
+          S. 782 (am Bild geprüft) nennt das Gebäude von 1531, was zusammen mit Q0006 S. 95 (um 1531,
+          am Bild geprüft) Kontinuität des Gebäudes vom 16. Jahrhundert bis 1781 ergibt. Dass „begge Skolerne“
+          die Lateinschule einschließt, ist eine Deutung (Pontoppidan beschreibt S. 782 Lateinschule und
+          Freischule). Der Punkt innerhalb des Quartiers ist unbekannt (referenzpunkt null). Daher wahrscheinlich,
+          nicht gesichert.
+        quellen:
+        - *id001
+        - *id002
+        - *id003
+        - *id004
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-03
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet
     bauzeit:
       wert:
         baujahr_circa: 1531
@@ -126,6 +173,7 @@ feature:
       - id: Q0006
         fundstelle: S. 95 (Scan 97)
         aussage: „Circa 1531 wurde das hiesige Schul-Gebäude aufgeführet“ (am Bild geprüft)
+      - *id005
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -214,5 +262,24 @@ feature:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
+      widersprueche: []
+      historie: []
+    bautyp:
+      wert:
+        material: Backstein
+        giebel: Treppengiebel
+        groesse: nicht groß
+        stellung: Schmalseite zur Süderstraße
+      text: Ein nicht großer Backsteinbau mit Treppengiebel, mit der Schmalseite an der Süderstraße (Q0029,
+        nach Grelstorffs Aquarell, vor dem Abbruch 1873).
+      belegstufe: wahrscheinlich
+      begruendung: Q0029 S. 124 (am Bild geprüft) beschreibt den Bau vor dem Abbruch 1873. Dass es das
+        Gebäude von um 1530 ist, sagen Q0029 und Q0012 (1781). Umbauten zwischen 1530 und 1873 sind nicht
+        ausgeschlossen; daher wahrscheinlich (Regel 9). Grelstorffs Aquarell selbst liegt nicht vor.
+      quellen:
+      - *id005
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
       widersprueche: []
       historie: []

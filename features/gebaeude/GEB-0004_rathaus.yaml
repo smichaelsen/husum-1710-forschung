@@ -725,7 +725,20 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0029
+        fundstelle: S. 120 (PDF 127), am Bild
+        aussage: 'Inschrift des Jüngsten Gerichts: „… consul dns Dethlev Lavt schlesvicensis hanc cvriam
+          exornare … voluit obiit 31. ivn. MDCXXVIII. (= 1628)“; Maler „offenbar“ Nicolaus Umbhöfer, der
+          1623 dem Rathaus ein Bild „Gericht“ versprach (nach Haupt)'
+        wert:
+          stifter: Dethlev Lavt
+          maler_zuschreibung: Nicolaus Umbhöfer
+        bewertung: Q0029 liest den Stifternamen „Lavt“ (Laut), der Wert führt „Detlef Luth“. Welche Lesung
+          stimmt, ist am Bild oder vor Ort zu prüfen. Die Zuschreibung an Umbhöfer ist bei Q0029 nur eine
+          Vermutung; maler bleibt null.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie:
       - wert:
           bild_juengstes_gericht:
@@ -831,7 +844,20 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0029
+        fundstelle: S. 119–120 (PDF 126–127), am Bild
+        aussage: „Zweigeschossiger Bau mit vier Fensterachsen, Giebel und Dachreiter“; „Der reizvolle
+          Dachreiter ist alt, Laterne mit barocker Haube und Wetterfahne.“ (Zustand 1939, nach gotisierendem
+          Umbau 1858 und Wiederherstellung 1892)
+        wert:
+          dachreiter: Laterne mit barocker Haube und Wetterfahne
+        bewertung: Die Ansichten von 1650 und 1768, die Hielmcrone (Q0016) beschreibt, nennen keinen Dachreiter,
+          nur Wetterfahnen an den Dachenden. Q0029 sagt nicht, wie alt der Dachreiter ist; eine barocke
+          Haube passt ins 17. oder 18. Jahrhundert, also vor oder nach dem Stichjahr. Nicht aufgelöst;
+          im Modell kein Dachreiter, bis Mejers Ansicht (Q0001/Q0009) am Rathaus geprüft ist.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     geschosse:
       wert:
@@ -980,3 +1006,38 @@ feature:
             annehmen können.“'
         autor: *id003
         erfasst_am: 2026-12-03
+    wappenfenster:
+      wert:
+        scheiben: 6
+        namen:
+        - Peter Ipsen Burgemeister 1705
+        - Fridrich Oswalt Burgemeister (1705)
+        - Jochim Jovers Rahtsherr, 1705
+        - Lucia Bockelmann 1704
+        - Hans Jensen Rahtsverwandter 1679 und Thomas Zimmermann Rahtsverwandter
+        - Andreas Petersen Rahtsherr Goldschmid 1705
+        ueber_den_scheiben: Husumer Stadtwappen im Oval, Akanthusranken mit Putten
+        technik: Schwarzlotmalerei mit etwas Gelb, Rot und Grün
+        ort_im_stichjahr: null
+        verbleib_1939: Museum
+      text: Ein gemaltes Glasfenster mit sechs Wappenscheiben von Bürgermeistern und Ratsherren, die meisten
+        1705 datiert, darüber das Husumer Stadtwappen. Q0029 führt es beim Rathaus; 1939 ist es im Museum.
+        Dass es 1710 im Rathaus saß und in welchem Fenster, sagt die Quelle nicht.
+      belegstufe: wahrscheinlich
+      begruendung: Q0029 S. 120 (am Bild geprüft). Die Scheiben sind 1704/1705 datiert, also vor dem Stichjahr;
+        Namen und Ämter stimmen mit den Ratslisten überein (PER-0030, PER-0023, PER-0025, PER-0033, PER-0021).
+        Dass das Fenster ins Rathaus gehörte, folgt nur aus der Einordnung bei Q0029; die Scheibe von
+        1679 zeigt, dass es zusammengesetzt sein kann. Daher wahrscheinlich, Ort null.
+      quellen:
+      - id: Q0029
+        fundstelle: S. 120 (PDF 127), am Bild
+        aussage: '„Gemaltes Glasfenster, jetzt im Museum. 6 Wappenscheiben, darüber das Husumer Stadtwappen
+          in Oval“; Namen: „Peter Ipsen Burgemeister 1705“, „Fridrich Oswalt Burgemeister (1705)“, „Jochim
+          Jovers Rahtsherr, 1705 (diese Scheibe fehlt)“, „Lucia Bockelmann 1704“, „Hans Jensen Rahtsverwandter
+          1679 und Thomas Zimmermann Rahtsverwandter“, „Andreas Petersen Rahtsherr Goldschmid 1705“'
+        bezugszeit: 1679-1705
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

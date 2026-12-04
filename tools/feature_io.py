@@ -98,7 +98,7 @@ def dachdeckung_attr(deckung: str) -> dict:
         "bewertung": "Voss' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige "
                      "Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach "
                      "der Darstellungsvorgabe des Haustyps.",
-        "autor": dict(KI)}, PETERSEN_STROH, MOMSEN_RESKRIPTE]
+        "autor": dict(KI)}, PETERSEN_STROH, MOMSEN_RESKRIPTE, KDSH_FEUERORDNUNG]
     return a
 
 
@@ -120,6 +120,18 @@ MOMSEN_RESKRIPTE = {
                  "ergänzt ein zweites von 1758. Weiche Dächer gab es in der Stadt also um 1754 noch in nennenswerter "
                  "Zahl; ihr Anteil 1710 ist unbekannt. Wert unverändert (Darstellungsvorgabe des Haustyps), Zweifel "
                  "an Voss' „alle“ verstärkt.",
+    "autor": dict(KI)}
+
+KDSH_FEUERORDNUNG = {
+    "quelle": "Q0029", "fundstelle": "S. 102–103 (PDF 109–110), am Bild",
+    "aussage": "„Schwere Brände 1540 und 1549 veränderten das Stadtbild; 1550 wird durch herzogliche Feuerordnung für "
+               "Husum das Strohdach verboten, stattdessen Lehmdeckung. Backstein-Brandmauer verdrängt den "
+               "Fachwerkbau.“",
+    "bewertung": "Bestätigt ein Strohdachverbot nach den Bränden, nennt als Ersatz aber „Lehmdeckung“, nicht Ziegel "
+                 "wie Voss. Gemeint ist vielleicht ein mit Lehm verstrichenes Weichdach als Brandschutz; die "
+                 "Feuerordnung selbst ist nicht zitiert und liegt nicht vor. Zusammen mit den Reskripten 1754/1758 "
+                 "zeigt das, dass die Ziegeldeckung lange nicht durchgesetzt war. Wert unverändert "
+                 "(Darstellungsvorgabe des Haustyps).",
     "autor": dict(KI)}
 
 

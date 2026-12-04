@@ -1083,7 +1083,19 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-17
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0029
+        fundstelle: S. 129 (PDF 136), nur OCR
+        aussage: „Die beiden den Mittelbau flankierenden Flügelbauten waren ursprünglich dreigeschossig
+          (heute zweigeschossig wie der Mittelbau) und hatten Renaissancegiebel mit S-förmiger Hausteineinfassung.“
+        wert:
+          flankierende_fluegelbauten: 3
+        bewertung: Q0029 nennt keinen Beleg; „ursprünglich“ meint den Bau von 1577–82 bis zum Umbau 1752.
+          Der Wert folgt Thurahs Aufrissen von 1746 (Q0010). Welche Bauteile Q0029 mit den „Flügelbauten“
+          meint und ob Thurahs Giebelgeschoss als drittes Geschoss zählt, ist am Aufriss zu prüfen. Nicht
+          aufgelöst; der Wert bleibt, weil Thurah den Zustand nahe am Stichjahr zeigt.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     hoehe:
       wert:
@@ -1206,6 +1218,11 @@ feature:
       - id: Q0014
         fundstelle: Husum-Ansicht, Schloss um x 2300–2750, y 1990–2330 px
         aussage: Schloss mit Mittelturm (Haube mit Laterne und Fahne) und Treppengiebeln (Zustand um 1582–1599)
+      - id: Q0029
+        fundstelle: S. 129 (PDF 136), nur OCR
+        aussage: 'Mittlerer Treppenturm: „Der Turm zeigte bis 1752 eine hohe Laterne.“ „Zwei weitere Treppentürme
+          in den Winkeln zwischen Mittelteil und Flügelbauten, achteckig, mit glockenförmigen welschen
+          Hauben sind 1752 ganz beseitigt.“'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03

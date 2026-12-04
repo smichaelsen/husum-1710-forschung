@@ -52,21 +52,44 @@ person:
     lebensdaten:
       wert:
         geboren: '1678-10-30'
-        gestorben: null
-      text: Geboren in Husum am 30. Okt. 1678; Sterbejahr nicht genannt (1723 im Amt).
+        gestorben: '1740-02-14'
+      text: Geboren in Husum am 30. Okt. 1678; Sterbejahr nicht genannt (1723 im Amt). Gestorben am 14.
+        Februar 1740, begraben auf dem Klosterkirchhof (Inschrift seines Bildnisses, Q0029).
       belegstufe: gesichert
       begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        Todesdatum aus der Bildnisinschrift (Q0029 S. 119, am Bild geprüft), die auch das Geburtsdatum
+        aus Q0005 bestätigt.
       quellen:
-      - id: Q0005
+      - &id001
+        id: Q0005
         fundstelle: S. 317 (Scan 353)
         aussage: Albertus Carstens, Husumer, geboren 30. Okt. 1678; Eltern Carsten Albertsen, Bürger,
           und Ose Carstens; 1696 nach Kiel; „im Jahr 1701. im Herbste in diese Stelle befordert“; 22.
           Nov. 1701 Ehe mit Elisabetha Dorothea Gentzels; 9 Kinder.
-      autor: {typ: ki, name: claude-fable-5-2}
+      - &id002
+        id: Q0029
+        fundstelle: S. 119 (PDF 126), am Bild
+        aussage: 'Bildnis im Gasthaus: „Albertus Carstens ist gebohren in Husum Aõ 1678 den 30 Octob.
+          zum Klosterprediger und Küster hiesiges Orthes erwählet Aõ 1701 den 2 Novembr. und auff dem
+          Klosterkirchhoff beerdiget worden nachdem er gestorben Aõ 1740 den 14 Febr.“'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          geboren: '1678-10-30'
+          gestorben: null
+        text: Geboren in Husum am 30. Okt. 1678; Sterbejahr nicht genannt (1723 im Amt).
+        belegstufe: gesichert
+        begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
+        quellen:
+        - *id001
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet
     beruf:
       wert:
         original: Küster (Aedituus)
@@ -87,6 +110,7 @@ person:
         fundstelle: S. 3–4 (Scan 11–12)
         aussage: Bestallung des Küsters Albert Carstensen vom 2. Nov. 1701 (Vorgänger Peter Matthiae);
           der Küster hat „freye Behausung an der Kirche“ (nur OCR).
+      - *id002
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -182,7 +206,7 @@ person:
         1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
         dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die
         Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
-      quellen: &id001
+      quellen: &id003
       - id: Q0005
         fundstelle: S. 317 (Scan 353)
         aussage: Albertus Carstens, Husumer, geboren 30. Okt. 1678; Eltern Carsten Albertsen, Bürger,
@@ -202,7 +226,7 @@ person:
           1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
           dieses Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die
           Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
-        quellen: *id001
+        quellen: *id003
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
         ersetzt_am: 2026-12-03
