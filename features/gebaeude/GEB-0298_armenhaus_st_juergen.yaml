@@ -27,7 +27,20 @@ feature:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0030
+        fundstelle: S. 61 (PDF 71), am Bild; S. 139 (PDF 149), OCR
+        aussage: Das „lange weisse Hauss“ ist bei Voss das 1566–71 vom Herzog neu gebaute Gasthaus selbst;
+          der Gasthauskirchhof „grenzte im Osten an das „lange Haus“ und dessen Gartengrundstück“.
+        wert:
+          identisch_mit: GEB-0006
+        bewertung: 'Wenn Voss recht hat, beschreiben GEB-0298 und GEB-0006 dasselbe Gebäude: Laß'' „lange
+          weise Armenhaus“ östlich des Kirchhofs (Q0006 S. 64 f.) wäre das Gasthaus, nicht ein zweites
+          Armenhaus. Für eine Doppelung spricht auch, dass Laß den Bau unmittelbar vor dem Schlossbau
+          setzt, wie Voss den Gasthausbau. Nicht zusammengeführt; die Entscheidung liegt bei der Projektleitung
+          (docs/offene_fragen.md §14). Wert unverändert.'
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     lage:
       wert:

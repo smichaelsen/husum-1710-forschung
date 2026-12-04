@@ -83,6 +83,10 @@ person:
         aussage: 'Kirchgeschworener des Jahres 1710 in der Glockengeld-Liste: „Chriſt. Albrecht Woldſen“
           (am Bild geprüft)'
         bezugszeit: '1710'
+      - id: Q0030
+        fundstelle: S. 156–157 (PDF 166–167), am Bild
+        aussage: „175. Christian Albrecht Woldsen führt 1702 die Gasth.-Rechn.“; Liste der Gasthausvorsteher
+          nach Rechnungen und Urkunden
       autor: &id002 {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-03

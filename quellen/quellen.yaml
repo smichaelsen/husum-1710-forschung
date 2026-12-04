@@ -826,3 +826,26 @@ quellen:
     exzerpt: quellen/exzerpte/Q0029.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
+  - id: Q0030
+    typ: sekundaerliteratur
+    titel: "Magnus Voss: Chronik des Gasthauses zum Ritter St. Jürgen zu Husum. Ein Beitrag zur Geschichte der Stadt, Husum: Friedr. Petersen 1902"
+    kurztitel: "Voss, Chronik des Gasthauses (1902)"
+    urheber: "Magnus Voss"
+    datierung: "1902"
+    bezugszeit: "1252-1902"
+    standort: "Digitalisat archive.org (Google-Scan, Exemplar Harvard), https://archive.org/details/bub_gb_344wAAAAYAAJ (PDF und OCR abgerufen 2026-12-04); PDF-Seite = Druckseite + 10 (S. 1 = PDF 11, S. 157 = PDF 167). Druck: Stadtbibliothek Husum SH 119 Hus"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Chronik im Auftrag der Gasthausversammlung (1899), nach Urkunden des Gasthauses (damals
+      im Staatsarchiv Schleswig) und den Gasthausrechnungen ab 1576; zitiert Rechnungen und
+      Mandate oft wörtlich (z. B. 1635, 1637, 1643, 1689, 1693, 1709). Wo Voss Akten zitiert,
+      ist er nah an der Primärquelle; seine Folgerungen (z. B. zur Kanzel) sind eigene Deutung.
+      Wichtig für das Stichjahr: Bau von Gasthauskirche (1563–65) und Gasthaus (1566–71) am
+      alten Platz, Giebel 1665/66, Dachreiter mit Stundenglocke, Insassenzahlen 1676–1694,
+      Reihe der Gasthausvorsteher. Bezugszeit nach Fundstelle; ohne Kontinuität höchstens
+      wahrscheinlich (Regel 9). Kein Rechtevermerk, Todesjahr des Autors ungeprüft; keine Datei
+      abgelegt (Digitalisat dauerhaft). Registriert auf Vorschlag V-034, Freigabe
+      Projektleitung 2026-12-04.
+    exzerpt: quellen/exzerpte/Q0030.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04

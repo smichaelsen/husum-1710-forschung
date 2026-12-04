@@ -88,6 +88,10 @@ person:
         fundstelle: S. 120 (PDF 127), am Bild
         aussage: Wappenscheibe „Andreas Petersen Rahtsherr Goldschmid 1705“; Glasfenster mit sechs Wappenscheiben,
           bei Q0029 unter Rathaus geführt (GEB-0004 wappenfenster)
+      - id: Q0030
+        fundstelle: S. 156–157 (PDF 166–167), am Bild
+        aussage: „172. Andreas Petersen Goldschmidt führt 1699 die Gasth.-Rechn.“ (stützt Goldschmied
+          als Beruf); Liste der Gasthausvorsteher nach Rechnungen und Urkunden
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

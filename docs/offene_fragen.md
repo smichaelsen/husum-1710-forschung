@@ -564,3 +564,23 @@ Eingetragen von claude-opus-5-5.
       Treppengiebel, Treppenturm, Renaissancetür) an der Westseite des Vorplatzes und ein Portal vom
       Anfang des 17. Jh. GEB-0002 führt `cavalierhaus: null`. Erst nach Abgleich mit Thurah (Q0010)
       eintragen?
+
+## 14. Rückfragen aus Q0030 (Voß, Chronik des Gasthauses 1902, 2026-12-04)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **GEB-0298 „lange weisse Hauss“ und GEB-0006 Gasthaus: dasselbe Gebäude?** Voß S. 61 nennt das
+      1566–71 erbaute Gasthaus selbst im Volksmund „das lange weisse Hauss“; S. 139 liegt „das lange
+      Haus“ östlich des Kirchhofs. GEB-0298 (Armenhaus St. Jürgen) wäre dann eine Doppelung. Bisher nur
+      als Widerspruch in GEB-0298 eingetragen. Zusammenführen (GEB-0298 als Dublette stilllegen, ID nicht
+      wiederverwenden) oder beide behalten?
+- [ ] **Bauzeit Gasthaus jetzt 1563–71 (wahrscheinlich).** Der bisherige Wert 1531 (Krafft, Laß) steht in
+      der Historie und als Widerspruch. Einverstanden? Für die Darstellung ändert sich nichts, weil der
+      Bau 1710 in beiden Fällen steht.
+- [ ] **Weiche Dächer:** Das Ratsmandat vom 29. April 1693 gegen das Sodenstechen auf der Lämmerfenne
+      (Voß: für Strohdachfirste) ist der nächste Hinweis auf Strohdächer beim Stichjahr. Zusammen mit den
+      Reskripten 1754/1758 spricht das dafür, Kleinhäusern (`kleinhaus_trauf`, `bude`) in der Darstellung
+      Reet- oder Strohdächer zu geben. Haustyp-Vorgabe ändern (Entscheidung, E-037 betroffen)?
+- [ ] **Ziegeleien, Hopfenhof, Schützenhof** (Voß S. 58–60, Lage relativ zu Kirchhof und Mönckeweg) als
+      Gelände-Features anlegen? Ob sie 1710 noch bestanden, sagt Voß nicht.
+

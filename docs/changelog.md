@@ -3,6 +3,37 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Q0030 Voß, Chronik des Gasthauses zum Ritter St. Jürgen (1902)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-034 mit Freigabe der Projektleitung; Digitalisat
+archive.org (`bub_gb_344wAAAAYAAJ`), keine Datei abgelegt. Kapitel VII, X, XII, XV und XVII gelesen,
+übrige nach Jahreszahlen 1690–1719 durchsucht.
+
+- **Exzerpt** `quellen/exzerpte/Q0030.md`.
+- **GEB-0006 Gasthaus:** `bauzeit` 1531 (`gesichert`) → Kirche 1563–65, Gasthaus 1566–71
+  (`wahrscheinlich`); alter Wert in Historie, Krafft/Laß als Widerspruch. Neu `dachreiter`
+  („Klockthorn“, Rechnung 1637) und `glocken` (Franziskusglocke, Stundenglocke 1575, Hungerglocke 1686).
+  `uhr` belegt seit 1643 im Giebel; `kapelle_raum` mit Kanzel 1635 an der Nordwand und Altar 1641;
+  `insassen` mit Speisezahlen 1676–1694 (29–46), Anzahl 1710 weiter `null`; weitere Belege für
+  Kirchhof, Glockenhaus 1658 und Giebel 1665/66.
+- **GEB-0298:** Widerspruch, „das lange weisse Hauss“ sei das Gasthaus selbst (Rückfrage §14).
+- **GEB-0293 Wassermühle:** Widerspruch zur Bauzeit (1590 neu aufgeführt, Amtsrechnung).
+- **Dachdeckung (286 Häuser, `tools/feature_io.py`):** Widerspruch Ratsmandat 29.04.1693 gegen das
+  Sodenstechen (nach Voß für Strohdachfirste); Wert unverändert.
+- **Personen:** Gasthausvorsteher-Liste als Beleg bei PER-0021, -0030, -0033, -0035, -0036, -0037,
+  -0042, -0050; neu PER-0084 Friedrich Nummensen (Rechnungsführer 1710, anwesend `gesichert`) und
+  PER-0085 Thomas Albertsen (1709); PER-0004 Widerspruch zum Geburtsjahr.
+- Rückfragen in `docs/offene_fragen.md` §14.
+
+| Belegstufe | vorher (2a091a0) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 290 (7 %) | 292 (7 %) | +2 |
+| `wahrscheinlich` | 608 (16 %) | 616 (16 %) | +8 |
+| `historisch_erfunden` | 1264 (33 %) | 1266 (32 %) | +2 |
+| `erfunden` | 1720 (44 %) | 1722 (44 %) | +2 |
+| **gesamt** | 3882 | 3896 | +14 |
+| gewichtet | 0.29 | 0.29 | +0.00 |
+
 ## 2026-12-04 – Grenzsteine von 1609 (Q0029, Freigabe Projektleitung)
 
 Autor: claude-opus-5-5. Auf Rückfrage §13 angelegt.

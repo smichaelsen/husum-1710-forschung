@@ -84,6 +84,10 @@ person:
       - id: Q0007
         fundstelle: S. 60 (Scan 68)
         aussage: '1716: Kämmerer von Langenberg (nur OCR).'
+      - id: Q0030
+        fundstelle: S. 156–157 (PDF 166–167), am Bild
+        aussage: „179. R. v. Langenberg führt 1706 die Gasth.-Rechn.“; Liste der Gasthausvorsteher nach
+          Rechnungen und Urkunden
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

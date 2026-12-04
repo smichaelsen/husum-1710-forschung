@@ -75,6 +75,10 @@ person:
         fundstelle: S. 120 (PDF 127), am Bild
         aussage: Wappenscheibe „Hans Jensen Rahtsverwandter 1679 und Thomas Zimmermann Rahtsverwandter“;
           Glasfenster mit sechs Wappenscheiben, bei Q0029 unter Rathaus geführt (GEB-0004 wappenfenster)
+      - id: Q0030
+        fundstelle: S. 156–157 (PDF 166–167), am Bild
+        aussage: „176. Thomas Zimmermann führt 1703 die Gasth.-Rechn.“; Liste der Gasthausvorsteher nach
+          Rechnungen und Urkunden
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

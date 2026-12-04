@@ -98,7 +98,7 @@ def dachdeckung_attr(deckung: str) -> dict:
         "bewertung": "Voss' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige "
                      "Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach "
                      "der Darstellungsvorgabe des Haustyps.",
-        "autor": dict(KI)}, PETERSEN_STROH, MOMSEN_RESKRIPTE, KDSH_FEUERORDNUNG]
+        "autor": dict(KI)}, PETERSEN_STROH, MOMSEN_RESKRIPTE, KDSH_FEUERORDNUNG, VOSS_SODEN]
     return a
 
 
@@ -132,6 +132,17 @@ KDSH_FEUERORDNUNG = {
                  "Feuerordnung selbst ist nicht zitiert und liegt nicht vor. Zusammen mit den Reskripten 1754/1758 "
                  "zeigt das, dass die Ziegeldeckung lange nicht durchgesetzt war. Wert unverändert "
                  "(Darstellungsvorgabe des Haustyps).",
+    "autor": dict(KI)}
+
+VOSS_SODEN = {
+    "quelle": "Q0030", "fundstelle": "S. 85–87 (PDF 95–97), am Bild",
+    "aussage": "Auf die Fennen des Gasthauses „kamen häufig die Besitzer der Strohdachhäuser hierher, um sich für ihre "
+               "Dachfirst auf Gasthausgrund die nötigen Soden zu stechen.“ Mandat von Bürgermeister und Rat vom 29. "
+               "April 1693 gegen die „Abstechung der Soden“ auf der Lämmerfenne, bei 10 Rthlr. Strafe.",
+    "bewertung": "Nächster Hinweis auf weiche Dächer beim Stichjahr: Das Mandat von 1693 setzt so viel Sodenstechen "
+                 "voraus, dass der Rat es verbieten musste. Dass die Soden für Strohdachfirste gebraucht wurden, ist "
+                 "Voss' Erläuterung; das Mandat nennt nur das Sodenstechen. Wert unverändert (Darstellungsvorgabe des "
+                 "Haustyps); der Zweifel an Voss' „alle Strohdächer entfernt“ (Q0022) wird stärker.",
     "autor": dict(KI)}
 
 

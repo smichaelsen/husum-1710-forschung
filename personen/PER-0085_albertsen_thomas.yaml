@@ -1,0 +1,91 @@
+person:
+  id: PER-0085
+  art: belegt
+  attribute:
+    name:
+      wert: Thomas Albertsen
+      text: 'Schreibung der Quelle: „Thomas Albertsen“.'
+      belegstufe: gesichert
+      begruendung: Name in der Vorsteherliste bei Voss (am Bild geprüft); Voss schreibt nach den Rechnungen.
+      quellen: &id001
+      - id: Q0030
+        fundstelle: S. 156–157 (PDF 166–167), am Bild
+        aussage: „182. Thomas Albertsen führt 1709 die Gasth.-Rechn.“
+        bezugszeit: '1709'
+      - id: Q0030
+        fundstelle: S. 90 (PDF 100), OCR
+        aussage: „der Gasthausvorsteher Thomas Albertzen“ kauft 1709 „von dem überschuldeten Bürger Knudt
+          Schmidt drei grössere Stücke Land“
+        bezugszeit: '1709'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Albertsen, Thomas
+      text: 'Normierte Namensform: Albertsen, Thomas.'
+      belegstufe: wahrscheinlich
+      begruendung: Normierung der KI; keine Zusammenführung mit anderen Personen.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Lebensdaten unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Quelle; Werte null (Regel 6).
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: führt die Gasth.-Rechn.; Gasthausvorsteher
+        berufsgruppe: Gasthausvorsteher
+        von: '1709'
+        bis: '1709'
+      text: Gasthausvorsteher, führt 1709 die Rechnung und kauft für das Gasthaus 23 Demat Land von Knudt
+        Schmidt.
+      belegstufe: wahrscheinlich
+      begruendung: Voss (Q0030) nach den Gasthausrechnungen; die Rechnungen selbst liegen nicht vor. Der
+        eigentliche Beruf ist nicht genannt.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: Bürger der Stadt.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Gasthausvorsteher wurden aus wohlhabenden Bürgern gewählt (Q0030 S. 27,
+        Gasthausordnung Art. 19).'
+      quellen:
+      - id: Q0030
+        fundstelle: S. 27 (PDF 37), OCR
+        aussage: „Der Vorsteher sollen vier sein, wohlhabende, fromme und charakterfeste Leute.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: 1709 in Husum belegt; für 1710 nicht ausdrücklich, aber naheliegend.
+      belegstufe: wahrscheinlich
+      begruendung: Amtsjahr nach Q0030 S. 157 (am Bild).
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

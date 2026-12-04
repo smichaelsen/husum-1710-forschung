@@ -43,7 +43,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-031 | Uwe Iben: *Der Husumer Hafen*, Husum 2004, 239 S., ISBN 978-3-89876-161-1. SH 742 I | Hafen, Kaianlagen, Packhäuser, Schiffbrücke | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
 | V-032 | Margareta Erichsen: *Die Husumer Süderstraße*, Bredstedt: Nordfriisk Instituut 1996, 96 S., ISBN 3-88007-242-6. SH 487 HUS | Häuser und Bewohner einer Hauptstraße, Fassaden | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
 | V-033 | *Hermann-Tast-Schule – Husumer Gelehrtenschule 1527–2002. Festschrift*, Husum 2002, 248 S., ISBN 978-3-89876-055-3. SH 556 HUS | Lateinschule: Gebäude, Lage, Lehrer | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
-| V-034 | Magnus Voss: *Chronik des Gasthauses zum Ritter St. Jürgen. Ein Beitrag zur Geschichte der Stadt*, Husum: Petersen 1902, 185 S. SH 119 Hus. Digitalisat: [archive.org bub_gb_344wAAAAYAAJ](https://archive.org/details/bub_gb_344wAAAAYAAJ) (Harvard, 201 Scans, bestätigt 2026-11-16; kein Rechtevermerk, Gemeinfreiheit hängt vom Todesjahr ab, ungeprüft) | Kloster/Gasthaus St. Jürgen (GEB-0006) | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
+| V-034 | Magnus Voss: *Chronik des Gasthauses zum Ritter St. Jürgen. Ein Beitrag zur Geschichte der Stadt*, Husum: Petersen 1902, 185 S. SH 119 Hus. Digitalisat: [archive.org bub_gb_344wAAAAYAAJ](https://archive.org/details/bub_gb_344wAAAAYAAJ) (Harvard, 201 Scans, bestätigt 2026-11-16; kein Rechtevermerk, Gemeinfreiheit hängt vom Todesjahr ab, ungeprüft) | Kloster/Gasthaus St. Jürgen (GEB-0006) | Katalog Stadtbibliothek Husum 2026-11-15 | registriert als Q0030 (2026-12-04) |
 | V-035 | Oswald Dreyer-Eimbcke: *400 Jahre Johannes Mejer (1606–1674). Der große Kartograph aus Husum*, Oldenburg 2006, 96 S. SH 36 D | Entstehung und Zuverlässigkeit von Q0001 | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
 | V-036 | Ulf von Hielmcrone: *Husum. Bild und Geschichte einer Stadt*, Husum 1974, 138 S., ISBN 3-88042-005-X. MAGAZIN SH 119 HUS | Stadtgeschichte, Ansichten | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
 | V-037 | Ulf von Hielmcrone: *Marienkirche Husum 1833–1983*, Husum 1983, 47 S. SH 487 HUS | vermutlich Rückblick auf die alte Kirche (ungeprüft) | Katalog Stadtbibliothek Husum 2026-11-15 | offen (auf Merkliste) |
@@ -794,6 +794,10 @@ Kreises Husum* (1939, V-018) als PDF geliefert und von der Ausleihliste genommen
 Daraus neue Hinweise V-124 bis V-128, vor allem Grelstorffs Album und Aquarelle im Museum (V-124) und
 Witts Aufriss der Kirche 1773 im Propsteiarchiv (V-125). Voß 1902 (V-034) ist jetzt vordringlich, weil
 Q0029 nach ihm die Bauzeit des Gasthauses anders angibt.
+
+**Stand 2026-12-04, Voß (claude-opus-5-5):** Voß 1902 (V-034) registriert als Q0030 und eingearbeitet
+(Gasthaus GEB-0006, Gasthausvorsteher, Sodenmandat 1693 zur Dachdeckung). Offen daraus: Anlagen
+I–XVIII (Urkundentexte), Riewerts 1965 (V-120) als Fortsetzung.
 
 ### Nächste Schritte, nach Nutzen geordnet
 

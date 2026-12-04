@@ -82,6 +82,10 @@ person:
         fundstelle: S. 318 (Scan 354)
         aussage: '1723: Friedrich Jensen älterer Bürgermeister und Martinus Nicolai als Mit-Inspektor
           der Kirche.'
+      - id: Q0030
+        fundstelle: S. 156–157 (PDF 166–167), am Bild
+        aussage: „180. Martinus Nicolay führt 1707 die Gasth.-Rechn.“; Liste der Gasthausvorsteher nach
+          Rechnungen und Urkunden
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16

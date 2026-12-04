@@ -69,7 +69,16 @@ person:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0030
+        fundstelle: S. 119 (PDF 129), OCR
+        aussage: „das des Predigers Petrus Richardi, geb. 1639 und gestorben 1706“
+        wert:
+          geboren: 1639
+        bewertung: Die Inschrift des Bildnisses lautet „natus 1658“ (Q0029 S. 119, am Bild), ebenso Krafft.
+          1639 ist wohl ein Lese- oder Druckfehler bei Voss. Wert unverändert.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     beruf:
       wert:

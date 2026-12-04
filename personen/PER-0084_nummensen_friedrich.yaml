@@ -1,0 +1,85 @@
+person:
+  id: PER-0084
+  art: belegt
+  attribute:
+    name:
+      wert: Friedrich Nummensen
+      text: 'Schreibung der Quelle: „Friedrich Nummensen“.'
+      belegstufe: gesichert
+      begruendung: Name in der Vorsteherliste bei Voss (am Bild geprüft); Voss schreibt nach den Rechnungen.
+      quellen: &id001
+      - id: Q0030
+        fundstelle: S. 156–157 (PDF 166–167), am Bild
+        aussage: „183. Friedrich Nummensen führt 1710 die Gasth.-Rechn.“
+        bezugszeit: '1710'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    name_normiert:
+      wert: Nummensen, Friedrich
+      text: 'Normierte Namensform: Nummensen, Friedrich.'
+      belegstufe: wahrscheinlich
+      begruendung: Normierung der KI; keine Zusammenführung mit anderen Personen.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    lebensdaten:
+      wert:
+        geboren: null
+        gestorben: null
+      text: Lebensdaten unbekannt.
+      belegstufe: erfunden
+      begruendung: Keine Quelle; Werte null (Regel 6).
+      quellen: []
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    beruf:
+      wert:
+        original: führt die Gasth.-Rechn.
+        berufsgruppe: Gasthausvorsteher
+        von: '1710'
+        bis: '1710'
+      text: Gasthausvorsteher, der 1710 die Rechnung des Gasthauses St. Jürgen führt.
+      belegstufe: wahrscheinlich
+      begruendung: Voss (Q0030) nach den Gasthausrechnungen; die Rechnungen selbst liegen nicht vor. Der
+        eigentliche Beruf ist nicht genannt.
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    stand:
+      wert: Bürger
+      text: Bürger der Stadt.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Gasthausvorsteher wurden aus wohlhabenden Bürgern gewählt (Q0030 S. 27,
+        Gasthausordnung Art. 19).'
+      quellen:
+      - id: Q0030
+        fundstelle: S. 27 (PDF 37), OCR
+        aussage: „Der Vorsteher sollen vier sein, wohlhabende, fromme und charakterfeste Leute.“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    anwesend_stichjahr:
+      wert: true
+      text: Führt 1710 die Rechnung des Gasthauses, ist also im Stichjahr in Husum.
+      belegstufe: gesichert
+      begruendung: Amtsjahr nach Q0030 S. 157 (am Bild).
+      quellen: *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

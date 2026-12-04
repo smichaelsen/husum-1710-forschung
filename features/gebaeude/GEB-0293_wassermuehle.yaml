@@ -182,7 +182,19 @@ feature:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0030
+        fundstelle: S. 61 (PDF 71), am Bild
+        aussage: '„Zur herzoglichen Wassermühle in Osterhusum, die 1590 neu aufgeführt wird, sind 84 800
+          … Mauersteine nötig“ (Anm.: Amtsrechnung d. J. im Staatsarchiv in Schleswig); die Steine kamen
+          aus der Ziegelei von Kirche und Gasthaus.'
+        wert:
+          baujahr: 1590
+        bewertung: Voss beruft sich auf die Amtsrechnung von 1590, Laß (Q0006) und Q0029 auf Heimreich
+          (1587). Vielleicht wurde 1587 begonnen und 1590 gemauert. Nicht aufgelöst; der Wert bleibt 1587.
+          Für das Stichjahr ohne Folgen.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
       historie: []
     lagebeschreibung:
       wert:

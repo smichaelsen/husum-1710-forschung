@@ -10,14 +10,16 @@ feature:
   attribute:
     existenz_stichjahr:
       wert: true
-      text: 'Gasthaus und Kapelle wurden 1531 auf dem St.-Georgs-Kirchhof gebaut und stehen im Stichjahr:
-        Krafft nennt sie 1723 „das noch stehende Gast-Haus und Capelle“, Laß schreibt 1752, „das jetzige
-        Kloster-Gebäude“ sei 1531 erbaut. Mejer zeichnet 1651 das „Cloſter“.'
+      text: 'Gasthaus und Kapelle stehen im Stichjahr. Gebaut wurden sie nach Voss 1563–71 (Krafft und
+        Laß: 1531, siehe bauzeit); Krafft nennt sie 1723 „das noch stehende Gast-Haus und Capelle“, Laß
+        1752 „das jetzige Kloster-Gebäude“. Mejer zeichnet 1651 das „Cloſter“. Voss belegt aus den Rechnungen
+        Insassen, Bauarbeiten und Rechnungsführer für die Jahre um 1710.'
       belegstufe: gesichert
       begruendung: Bau 1531 und Bestand 1723 bzw. 1752 stehen jeweils in derselben, am Bild geprüften
         Stelle (Q0005 S. 293; Q0008 S. 25); die Kontinuität über 1700 und 1710 ist damit von zwei Quellen
         behauptet (Regel 9). Die Gleichsetzung von Mejers „Cloſter“ (Q0001) mit dem Gasthaus stützt sich
-        auf die Lage und auf den Sprachgebrauch der Textquellen („Kloster“ für das Gasthaus).
+        auf die Lage und auf den Sprachgebrauch der Textquellen („Kloster“ für das Gasthaus). Ergänzt
+        um Q0030 (Rechnungsführer 1709/1710, S. 157, am Bild).
       quellen:
       - &id001
         id: Q0001
@@ -28,20 +30,26 @@ feature:
         id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 1240–1310, y 1080–1105
         aussage: Beschriftung „Cloſter“
-      - id: Q0005
+      - &id003
+        id: Q0005
         fundstelle: S. 293 (Scan 329)
         aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein Armen-Haus“
           gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das noch stehende
           Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
-      - id: Q0008
+      - &id004
+        id: Q0008
         fundstelle: S. 25 (Scan 35)
         aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in ziemlich
           gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
           werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
           Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0030
+        fundstelle: S. 157 (PDF 167), am Bild
+        aussage: 'Reihe der Rechnungsführer: „183. Friedrich Nummensen führt 1710 die Gasth.-Rechn.“'
+        bezugszeit: '1710'
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-04
       widersprueche: []
       historie:
       - wert: true
@@ -75,6 +83,25 @@ feature:
         ersetzt_am: 2026-11-16
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 eingearbeitet
+      - wert: true
+        text: 'Gasthaus und Kapelle wurden 1531 auf dem St.-Georgs-Kirchhof gebaut und stehen im Stichjahr:
+          Krafft nennt sie 1723 „das noch stehende Gast-Haus und Capelle“, Laß schreibt 1752, „das jetzige
+          Kloster-Gebäude“ sei 1531 erbaut. Mejer zeichnet 1651 das „Cloſter“.'
+        belegstufe: gesichert
+        begruendung: Bau 1531 und Bestand 1723 bzw. 1752 stehen jeweils in derselben, am Bild geprüften
+          Stelle (Q0005 S. 293; Q0008 S. 25); die Kontinuität über 1700 und 1710 ist damit von zwei Quellen
+          behauptet (Regel 9). Die Gleichsetzung von Mejers „Cloſter“ (Q0001) mit dem Gasthaus stützt
+          sich auf die Lage und auf den Sprachgebrauch der Textquellen („Kloster“ für das Gasthaus).
+        quellen:
+        - *id001
+        - *id002
+        - *id003
+        - *id004
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0030 (Voss, Chronik des Gasthauses, 1902) eingearbeitet
     lage:
       wert:
         referenzpunkt: [503784.4, 6036757.3]
@@ -197,33 +224,61 @@ feature:
       unsicherheit: Lage ±50 m; Form und Größe grob (Symbolzeichnung), Kanten ±15 m
     bauzeit:
       wert:
-        baujahr: 1531
-        baumaterial_herkunft: Material des abgebrochenen Grauen Klosters
-      text: Nach der Reformation wurde das Graue Kloster abgerissen und aus dem Material „an einer andern
-        Stelle ein Armen-Haus“ gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe
-        das noch stehende Gast-Haus und Capelle aufgerichtet ward“.
-      belegstufe: gesichert
-      begruendung: Am Bild geprüft (Q0005 S. 293; Q0008 S. 25); Q0006 S. 44 f. nennt dasselbe Jahr (nur
-        OCR). Zur Geltung für das Stichjahr siehe existenz_stichjahr.
+        gasthauskirche: 1563–1565
+        gasthaus: 1566–1571
+        bauherr: Herzog Adolf I.
+        ort: Stelle des mittelalterlichen St.-Jürgen-Stifts im Osterende, östlich des Kirchhofs
+        bezug: 1571
+        baumaterial_herkunft: null
+      text: Die Gasthauskirche wurde 1563–65, das Gasthaus selbst 1566–71 an der Stelle des alten St.-Jürgen-Stifts
+        neu gebaut; 1571 zogen die Insassen aus dem Kloster, das dem Schloss weichen musste, in das „lange
+        weisse Hauss“ (Voss, nach den Gasthausakten). Krafft und Laß nennen dagegen 1531 und einen Bau
+        aus dem Material des Grauen Klosters (siehe widersprueche).
+      belegstufe: wahrscheinlich
+      begruendung: 'Voss (Q0030 S. 61–64, S. 61 am Bild) arbeitete aus dem Gasthausarchiv und zitiert
+        für die Kirche 1563 eine Bauurkunde mit Stifterliste; er widerlegt den Bau aus Klostermaterial
+        damit, dass die Insassen von 1528 bis 1571 im Kloster wohnten (S. 23, dort 26 Insassen). Das stützen
+        Laß selbst (Q0006 S. 50: 1537 schenkt Christian III. dem Gasthaus „das lange Haus samt dem Chor
+        des Grauen-Klosters“; S. 64 f.: der Herzog lässt vor dem Schlossbau östlich des Kirchhofs „das
+        jetzo annoch stehende lange weise Armenhaus erbauen“), Haupt (Q0011, 1571), Thurah (Q0010, 1571)
+        und die Kunstdenkmäler (Q0029, 1563–71). Kraffts und Laß'' 1531 (Q0005, Q0006 S. 44, Q0008) verwechselt
+        wohl den Umzug ins Kloster 1528 mit einem Neubau. Nur wahrscheinlich, weil Voss für 1566–71 keine
+        Rechnung zitiert. Ersetzt 1531 (gesichert).'
       quellen:
-      - id: Q0005
-        fundstelle: S. 293 (Scan 329)
-        aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein Armen-Haus“
-          gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das noch stehende
-          Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
-      - id: Q0008
-        fundstelle: S. 25 (Scan 35)
-        aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in ziemlich
-          gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
-          werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
-          Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
+      - id: Q0030
+        fundstelle: S. 61 (PDF 71), am Bild
+        aussage: „Auch schon beim Bau der Gasthauskirche in den Jahren 1563 bis 65 und dem des Gasthauses
+          selbst von 1566 bis 71 werden nicht wenig Ziegelsteine und Dachpfannen verbraucht.“ Der Herzog
+          baute „an Stelle des früheren Gasthauses zum Ritter St. Jürgen im Osterende, wo noch einige
+          verfallene Buden sich fanden, ein neues prächtiges Gebäude …, das durch den Volksmund den Namen
+          „das lange weisse Hauss“ bekam. Dass es aus den Materialien des Klosters aufgebaut sein soll,
+          ist nicht wohl denkbar, denn dann müssten die Gasthausinsassen in der Zwischenzeit … ohne Obdach
+          gewesen sein. 1571 sollen die alten Leute … in das „lange weisse Hauss“ eingezogen sein.“
+        bezugszeit: 1563-1571
+      - id: Q0030
+        fundstelle: S. 62–64 (PDF 72–74), OCR
+        aussage: „Wunderbarerweise war der Bau der St. Jürgenskirche schon früher, 1563, begonnen.“ Sammlung
+          im Land (415 Mk 14 ß), Baukosten 463 Mk 13 ß 4 ₰; Liste der Stifter von Fundamentsteinen, Ziegeln,
+          Kalk, Dachpfannen und Fenstern nach einer Urkunde im Gasthausarchiv (Anlage XIII)
+        bezugszeit: 1563-1565
+      - id: Q0030
+        fundstelle: S. 23 (PDF 33), OCR
+        aussage: '1528: Der König bietet das von den Mönchen verlassene Kloster als Wohnung für die Armen
+          an; „26 Insassen des alten Stiftgebäudes siedelten in das Kloster über.“'
+        bezugszeit: '1528'
       - id: Q0006
-        fundstelle: S. 44 f. (Scan 46/47)
-        aussage: Das „Gasthaus (welches samt der Capelle aus des abgebrochenen Grauen Klosters Materialien
-          auf Georgii Kirchhoff hernach 1531 ordentlich ausgebauet)“ (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+        fundstelle: S. 64 f. (Scan 66/67)
+        aussage: Vor dem Schlossbau lässt der Herzog „die bey Osten St. Jürgens Kirchhofes stehenden Armenhäuser
+          und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich getauschte Bürgerhaus
+          erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“ (am Bild geprüft,
+          laut Exzerpt Q0006)
+      - id: Q0029
+        fundstelle: S. 116 (PDF 123), am Bild
+        aussage: „1563 bis 1565 wurde hier die „Gasthauskirche“, 1566—71 das „Gasthaus zum Ritter St.
+          Jürgen“ selbst errichtet.“
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-04
       widersprueche:
       - quelle: Q0011
         fundstelle: S. 453 (n484) und S. 459 (n490)
@@ -273,7 +328,53 @@ feature:
           1710.'
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-12-04
-      historie: []
+      - quelle: Q0005
+        fundstelle: S. 293 (Scan 329); ebenso Q0006 S. 44 f. und Q0008 S. 25
+        aussage: 'Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein
+          Armen-Haus“ gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das noch
+          stehende Gast-Haus und Capelle aufgerichtet ward“; Laß 1752: „Sonsten ist das jetzige Kloster-Gebäude
+          1531 erbauet.“'
+        wert:
+          baujahr: 1531
+          baumaterial_herkunft: Material des abgebrochenen Grauen Klosters
+        bewertung: Bisheriger Wert (bis 2026-12-04). Drei Stellen bei zwei Autoren, Laß wohl nach Krafft.
+          Unvereinbar mit dem belegten Aufenthalt der Insassen im Kloster 1528–1571 (Q0030 S. 23, S. 61;
+          Q0006 S. 46–50) und mit Laß' eigener Nachricht vom Neubau nach 1571 (Q0006 S. 64 f.). Vermutlich
+          ist der Umzug 1528 oder eine Instandsetzung um 1531 gemeint. Die Einträge oben (Q0011, Q0010,
+          Q0029) bewerteten noch den alten Wert.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+      historie:
+      - wert:
+          baujahr: 1531
+          baumaterial_herkunft: Material des abgebrochenen Grauen Klosters
+        text: Nach der Reformation wurde das Graue Kloster abgerissen und aus dem Material „an einer andern
+          Stelle ein Armen-Haus“ gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe
+          das noch stehende Gast-Haus und Capelle aufgerichtet ward“.
+        belegstufe: gesichert
+        begruendung: Am Bild geprüft (Q0005 S. 293; Q0008 S. 25); Q0006 S. 44 f. nennt dasselbe Jahr (nur
+          OCR). Zur Geltung für das Stichjahr siehe existenz_stichjahr.
+        quellen:
+        - id: Q0005
+          fundstelle: S. 293 (Scan 329)
+          aussage: Aus dem Material des abgerissenen Grauen Klosters wurde „an einer andern Stelle ein
+            Armen-Haus“ gebaut, „so auch Anno 1531. geschahe, da dann auf dem S. Georgii-Kirchhofe das
+            noch stehende Gast-Haus und Capelle aufgerichtet ward“ (am Bild geprüft)
+        - id: Q0008
+          fundstelle: S. 25 (Scan 35)
+          aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in
+            ziemlich gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus
+            … aptiret werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur,
+            Beleg „Claus Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
+        - id: Q0006
+          fundstelle: S. 44 f. (Scan 46/47)
+          aussage: Das „Gasthaus (welches samt der Capelle aus des abgebrochenen Grauen Klosters Materialien
+            auf Georgii Kirchhoff hernach 1531 ordentlich ausgebauet)“ (nur OCR)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0030 (Voss, Chronik des Gasthauses, 1902) eingearbeitet
     kapelle:
       wert:
         vorhanden: true
@@ -431,63 +532,142 @@ feature:
     insassen:
       wert:
         anzahl: null
-        art: alte Personen
-      text: Wie viele Menschen im Stichjahr im Gasthaus lebten, ist nicht belegt (null). 1528 waren für
-        das Graue Kloster als Armenwohnung etwa 26 Arme vorgesehen; 1752 sind es „14 alte Personen im
-        Kloster so täglich 2 mahl gespeiset werden“. Herzogin Augusta erwarb 1612 und 1614 das Recht,
-        je zwei Personen „ins Kloster“ einzusetzen.
+        art: alte Personen (Prövener und Arme)
+        gespeist:
+          '1676': 36
+          '1685': 29
+          '1686': 38
+          '1687': 46
+          '1688': 35
+          '1689': 34
+          '1690': 37
+          '1691': 35
+          '1692': 30
+          '1693': 33
+          '1694': 30
+        ausser_haus_versorgt_1685_1690: 3 bis 10 Personen (Butter und Brot)
+        tendenz_nach_1700: rückläufig (wenig Neuaufnahmen)
+      text: 'Zahl der Gespeisten nach der Übersicht im Gasthausarchiv: 1676 36 Personen, 1685–1694 zwischen
+        29 und 46, 1694 30; dazu einige Arme außer Haus mit Butter und Brot. Anfang des 18. Jahrhunderts
+        nahm man wenig neue Arme auf und ließ die alten „allmählig absterben“. Für 1710 selbst ist keine
+        Zahl überliefert (anzahl null).'
       belegstufe: wahrscheinlich
-      begruendung: 'Zahl null nach Regel 6: Die Zahlen von 1528 und 1752 liegen zu weit vom Stichjahr.
-        Dass alte Leute die Insassen sind, ist für 1713 und 1752 am Bild geprüft (Q0007 S. 44; Q0008 S.
-        24). Die Angaben zu 1528, 1612 und 1614 nur OCR.'
+      begruendung: Q0030 S. 84–85 (S. 85 am Bild) gibt die Jahreszahlen aus einer Übersicht im Gasthausarchiv;
+        S. 90 die Sparpolitik nach 1700 mit dem Landkauf von 1709. Für 1710 liegt die Zahl vermutlich
+        unter 30; das ist eine Schätzung, daher anzahl null.
       quellen:
-      - id: Q0008
+      - &id005
+        id: Q0008
         fundstelle: S. 24 (Scan 34)
         aussage: '1752: „Anitzo sind 14 alte Personen im Kloster so täglich 2 mahl gespeiset werden“;
           sonntags predigt der Küster von 12 bis 1 Uhr (am Bild geprüft)'
-      - id: Q0007
+      - &id006
+        id: Q0007
         fundstelle: S. 44 (Scan 52)
         aussage: '1713: „Speise-Meister im hiesigen Gast-Hause“ schafft am 6. März die Speisung der alten
           Leute ab (16 ß wöchentlich), ab 1. Okt. wieder wie zuvor (am Bild geprüft)'
-      - id: Q0006
+      - &id007
+        id: Q0006
         fundstelle: S. 46–48 (Scan 48–50)
         aussage: '1528: Friedrich I. räumt das Graue Kloster als Armenwohnungen ein, etwa 26 Arme (nur
           OCR)'
-      - id: Q0006
+      - &id008
+        id: Q0006
         fundstelle: S. 85 (Scan 87), Fußnote
         aussage: '1612, 1614: Herzogin Augusta stiftet dem Gasthaus zweimal 500 Rthlr. gegen das Recht,
           je zwei Personen „ins Kloster“ einzusetzen (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0030
+        fundstelle: S. 84–85 (PDF 94–95), S. 85 am Bild
+        aussage: '1685: „29 Pers. gespeiset u. 10 mit Butter u. Brot vers.“; 1686: 38 und 5; 1687: 46
+          und 10; 1688: 35 und 8; 1689: 34 und 3; 1690: 37 und 4; 1691: 35; 1692: 30; 1693: 33; 1694:
+          „30 Personen gespeiset“; 1676: Zahl der Gasthausinsassen 36 (S. 84, OCR)'
+        bezugszeit: 1676-1694
+      - id: Q0030
+        fundstelle: S. 90 (PDF 100), OCR
+        aussage: „Im Anfang des 18. Jahrhunderts legte man sich im Gasthause auf das Sparen. Man nahm
+          wenig neue Arme auf und liess die alten allmählig absterben.“ 1709 kauft der Vorsteher Thomas
+          Albertzen dem überschuldeten Bürger Knudt Schmidt drei Stücke Land (23 Demat) ab
+        bezugszeit: 1700-1709
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          anzahl: null
+          art: alte Personen
+        text: Wie viele Menschen im Stichjahr im Gasthaus lebten, ist nicht belegt (null). 1528 waren
+          für das Graue Kloster als Armenwohnung etwa 26 Arme vorgesehen; 1752 sind es „14 alte Personen
+          im Kloster so täglich 2 mahl gespeiset werden“. Herzogin Augusta erwarb 1612 und 1614 das Recht,
+          je zwei Personen „ins Kloster“ einzusetzen.
+        belegstufe: wahrscheinlich
+        begruendung: 'Zahl null nach Regel 6: Die Zahlen von 1528 und 1752 liegen zu weit vom Stichjahr.
+          Dass alte Leute die Insassen sind, ist für 1713 und 1752 am Bild geprüft (Q0007 S. 44; Q0008
+          S. 24). Die Angaben zu 1528, 1612 und 1614 nur OCR.'
+        quellen:
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0030 (Voss, Chronik des Gasthauses, 1902) eingearbeitet
     uhr:
       wert:
         vorhanden: true
-        belegt_seit: 1669
+        belegt_seit: 1643
+        ort: im Giebel („Seier“), mit der Stundenglocke im Dachreiter verbunden
       text: Das Kloster hat eine Uhr („Stunden Zeiger alda“). Zu ihrer Reparatur trägt die Stadtkasse
-        die Hälfte bei; Laß belegt das mit „Claus Haggens Cämmerey-Rechnung de 1669“.
+        die Hälfte bei; Laß belegt das mit „Claus Haggens Cämmerey-Rechnung de 1669“. Voss belegt die
+        Uhr („dem Seier“) im Giebel schon mit der Gasthausrechnung von 1643; sie war mit der Stundenglocke
+        im Dachreiter verbunden und blieb bis zum Neubau 1878.
       belegstufe: gesichert
       begruendung: Am Bild geprüft (Q0008 S. 25). Laß nennt die Uhr 1752 als vorhanden und belegt sie
-        mit einer Rechnung von 1669; sie ist damit vor und nach dem Stichjahr bezeugt (Regel 9).
+        mit einer Rechnung von 1669; sie ist damit vor und nach dem Stichjahr bezeugt (Regel 9). Früherer
+        Beleg 1643 nach Q0030 S. 114 (am Bild), die Rechnung selbst liegt nicht vor.
       quellen:
-      - id: Q0008
+      - &id009
+        id: Q0008
         fundstelle: S. 25 (Scan 35)
         aussage: „Sonsten ist das jetzige Kloster-Gebäude 1531 erbauet.“ „Das Kloster-Gebäude ist in ziemlich
           gutem Stande, und könnte dessen Neben-Gebäude leichte zu einem Werck- und Zucht-Haus … aptiret
           werden.“ „Zu dem Stunden Zeiger alda“ trägt die Stadtkasse die Hälfte der Reparatur, Beleg „Claus
           Haggens Cämmerey-Rechnung de 1669“ (am Bild geprüft)
-      - id: Q0029
+      - &id010
+        id: Q0029
         fundstelle: S. 116 (PDF 123), am Bild
         aussage: Uhrzifferblatt im Giebelgeschoss rechts, Glocke oben im rechten Giebel (Renaissance-Front
           vor 1878)
         bezugszeit: 1666-1878
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0030
+        fundstelle: S. 114 (PDF 124), am Bild
+        aussage: 'Die Stundenglocke „hing früher in einem kleinen Dachreiter, „dem Klockthorn“, (S. Rechnung
+          d. J. 1637) auf dem Gasthause und stand mit „dem Seier“, der Uhr im Giebel, in Verbindung“ (Anm.:
+          Gasthausrechnung 1643, 21. Jan.)'
+        bezugszeit: 1637-1643
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          vorhanden: true
+          belegt_seit: 1669
+        text: Das Kloster hat eine Uhr („Stunden Zeiger alda“). Zu ihrer Reparatur trägt die Stadtkasse
+          die Hälfte bei; Laß belegt das mit „Claus Haggens Cämmerey-Rechnung de 1669“.
+        belegstufe: gesichert
+        begruendung: Am Bild geprüft (Q0008 S. 25). Laß nennt die Uhr 1752 als vorhanden und belegt sie
+          mit einer Rechnung von 1669; sie ist damit vor und nach dem Stichjahr bezeugt (Regel 9).
+        quellen:
+        - *id009
+        - *id010
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0030 (Voss, Chronik des Gasthauses, 1902) eingearbeitet
     kirchhof:
       wert:
         name: Kloster-Kirchhof
@@ -511,6 +691,12 @@ feature:
         fundstelle: S. 104–106 (Scan 106–108)
         aussage: '1637: drei Begräbnisplätze mit Glockengebühren: „grosser Kirchhof“, „neuer“ Kirchhof,
           „St. Jürgen“ bzw. „Kloster“-Kirchhof (nur OCR)'
+      - id: Q0030
+        fundstelle: S. 139 (PDF 149), OCR
+        aussage: 'Der Kirchhof „grenzte im Osten an das „lange Haus“ und dessen Gartengrundstück, im Norden
+          an die Strasse „Osterende“, im Westen an den „Plan“ und im Süden an die Süderstrasse“; Prövener
+          bauten im 16. und 17. Jh. Häuser auf Gasthausgrund: „So entstanden die Häuserreihen im Osterende,
+          am Plan und in der Süderstrasse“'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -534,6 +720,11 @@ feature:
       - id: Q0029
         fundstelle: S. 116 (PDF 123), am Bild
         aussage: „1658 wird auf dem Gasthauskirchhofe ein neues Glockenhaus gebaut.“
+      - id: Q0030
+        fundstelle: S. 114 (PDF 124), am Bild
+        aussage: „Ein neues Glockenhaus wurde i. J. 1658 auf dem Gasthauskirchhofe gebaut, aber wahrscheinlich
+          nur eine der beiden obengenannten Glocken darin untergebracht. Dasselbe kostete 159 Mk 8 ß.“
+        bezugszeit: '1658'
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -567,31 +758,75 @@ feature:
         emporen: null
         emporen_nach_haupt: gegenüber dem Altar und an der Fensterwand; an der anderen Langseite blind,
           dahinter Zimmer
+        kanzel: dreiseitige Kanzel von Johan van Groningen (um 1565), seit 1635 an der Mitte der Nordwand
+          über dem Altar; bis 1897 dort
+        altar_1641: 1641 von den Vorstehern Johan von Brakel, Hindrick Hindricksen, Assmus Lassen und
+          Marten Wulff gestiftet, Bild mit Inschrift
       text: 'Haupt (1887): „Die Kapelle ist ein nicht kleiner, doch unbedeutender rechteckiger Raum. Altar
         an der nordwestlichen Schmalseite. Gegenüber und an der Fensterwand Emporen. An der anderen Langseite
         ist die Empore blind, und an ihrer Stelle befinden sich Zimmer.“ Danckwerth nennt sie 1652 „eine
         kleine Kirche“. Ob die Emporen schon im Stichjahr bestanden, ist nicht belegt (emporen null);
-        die Beschreibung von 1887 steht in emporen_nach_haupt.'
+        die Beschreibung von 1887 steht in emporen_nach_haupt. Voss: Die Kanzel wurde erst 1635 aufgestellt,
+        „an die Mitte der Nordwand, oben über den jetzigen Altar“; 1641 stifteten die Vorsteher den Altar
+        mit Bild.'
       belegstufe: wahrscheinlich
       begruendung: Raumform und Altarstellung 1887 (Q0011, am Bild gelesen). Dass der Raum seit dem Bau
         im 16. Jahrhundert rechteckig war, ist wahrscheinlich, aber nicht belegt (Regel 9); 1878 wurde
-        die Front erneuert. Die Emporen können später eingebaut sein.
+        die Front erneuert. Die Emporen können später eingebaut sein. Kanzel und Altar nach Q0030 S. 102–105
+        und S. 113–114 (Rechnung 1635, Inschrift 1641), beide vor dem Stichjahr; Aufstellung bis 1897
+        nach Voss.
       quellen:
-      - id: Q0011
+      - &id011
+        id: Q0011
         fundstelle: S. 460 (n491)
         aussage: „Die Kapelle ist ein nicht kleiner, doch unbedeutender rechteckiger Raum. Altar an der
           nordwestlichen Schmalseite. Gegenüber und an der Fensterwand Emporen. An der anderen Langseite
           ist die Empore blind, und an ihrer Stelle befinden sich Zimmer.“ (Zustand 1887)
-      - id: Q0009
+      - &id012
+        id: Q0009
         fundstelle: S. 141 re. Sp. unten – S. 142 li. Sp. oben (Scan 217/218), Marg. „Kirchen.“
         aussage: „Die Stadt Husum hat eine ziemlich grosse PfarrKirche/ dann hat es auff dem Schlosse
           eine Fürstliche Capell/ es hat auch eine kleine Kirche im Kloster oder Gasthause.“ (aus Notizen
           der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
+      - id: Q0030
+        fundstelle: S. 102–105 (PDF 112–115), OCR
+        aussage: 'Rechnung 1635: „Den Predigtstoel von der Kercken Böhn tho bringen“; die Kanzel wurde
+          1635 „an die Mitte der Nordwand, oben über den jetzigen Altar der Kirche“ gestellt; dreiseitig,
+          Werk Johans van Groningen um 1565; 1897 in eine Ecke versetzt'
+        bezugszeit: 1635-1897
+      - id: Q0030
+        fundstelle: S. 114 (PDF 124), am Bild
+        aussage: 'Altarinschrift: „Johan von Brakei, Hindrick Hindricksen, Assmus Lassen, Marten Wulff
+          Anno 1641 is dieses Althar fondieret …“'
+        bezugszeit: '1641'
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          form: rechteckiger Raum
+          altar: an der nordwestlichen Schmalseite
+          emporen: null
+          emporen_nach_haupt: gegenüber dem Altar und an der Fensterwand; an der anderen Langseite blind,
+            dahinter Zimmer
+        text: 'Haupt (1887): „Die Kapelle ist ein nicht kleiner, doch unbedeutender rechteckiger Raum.
+          Altar an der nordwestlichen Schmalseite. Gegenüber und an der Fensterwand Emporen. An der anderen
+          Langseite ist die Empore blind, und an ihrer Stelle befinden sich Zimmer.“ Danckwerth nennt
+          sie 1652 „eine kleine Kirche“. Ob die Emporen schon im Stichjahr bestanden, ist nicht belegt
+          (emporen null); die Beschreibung von 1887 steht in emporen_nach_haupt.'
+        belegstufe: wahrscheinlich
+        begruendung: Raumform und Altarstellung 1887 (Q0011, am Bild gelesen). Dass der Raum seit dem
+          Bau im 16. Jahrhundert rechteckig war, ist wahrscheinlich, aber nicht belegt (Regel 9); 1878
+          wurde die Front erneuert. Die Emporen können später eingebaut sein.
+        quellen:
+        - *id011
+        - *id012
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-17
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0030 (Voss, Chronik des Gasthauses, 1902) eingearbeitet
     fassade_details:
       wert:
         art: Renaissance-Doppelschauseite
@@ -622,7 +857,7 @@ feature:
         vor dem Stichjahr; die Front bestand bis 1878. Höchstens wahrscheinlich, weil die Reparatur 1839
         Einzelheiten verändert haben kann und keine Ansicht das Stichjahr zeigt (Regel 9).
       quellen:
-      - &id003
+      - &id013
         id: Q0011
         fundstelle: S. 460 (n491), Text und Fig. 681 „* Alte Schauseite des Gasthauses (Trap).“
         aussage: 'Das Gasthaus „hat eine schöne Ren.-Doppelschauseite gehabt (Fig. 681), welche 1878 durch
@@ -639,6 +874,13 @@ feature:
           die beiden Treppengiebel übergehend, war durch schlichte Pilaster gegliedert, die rechts das
           Zifferblatt einer Uhr einschlossen. Im rechten, höheren Giebel war oben eine Glocke aufgehängt.“
         bezugszeit: 1666-1878
+      - id: Q0030
+        fundstelle: S. 114–115 (PDF 124–125), am Bild
+        aussage: „1665 und 1666 muss er [der Giebel] abgebrochen und ganz neu wieder aufgeführt werden.
+          Der Bau kostete 2460 Mk 14 ß. Es ist der Giebel, dessen Formen wir auf Bildern vom alten Gasthause
+          noch erhalten haben. Er stand bis in das vorige Jahrhundert.“ 1839 Reparatur, 1878 Neubau des
+          Vorderhauses. Name „das lange weisse Hauss“ (S. 61)
+        bezugszeit: 1665-1878
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
@@ -676,9 +918,71 @@ feature:
           Renaissance-Front ist mit einem Bau von 1531 oder 1571 vereinbar und bestand dann im Stichjahr.
           Das ist eine stilistische Herleitung, kein Beleg; daher höchstens wahrscheinlich (Regel 9).
         quellen:
-        - *id003
+        - *id013
         autor: {typ: ki, name: claude-opus-5-5}
         erfasst_am: 2026-11-17
         ersetzt_am: 2026-12-04
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet
+    dachreiter:
+      wert:
+        vorhanden: true
+        name: Klockthorn
+        glocke: Stundenglocke von 1575
+        verbunden_mit: Uhr im Giebel
+      text: Ein kleiner Dachreiter („Klockthorn“) auf dem Gasthaus trug die Stundenglocke von 1575, die
+        mit der Uhr im Giebel verbunden war. Form und Lage auf dem Dach sind nicht beschrieben.
+      belegstufe: wahrscheinlich
+      begruendung: Q0030 S. 114 (am Bild) nach der Gasthausrechnung von 1637. Der Giebel wurde 1665/66
+        neu aufgeführt; ob der Dachreiter danach bestand, sagt Voss nicht ausdrücklich, die Verbindung
+        mit der Uhr (bis 1878) spricht dafür. Vielleicht ist er einer der turmartigen Aufsätze in Haupts
+        Fig. 681 (Q0011). Daher wahrscheinlich.
+      quellen:
+      - id: Q0030
+        fundstelle: S. 114 (PDF 124), am Bild
+        aussage: „Letztere [Glocke von 1575] hing früher in einem kleinen Dachreiter, „dem Klockthorn“,
+          (S. Rechnung d. J. 1637) auf dem Gasthause und stand mit „dem Seier“, der Uhr im Giebel, in
+          Verbindung. Sie war also die Stundenglocke des Gasthauses“
+        bezugszeit: '1637'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    glocken:
+      wert:
+        franziskusglocke:
+          guss: 'um 1500 (Voss: um 1505), Arnoldus de Wou'
+          herkunft: Franziskanerkloster
+          ort: in einer Schulter der Giebelfassade
+        stundenglocke:
+          guss: 1575
+          giesser: Melcher Grapengeter
+          ort: im Dachreiter
+        hungerglocke:
+          umguss: 1686
+          giesser: Claus Assmussen
+          gewicht_pfund: 49
+      text: 'Drei Glocken: die Franziskusglocke aus dem Kloster in einer Schulter der Giebelfassade (geläutet
+        bei Beerdigungen, Gottesdiensten und Feuer), die Stundenglocke von 1575 im Dachreiter und eine
+        kleine „Hungerglocke“ für die Mahlzeiten, 1686 umgegossen. 1658 kam ein Glockenhaus auf dem Kirchhof
+        hinzu.'
+      belegstufe: wahrscheinlich
+      begruendung: Q0030 S. 20 und S. 114 (S. 114 am Bild). Inschriften und Gussjahre beruhen auf den
+        1902 erhaltenen Glocken; die Plätze am Bau beschreibt Voss für die Zeit vor 1878 ohne Jahr. Daher
+        wahrscheinlich.
+      quellen:
+      - id: Q0030
+        fundstelle: S. 114 (PDF 124), am Bild
+        aussage: Franziskusglocke „arma salutiferi franciscus defero cristi arnoldus de Wou me fecit“,
+          „in einer Schulter der Giebelfaçade angebracht“; Stundenglocke „melcher grapengeter hefft mi
+          gegaten … 1575“; „Hungerglocke“ 1686 durch Claus Assmussen umgegossen, 49 Pfund
+      - id: Q0030
+        fundstelle: S. 20 (PDF 30), OCR
+        aussage: Die Franziskusglocke hing im Kloster „seit 1500“ in einer Bogenöffnung der rechten Schulter
+          des Südgiebels
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
