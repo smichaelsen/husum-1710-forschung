@@ -662,11 +662,24 @@ Eingetragen von claude-opus-5-5.
       - Danach: Flutkarten 1717 (Meier 2011, V-146), Randahl 1744 (V-154), Jakobsen 1775 (V-097),
         Landesaufnahme 1878 (V-156) als Bezugskarte.
       - Literatur frei online: Wohlenberg 1991 und 1989, Meier 2011, Dittmer 1953
-        (V-143, V-144, V-146, V-147). **Sollen sie registriert werden?**
-      - **Neuer Befund, ungeprüft:** Nach Dittmer 1953 (V-147) waren die Padelecker Köge
-        (Bereich Finkhaushallig) 1650–1717 eingedeicht. Im Südwesten des Modellgebiets lag 1710
-        also vermutlich Kooggelände, kein Watt. Porrenkoog war bedeicht (WAS-0004); der
-        Dockkoog folgte erst 1847/48.
+        (V-143, V-144, V-146, V-147). ~~Sollen sie registriert werden?~~ Ja, registriert als
+        Q0033–Q0036 und eingearbeitet (2026-12-04).
+      - ~~Neuer Befund: Padelecker Köge im Südwesten des Modellgebiets 1650–1717 eingedeicht.~~
+        **Korrektur:** Padelek und Finkhaushallig liegen in Simonsberg, außerhalb des
+        Modellgebiets (Q0036-Exzerpt). Für die Kulisse nach Südwesten bleibt der Befund nützlich.
+      - **Stand nach Q0033–Q0036:** Porrenkoog-Seedeich von der Kleikuhle bis Hockensbüll auf
+        der heutigen Deichlinie (WAS-0004 `verlauf`, dritte Linie, historisch_erfunden), als
+        Stackdeich (`bauweise` wahrscheinlich); davor Vorland „Purren Koegs hallig“ (GEL-0014,
+        später Dockkoog); südlich der Au der Südermarsch-Deich mit der Halbmondwehle (WAS-0011).
+        Offen bleiben: (a) das Stück am Nordufer der Au zwischen Kleikuhle und Dockkoog (gerade
+        Verbindung ohne Vorlage), (b) Mejers Karte 1642 aus Fischer 1956 (V-149) georeferenzieren
+        und damit Linie 3 prüfen, (c) der Südermarsch-Deich westlich des Halbmonds bis zur
+        Modellgrenze (nur das Band aus Q0001 ist erfasst), (d) die Fläche des Porrenkoogs
+        (GEL-0002) reicht bisher nur bis zum Blattrand von Q0001 und sollte bis an den Deich und
+        die Geest bei Hockensbüll erweitert werden. Soll ich (c) und (d) aus Q0032 ergänzen?
+      - **Halber Mond:** Laß meldet 1719 einen neu geschlagenen „halben Mond“ am Porrenkoog,
+        Wohlenberg 1989 und das Messtischblatt zeigen die Halbmondwehle südlich der Au (seit 1483).
+        Als Widerspruch in WAS-0004 `zustand` eingetragen; für 1710 ohne Folgen.
 - [ ] **Dörfer und Höfe im Umland:** Schobüll, Halebüll, Hockensbüll, Lund, Osterhusum,
       Rödemis, Nordhusum, Dreimühlen um 1710: Welche Quellen nennen Häuser- oder Hofzahlen
       (Amtsrechnungen, Erdbücher des Amtes Husum im Landesarchiv)? Bis dahin nur als Orte.

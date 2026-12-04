@@ -87,16 +87,36 @@ feature:
         ersetzt_von: {typ: ki, name: claude-fable-5-2}
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     nutzung:
-      wert: Weideland
-      text: Überwiegend als Viehweide genutzt.
-      belegstufe: historisch_erfunden
-      begruendung: Marschen der Westküste dienten um 1700 vor allem der Viehweide; für Husum unbelegt.
-      quellen: []
+      wert: Grünland (Weide und Wiese), unbesiedelt
+      text: Grünland für Weide und Heu, ohne Höfe; der Koog war die Weide der Husumer Bürger mit Kühen.
+        Ackerbau war wegen der tiefen Lage und des moorigen Bodens nicht möglich.
+      belegstufe: wahrscheinlich
+      begruendung: Q0033 beschreibt die Nutzung als durchgehend „von Anfang an“ bis in die Gegenwart,
+        ohne Beleg für ein einzelnes Jahr. Die Begründung (Tiefe, Moorboden) gilt auch 1710. Q0001 zeigt
+        1651 Parzellen, teils mit Tieren, und keine Häuser im Koog.
+      quellen:
+      - id: Q0033
+        fundstelle: S. 40
+        aussage: kein Ackerland, „unbesiedelt“, als Grünland (Weide und Wiese) genutzt; „Stadt-Koog der
+          bürgerlichen Husumer Kuhhalter“
+      - id: Q0033
+        fundstelle: S. 35 f.
+        aussage: rund 500 Demat; Koogfläche im Süden fast einen Meter unter dem Meeresspiegel
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: 2026-12-04
       widersprueche: []
-      historie: []
+      historie:
+      - wert: Weideland
+        text: Überwiegend als Viehweide genutzt.
+        belegstufe: historisch_erfunden
+        begruendung: Marschen der Westküste dienten um 1700 vor allem der Viehweide; für Husum unbelegt.
+        quellen: []
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-11-15
+        ersetzt_am: 2026-12-04
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0033 eingearbeitet
     lage:
       wert:
         flaeche:

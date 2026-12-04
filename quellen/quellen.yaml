@@ -897,3 +897,95 @@ quellen:
     exzerpt: quellen/exzerpte/Q0032.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
+
+  - id: Q0033
+    typ: sekundaerliteratur
+    titel: "Erich Wohlenberg: Der Seedeich Porrenkoog bei Husum, eine deichbauhistorische Dokumentation vor Ort vom Mittelalter bis in die Gegenwart. In: Die Küste 52 (1991), S. 33–83"
+    kurztitel: "Wohlenberg, Seedeich Porrenkoog (1991)"
+    urheber: "Erich Wohlenberg"
+    datierung: "1991"
+    bezugszeit: "1480-1977"
+    standort: "BAW HENRY (Bundesanstalt für Wasserbau), https://hdl.handle.net/20.500.11970/101324 (PDF abgerufen 2026-12-04). PDF-Seite p = Druckseite p + 32 bis PDF 45 (S. 77); S. 78 fehlt im PDF, ab PDF 46 = S. 79 gilt p + 33"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Grabungsbericht (Entkernung des Porrenkoog-Seedeichs 1977 auf über 700 m) und Auswertung
+      von mehr als 200 Deichschau-Protokollen im Landesarchiv (Abt. 7 und 163) und im
+      Protokollbuch ab 1798 beim Deichgrafen. Gibt Protokolle teils wörtlich oder als Faksimile
+      wieder (1653, 1658, 1747, 1798) und bildet Mejers Vermessung der Lundenberg Harde 1642 im
+      Ausschnitt ab (Abb. 1.3, aus Q0034). Wichtig für das Stichjahr: Bollwerk (Stackdeich) am
+      Porrenkoog-Deich belegt 1653–1767, Länge 1747, Verlauf „von der Kleykuhle bis zu Ende des
+      Deichs bey Schobüll“ (1798). Deutungen des Autors (z. B. Bauphasen aus dem Bodenprofil)
+      sind eigene Schlüsse. OCR des PDFs schlecht; Zitate am Bild prüfen. Lizenz CC BY-NC-ND
+      4.0. Registriert auf Vorschlag V-143, Freigabe Projektleitung 2026-12-04.
+      SHA-256 der Datei: 45394d62027123901b78b31df0b600e0d3ec99025fa263fae33a47fd5dcb3525
+    dateien: [quellen/dateien/Q0033_wohlenberg_1991_seedeich_porrenkoog.pdf]
+    exzerpt: quellen/exzerpte/Q0033.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04
+
+  - id: Q0034
+    typ: sekundaerliteratur
+    titel: "Erich Wohlenberg: Die Lundenberg Harde. Eine historische küsten- und deichbaugeschichtliche Monographie aufgrund neuer Grabungen im nordfriesischen Wattenmeer nebst Freilegungen eines doppelten Stackdeiches und Öffnung eines historischen Nüstersieles, beides vor Ort beim „Halbmond“ im Seedeich Südermarsch-Lundenberg bei Husum. In: Die Küste 48 (1989), S. 7–119"
+    kurztitel: "Wohlenberg, Lundenberg Harde (1989)"
+    urheber: "Erich Wohlenberg"
+    datierung: "1989"
+    bezugszeit: "1362-1977"
+    standort: "BAW HENRY, https://hdl.handle.net/20.500.11970/101288 (PDF abgerufen 2026-12-04). PDF-Seite p = Druckseite p + 6 bis PDF 38 (S. 44); PDF 39 ist eine Beilage ohne Seitenzahl; ab PDF 40 = S. 45 gilt p + 5"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Monographie zur Lundenberg Harde mit Grabungen im Watt und am Seedeich der Südermarsch
+      (Nüstersiel und Doppelstackdeich am „Halben Mond“, 1972–1977) und an der
+      Porrenkoog-Schleuse (1949). Bildet Ausschnitte aus Mejers „Geometrische Delineatio des
+      Lundenberger Hardes“ 1642 ab (nach O. Fischer 1956, Abb. 21) und aus der
+      „Deichgrafenkarte“ (Uetermark/Siewertz, 1638–1801; V-145). Ältere Daten (Bedeichung der
+      Südermarsch 1468, Wehle 1483) nach Koop 1923 (V-148), nicht aus eigener Archivarbeit.
+      Titelfassung in HENRY abweichend („Wattenberg (1682 bis 1977)“). Lizenz CC BY-NC-ND 4.0.
+      Registriert auf Vorschlag V-144, Freigabe Projektleitung 2026-12-04.
+      SHA-256 der Datei: 893c5253c8404aef37de369e7992a632bc7a383a86400c15b2631763f1d9366a
+    dateien: [quellen/dateien/Q0034_wohlenberg_1989_lundenberg_harde.pdf]
+    exzerpt: quellen/exzerpte/Q0034.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04
+
+  - id: Q0035
+    typ: sekundaerliteratur
+    titel: "Dirk Meier: Die Schäden der Weihnachtsflut von 1717 an der Nordseeküste Schleswig-Holsteins. In: Die Küste 78 (2011), S. 259–292"
+    kurztitel: "Meier, Weihnachtsflut 1717 (2011)"
+    urheber: "Dirk Meier"
+    datierung: "2011"
+    bezugszeit: "1634-1720"
+    standort: "BAW HENRY, https://hdl.handle.net/20.500.11970/101663 (PDF abgerufen 2026-12-04). PDF-Seite p = Druckseite p + 258"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Überblick über die Schäden der Sturmflutreihe 1717–1720 an der ganzen Westküste mit
+      rekonstruierten Überflutungskarten (nach Meier 2007) und einer Beschreibung der
+      Seedeichlinie des nordfriesischen Festlands „zu Beginn des 18. Jahrhunderts“. Husum wird
+      nur am Rand genannt; die Karten sind kleinmaßstäbig. Stützt sich weitgehend auf Fischer
+      1955/56 (V-149) und Wohlenberg (Q0033, Q0034). Lizenz CC BY-NC-ND 4.0. Registriert auf
+      Vorschlag V-146, Freigabe Projektleitung 2026-12-04.
+      SHA-256 der Datei: 6e117e34cf1a6f08e1ff57b18141d06e4ba75289a160734f9c52efa61700d62c
+    dateien: [quellen/dateien/Q0035_meier_2011_weihnachtsflut_1717.pdf]
+    exzerpt: quellen/exzerpte/Q0035.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04
+
+  - id: Q0036
+    typ: sekundaerliteratur
+    titel: "Ernst Dittmer: Zur Geologie und Bedeichungsgeschichte der Finkhaushallig. In: Die Küste 2, Heft 1 (1953), S. 1–4"
+    kurztitel: "Dittmer, Finkhaushallig (1953)"
+    urheber: "Ernst Dittmer"
+    datierung: "1953"
+    bezugszeit: "1100-1935"
+    standort: "BAW HENRY, https://hdl.handle.net/20.500.11970/100588 (PDF abgerufen 2026-12-04). PDF-Seite = Druckseite"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Kurzer geologischer Aufsatz mit Bedeichungsgeschichte der Padelecker Köge und der
+      Finkhaushallig südwestlich von Husum (heute Gemeinde Simonsberg, außerhalb des
+      Modellgebiets, E-039). Für das Stichjahr: Padelecker Köge 1650–1717 als Heklauer
+      Osterkoog bedeicht. Ohne Einzelbelege; nennt Koop 1923 (V-148). Lizenz CC BY-NC-ND 4.0.
+      Registriert auf Vorschlag V-147, Freigabe Projektleitung 2026-12-04.
+      SHA-256 der Datei: 857dd1351a828bc13b9bb31c41597326988276b493b73769042f609a04f9950e
+    dateien: [quellen/dateien/Q0036_dittmer_1953_finkhaushallig.pdf]
+    exzerpt: quellen/exzerpte/Q0036.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-04

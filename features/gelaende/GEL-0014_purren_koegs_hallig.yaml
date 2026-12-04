@@ -1,0 +1,133 @@
+feature:
+  id: GEL-0014
+  typ: vorland
+  name: Purren Koegs Hallig (Vorland vor dem Porrenkoog)
+  schema_version: 0.1
+  beschreibung: Verlandetes Vorland (Hallig) außen vor dem Seedeich des Porrenkoogs, bei Mejer 1642 „Purren
+    Koegs hallig“. Nach Wohlenberg blieb ein großer Teil der verlandeten Fläche bei der Bedeichung außendeichs.
+    Später wurde hier der Dockkoog eingedeicht; Q0033 Abb. 1 zeigt ihn.
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: Vor dem Porrenkoog-Deich liegt im Stichjahr Vorland (Hallig), kein offenes Watt bis an den
+        Deich.
+      belegstufe: wahrscheinlich
+      begruendung: Mejer 1642 zeigt die Hallig außendeichs (Q0033 Abb. 1.3). 1798 läuft der Deich noch
+        „von der Kleykuhle“ (Q0033 S. 42), der Dockkoog war also noch nicht eingedeicht. Ob die Hallig
+        1710 nach den Fluten ab 1702 noch bestand, ist nicht belegt; Laß erwähnt 1719 einen gescheiterten
+        Austernstapel „außerhalb des Teiches“ auf moorigem Grund.
+      quellen:
+      - id: Q0033
+        fundstelle: S. 38 f., Abb. 1.3 (Mejer 1642)
+        aussage: „Purren Koegs hallig“ westlich vor dem Seedeich des Purren Koeg
+      - id: Q0033
+        fundstelle: S. 39
+        aussage: ein großer Teil der verlandeten „Purren-Koegs-Hallig“ sei bei der Bedeichung außendeichs
+          geblieben
+      - id: Q0033
+        fundstelle: S. 42
+        aussage: '1798: Deich „von der Kleykuhle bis zu Ende des Deichs bey Schobüll“'
+      - id: Q0033
+        fundstelle: S. 37
+        aussage: 'Laß zu 1719: Austernstapel des Pächters Winckler außerhalb des Deichs, Grund „mohrig“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        flaeche:
+        - [500620.7, 6036673.5]
+        - [500611.0, 6036684.3]
+        - [500588.9, 6036710.2]
+        - [500571.2, 6036742.2]
+        - [500560.2, 6036783.4]
+        - [500555.9, 6036812.6]
+        - [500557.6, 6036850.8]
+        - [500564.0, 6036879.7]
+        - [500581.5, 6036919.4]
+        - [500595.8, 6036941.3]
+        - [500624.6, 6036970.4]
+        - [501057.8, 6037400.6]
+        - [501093.7, 6037437.0]
+        - [501108.6, 6037460.8]
+        - [501117.4, 6037482.9]
+        - [501121.7, 6037513.5]
+        - [501123.7, 6037548.6]
+        - [501114.5, 6037624.4]
+        - [501146.6, 6037555.5]
+        - [501167.6, 6037488.7]
+        - [501220.8, 6037378.9]
+        - [501248.2, 6037329.5]
+        - [501280.4, 6037285.2]
+        - [501297.7, 6037262.7]
+        - [501663.3, 6036674.3]
+        - [501668.6, 6036659.8]
+        - [501666.8, 6036649.7]
+        - [501630.3, 6036579.6]
+        - [501621.6, 6036556.3]
+        - [501619.2, 6036533.4]
+        - [501625.9, 6036502.1]
+        - [501702.8, 6036340.0]
+        - [501709.5, 6036320.0]
+        - [501708.9, 6036305.2]
+        - [501699.3, 6036270.0]
+        - [501690.6, 6036246.1]
+        - [501683.6, 6036229.4]
+        - [501678.6, 6036220.1]
+        - [501672.2, 6036218.9]
+        - [501399.3, 6036313.8]
+        - [501352.6, 6036331.7]
+        - [501239.1, 6036383.1]
+        - [500976.9, 6036502.0]
+        - [500669.6, 6036640.0]
+        - [500656.6, 6036646.8]
+        - [500633.8, 6036662.5]
+        beschreibung: Umriss des späteren Dockkoogs nach den heutigen Deichen (Q0032)
+      text: Fläche zwischen altem Porrenkoog-Deich und den Deichen des späteren Dockkoogs.
+      belegstufe: historisch_erfunden
+      begruendung: Der Umriss ist der des heutigen Dockkoogs (Q0032). Die Ausdehnung der Hallig 1710 ist
+        unbekannt; sie kann kleiner gewesen sein oder weiter ins Watt gereicht haben.
+      quellen:
+      - id: Q0032
+        fundstelle: way 971135430 (Version 2) und way 25951618 (Version 14), man_made=dyke
+        aussage: Deiche um den heutigen Dockkoog
+      - id: Q0033
+        fundstelle: S. 36, Abb. 1
+        aussage: Dockkoog vor dem alten Porrenkoog-Deich
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+      unsicherheit: Außenrand ±200 m (Schätzung)
+    nutzung:
+      wert: Salzwiese
+      text: Salzwiese, bei normalem Hochwasser trocken, bei Sturmfluten überflutet; vermutlich beweidet.
+      belegstufe: historisch_erfunden
+      begruendung: Verlandetes Vorland an der Nordseeküste trug Salzwiesen; die Beweidung ist eine Annahme.
+        Für den Porrenkoog beschreibt Q0033 den Salzwiesenhorizont unter dem Deich (S. 54).
+      quellen:
+      - id: Q0033
+        fundstelle: S. 54
+        aussage: Salzwiesengesellschaft der „Purren-Koegh-Hallig“ unter dem Deich ergraben
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    name_stichjahr:
+      wert: Purren Koegs hallig
+      text: „Purren Koegs hallig“ (Mejer 1642).
+      belegstufe: wahrscheinlich
+      begruendung: Name nur 1642 belegt; für 1710 übernommen.
+      quellen:
+      - id: Q0033
+        fundstelle: S. 38 f., Abb. 1.3
+        aussage: Beschriftung „Purren Koegs hallig“
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

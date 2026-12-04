@@ -3,6 +3,33 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Q0033–Q0036 Deichliteratur (Wohlenberg 1991 und 1989, Meier 2011, Dittmer 1953)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-143, V-144, V-146, V-147 (Freigabe
+Projektleitung). PDFs aus BAW HENRY (CC BY-NC-ND 4.0) unter `quellen/dateien/`, Exzerpte.
+
+- **WAS-0004 Seedeich:**
+  - `verlauf`: dritte Linie für den Porrenkoog-Seedeich von der Kleikuhle bis Hockensbüll,
+    aus den heutigen Deichen (Q0032). Begründet mit Mejer 1642, dem Protokoll 1798 und dem
+    Grabungsbefund 1977 (Q0033). Bleibt historisch_erfunden, weil das Stück am Nordufer der Au
+    eine gerade Verbindung ist.
+  - `bauweise`: historisch_erfunden → wahrscheinlich. Stackdeich mit Bollwerk, belegt durch
+    Deichprotokolle 1653/1658 und 1747/1767; 1747 hatte der Deich 937 Ruten, davon 712 mit
+    Bollwerk.
+  - `existenz_stichjahr` um Mejer 1642 und 1798 ergänzt. Das südliche Band gilt jetzt als
+    wahrscheinlicher Südermarsch-Deich.
+  - `zustand`: Widerspruch zum Ort des „halben Monds“.
+- **GEL-0002 Porrenkoog:** `nutzung` historisch_erfunden → wahrscheinlich (Grünland,
+  unbesiedelt; Q0033 S. 40).
+- **Neu WAS-0011** Wehle zum Halben Mond im Südermarsch-Deich (seit 1483, Q0034).
+- **Neu GEL-0014** Purren Koegs Hallig, das Vorland vor dem Porrenkoog-Deich (Mejer 1642;
+  später Dockkoog).
+- Q0035 nur für die regionale Deichbauweise genutzt. Q0036 betrifft Padelek und Finkhaushallig,
+  die außerhalb des Modellgebiets liegen. Die Aussage in §17 und im Q0032-Exzerpt ist
+  korrigiert.
+- Belegstufen (vorher cbfc2ed → nachher): wahrscheinlich 740 → 746, historisch_erfunden
+  1362 → 1364, gesamt 4262 → 4270.
+
 ## 2026-12-04 – Modellgebiet (E-039) und Q0032 OSM-Auszug Stadtgebiet
 
 Autor: claude-opus-5-5. Auf Anweisung der Projektleitung.
