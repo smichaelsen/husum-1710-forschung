@@ -653,9 +653,25 @@ Eingetragen von claude-opus-5-5.
       Köge (Porrenkoog, Dockkoog, Bereich Finkhaushallig). Welche Quellen zeigen Deiche und
       Vorland um 1710? Kandidaten: Mejers Landkarten bei Danckwerth 1652 (V-002), Karte von
       Husum und Osterhusum 1692 (V-082), Feldmarkkarte 1849 (V-097).
+      **Recherche 2026-12-04 (claude-opus-5-5), Ergebnis V-142 bis V-156:**
+      - Vor dem Stichjahr: Mejers Vermessung der Lundenberg Harde 1642 mit Porrenkoog-Deich und
+        Sielen (V-142; abgebildet bei Fischer 1956, V-149), Danckwerth/Mejer 1648/52 (Q0009,
+        V-002), Karte 1692 (V-082), Deichgrafenkarte 1679 (V-145, Digitalisat im LASH).
+      - Im Stichjahr: Gottorfer Deichakten bis 1712, darin eine Skizze der Südermarsch 1705 und
+        der Streit um den Rödemisser Steindamm 1705–1709 (V-152). Nur im LASH, nicht digital.
+      - Danach: Flutkarten 1717 (Meier 2011, V-146), Randahl 1744 (V-154), Jakobsen 1775 (V-097),
+        Landesaufnahme 1878 (V-156) als Bezugskarte.
+      - Literatur frei online: Wohlenberg 1991 und 1989, Meier 2011, Dittmer 1953
+        (V-143, V-144, V-146, V-147). **Sollen sie registriert werden?**
+      - **Neuer Befund, ungeprüft:** Nach Dittmer 1953 (V-147) waren die Padelecker Köge
+        (Bereich Finkhaushallig) 1650–1717 eingedeicht. Im Südwesten des Modellgebiets lag 1710
+        also vermutlich Kooggelände, kein Watt. Porrenkoog war bedeicht (WAS-0004); der
+        Dockkoog folgte erst 1847/48.
 - [ ] **Dörfer und Höfe im Umland:** Schobüll, Halebüll, Hockensbüll, Lund, Osterhusum,
       Rödemis, Nordhusum, Dreimühlen um 1710: Welche Quellen nennen Häuser- oder Hofzahlen
       (Amtsrechnungen, Erdbücher des Amtes Husum im Landesarchiv)? Bis dahin nur als Orte.
+      Gefunden 2026-12-04: Erdbücher des Amtes Husum 1709–1710 für Schobüll, Mildstedt,
+      Hattstedt und die Vogtei Rödemis (V-155). Rödemis gehörte damals zum Amt Schwabstedt.
 - [ ] **Kleine Teilfläche im Westen:** Die Gemeindegrenze hat eine zweite Fläche von 0,18 km²
       im Watt vor Schobüll (Q0032). Gehört sie ins Modell, oder reicht die Hauptfläche?
 - [ ] **`jurisdiktion` nachtragen:** Für Amtsgründe in der Stadt (Schloss, Schlossgrund,
