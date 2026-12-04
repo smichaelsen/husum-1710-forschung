@@ -1,0 +1,111 @@
+feature:
+  id: GEL-0013
+  typ: grenzstein
+  name: Grenzstein von 1609 an der Schleswiger Chaussee
+  schema_version: 0.1
+  beschreibung: Zweiter Stein „mit gleichen Inschriften“ wie GEL-0012, 1939 an der Schleswiger Chaussee
+    am Ende des Weges von der Feldbergstraße (Q0029). Vermutlich ein Stein der Stadtgrenze von 1609 (GEL-0011).
+  attribute:
+    existenz_stichjahr:
+      wert: true
+      text: 'Der Stein steht im Stichjahr: Er trägt die Jahreszahl 1609 und stand 1939 noch.'
+      belegstufe: gesichert
+      begruendung: 'Klammer nach E-033: Inschrift „IAH 1609“ am Stein und Bestand 1939 (Q0029, am Bild
+        geprüft). Ein Grenzstein kann versetzt worden sein; das betrifft die Lage, nicht die Existenz.'
+      quellen:
+      - &id001
+        id: Q0029
+        fundstelle: S. 127 (PDF 134), am Bild
+        aussage: 'Deutung der Initialen: „Herzogin Augusta und Herzog Johann Adolph, vgl. die Schrifttafel
+          am Hauberg Haakenshof.“ „2. Stein mit gleichen Inschriften an der Schleswiger Chaussee am Ende
+          des Weges, der von der Feldbergstraße zu ihr führt.“'
+      - &id002
+        id: Q0029
+        fundstelle: S. 126 (PDF 133), am Bild
+        aussage: '„GRENZSTEINE 1. Stein beim Hause Feldbergstraße 2. Granitfindling, unregelmäßig behauen,
+          150 cm hoch. Er trägt die eingeritzten Initialen: H A (in Ligatur) unter Krone, und I A H 1609.“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    lage:
+      wert:
+        referenzpunkt: [504360.1, 6036932.9]
+        beschreibung: an der Schleswiger Chaussee, am Ende des Weges von der Feldbergstraße
+      text: 'Standort 1939: an der Schleswiger Chaussee am Ende des Weges, der von der Feldbergstraße
+        zu ihr führt. Der Punkt ist die heutige Einmündung der Feldbergstraße in die Schleswiger Chaussee;
+        ob der Weg von 1939 dort endete, ist offen.'
+      belegstufe: historisch_erfunden
+      begruendung: Ortsangabe von 1939 (Q0029, am Bild geprüft); Koordinate aus dem heutigen Straßennetz
+        (Q0003) unter der Annahme, dass der Weg von 1939 der heutigen Feldbergstraße entspricht.
+      quellen:
+      - *id001
+      - id: Q0003
+        fundstelle: Knoten 253107323 (gemeinsamer Knoten der Wege Feldbergstraße 24421850 und Schleswiger
+          Chaussee 11833898), 54.48002 N, 9.06729 E
+        aussage: heutige Einmündung der Feldbergstraße in die Schleswiger Chaussee
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+      unsicherheit: Punkt auf einige hundert Meter unsicher; der Weg von 1939 ist nicht identifiziert.
+    inschrift:
+      wert:
+        zeichen: HA in Ligatur unter einer Krone; IAH 1609
+        ausfuehrung: eingeritzt
+        deutung: Herzogin Augusta und Herzog Johann Adolf (nach Q0029)
+      text: 'Eingeritzt: „HA“ in Ligatur unter einer Krone und „IAH 1609“. Q0029 deutet die Buchstaben
+        als Herzogin Augusta und Herzog Johann Adolf. Für diesen Stein sagt Q0029 nur „mit gleichen Inschriften“.'
+      belegstufe: gesichert
+      begruendung: Befund am Stein, von den Inventarisatoren 1939 beschrieben (Q0029, am Bild geprüft);
+        die Jahreszahl liegt vor dem Stichjahr. Die Deutung der Buchstaben stammt von Q0029 und ist nicht
+        Teil des Befunds.
+      quellen:
+      - *id001
+      - *id002
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    material:
+      wert:
+        stein: Findling
+        hoehe_cm: null
+      text: Vermutlich ein Findling wie GEL-0012; Q0029 beschreibt nur die Inschrift. Höhe unbekannt (null).
+      belegstufe: historisch_erfunden
+      begruendung: Herleitung aus „mit gleichen Inschriften“ (Q0029 S. 127) und dem ersten Stein; Form
+        und Maße nicht beschrieben.
+      quellen:
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []
+    zugehoerigkeit:
+      wert:
+        grenze: GEL-0011
+        art: Stadtgrenze von 1609 (Hypothese)
+      text: Vermutlich einer der Grenzsteine, mit denen 1609 die Stadtgrenze bezeichnet wurde (GEL-0011).
+        Möglich ist auch, dass er herzogliches Gebiet (Schlossbezirk, Witwensitz der Herzogin Augusta)
+        abgrenzt.
+      belegstufe: historisch_erfunden
+      begruendung: 'Herleitung: Laß (Q0006) berichtet für 1609 die Festlegung der Stadtgrenze mit Grenzsteinen,
+        im Osten am „Oster-Husumer hohlen Mühlen-Weg“; der Stein bei Feldbergstraße 2 liegt nahe der Osterhusumer
+        Wassermühle. Die herzoglichen Initialen sagen aber nicht, wessen Gebiet abgegrenzt wird. Q0029
+        nennt keine Grenze.'
+      quellen:
+      - id: Q0006
+        fundstelle: S. 83 f. (Scan 85/86)
+        aussage: Stadtgrenze 1609 mit Grenzsteinen festgelegt; im Osten „Oster-Husumer hohlen Mühlen-Weg“
+          (siehe GEL-0011)
+      - *id002
+      - *id001
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-04
+      widersprueche: []
+      historie: []

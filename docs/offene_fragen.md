@@ -545,17 +545,17 @@ Eingetragen von claude-opus-5-5.
       Inschriften vor 1710 (Liste im Exzerpt Q0029): Großstraße 9 (1582), 18 (um 1570, Wetterfahne
       1624), 30 (1635), 17 (1685?); Markt 1/3 (Beischläge 1605), Markt 30 (1606), ein Haus am Markt
       mit 1625; Neustadt 56 (1675); Norderstraße 21 (Beischläge 1616); Osterende 46 (1701);
-      Süderstraße 46 (1693), 48 (1585); Wasserreihe 21 (1594, Krüppelwalm); Westerende 18 (1692,
+      Süderstraße 46 (1693), 49 (1585); Wasserreihe 21 (1594, Krüppelwalm); Westerende 18 (1692,
       abgewalmt). Sie sind die einzigen Häuser, deren Bestand 1710 am Bau belegt ist. Vorschlag: als
       `buergerhaus_giebel` mit Haustyp `gesichert` anlegen. Dafür fehlt die Zuordnung der Hausnummern
       von 1939 zu Koordinaten (Kataster oder Stadtplan um 1939). Liegt so ein Plan vor, oder sollen die
       Häuser zunächst ohne Geometrie angelegt werden?
-- [ ] **Grenzsteine 1609** (HA unter Krone, „IAH 1609“, bei Feldbergstraße 2 und an der Schleswiger
+- [x] **Grenzsteine 1609** (HA unter Krone, „IAH 1609“, bei Feldbergstraße 2 und an der Schleswiger
       Chaussee): als Features (GEL) anlegen? Sie markieren vermutlich die Grenze des Schlossbezirks oder
-      des Stadtfelds.
-- [ ] **Gasthaus St. Jürgen: 1531 oder 1563–71?** Q0029 (nach Voß 1902) widerspricht Krafft und Laß,
+      des Stadtfelds. **Entschieden 2026-12-04: ja**, angelegt als GEL-0012 und GEL-0013.
+- [x] **Gasthaus St. Jürgen: 1531 oder 1563–71?** Q0029 (nach Voß 1902) widerspricht Krafft und Laß,
       eingetragen als Widerspruch. Voß (V-034) liegt als Digitalisat vor; soll er als Quelle registriert
-      werden?
+      werden? **Entschieden 2026-12-04: ja**, Voß wird als Q0030 registriert.
 - [ ] **Rathaus-Dachreiter:** Q0029 nennt ihn 1939 „alt“, die Ansichten von 1650 und 1768 (nach
       Hielmcrone) zeigen keinen. Im Modell vorerst ohne Dachreiter.
 - [ ] **Feuerordnung 1550 („Lehmdeckung“):** Wortlaut fehlt. Wenn sie in einer gedruckten

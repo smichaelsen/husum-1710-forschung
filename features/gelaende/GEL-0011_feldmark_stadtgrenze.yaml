@@ -6,6 +6,8 @@ feature:
   beschreibung: Grenze der Stadtfeldmark, 1609 mit Grenzsteinen festgelegt und im Wortlaut überliefert
     (Q0006, S. 83 f.); gegen Rödemis 1619 geregelt. Die Sägens-Artikel von 1739 nennen dieselben Örtlichkeiten
     wieder (Q0007, S. 137 f., nur OCR). Kein Verlauf als Geometrie.
+    Zwei 1939 erhaltene Steine mit „IAH 1609“ sind vermutlich Grenzsteine dieser Grenze (GEL-0012,
+    GEL-0013).
   attribute:
     existenz_stichjahr:
       wert: true

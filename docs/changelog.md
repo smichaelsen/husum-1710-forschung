@@ -3,6 +3,26 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-04 – Grenzsteine von 1609 (Q0029, Freigabe Projektleitung)
+
+Autor: claude-opus-5-5. Auf Rückfrage §13 angelegt.
+
+- **Neu GEL-0012** (bei Feldbergstraße 2) und **GEL-0013** (an der Schleswiger Chaussee): Inschrift
+  „HA“ unter Krone und „IAH 1609“; Existenz und Inschrift `gesichert` (Klammer 1609/1939, E-033),
+  Lage `historisch_erfunden` (Ortsangabe 1939, Koordinate aus dem heutigen OSM-Auszug Q0003),
+  Zugehörigkeit zur Stadtgrenze von 1609 (GEL-0011) als Hypothese. Stein 1 liegt etwa 100 m
+  westlich der Osterhusumer Wassermühle, passend zum Grenzpunkt „Oster-Husumer hohler Mühlen-Weg“.
+- Exzerpt Q0029: Süderstraße 49 statt 48 (am Bild).
+
+| Belegstufe | vorher (1b95d3a) | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 286 (7 %) | 290 (7 %) | +4 |
+| `wahrscheinlich` | 607 (16 %) | 608 (16 %) | +1 |
+| `historisch_erfunden` | 1259 (33 %) | 1264 (33 %) | +5 |
+| `erfunden` | 1720 (44 %) | 1720 (44 %) | +0 |
+| **gesamt** | 3872 | 3882 | +10 |
+| gewichtet | 0.28 | 0.29 | +0.00 |
+
 ## 2026-12-04 – Q0029 Die Kunstdenkmäler des Kreises Husum (1939)
 
 Autor: claude-opus-5-5. PDF von der Projektleitung geliefert (UB Heidelberg, DOI
