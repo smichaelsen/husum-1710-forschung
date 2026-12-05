@@ -117,8 +117,16 @@ feature:
         der Husumer Mühlen sind nicht überliefert.
       belegstufe: wahrscheinlich
       begruendung: Regionale Typologie aus Q0037 (S. 79, 81, 236, 252–253), nicht für diese Mühle belegt.
-        Ob Mejers Symbol (Q0001) den Bautyp erkennen lässt, ist ungeprüft.
+        Mejers Symbol (Q0009 Scan 113, gleicher Stich wie Q0001) zeigt ein schmales Mühlenhaus mit
+        Giebeldach auf einem Bock mit gespreizten Streben, die Flügel sitzen am Haus selbst; kein Turm,
+        keine Kappe, keine Galerie. Das passt zur Bockmühle, ist aber ein kleines Kartenzeichen (alle
+        vier Mühlen gleich gezeichnet) und zeigt den Zustand 1651, daher keine Hochstufung.
       quellen:
+      - id: Q0009
+        fundstelle: Scan 113 (unkoloriert, 8267 × 6249 px), Grundriss Husum, Pixel ca. (6575, 1345); in Q0001 dasselbe Symbol
+        aussage: Windmühlensymbol mit schmalem Mühlenhaus und Giebeldach auf einem Bock mit gespreizten Streben,
+          Flügelkreuz am Haus (Bockmühlen-Zeichen), am Bild vergrößert betrachtet
+        bezugszeit: '1651'
       - id: Q0037
         fundstelle: S. 79, am Foto gelesen
         aussage: „Mit den Grütz-und-Graupenmühlen fand um 1704 ein neuer Windmühlentyp im Raum Schleswig

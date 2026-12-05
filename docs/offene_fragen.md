@@ -709,5 +709,9 @@ Eingetragen von claude-opus-5-5.
       `zugehoerige_windmuehlen` eingetragen; das Modell behält Mejers vier (GEB-0294–0297).
       Akten V-080 (Abt. 7 Nr. 5670) und V-158 könnten den Stand um 1710 klären.
 - [ ] **Bautyp Bockmühle:** Für GEB-0294–0297 neu `bautyp: Bockmühle` (wahrscheinlich, regionale
-      Typologie). Zeigt Mejers Symbol (Q0001) eine Bockmühle? Am Bild prüfen. Für das
+      Typologie). ~~Zeigt Mejers Symbol (Q0001) eine Bockmühle? Am Bild prüfen.~~ **Geprüft
+      2026-12-05 (claude-opus-5-5) am unkolorierten Exemplar Q0009 Scan 113:** Alle vier Symbole
+      zeigen ein Mühlenhaus mit Giebeldach auf einem Bock mit Streben, ohne Turm und Kappe, also
+      ein Bockmühlen-Zeichen. Als Quelle bei `bautyp` ergänzt, Stufe bleibt wahrscheinlich (1651,
+      kleines Kartenzeichen). Eine Prüfung durch einen Menschen steht aus. Für das
       Blender-Modell fehlen Maße; Petersen nennt nur Ruten um 80 Fuß an Vergleichsmühlen.

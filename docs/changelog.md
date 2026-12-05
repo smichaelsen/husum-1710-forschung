@@ -3,6 +3,17 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-05 – Mejers Windmühlensymbole geprüft (§18)
+
+Autor: claude-opus-5-5. Auf Anweisung der Projektleitung.
+
+- **GEB-0294–0297 `bautyp`:** Mejers Symbole im unkolorierten Exemplar Q0009 (Scan 113)
+  vergrößert betrachtet. Sie zeigen ein Mühlenhaus mit Giebeldach auf einem Bock mit
+  Streben, ohne Turm und Kappe, also ein Bockmühlen-Zeichen. Q0009 ist als Quelle ergänzt.
+  Die Stufe bleibt `wahrscheinlich`, weil die Karte 1651 zeigt und die Zeichen klein und
+  gleichförmig sind.
+- Belegstufen unverändert.
+
 ## 2026-12-05 – Q0037 Petersen, Geschichte der Mühlen zwischen Eider und Königsau (1988)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-157 (Freigabe Projektleitung). Fotos der
