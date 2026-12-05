@@ -157,15 +157,43 @@ feature:
           - [502919.7, 6036463.3]
           - [502990.5, 6036483.3]
           - [503054.6, 6036482.7]
-        - - [502792.1, 6036185.0]
-          - [503038.4, 6036231.8]
-          - [503081.2, 6036240.9]
-          - [503149.6, 6036281.4]
-          - [503165.7, 6036299.3]
-          - [503218.4, 6036308.7]
-          - [503289.0, 6036320.0]
-          - [503362.0, 6036324.7]
-          - [503419.2, 6036331.9]
+        - - [503295.5, 6036070.2]
+          - [503209.5, 6036024.2]
+          - [503200.8, 6036021.9]
+          - [503181.4, 6036020.9]
+          - [503140.9, 6036019.1]
+          - [503118.8, 6036015.4]
+          - [503056.2, 6036047.0]
+          - [503007.4, 6035988.7]
+          - [502997.3, 6035984.5]
+          - [502920.4, 6035985.8]
+          - [502873.5, 6035980.3]
+          - [502837.6, 6035971.6]
+          - [502788.8, 6035952.7]
+          - [502723.9, 6035941.6]
+          - [502685.7, 6035932.4]
+          - [502653.9, 6035919.1]
+          - [502621.2, 6035899.8]
+          - [502558.6, 6035844.6]
+          - [502521.4, 6035809.2]
+          - [502493.8, 6035778.0]
+          - [502448.7, 6035718.7]
+          - [502423.8, 6035689.3]
+          - [502393.9, 6035671.8]
+          - [502353.9, 6035661.7]
+          - [502320.3, 6035659.8]
+          - [502235.5, 6035665.3]
+          - [502199.2, 6035678.6]
+          - [502168.8, 6035714.0]
+          - [502160.5, 6035747.0]
+          - [502143.4, 6035863.2]
+          - [502087.2, 6035855.4]
+          - [502084.0, 6035826.0]
+          - [502068.8, 6035805.8]
+          - [502043.5, 6035792.9]
+          - [501947.8, 6035742.8]
+          - [501905.0, 6035712.5]
+          - [501889.3, 6035690.0]
         - - [502790.9, 6036415.4]
           - [501672.2, 6036218.9]
           - [501678.6, 6036220.1]
@@ -210,17 +238,20 @@ feature:
           - [500865.2, 6039142.0]
           - [500900.9, 6039165.9]
         beschreibung: 'erste Linie: Nordufer des Stroms vom Blattrand bis zur Kleykuhle (vor dem Purren
-          Koeg, Q0001); zweite Linie: südlich des Stroms vom Blattrand nach Osten bis vor Poggenberg (Q0001);
-          dritte Linie: Porrenkoog-Seedeich vom Westende der ersten Linie am Nordufer nach Westen, dann
-          nach Nordwesten und Norden bis an die Geest bei Hockensbüll (Q0032, alte Deichlinie hinter dem
-          späteren Dockkoog)'
-      text: 'Drei Linien. Die ersten beiden nach Q0001. Die dritte folgt dem heutigen Deich (Q0032): vom
-        Südostende des Dockkoogs schräg nach Nordwesten (heute Binnendeich hinter dem Dockkoog) und weiter
-        auf der heutigen Seedeichlinie nach Norden bis zum Deichende bei Hockensbüll. Das erste Stück
-        der dritten Linie, gut 1,1 km am Nordufer der Au vom Westende der Q0001-Linie bis zum Dockkoog,
-        ist eine gerade Verbindung ohne Vorlage.'
+          Koeg, Q0001); zweite Linie: Seedeich der Südermarsch südlich des Stroms vom Damm nach Rödemis
+          nach Westen um die Halbmondwehle bis zur Modellgrenze (Q0032); dritte Linie: Porrenkoog-Seedeich
+          vom Westende der ersten Linie am Nordufer nach Westen, dann nach Nordwesten und Norden bis an
+          die Geest bei Hockensbüll (Q0032)'
+      text: 'Drei Linien. Die erste nach Q0001. Die dritte folgt dem heutigen Deich (Q0032): vom Südostende
+        des Dockkoogs schräg nach Nordwesten (heute Binnendeich hinter dem Dockkoog) und weiter auf der
+        heutigen Seedeichlinie nach Norden bis zum Deichende bei Hockensbüll. Das erste Stück der dritten
+        Linie, gut 1,1 km am Nordufer der Au vom Westende der Q0001-Linie bis zum Dockkoog, ist eine gerade
+        Verbindung ohne Vorlage. Die zweite folgt dem heutigen Deich der Südermarsch (Q0032, 1786 m im
+        Modellgebiet) mit dem Bogen um die Halbmondwehle (WAS-0011). Das schraffierte Band südlich des
+        Stroms in Q0001 liegt 150–250 m weiter nördlich; das liegt im Rahmen der Extrapolation dort (±150
+        m).'
       belegstufe: historisch_erfunden
-      begruendung: 'Linien 1 und 2: aus Q0001 abgegriffen und mit gis/georef/Q0001_passpunkte.yaml umgerechnet;
+      begruendung: 'Linie 1: aus Q0001 abgegriffen und mit gis/georef/Q0001_passpunkte.yaml umgerechnet;
         extrapoliert. Linie 3: Geometrie aus Q0032 (Stand 2026). Dass der heutige Deich auf der Linie
         von 1710 liegt, ist eine Schlussfolgerung: Mejer 1642 zeigt den Seedeich an der Westseite des
         Kooges mit der Hallig davor (Q0033 Abb. 1.3), 1798 reicht er „von der Kleykuhle bis zu Ende des
@@ -228,16 +259,16 @@ feature:
         Deichs (Q0033 S. 47–55). Der Messtischblatt-Ausschnitt in Q0033 Abb. 1 zeigt dieselbe Form (Hafen
         – schräg nach Nordwesten – nach Norden), mit dem später eingedeichten Dockkoog davor. Die Verbindung
         am Nordufer der Au ist unbelegt. Da ein Attribut nur eine Stufe trägt, gilt für alle Linien die
-        niedrigste.'
+        niedrigste. Linie 2: Geometrie aus Q0032 (Stand 2026). Dass der heutige Südermarsch-Deich auf
+        der Linie von 1710 liegt, ist wie bei Linie 3 eine Schlussfolgerung: Mejer 1642 zeigt dort den
+        Seedeich mit dem Rödemisser Siel (Q0034 Abb. 10.1), die Halbmondwehle besteht seit 1483 an derselben
+        Stelle (Q0034), und Q0033 Abb. 1 zeigt den Deich in derselben Form. Westlich der Modellgrenze
+        geht er nach Süden weiter (Simonsberg).'
       quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 20–390, y 1268–1355
         aussage: schraffiertes Band (Deichsignatur) zwischen Purren Koeg und Hewer ſtroem, vom Blattrand
           bis zur Kleykuhle
-      - id: Q0001
-        fundstelle: Grundriss, Pixel x 0–876, y 1535–1660
-        aussage: schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg;
-          unbeschriftet, Deutung als Deich unsicher
       - id: Q0032
         fundstelle: way 971135430 (Version 2) und way 25951618 (Version 14), man_made=dyke
         aussage: 'heutiger Deich: Binnendeich hinter dem Dockkoog (schräg nach Nordwesten) und Seedeich
@@ -256,10 +287,23 @@ feature:
         fundstelle: S. 47–55, Abb. 3.1–3.6
         aussage: 1977 Entkernung des alten Deichkörpers auf über 700 m; Stackdeich im Kern, Stämme „nordwärts
           in Richtung Schobüll“
+      - id: Q0032
+        fundstelle: way 1081318925 (Version 1), Knoten 1902824666 bis 1902824512
+        aussage: heutiger Deich der Südermarsch südlich der Au mit dem Bogen um die Halbmondwehle, bis
+          zur Gemeindegrenze
+      - id: Q0034
+        fundstelle: S. 83, Abb. 10.1 (Mejer 1642)
+        aussage: „Rödemisser Siel“ im Seedeich der Südermarsch
+      - id: Q0001
+        fundstelle: Grundriss, Pixel x 0–876, y 1535–1660
+        aussage: schraffiertes Band südlich des Hewer ſtroem; bis 2026-12-05 als Linie 2 verwendet, jetzt
+          nur Bestätigung des Deichs
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
+      erfasst_am: 2026-12-05
+      unsicherheit: 'Linie 1: östliches Ende ±70 m, am westlichen Blattrand ±150 m; Linien 2 und 3: ±50
+        m auf der heutigen Deichlinie (spätere Verstärkungen), Verbindungsstück am Nordufer ±100 m, Bogen
+        um die Halbmondwehle ±100 m (Schätzung)'
       historie:
       - wert:
           linie: null
@@ -316,9 +360,121 @@ feature:
         ersetzt_am: 2026-12-04
         ersetzt_von: {typ: ki, name: claude-opus-5-5}
         grund: 'Q0033 eingearbeitet: Porrenkoog-Seedeich nach Westen und Norden aus Q0032 ergänzt'
-      unsicherheit: 'Linien 1 und 2: östliche Enden ±70 m, am westlichen Blattrand ±150 m; Linie 3: ±50
-        m auf der heutigen Deichlinie (Verbreiterungen 1950 und 1977 seewärts), Verbindungsstück am Nordufer
-        ±100 m (Schätzung)'
+      - wert:
+          linien:
+          - - [502790.9, 6036415.4]
+            - [502848.7, 6036432.0]
+            - [502895.4, 6036444.2]
+            - [502919.7, 6036463.3]
+            - [502990.5, 6036483.3]
+            - [503054.6, 6036482.7]
+          - - [502792.1, 6036185.0]
+            - [503038.4, 6036231.8]
+            - [503081.2, 6036240.9]
+            - [503149.6, 6036281.4]
+            - [503165.7, 6036299.3]
+            - [503218.4, 6036308.7]
+            - [503289.0, 6036320.0]
+            - [503362.0, 6036324.7]
+            - [503419.2, 6036331.9]
+          - - [502790.9, 6036415.4]
+            - [501672.2, 6036218.9]
+            - [501678.6, 6036220.1]
+            - [501683.6, 6036229.4]
+            - [501690.6, 6036246.1]
+            - [501699.3, 6036270.0]
+            - [501708.9, 6036305.2]
+            - [501709.5, 6036320.0]
+            - [501702.8, 6036340.0]
+            - [501625.9, 6036502.1]
+            - [501619.2, 6036533.4]
+            - [501621.6, 6036556.3]
+            - [501630.3, 6036579.6]
+            - [501666.8, 6036649.7]
+            - [501668.6, 6036659.8]
+            - [501663.3, 6036674.3]
+            - [501297.7, 6037262.7]
+            - [501280.4, 6037285.2]
+            - [501248.2, 6037329.5]
+            - [501220.8, 6037378.9]
+            - [501167.6, 6037488.7]
+            - [501146.6, 6037555.5]
+            - [501114.5, 6037624.4]
+            - [501094.1, 6037837.0]
+            - [501087.5, 6037893.5]
+            - [501080.3, 6037926.3]
+            - [501062.4, 6037976.0]
+            - [501022.0, 6038063.5]
+            - [501008.2, 6038097.3]
+            - [500988.6, 6038162.9]
+            - [500963.6, 6038250.8]
+            - [500943.6, 6038339.7]
+            - [500903.2, 6038502.0]
+            - [500870.4, 6038630.4]
+            - [500851.6, 6038702.9]
+            - [500840.6, 6038752.1]
+            - [500836.4, 6038782.6]
+            - [500832.8, 6038824.4]
+            - [500828.4, 6039000.6]
+            - [500830.0, 6039079.5]
+            - [500838.6, 6039115.4]
+            - [500865.2, 6039142.0]
+            - [500900.9, 6039165.9]
+          beschreibung: 'erste Linie: Nordufer des Stroms vom Blattrand bis zur Kleykuhle (vor dem Purren
+            Koeg, Q0001); zweite Linie: südlich des Stroms vom Blattrand nach Osten bis vor Poggenberg
+            (Q0001); dritte Linie: Porrenkoog-Seedeich vom Westende der ersten Linie am Nordufer nach
+            Westen, dann nach Nordwesten und Norden bis an die Geest bei Hockensbüll (Q0032, alte Deichlinie
+            hinter dem späteren Dockkoog)'
+        text: 'Drei Linien. Die ersten beiden nach Q0001. Die dritte folgt dem heutigen Deich (Q0032):
+          vom Südostende des Dockkoogs schräg nach Nordwesten (heute Binnendeich hinter dem Dockkoog)
+          und weiter auf der heutigen Seedeichlinie nach Norden bis zum Deichende bei Hockensbüll. Das
+          erste Stück der dritten Linie, gut 1,1 km am Nordufer der Au vom Westende der Q0001-Linie bis
+          zum Dockkoog, ist eine gerade Verbindung ohne Vorlage.'
+        belegstufe: historisch_erfunden
+        begruendung: 'Linien 1 und 2: aus Q0001 abgegriffen und mit gis/georef/Q0001_passpunkte.yaml umgerechnet;
+          extrapoliert. Linie 3: Geometrie aus Q0032 (Stand 2026). Dass der heutige Deich auf der Linie
+          von 1710 liegt, ist eine Schlussfolgerung: Mejer 1642 zeigt den Seedeich an der Westseite des
+          Kooges mit der Hallig davor (Q0033 Abb. 1.3), 1798 reicht er „von der Kleykuhle bis zu Ende
+          des Deichs bey Schobüll“, und bei der Entkernung 1977 lag der Stackdeich nach 1634 im Kern des
+          heutigen Deichs (Q0033 S. 47–55). Der Messtischblatt-Ausschnitt in Q0033 Abb. 1 zeigt dieselbe
+          Form (Hafen – schräg nach Nordwesten – nach Norden), mit dem später eingedeichten Dockkoog davor.
+          Die Verbindung am Nordufer der Au ist unbelegt. Da ein Attribut nur eine Stufe trägt, gilt für
+          alle Linien die niedrigste. Unsicherheit: Linien 1 und 2: östliche Enden ±70 m, am westlichen
+          Blattrand ±150 m; Linie 3: ±50 m auf der heutigen Deichlinie (Verbreiterungen 1950 und 1977
+          seewärts), Verbindungsstück am Nordufer ±100 m (Schätzung).'
+        quellen:
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 20–390, y 1268–1355
+          aussage: schraffiertes Band (Deichsignatur) zwischen Purren Koeg und Hewer ſtroem, vom Blattrand
+            bis zur Kleykuhle
+        - id: Q0001
+          fundstelle: Grundriss, Pixel x 0–876, y 1535–1660
+          aussage: schraffiertes Band südlich des Hewer ſtroem, vom Blattrand nach Osten bis vor Poggenberg;
+            unbeschriftet, Deutung als Deich unsicher
+        - id: Q0032
+          fundstelle: way 971135430 (Version 2) und way 25951618 (Version 14), man_made=dyke
+          aussage: 'heutiger Deich: Binnendeich hinter dem Dockkoog (schräg nach Nordwesten) und Seedeich
+            nach Norden bis 500901 / 6039166 (EPSG:25832)'
+        - id: Q0033
+          fundstelle: S. 36, Abb. 1 (Messtischblatt)
+          aussage: alter Deich vom Hafen schräg nach Nordwesten, dann nach Norden bis Hockensbüll; Dockkoog
+            davor
+        - id: Q0033
+          fundstelle: S. 38 f., Abb. 1.3 (Mejer 1642)
+          aussage: Seedeich an der Westseite des Purren Koeg, davor die Purren Koegs hallig
+        - id: Q0033
+          fundstelle: S. 42
+          aussage: '1798: Deich „von der Kleykuhle bis zu Ende des Deichs bey Schobüll“'
+        - id: Q0033
+          fundstelle: S. 47–55, Abb. 3.1–3.6
+          aussage: 1977 Entkernung des alten Deichkörpers auf über 700 m; Stackdeich im Kern, Stämme „nordwärts
+            in Richtung Schobüll“
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-04
+        ersetzt_am: 2026-12-05
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: '§17 (c): Südermarsch-Deich aus Q0032 statt des extrapolierten Bands aus Q0001'
+      widersprueche: []
     bauweise:
       wert: Kleideich mit hölzernem Bollwerk (Stackdeich) auf dem größten Teil der Länge
       text: Erddeich aus Klei; an der Seeseite eine Plankenwand aus Eiche, gehalten von Stammeichen mit

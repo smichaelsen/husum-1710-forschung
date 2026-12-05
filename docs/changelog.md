@@ -3,6 +3,18 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-05 – Deiche und Porrenkoog aus Q0032 ergänzt (§17 c, d)
+
+Autor: claude-opus-5-5. Auf Anweisung der Projektleitung.
+
+- **WAS-0004 `verlauf`:** Die zweite Linie (Band südlich der Au, aus Q0001 extrapoliert) ist durch
+  den heutigen Südermarsch-Deich aus Q0032 ersetzt, 1,8 km im Modellgebiet, mit dem Bogen um die
+  Halbmondwehle. Der alte Wert steht in `historie`.
+- **GEL-0002 `lage`:** Die Fläche des Porrenkoogs reicht jetzt bis an den alten Deich und die
+  Geest bei Hockensbüll: Stadtteil Porrenkoog ohne den späteren Dockkoog, 324 ha. Vorher endete
+  sie am Blattrand von Q0001.
+- Belegstufen unverändert (beide Attribute bleiben historisch_erfunden).
+
 ## 2026-12-04 – Q0033–Q0036 Deichliteratur (Wohlenberg 1991 und 1989, Meier 2011, Dittmer 1953)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-143, V-144, V-146, V-147 (Freigabe

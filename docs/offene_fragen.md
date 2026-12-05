@@ -677,6 +677,9 @@ Eingetragen von claude-opus-5-5.
         Modellgrenze (nur das Band aus Q0001 ist erfasst), (d) die Fläche des Porrenkoogs
         (GEL-0002) reicht bisher nur bis zum Blattrand von Q0001 und sollte bis an den Deich und
         die Geest bei Hockensbüll erweitert werden. Soll ich (c) und (d) aus Q0032 ergänzen?
+        **Erledigt 2026-12-05:** (c) Südermarsch-Deich aus Q0032 als zweite Linie von WAS-0004
+        (ersetzt das extrapolierte Band aus Q0001); (d) GEL-0002 `lage` = Stadtteil Porrenkoog
+        ohne Dockkoog (324 ha). Beides historisch_erfunden. Offen bleiben (a) und (b).
       - **Halber Mond:** Laß meldet 1719 einen neu geschlagenen „halben Mond“ am Porrenkoog,
         Wohlenberg 1989 und das Messtischblatt zeigen die Halbmondwehle südlich der Au (seit 1483).
         Als Widerspruch in WAS-0004 `zustand` eingetragen; für 1710 ohne Folgen.
