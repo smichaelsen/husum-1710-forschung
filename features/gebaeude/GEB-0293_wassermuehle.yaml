@@ -179,6 +179,10 @@ feature:
       - id: Q0029
         fundstelle: S. 127 (PDF 134), am Bild
         aussage: „1587 Bau durch Herzog Friedrich II. (Heimreich). 1615 wesentliche Reparaturen.“
+      - id: Q0037
+        fundstelle: S. 237, am Foto gelesen
+        aussage: „Nach von Schröder – Ausgabe 1834 – ist die Osterhusumer Wassermühle 1587 neu errichtet
+          worden.“ (abgeleitet aus von Schröder, kein unabhängiger Beleg)
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
@@ -335,5 +339,20 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0037
+        fundstelle: S. 237 und S. 238, am Foto gelesen
+        aussage: Nach von Schröder (1834) gehörten zur 1587 neu errichteten Wassermühle „3 Windmühlen,
+          die überwiegend zum Vermahlen von Malz dienten“; 1804 und 1830 wird die Wassermühle „nebst 3 Windmühlen“
+          verpachtet. „Über die Standorte und Abbruchzeiten der ehemals 3 vorhandenen Windmühlen liegen unterschiedliche
+          Ansichten vor.“
+        wert:
+          anzahl: 3
+        bewertung: Die Zahl 3 für 1587 ist aus einer Quelle von 1834 zurückgeschrieben; für 1804 und 1830
+          passt sie zu Q0029 (19. Jh. drei). Für das 18. Jh. stehen Laß 1752 (Q0008 S. 63–64, „nebst 4 Wind-Mühlen“,
+          am Bild geprüft) und Q0029 mit vier. Laß nennt 1755 zwei Windmühlen in Osterhusum und die Rödemisser
+          Windmühle, also drei; vielleicht zählen die Quellen die Rödemisser Mühle verschieden. Nicht aufgelöst;
+          der Wert bleibt bei vier im 18. Jh.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-05
       historie: []

@@ -3,6 +3,31 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-05 – Q0037 Petersen, Geschichte der Mühlen zwischen Eider und Königsau (1988)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-157 (Freigabe Projektleitung). Fotos der
+Projektleitung (Umschlag, Impressum, S. 78–81, 236–239, 252–253) unter `quellen/dateien/`,
+Exzerpt `quellen/exzerpte/Q0037.md`.
+
+- **GEB-0294–0297 Windmühlen:** neues Attribut `bautyp: Bockmühle` (wahrscheinlich). Holländer
+  kommen im Raum Schleswig erst um 1704 auf, der erste im Amt Husum 1711 bei Hattstedt. Bei
+  GEB-0294 zusätzlich die Bockmühle „im Norden der Stadt“ von 1862.
+- **GEB-0293 Wassermühle:** `bauzeit` 1587 zusätzlich durch Q0037 gestützt (nach von Schröder);
+  `zugehoerige_windmuehlen`: Widerspruch (drei statt vier Windmühlen), Wert unverändert.
+- **WAS-0007 Mühlenteich:** `abmessungen`: Widerspruch (3 km, 100 ha vor 1867 gegenüber einer
+  Viertelmeile bei Danckwerth und Laß), Wert unverändert.
+- Neu V-158 (Mühlenakten im LASH nach Petersen), Rückfragen in `offene_fragen.md` §18
+  (Stampfmühle bei Rosendahl 1691–1706, Zahl der Windmühlen, Bautyp).
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 314 (7 %) | 314 (7 %) | +0 |
+| `wahrscheinlich` | 746 (17 %) | 750 (18 %) | +4 |
+| `historisch_erfunden` | 1364 (32 %) | 1364 (32 %) | +0 |
+| `erfunden` | 1846 (43 %) | 1846 (43 %) | +0 |
+| **gesamt** | 4270 | 4274 | +4 |
+| gewichtet | 0.29 | 0.29 | +0.00 |
+
 ## 2026-12-05 – Deiche und Porrenkoog aus Q0032 ergänzt (§17 c, d)
 
 Autor: claude-opus-5-5. Auf Anweisung der Projektleitung.

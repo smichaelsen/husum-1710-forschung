@@ -694,3 +694,20 @@ Eingetragen von claude-opus-5-5.
       Fischerstraße, Arlewattsche Häuser nach Momsen) und für Orte am Stadtrand (Wassermühle
       Osterhusum, Ziegeleien) als nächsten Schritt?
 
+
+## 18. Rückfragen aus Q0037 (Petersen, Mühlen zwischen Eider und Königsau 1988, 2026-12-05)
+
+Eingetragen von claude-opus-5-5.
+
+- [ ] **Stampfmühle bei Rosendahl:** 1691 beantragen die Husumer Bürger Setgast und Geritzen
+      eine Stampfmühle „auf der alten Mühlenstelle“ (nach dem Zusammenhang die stillgelegte
+      Gutsmühle bei Rosendahl, LAS 7 – 4716); 1706 ist sie gebaut, aber durch Diebstahl des
+      Eisens unbrauchbar, Abbruch beantragt. Liegt die Stelle im Modellgebiet, und soll sie als
+      Feature angelegt werden (Existenz im Stichjahr offen)? Klären ließe sich das mit V-158.
+- [ ] **Zahl der Windmühlen:** Petersen nennt drei zugehörige Windmühlen (1587 nach von
+      Schröder 1834, 1804, 1830), Laß 1752 und Q0029 vier im 18. Jh. Als Widerspruch in GEB-0293
+      `zugehoerige_windmuehlen` eingetragen; das Modell behält Mejers vier (GEB-0294–0297).
+      Akten V-080 (Abt. 7 Nr. 5670) und V-158 könnten den Stand um 1710 klären.
+- [ ] **Bautyp Bockmühle:** Für GEB-0294–0297 neu `bautyp: Bockmühle` (wahrscheinlich, regionale
+      Typologie). Zeigt Mejers Symbol (Q0001) eine Bockmühle? Am Bild prüfen. Für das
+      Blender-Modell fehlen Maße; Petersen nennt nur Ruten um 80 Fuß an Vergleichsmühlen.

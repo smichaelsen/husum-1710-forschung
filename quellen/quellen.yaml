@@ -989,3 +989,40 @@ quellen:
     exzerpt: quellen/exzerpte/Q0036.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
+
+  - id: Q0037
+    typ: sekundaerliteratur
+    titel: "Hans Petersen: Geschichte der Mühlen zwischen Eider und Königsau. Unter Mitarbeit von Albert Panten, Neumünster: Karl Wachholtz 1988, ISBN 3-529-02690-5"
+    kurztitel: "Petersen, Mühlen zwischen Eider und Königsau (1988)"
+    urheber: "Hans Petersen (unter Mitarbeit von Albert Panten)"
+    datierung: "1988"
+    bezugszeit: "1356-1950"
+    standort: "Stadtbibliothek Husum (Stempel „Zentralbücherei Westküste Husum“, Inventarnr. 67099). Fotos der Projektleitung 2026-12-05: Umschlag, Impressum, S. 78–81, 236–239, 252–253"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Mühlengeschichte Schleswigs mit „Historischer Einführung“ (Mühlentypen, Mühlenzwang) und
+      „Mühlentopographie“ nach Ämtern. Husum: „Husumer Mühlen“ im Abschnitt Amt Husum
+      (Südergoesharde), S. 236–238. Stützt sich auf Akten des Landesarchivs (LAS Abt. 7 und
+      163, mit Signaturen), auf von Schröder 1834, Mejer und v. Rosen; Einzelnachweise oft
+      ohne Jahr, manche Angaben ohne Beleg. Für das Stichjahr: Wassermühle mit zugehörigen
+      Windmühlen, Stampfmühle 1691–1706, Mühlentypen (Bockmühle, erste Holländer ab 1704).
+      Urheberrechtlich geschützt, nur intern. Registriert auf Vorschlag V-157, Freigabe
+      Projektleitung 2026-12-05.
+      SHA-256 Q0037_petersen_1988_umschlag.jpg: 4f4e2bbcac4e4c48da9d1bdcd5f1aeccf0eae094a2703a224f50d2b642d5217d
+      SHA-256 Q0037_petersen_1988_impressum.jpg: cddc46b5d6d153afbce3faae6b26ce36f5a6bd17c36af10db08fca1cbc7b3d91
+      SHA-256 Q0037_petersen_1988_S078-079.jpg: f8031a41c68ac187ebeb5484bc7dc4ff8be11274e0d53e08455441f0b21c5e33
+      SHA-256 Q0037_petersen_1988_S080-081.jpg: ceabfa91992e13742e23c9b6747d61f9eab28bf95d4b8385edd91bd28e4197b6
+      SHA-256 Q0037_petersen_1988_S236-237.jpg: d8d72d362b66863cfa7343a033e6daa84f9e8e0a6cccf01b49df37af71ff40a9
+      SHA-256 Q0037_petersen_1988_S238-239.jpg: 56ab57e666374744a028a39de5795059d18db6ffa2275c5c0b08a553064c1127
+      SHA-256 Q0037_petersen_1988_S252-253.jpg: 6b86251ab206725f2be62fe1f0dac8f98fe301368ab0b4f739241b10cc115009
+    dateien:
+      - quellen/dateien/Q0037_petersen_1988_umschlag.jpg
+      - quellen/dateien/Q0037_petersen_1988_impressum.jpg
+      - quellen/dateien/Q0037_petersen_1988_S078-079.jpg
+      - quellen/dateien/Q0037_petersen_1988_S080-081.jpg
+      - quellen/dateien/Q0037_petersen_1988_S236-237.jpg
+      - quellen/dateien/Q0037_petersen_1988_S238-239.jpg
+      - quellen/dateien/Q0037_petersen_1988_S252-253.jpg
+    exzerpt: quellen/exzerpte/Q0037.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-05

@@ -111,3 +111,36 @@ feature:
             geprüft)'
         autor: {typ: ki, name: claude-fable-5-2}
         erfasst_am: 2026-11-16
+    bautyp:
+      wert: Bockmühle
+      text: Bockmühle, bei der das ganze Mühlenhaus auf dem Bock in den Wind gedreht wird. Holländermühlen
+        kommen im Raum Schleswig erst um 1704 mit den privaten Grütz-und-Graupenmühlen auf; die erste im
+        Amt Husum entsteht 1711 bei Hattstedt. Herrschaftliche Kornmühlen sind um 1710 deshalb sehr wahrscheinlich
+        Bockmühlen. Nach Vergleichsfällen (Tönning, Schwabstedt) mit langen dreiteiligen Ruten um 80 Fuß; Maße
+        der Husumer Mühlen sind nicht überliefert. 1862 steht „im Norden der Stadt“ eine Bockmühle; ob sie diese Mühle ist, ist nicht belegt.
+      belegstufe: wahrscheinlich
+      begruendung: Regionale Typologie aus Q0037 (S. 79, 81, 236, 252–253), nicht für diese Mühle belegt. Die Bockmühle „im Norden der Stadt“ 1862 liegt lange nach dem Stichjahr und ist dieser Mühle nur vermutlich gleich.
+        Ob Mejers Symbol (Q0001) den Bautyp erkennen lässt, ist ungeprüft.
+      quellen:
+      - id: Q0037
+        fundstelle: S. 238, am Foto gelesen
+        aussage: '1862 wird mit der Wassermühle „die im Norden der Stadt gelegene Bockmühle“ zum Verkauf ausgeschrieben
+          (LAS 163 – 1547)'
+        bezugszeit: '1862'
+      - id: Q0037
+        fundstelle: S. 79, am Foto gelesen
+        aussage: „Mit den Grütz-und-Graupenmühlen fand um 1704 ein neuer Windmühlentyp im Raum Schleswig
+          seinen Eingang“ (Holländer); vorher „die bisherige kleine und enge Bockmühle mit einem Roggengang“
+      - id: Q0037
+        fundstelle: S. 81 und S. 236, am Foto gelesen
+        aussage: Im Januar 1710 wird eine Grütz-und-Graupenmühle auf dem Meckelberg bei Hattstedt beantragt,
+          1711 errichtet, „eine der ersten holländischen Grütz-und-Graupenmühlen im schleswigschen Raum“
+      - id: Q0037
+        fundstelle: S. 252–253, am Foto gelesen
+        aussage: 'Tönning: Bockmühle vor 1634 mit Ruten „über 80 Schuh (etwa 24 m)“; lange dreiteilige Flügel
+          „eine Bauart, wie sie hier um 1650 wohl allgemein üblich war“'
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-05
+      widersprueche: []
+      historie: []

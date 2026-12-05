@@ -271,5 +271,19 @@ feature:
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-17
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0037
+        fundstelle: S. 236 und S. 238, am Foto gelesen
+        aussage: Der Mühlensee ist „3 Kilometer lang und 100 Hektar groß“ und durch einen Sperrdamm entstanden;
+          „Der 100 Hektar große Mühlenteich wurde 1867 abgelassen und trockengelegt.“
+        wert:
+          laenge_km: 3
+          flaeche_ha: 100
+        bewertung: Petersen nennt keinen Beleg und keinen Zeitpunkt; gemeint ist vermutlich der Zustand vor
+          dem Ablassen 1867. Eine Viertelmeile (Danckwerth, Laß) wäre je nach Meile rund 1,9 km (Umrechnung
+          des Bearbeiters, deutsche oder dänische Meile um 7,5 km), also deutlich kürzer. Ob der Teich bis
+          1867 gewachsen ist oder die Angaben nur grob sind, ist offen. Wert unverändert; die Fläche kann
+          später an der Geometrie (lage) geprüft werden.
+        autor: {typ: ki, name: claude-opus-5-5}
+        erfasst_am: 2026-12-05
       historie: []
