@@ -1026,3 +1026,76 @@ quellen:
     exzerpt: quellen/exzerpte/Q0037.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-05
+
+  - id: Q0038
+    typ: sekundaerliteratur
+    titel: "Nordfriesland Museum. Nissenhaus Husum, Dauerausstellung: Texttafeln und Objektschilder im Raum Bauernhäuser und Mühlen (Tafeln „Bauernhäuser in Nordfriesland“, „Das utlandfriesische Haus“, „Der Haubarg Trindamm, ein ‚Gulfhaus‘“, „Bockwindmühle Ockholm“, „Graupenmühle bei Osterhusum“; Schilder zu Truhe und Schenkschieve), mit den zugehörigen Modellen und Objekten"
+    kurztitel: "Nissenhaus, Ausstellungstafeln (fotografiert 2026)"
+    urheber: "Nordfriesland Museum. Nissenhaus Husum (Museumsverbund Nordfriesland); Verfasser der Tafeln nicht genannt"
+    datierung: null
+    bezugszeit: "1607-1937"
+    standort: "Nordfriesland Museum. Nissenhaus, Husum, Dauerausstellung. Fotos der Projektleitung 2026-12-05 (25 Bilder); Fundstelle = Tafel bzw. Foto-Nummer im Dateinamen"
+    zuverlaessigkeit: mittel
+    anmerkung: >
+      Populäre Ausstellungstexte ohne Einzelnachweise; Literaturangaben nur auf der Tafel zum
+      utlandfriesischen Haus (Wolf 1940, Bantelmann 1995, Kühnast 2000; V-160–V-162).
+      Entstehungsjahr der Tafeln unbekannt (nach 2013, siehe Schild der Schenkschieve).
+      Modelle zeigen Bauten des 19./20. Jh. (Bockmühle Ockholm bis 1934, Haubarg Trindamm
+      nach 1823, Graupenmühle Modell 1937); für das Stichjahr nur typologisch verwertbar,
+      Bezugszeit je Fundstelle angeben (E-036). Gilt als Vergleichsquelle, nicht als Beleg
+      für bestimmte Husumer Bauten. Fotos nur intern. Registriert auf Vorschlag V-159,
+      Freigabe Projektleitung 2026-12-05.
+      SHA-256 Q0038_nissenhaus_01_graupenmuehle_osterhusum_tafel.jpg: 9d930b708dad410d3159b8b101eaeb9c81d515fe2fb7b2c5cfd89906317b6cb6
+      SHA-256 Q0038_nissenhaus_02_graupenmuehle_modell_aussen.jpg: cd73196942eb698c4e357ab9facfad18af0b684f79e7435b0982b966ba3fe845
+      SHA-256 Q0038_nissenhaus_03_graupenmuehle_modell_schnitt.jpg: 986eab3777f36c7e53fcd5bd42a4f6dd0f6744bd3df4f378db1452d0012950e0
+      SHA-256 Q0038_nissenhaus_04_graupenmuehle_modell_innen.jpg: 515f6066c529299bfacc4e412aafddb939465ca6ced38cc4961a3a0e09302593
+      SHA-256 Q0038_nissenhaus_05_graupenmuehle_modell_galerie.jpg: deb90673e41746a94a5d5db1f971d2466df7fde94c941c8edf000db694f3f88b
+      SHA-256 Q0038_nissenhaus_06_utlandfriesisches_haus_tafel.jpg: 2ad5f67d0e9be0b3f65928852d0c9a621220f032fd6a46d8b2ab96c991dede7e
+      SHA-256 Q0038_nissenhaus_07_utlandfriesisches_haus_modell_aussen.jpg: b81424f769043014fbb13e82fccd971bcdbd0c5a14dac0f5e2eaffd968f1af36
+      SHA-256 Q0038_nissenhaus_08_utlandfriesisches_haus_modell_dachwerk_wohnteil.jpg: 97e6ae3bf55725ca7653fc1b4979aa6c040ed531a922ea93cf63aa654a7fc3c8
+      SHA-256 Q0038_nissenhaus_09_utlandfriesisches_haus_modell_dachwerk_stall.jpg: 2100a26152d4d7410decfe99d683d877b1f116f850dbc79368774dad53f9f83f
+      SHA-256 Q0038_nissenhaus_10_utlandfriesisches_haus_modell_querdiele.jpg: ddb94be60ddf30794649c25394a3d2e58c08b54c20db329db5dc9003e3a69895
+      SHA-256 Q0038_nissenhaus_11_haubarg_trindamm_tafel.jpg: caf6c1d45f8f4a6e3b0033e999bd97ca40f5e6be1995c08d903e10186f3feaee
+      SHA-256 Q0038_nissenhaus_12_haubarg_trindamm_modell_dachwerk.jpg: 591bb95d32d3484d66a3f5149f9455fb41e3db8eb20cdb221cde2b948360fe45
+      SHA-256 Q0038_nissenhaus_13_haubarg_trindamm_modell_aussen.jpg: d6488f84c7c5c61d6056106e499599b904c5ca0f7de185091088bbc89e65805d
+      SHA-256 Q0038_nissenhaus_14_bockmuehle_ockholm_tafel.jpg: 1bef15f4dee336d4aa548d50da74e0483ee5f4cbf917af25ee159b3256bb7f3e
+      SHA-256 Q0038_nissenhaus_15_bockmuehle_ockholm_modell_vorn.jpg: 8bc3fc173d01265e7093fe4991554aee47be1c0b05212cfe0273b35810779bd8
+      SHA-256 Q0038_nissenhaus_16_bockmuehle_ockholm_modell_schnitt.jpg: 2002d7f3b2eab0f2bd8d503bfedeee900e4d4bbf6f84aa7b1f9f6f8f467be68e
+      SHA-256 Q0038_nissenhaus_17_truhe_schild.jpg: 7d5925e070d92e00cb703dc0ef004edb15edab785b957149ceb624541c04127c
+      SHA-256 Q0038_nissenhaus_18_truhe_front.jpg: 872b308d51ad83f74f49f7211cc59f0b5f64056a5006f551eb13476d1b159066
+      SHA-256 Q0038_nissenhaus_19_truhe_seite.jpg: f1c59a9785a6bd2487c32768fa8c84e4e4dd657db00bda61c69e96b693289617
+      SHA-256 Q0038_nissenhaus_20_schenkschieve_cornelissen_1642_schild.jpg: b83987b9b75c1f39e4fa7fd7a465667ee579ea73c981030a670d92dfeddff094
+      SHA-256 Q0038_nissenhaus_21_schenkschieve_cornelissen_1642_front.jpg: 1f3af5432376ca93aaf250450433108e10be16d6198c824be571ab83b0d59748
+      SHA-256 Q0038_nissenhaus_22_schenkschieve_cornelissen_1642_seite.jpg: f6bff5a3475165fd73b21556103c94c6ddbfdbdc7105fbb2763218e4d8647d8e
+      SHA-256 Q0038_nissenhaus_23_kupferkanne_hr_1712.jpg: 7d7752e5b7f17348e612fac573e2265691cf1cdc893a9ed74c373c5d7df26438
+      SHA-256 Q0038_nissenhaus_24_kupferkanne_hr_1712_gravur.jpg: 91d92253e56697fd7f84e665be70fc61d6278f9cc86a940ee506d859a772b2c7
+      SHA-256 Q0038_nissenhaus_25_tafel_bauernhaeuser_nordfriesland.jpg: b1f4acee00e27e9c26b9f3fca264ca0cba0824de394e09b962abc13c7ee57d34
+    dateien:
+      - quellen/dateien/Q0038_nissenhaus_01_graupenmuehle_osterhusum_tafel.jpg
+      - quellen/dateien/Q0038_nissenhaus_02_graupenmuehle_modell_aussen.jpg
+      - quellen/dateien/Q0038_nissenhaus_03_graupenmuehle_modell_schnitt.jpg
+      - quellen/dateien/Q0038_nissenhaus_04_graupenmuehle_modell_innen.jpg
+      - quellen/dateien/Q0038_nissenhaus_05_graupenmuehle_modell_galerie.jpg
+      - quellen/dateien/Q0038_nissenhaus_06_utlandfriesisches_haus_tafel.jpg
+      - quellen/dateien/Q0038_nissenhaus_07_utlandfriesisches_haus_modell_aussen.jpg
+      - quellen/dateien/Q0038_nissenhaus_08_utlandfriesisches_haus_modell_dachwerk_wohnteil.jpg
+      - quellen/dateien/Q0038_nissenhaus_09_utlandfriesisches_haus_modell_dachwerk_stall.jpg
+      - quellen/dateien/Q0038_nissenhaus_10_utlandfriesisches_haus_modell_querdiele.jpg
+      - quellen/dateien/Q0038_nissenhaus_11_haubarg_trindamm_tafel.jpg
+      - quellen/dateien/Q0038_nissenhaus_12_haubarg_trindamm_modell_dachwerk.jpg
+      - quellen/dateien/Q0038_nissenhaus_13_haubarg_trindamm_modell_aussen.jpg
+      - quellen/dateien/Q0038_nissenhaus_14_bockmuehle_ockholm_tafel.jpg
+      - quellen/dateien/Q0038_nissenhaus_15_bockmuehle_ockholm_modell_vorn.jpg
+      - quellen/dateien/Q0038_nissenhaus_16_bockmuehle_ockholm_modell_schnitt.jpg
+      - quellen/dateien/Q0038_nissenhaus_17_truhe_schild.jpg
+      - quellen/dateien/Q0038_nissenhaus_18_truhe_front.jpg
+      - quellen/dateien/Q0038_nissenhaus_19_truhe_seite.jpg
+      - quellen/dateien/Q0038_nissenhaus_20_schenkschieve_cornelissen_1642_schild.jpg
+      - quellen/dateien/Q0038_nissenhaus_21_schenkschieve_cornelissen_1642_front.jpg
+      - quellen/dateien/Q0038_nissenhaus_22_schenkschieve_cornelissen_1642_seite.jpg
+      - quellen/dateien/Q0038_nissenhaus_23_kupferkanne_hr_1712.jpg
+      - quellen/dateien/Q0038_nissenhaus_24_kupferkanne_hr_1712_gravur.jpg
+      - quellen/dateien/Q0038_nissenhaus_25_tafel_bauernhaeuser_nordfriesland.jpg
+    exzerpt: quellen/exzerpte/Q0038.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-05

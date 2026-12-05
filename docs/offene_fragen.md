@@ -718,11 +718,11 @@ Eingetragen von claude-opus-5-5.
 
 ## 19. Rückfragen aus dem Museumsbesuch Nissenhaus (V-159, 2026-12-05)
 
-Eingetragen von claude-opus-5-5. Fotos: `quellen/eingang/2026-12-05_nissenhaus/`.
+Eingetragen von claude-opus-5-5. Fotos: `quellen/dateien/Q0038_nissenhaus_*.jpg`.
 
-- [ ] **Tafeln registrieren?** Sollen die Ausstellungstafeln (V-159) als Quelle ins Register?
-      Ohne Registrierung dürfen Features nicht auf sie verweisen. Am meisten bringen die
-      Tafeln zum utlandfriesischen Haus und zur Bockmühle Ockholm.
+- [x] ~~**Tafeln registrieren?**~~ Ja, registriert als Q0038 (Projektleitung 2026-12-05).
+      Eingearbeitet in GEB-0294–0297 `bautyp` und `schema/haustypen.yaml`
+      (`regionalform_beleg`).
 - [ ] **Regionalform `laendlich_wohnwirtschaft`:** Die Wandtafel nennt vier Hausformen in
       Nordfriesland. Für Husum (Übergang Geest/Marsch) kommen das Geesthardenhaus („auf der Geest
       und in der Marsch“) und das utlandfriesische Langhaus (Marsch) in Frage, der Haubarg (v. a.

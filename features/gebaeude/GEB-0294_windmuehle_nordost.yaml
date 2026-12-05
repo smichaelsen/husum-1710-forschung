@@ -124,7 +124,15 @@ feature:
         Giebeldach auf einem Bock mit gespreizten Streben, die Flügel sitzen am Haus selbst; kein Turm,
         keine Kappe, keine Galerie. Das passt zur Bockmühle, ist aber ein kleines Kartenzeichen (alle
         vier Mühlen gleich gezeichnet) und zeigt den Zustand 1651, daher keine Hochstufung.
+        Gestalt im Einzelnen nach dem Vergleichsbau Ockholm (Q0038, Zustand bis 1934).
       quellen:
+      - id: Q0038
+        fundstelle: Tafel „Bockwindmühle Ockholm“ und Modell (Fotos 14–16)
+        aussage: 'Bockmühle als Vergleichsbau: „Ein aus starken Balken gezimmerter ‚Bock‘ mit dem senkrechten
+          Hausbaum trägt den drehbaren Mühlenrumpf, einen hölzernen Kasten“; Steert mit Treppe, Pflöcke zum
+          Festmachen; im Modell Mühlenhaus aus senkrechten Brettern, Dach mit Reet, vier Flügel mit Segeltuch.
+          Letzte Bockmühle Nordfrieslands, bis 1934 in Betrieb'
+        bezugszeit: '1934'
       - id: Q0009
         fundstelle: Scan 113 (unkoloriert, 8267 × 6249 px), Grundriss Husum, Pixel ca. (6050, 1360); in Q0001 dasselbe Symbol
         aussage: Windmühlensymbol mit schmalem Mühlenhaus und Giebeldach auf einem Bock mit gespreizten Streben,

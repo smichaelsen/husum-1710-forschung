@@ -223,7 +223,38 @@ haustypen:
       breite_m: {min: null, max: null}
       tiefe_m: {min: null, max: null}
       dachdeckung: [reet]
-      regionalform: null
+      regionalform: null                      # offen, Kandidaten in regionalform_beleg
+    regionalform_beleg:
+      wert:
+        kandidaten: [geesthardenhaus, utlandfriesisches_langhaus]
+        unwahrscheinlich: [haubarg, niederdeutsches_hallenhaus]
+        bauweise_marschhaus_um_1710: "Ständerbau, Ständer auf Findlingen (wandtragendes Dach erst im ausgehenden 18. Jh.)"
+        grundriss_marschhaus: "Wohnteil (Pesel, Kammer, Wohnstube, Küche, Backofen), Querdiele, Stall mit Tenne und Futtergang; Größenordnung etwa 8 × 20 m (schematisch, abgegriffen)"
+      belegstufe: wahrscheinlich
+      begruendung: >
+        Die Ausstellungstafeln (Q0038) nennen vier Hausformen in Nordfriesland. Husum liegt am
+        Übergang von Geest und Marsch; dort kommen das Geesthardenhaus („auf der Geest und in der
+        Marsch“) und das utlandfriesische Langhaus („der Inseln, Halligen und der Marsch“) in
+        Frage. Haubarg (besonders Eiderstedt) und Hallenhaus (Südosten des Kreises) sind nach der
+        Verbreitung unwahrscheinlich, der Haubarg allenfalls in der Südermarsch (ungeprüft). Welche
+        Form die Höfe um Husum 1710 hatten, sagt keine Quelle; regionalform bleibt null. Die
+        Tafeln sind populär und ohne Einzelnachweise, daher höchstens wahrscheinlich. Klären mit
+        Kühnast 2000 (V-160) und dem Ostenfelder Bauernhaus (V-164).
+      quellen:
+        - id: Q0038
+          fundstelle: "Tafel „Bauernhäuser in Nordfriesland“ (Foto 25)"
+          aussage: "vier historische Hausformen: utlandfriesisches Langhaus der Inseln, Halligen und der Marsch; Geesthardenhaus auf der Geest und in der Marsch; niederdeutsches Hallenhaus im Südosten des Kreises; Haubarg besonders auf Eiderstedt"
+        - id: Q0038
+          fundstelle: "Tafel „Das utlandfriesische Haus“ (Foto 06)"
+          aussage: "Einhaus der Weidebauern in der Marsch, Querdiele, Stall mit Stalltür im Giebel; Ständer auf Findlingen, Pfostenbau auf den Halligen bis ins 17. Jh., wandtragendes Dach im ausgehenden 18. Jh.; Grundriss mit Maßstab 0–4 m"
+          bezugszeit: "1600-1800"
+        - id: Q0038
+          fundstelle: "Tafel „Der Haubarg Trindamm“ (Foto 11)"
+          aussage: "Haubarg aus den Niederlanden nach Eiderstedt (16. Jh.), ältester datierter 1607 in Tating"
+          bezugszeit: "1607"
+      autor: {typ: ki, name: claude-opus-5-5}
+      pruefstatus: ungeprueft
+      erfasst_am: 2026-12-05
     darstellung_lowfi:
       geschosse: [1, 1]
       geschosshoehe_m: [2.8, 3.2]

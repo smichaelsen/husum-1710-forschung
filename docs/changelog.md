@@ -3,6 +3,21 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-05 – Q0038 Nissenhaus, Ausstellungstafeln (fotografiert 2026)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-159 (Freigabe Projektleitung). Die 25 Fotos
+sind von `quellen/eingang/2026-12-05_nissenhaus/` nach `quellen/dateien/Q0038_nissenhaus_*.jpg`
+verschoben; die Übersicht ist jetzt das Exzerpt `quellen/exzerpte/Q0038.md`. Der Ordner
+`quellen/eingang/` ist wieder leer und entfällt.
+
+- **GEB-0294–0297 `bautyp`:** Bockmühle Ockholm (Tafel und Modell) als Vergleichsbau für die
+  Gestalt ergänzt. Stufe bleibt wahrscheinlich.
+- **`schema/haustypen.yaml`, `laendlich_wohnwirtschaft`:** neuer Block `regionalform_beleg`
+  (wahrscheinlich): Kandidaten Geesthardenhaus und utlandfriesisches Langhaus, Haubarg und
+  Hallenhaus unwahrscheinlich; Marschhaus um 1710 als Ständerbau auf Findlingen.
+  `regionalform` selbst bleibt null, bis Kühnast (V-160) gelesen ist.
+- Belegstufen der Features unverändert.
+
 ## 2026-12-05 – Museumsbesuch Nissenhaus: Hinweise gesichtet (V-159–V-165)
 
 Autor: claude-opus-5-5. Fotos der Projektleitung (25 Bilder) unter
