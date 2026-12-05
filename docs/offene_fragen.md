@@ -715,3 +715,28 @@ Eingetragen von claude-opus-5-5.
       ein Bockmühlen-Zeichen. Als Quelle bei `bautyp` ergänzt, Stufe bleibt wahrscheinlich (1651,
       kleines Kartenzeichen). Eine Prüfung durch einen Menschen steht aus. Für das
       Blender-Modell fehlen Maße; Petersen nennt nur Ruten um 80 Fuß an Vergleichsmühlen.
+
+## 19. Rückfragen aus dem Museumsbesuch Nissenhaus (V-159, 2026-12-05)
+
+Eingetragen von claude-opus-5-5. Fotos: `quellen/eingang/2026-12-05_nissenhaus/`.
+
+- [ ] **Tafeln registrieren?** Sollen die Ausstellungstafeln (V-159) als Quelle ins Register?
+      Ohne Registrierung dürfen Features nicht auf sie verweisen. Am meisten bringen die
+      Tafeln zum utlandfriesischen Haus und zur Bockmühle Ockholm.
+- [ ] **Regionalform `laendlich_wohnwirtschaft`:** Die Wandtafel nennt vier Hausformen in
+      Nordfriesland. Für Husum (Übergang Geest/Marsch) kommen das Geesthardenhaus („auf der Geest
+      und in der Marsch“) und das utlandfriesische Langhaus (Marsch) in Frage, der Haubarg (v. a.
+      Eiderstedt) allenfalls für die Südermarsch. Klären mit Kühnast 2000 (V-160) und dem
+      Ostenfelder Bauernhaus (V-164). Soll der Haustyp danach in zwei Typen (Geest, Marsch)
+      geteilt werden?
+- [ ] **Graupenmühle bei Osterhusum:** Die Museumstafel setzt eine Graupenmühle (Galerieholländer,
+      Modell 1937) an den Ostrand Husums, Ortsteil Dreimühlen; Laß 1752 nennt eine Graupenmühle
+      „bey Osterhusum“ (Hartwig Böhl, Q0008 S. 59–64 laut Exzerpt), Petersen (Q0037 S. 238) eine in Rödemis seit
+      1748/49. Für 1710 ohne Folgen (erste Holländer im Amt Husum 1711). Seit wann gilt der Name
+      „Dreimühlen“, und steht das Müllerhaus aus dem 18. Jh. in der Denkmalliste (Q0031)?
+- [ ] **Kanzel der Marienkirche:** Stammte die Kanzel der Marienkirche (GEB-0001) von Berend
+      Cornelissen (V-165)? Q0005 (Krafft) und Q0029 prüfen.
+- [ ] **Ausstattung Innenräume** (niedrige Priorität, erst für Innenräume): Kufentruhe aus Eiche,
+      erste Hälfte 18. Jh. (Bemalung 1798 später, um 1710 also unbemalt); Schenkschieve 1642
+      von Cornelissen als Repräsentationsmöbel; Kupferkanne mit Seitengriff, Gravur „H.R. 1712“
+      (Objektdatierung ungeprüft). Alles Vorlagen, keine Belege für bestimmte Husumer Häuser.

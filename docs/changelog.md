@@ -3,6 +3,19 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-05 – Museumsbesuch Nissenhaus: Hinweise gesichtet (V-159–V-165)
+
+Autor: claude-opus-5-5. Fotos der Projektleitung (25 Bilder) unter
+`quellen/eingang/2026-12-05_nissenhaus/` mit Übersicht (README). **Nicht registriert.**
+
+- Neue Vorschläge: V-159 Ausstellungstafeln, V-160 Kühnast 2000 (hohe Priorität), V-161
+  Bantelmann 1995, V-162 Wolf 1940, V-163 Hinrichs (Ms.), V-164 Ostenfelder Bauernhaus,
+  V-165 Berend Cornelissen. V-010 ergänzt.
+- Rückfragen in `offene_fragen.md` §19 (Registrierung der Tafeln, Regionalform der ländlichen
+  Häuser, Graupenmühle bei Osterhusum, Kanzel der Marienkirche, Ausstattung Innenräume).
+- Neuer Ordner `quellen/eingang/` für geliefertes, noch nicht registriertes Material.
+- Features und Belegstufen unverändert.
+
 ## 2026-12-05 – Mejers Windmühlensymbole geprüft (§18)
 
 Autor: claude-opus-5-5. Auf Anweisung der Projektleitung.
