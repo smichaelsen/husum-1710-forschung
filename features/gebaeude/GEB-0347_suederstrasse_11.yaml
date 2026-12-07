@@ -6,7 +6,9 @@ feature:
   schema_version: 0.1
   seed: 1906621235
   beschreibung: 'Datiertes Haus nach der Denkmalliste Kreis Nordfriesland 2022 (Q0031), heutige Adresse
-    Süderstraße 11. Datierung: um 1600. Lage über die heutige Adresse (E-038); Gestalt und Maße erfunden.'
+    Süderstraße 11. Datierung: um 1600. Lage über die heutige Adresse (E-038); Gestalt und Maße erfunden.
+    Nach Erichsen (Q0039 S. 15) das „Töpferhaus“: um 1600 angeblich Haus des Harmen Hansen Potter, Keramikfunde
+    mit der Jahreszahl 1629.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -19,6 +21,12 @@ feature:
         fundstelle: S. 135, Obj.-Nr. 31197
         aussage: „Wohnhaus; um 1600; eingeschossiger, giebelständiger Satteldachbau mit hell geschlämmter
           Backsteinfassade und Mauerankern“
+      - id: Q0039
+        fundstelle: S. 15 (Text der Künstlerin, „Süderstraße Nr. 11 ‚Töpferhaus‘“)
+        aussage: „Um 1600 soll Nr. 11 das Haus des Harmen Hansen Potter gewesen sein.“ 1991 keramische
+          Bodenfunde (Tonscherben, glasierte Teller, Töpfe, Kacheln), „zum Teil mit der Jahreszahl 1629“,
+          nach Dr. Joachim Kühn (Amt für Vor- und Frühgeschichte).
+        bezugszeit: 1600-1629
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04

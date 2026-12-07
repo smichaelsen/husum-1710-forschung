@@ -5,7 +5,10 @@ feature:
   schema_version: 0.1
   beschreibung: 'Lange Hauptstraße der Stadt, bei Mejer 1651 beschriftet; an ihr lag nach einer Urkunde
     von 1477 die Wedeme (Pastorat) (Q0006, S. 27, nur OCR). Liegt zur Au hin tief: 1610 und 1720 drang
-    Hochwasser in Ställe und Häuser (Q0006, S. 84; Q0007, S. 79).'
+    Hochwasser in Ställe und Häuser (Q0006, S. 84; Q0007, S. 79). Nach Hielmcrone (Q0039 S. 28 f., ohne
+    Belege) ursprünglich der Weg des Fernverkehrs nach Süden (über Kropp nach Hamburg), Straße der Handwerker
+    und kleinen Leute, mit schmalen, tiefen Gärten nach hinten; im Westteil bei der Kirche („Papenstraat“)
+    wohnten Lehrer und Geistliche.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -146,7 +149,17 @@ feature:
       autor: {typ: ki, name: claude-fable-5-2}
       pruefstatus: ungeprueft
       erfasst_am: 2026-11-16
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0039
+        fundstelle: S. 29 (Beitrag U. v. Hielmcrone); S. 24 (Bildunterschrift Süderstraße Nr. 57)
+        aussage: '„in ihrem unteren Teil wohnten Lehrer und Geistliche, das war die Papenstraat“ (S. 29);
+          das alte Kompastorat „konnte dort in der Paapenstraße nicht bleiben“, als 1867 die Hermann-Tast-Schule
+          gebaut wurde (S. 24).'
+        bewertung: Kein Widerspruch zum Namen der ganzen Straße, sondern ein Name für den Westteil bei
+          der Kirche, ohne Zeitangabe und ohne Beleg. Passt zur Wedeme an der Süderstraße 1477 (Q0006 S.
+          27) und vielleicht zu Laß' „Strasse bey Süden der Kirchen“ (1720). Wert unverändert; ob „Papenstraße“
+          im Stichjahr gebräuchlich war, ist offen.
+        autor: {typ: ki, name: claude-opus-5-5}
       historie:
       - wert: Süderstraße
         text: Heutiger Name „Süderstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.

@@ -3,6 +3,35 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-07 – Q0039 Erichsen, Die Husumer Süderstraße (1996)
+
+Autor: claude-opus-5-5. Registriert auf Vorschlag V-032 (Freigabe Projektleitung). Abgelegt ist
+eine Auswahl aus den Scans der Projektleitung (`quellen/dateien/Q0039_erichsen_1996_auswahl.pdf`,
+15 PDF-Seiten, etwa 29 von rund 100 Buchseiten; S. 64/65 aus einem Foto zugeschnitten). Kunstband,
+Zuverlässigkeit gering für alles vor 1900.
+
+- **GEB-0313 Schützenhof:** `existenz_stichjahr` historisch_erfunden → wahrscheinlich (Klammer aus
+  Erichsens „Gildehaus aus dem 16. Jahrhundert“ und Laß 1750); `lage` historisch_erfunden →
+  wahrscheinlich, jetzt Süderstraße 42 mit Referenzpunkt (OSM way 409968005). Alte Werte in `historie`.
+- **GEB-0347 Süderstraße 11:** Q0039 als weitere Quelle bei `existenz_stichjahr` („Töpferhaus“,
+  um 1600 Harmen Hansen Potter, Funde mit der Jahreszahl 1629). Stufe unverändert.
+- **GEB-0005 Lateinschule:** Q0039 S. 30 (Hielmcrone) als weitere Quelle bei `lage`; Bildunterschrift
+  S. 65 als Scheinwiderspruch dokumentiert. Stufe unverändert.
+- **STR-0004 Süderstraße:** „Papenstraat“ für den Westteil unter `name_stichjahr.widersprueche`;
+  Beschreibung um Fernweg und Handwerkerstraße ergänzt (Hielmcrone, ohne Belege).
+- Neuer Quellenhinweis V-166 (Fundbericht Süderstraße 11); Rückfragen in `offene_fragen.md` §20.
+
+Belegstufen (`report.py --vergleich bee9280`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 314 (7 %) | 314 (7 %) | +0 |
+| `wahrscheinlich` | 750 (18 %) | 752 (18 %) | +2 |
+| `historisch_erfunden` | 1364 (32 %) | 1362 (32 %) | −2 |
+| `erfunden` | 1846 (43 %) | 1846 (43 %) | +0 |
+| **gesamt** | 4274 | 4274 | +0 |
+| gewichtet | 0,29 | 0,29 | +0,00 |
+
 ## 2026-12-05 – Q0038 Nissenhaus, Ausstellungstafeln (fotografiert 2026)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-159 (Freigabe Projektleitung). Die 25 Fotos

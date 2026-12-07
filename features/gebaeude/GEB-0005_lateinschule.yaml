@@ -111,10 +111,24 @@ feature:
       - id: Q0029
         fundstelle: S. 102 (PDF 109), am Bild
         aussage: „das Schulgebäude neben der Marienkirche wurde 1531 bezogen.“
+      - id: Q0039
+        fundstelle: S. 30 (Beitrag U. v. Hielmcrone)
+        aussage: Für das 1867 eingeweihte „königliche Gymnasium“ an der Süderstraße riss man „eine Reihe
+          von Bürgerhäusern“ ab; es sollte „das alte und viel zu kleine Gebäude unmittelbar hinter der
+          Kirche ersetzen“.
+        bezugszeit: "1867"
       autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
       erfasst_am: 2026-12-04
-      widersprueche: []
+      widersprueche:
+      - quelle: Q0039
+        fundstelle: S. 65 (Bildunterschrift Süderstraße Nr. 6)
+        aussage: „Die Hermann-Tast-Schule, vorher die Latein- und Gelehrtenschule. Das 1867 erbaute Königliche
+          Gymnasium mit der 1871 gepflanzten Eiche.“
+        bewertung: Kein echter Widerspruch. „vorher“ meint die Vorgängerinstitution, nicht den Standort
+          Süderstraße 6; Hielmcrone im selben Band (S. 30) und Q0029 (S. 124) legen das alte Gebäude hinter
+          die Kirche. Für 1710 standen auf dem Gelände Süderstraße 6 Bürgerhäuser (S. 30). Wert unverändert.
+        autor: {typ: ki, name: claude-opus-5-5}
       unsicherheit: Lage auf das Grundstück Norderstraße 2 (Zählung 1939) genau; Grundstücksgrenzen 1710
         und Koordinate offen.
       historie:

@@ -1099,3 +1099,31 @@ quellen:
     exzerpt: quellen/exzerpte/Q0038.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-05
+
+  - id: Q0039
+    typ: sekundaerliteratur
+    titel: "Margareta Erichsen: Die Husumer Süderstraße. Mit Beiträgen von Gerd Kühnast, Klaus-Ove Kahrmann und Ulf von Hielmcrone, Bräist/Bredstedt: Nordfriisk Instituut 1996 (Schriften der Interessengemeinschaft Baupflege Nordfriesland e.V., Nr. 5), ISBN 3-88007-242-6"
+    kurztitel: "Erichsen, Die Husumer Süderstraße (1996)"
+    urheber: "Margareta Erichsen (Zeichnungen, Bildunterschriften, Hausbeschreibungen); Beiträge Gerd Kühnast, Klaus-Ove Kahrmann, Ulf von Hielmcrone"
+    datierung: "1996"
+    bezugszeit: "1962-1996"
+    standort: "Stadtbibliothek Husum (Signatur SH 487 HUS, Barcode 30392139735). Scans der Projektleitung 2026-12-06/07 (OCRmyPDF) und Fotos S. 62–65; abgelegt ist eine Auswahl (15 PDF-Seiten, etwa 29 Buchseiten von rund 100)"
+    zuverlaessigkeit: gering
+    anmerkung: >
+      Kunstband: Zeichnungen und Aquarelle aller Häuser der Süderstraße (1962–1996) mit kurzen
+      Bildunterschriften und Hausbeschreibungen der Künstlerin („Die Texte sind von der
+      Künstlerin verfaßt“, S. 15). Angaben zu Zuständen vor dem 20. Jh. beruhen auf Hörensagen
+      („soll“) oder ungenannten Unterlagen „aus dem Stadtarchiv“ (S. 14), ohne Einzelnachweise.
+      Der Beitrag von Ulf von Hielmcrone (S. 27–31, „Stille Liebe – Süderstraße“) ist ein
+      persönlicher Essay ohne Belege, enthält aber stadtgeschichtliche Angaben (Fernweg,
+      „Papenstraat“, Herberge, Gildehaus, Gymnasium 1867). Vorsatzkarten: Flurkarte (Stand um
+      1990) mit Hausnummern und Flurstücken. Bildbefunde zeigen den Zustand 1962–1996; für das
+      Stichjahr gilt Regel 9. Fundstelle = Buchseite (Seitenzahl im Druck). Urheberrechtlich
+      geschützt, nur intern; Auswahl nach § 60c Abs. 2 UrhG unter 75 %. Registriert auf
+      Vorschlag V-032, Freigabe Projektleitung 2026-12-07.
+      SHA-256 Q0039_erichsen_1996_auswahl.pdf: 482ea9cef3589014ff21f68f0a091f49927548ee32f4169110b1530b9d8df162
+    dateien:
+      - quellen/dateien/Q0039_erichsen_1996_auswahl.pdf
+    exzerpt: quellen/exzerpte/Q0039.md
+    erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
+    erfasst_am: 2026-12-07

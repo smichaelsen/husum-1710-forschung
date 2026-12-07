@@ -5,47 +5,115 @@ feature:
   modell: landmarke
   schema_version: 0.1
   beschreibung: Schützenhof an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs „mitten im Flecken“
-    (Q0006, Zustand 1750). Bestand im Stichjahr ist eine Annahme.
+    (Q0006, Zustand 1750). Nach Erichsen (Q0039) das Gildehaus der Schützengilde, Süderstraße 42, „aus
+    dem 16. Jahrhundert“ mit Fassade von 1850; 1974 vom Abbruch bedroht, 1996 mit veränderter Fassade
+    erhalten.
   attribute:
     existenz_stichjahr:
       wert: true
       text: Laß schreibt 1750, der „Schützen Hof“ stehe an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
-        „mitten im Flecken“. Wann der Schützenhof gebaut wurde, sagt er nicht; dass er im Stichjahr steht,
-        ist eine Annahme.
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung: Eine Schützengilde nennt Laß für 1586 und 1619 (Q0006, im Exzerpt ohne
-        Fundstelle und nur OCR), den Schützenhof für 1750 (am Bild geprüft). Zwischen 1561 und 1750 fehlt
-        jeder Beleg für das Gebäude; der Abstand zum Stichjahr beträgt 40 bis 50 Jahre. Das reicht nicht
-        für wahrscheinlich.'
+        „mitten im Flecken“. Erichsen nennt den Schützenhof Süderstraße 42 „das Gildehaus aus dem 16.
+        Jahrhundert“. Zusammen ergibt das eine Klammer um das Stichjahr, deren frühes Ende aber nur eine
+        unbelegte Angabe von 1996 ist.
+      belegstufe: wahrscheinlich
+      begruendung: 'Klammer aus Erichsens Datierung „16. Jahrhundert“ (Q0039 S. 15, ohne Nachweis, Text
+        der Künstlerin) und Laß 1750 (Q0006, am Bild geprüft); dazu die Schützengilde bei Laß 1586 und
+        1619 (Q0006, nur OCR). Für gesichert (E-033) reicht das nicht, weil die frühe Datierung keinen
+        Beleg hat und Laß kein Baujahr nennt.'
       quellen:
       - id: Q0006
         fundstelle: S. 61 f. (Scan 63/64)
         aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
           „mitten im Flecken“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0039
+        fundstelle: S. 15 (Text der Künstlerin zu Süderstraße Nr. 42 und 44)
+        aussage: „Der alte Schützenhof, das Gildehaus aus dem 16. Jahrhundert mit ‚verbesserter‘ Fassade
+          von 1850 stand 1974 vor dem Abbruch.“
+      - id: Q0039
+        fundstelle: S. 28 (Beitrag U. v. Hielmcrone)
+        aussage: „In der Süderstraße waren die Herberge für wandernde Handwerksgesellen, und dort befand
+          sich das Gildehaus der Schützengilde.“ (ohne Zeitangabe)
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-07
       widersprueche: []
-      historie: []
+      historie:
+      - wert: true
+        text: Laß schreibt 1750, der „Schützen Hof“ stehe an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+          „mitten im Flecken“. Wann der Schützenhof gebaut wurde, sagt er nicht; dass er im Stichjahr steht,
+          ist eine Annahme.
+        belegstufe: historisch_erfunden
+        begruendung: 'Herleitung: Eine Schützengilde nennt Laß für 1586 und 1619 (Q0006, im Exzerpt ohne
+          Fundstelle und nur OCR), den Schützenhof für 1750 (am Bild geprüft). Zwischen 1561 und 1750 fehlt
+          jeder Beleg für das Gebäude; der Abstand zum Stichjahr beträgt 40 bis 50 Jahre. Das reicht nicht
+          für wahrscheinlich.'
+        quellen:
+        - id: Q0006
+          fundstelle: S. 61 f. (Scan 63/64)
+          aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+            „mitten im Flecken“ (am Bild geprüft)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-07
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0039 (Erichsen 1996) datiert das Gildehaus Süderstraße 42 ins 16. Jahrhundert
     lage:
       wert:
-        referenzpunkt: null
-        beschreibung: „mitten im Flecken“, an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
-      text: Wo der Kirchen-Ziegelhof lag, sagt Laß nur mit „mitten im Flecken“. Der Mönchen-Ziegelhof
-        lag „besüden dem Munkenweg“, der Wester-Ziegelhof in der Westerende; beide helfen nicht weiter.
-      belegstufe: historisch_erfunden
-      begruendung: Zustand 1750 (am Bild geprüft); für das Stichjahr gilt die Lage nur unter der Annahme,
-        dass der Schützenhof schon stand.
+        referenzpunkt: [503641.9, 6036596.6]
+        adresse_heute: Süderstraße 42
+        strasse: STR-0004
+        seite: Südseite
+        beschreibung: „mitten im Flecken“, an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs; heute
+          Süderstraße 42
+        herleitung: heute Süderstraße 42 (OSM, way 409968005), Schwerpunkt des heutigen Gebäudes
+      text: Erichsen und Hielmcrone verorten den Schützenhof (Gildehaus) an der Süderstraße, Erichsen
+        genau auf Nr. 42. Laß' „mitten im Flecken“ (1750) passt dazu. Referenzpunkt ist der Schwerpunkt
+        des heutigen Gebäudes Süderstraße 42.
+      belegstufe: wahrscheinlich
+      begruendung: Der Standort Süderstraße 42 ist für 1974–1996 belegt (Q0039, Text und Zeichnung). Für
+        1710 gilt er unter derselben Annahme wie existenz_stichjahr (Gildehaus des 16. Jh. am selben Ort,
+        unbelegt). Der Referenzpunkt ist das heutige Gebäude; Anbauten und Umbauten können ihn verschieben.
       quellen:
       - id: Q0006
         fundstelle: S. 61 f. (Scan 63/64)
         aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
           „mitten im Flecken“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      - id: Q0039
+        fundstelle: S. 15 (Text der Künstlerin zu Süderstraße Nr. 42 und 44)
+        aussage: „Der alte Schützenhof, das Gildehaus aus dem 16. Jahrhundert“; Nebenhaus Nr. 40 „längst
+          verschwunden“, nur ein kleines Haus (Spuren an der Seitenwand des Schützenhofes)
+      - id: Q0039
+        fundstelle: S. 71 (Bildunterschrift Süderstraße Nr. 40, 42, 1996)
+        aussage: „Nr. 40 Der ehemalige Schützenhof hat ein neues Nachbarhaus bekommen“; „Nr. 42 die etwas
+          veränderte Fassade des Schützenhofes“
+        bezugszeit: "1996"
+      - id: Q0003
+        fundstelle: way 409968005 (addr:street=Süderstraße, addr:housenumber=42)
+        aussage: heutiges Gebäude mit der Adresse Süderstraße 42
+      autor: {typ: ki, name: claude-opus-5-5}
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: 2026-12-07
       widersprueche: []
-      historie: []
+      historie:
+      - wert:
+          referenzpunkt: null
+          beschreibung: „mitten im Flecken“, an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+        text: Wo der Kirchen-Ziegelhof lag, sagt Laß nur mit „mitten im Flecken“. Der Mönchen-Ziegelhof
+          lag „besüden dem Munkenweg“, der Wester-Ziegelhof in der Westerende; beide helfen nicht weiter.
+        belegstufe: historisch_erfunden
+        begruendung: Zustand 1750 (am Bild geprüft); für das Stichjahr gilt die Lage nur unter der Annahme,
+          dass der Schützenhof schon stand.
+        quellen:
+        - id: Q0006
+          fundstelle: S. 61 f. (Scan 63/64)
+          aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+            „mitten im Flecken“ (am Bild geprüft)
+        autor: {typ: ki, name: claude-fable-5-2}
+        erfasst_am: 2026-11-16
+        ersetzt_am: 2026-12-07
+        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        grund: Q0039 (Erichsen 1996) nennt Süderstraße 42 als Standort des Schützenhofs
+      unsicherheit: ±15 m entlang der Straße
     bautyp:
       wert: null
       text: Gestalt unbekannt.

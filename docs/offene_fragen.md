@@ -740,3 +740,36 @@ Eingetragen von claude-opus-5-5. Fotos: `quellen/dateien/Q0038_nissenhaus_*.jpg`
       erste Hälfte 18. Jh. (Bemalung 1798 später, um 1710 also unbemalt); Schenkschieve 1642
       von Cornelissen als Repräsentationsmöbel; Kupferkanne mit Seitengriff, Gravur „H.R. 1712“
       (Objektdatierung ungeprüft). Alles Vorlagen, keine Belege für bestimmte Husumer Häuser.
+
+## 20. Rückfragen aus Q0039 (Erichsen, Die Husumer Süderstraße 1996, 2026-12-07)
+
+Eingetragen von claude-opus-5-5. Exzerpt: `quellen/exzerpte/Q0039.md`.
+
+- [ ] **Süderstraße 46 (GEB-0340, Maueranker 1693):** Die Zeichnung S. 72 (1988) zeigt an
+      Nr. 46/48 einen flachen Geschäftsbau; die Bildunterschrift ist im Scan unten abgeschnitten.
+      Bitte S. 72/73 mit vollständiger Unterschrift nachfotografieren. Stand das Haus von 1693
+      (Q0029, 1939) 1988 noch, oder ist es abgebrochen? Für 1710 ändert das nichts, aber für die
+      Bildvorlage.
+- [ ] **Süderstraße 97 (Handwerkerhaus):** Um 1735 waren dort „drei Grundstücke mit kleinen
+      Häusern“, der Giebel stammt von 1743 (S. 53). Für 1710 also drei Kleinhäuser statt eines
+      Hauses. Soll an der Stelle (OSM way 422378972) ein Feature mit drei Kleinhäusern angelegt
+      bzw. die Mejer-Reihe dort entsprechend geteilt werden (`historisch_erfunden`)?
+- [ ] **Klostergang / Lämmerfennengang:** Ein Gang „vom Kloster über die Süderstraße hinweg“
+      zwischen Nr. 80 und 84 „zu den Lämmerfennen“, Wirtschaftsweg fürs Vieh (S. 52, 78). Zeit
+      unbekannt. Als Weg-Feature (STR) anlegen? Mejer (Q0001) prüfen, ob dort ein Durchgang
+      eingezeichnet ist.
+- [ ] **Luusmarkt (Kleinmarkt):** Platz mit Pumpe vor Süderstraße 15/17 (S. 37), Zeit
+      unbekannt; Nr. 17 „aus dem 18. Jahrhundert“, 1785 Kirchenwohnungen. Als Platz-Feature
+      anlegen, oder erst nach einem älteren Beleg?
+- [ ] **Tast-Haus Süderstraße 13:** Tradition „Hermann Tast lebte in diesem Haus um 1530“
+      (S. 36), ohne Beleg; nicht in der Denkmalliste (Q0031). Als datiertes Haus wie GEB-0347
+      anlegen? Vorschlag: nein, bis ein Beleg vorliegt.
+- [ ] **Bürgerhäuser auf dem Gymnasiumsgelände (Süderstraße 2–8):** Für den Bau 1867 wurde „eine
+      Reihe von Bürgerhäusern“ abgerissen (S. 30). 1710 stand dort also eine geschlossene
+      Häuserreihe. Die Platzhalter an dieser Stelle prüfen.
+- [ ] **Flurkarte auf den Vorsätzen:** Flurstücksgrenzen um 1990 entlang der ganzen Süderstraße.
+      Für `parzelle` (höchstens `wahrscheinlich`) georeferenzieren, oder lieber ALKIS bzw. das
+      Urkataster (um 1870) beschaffen? Hielmcrone vermutet im dichten Parzellengefüge bei
+      Süderstraße/Plan den Kern von Osterhusum (S. 29).
+- [ ] **Faule Rinne:** Unterirdischer Wasserlauf von Nordhusum zur Au beim Klosterkirchhof
+      (S. 30). Lag er 1710 offen? Als Gewässer (WAS) anlegen, wenn eine ältere Quelle ihn nennt.
