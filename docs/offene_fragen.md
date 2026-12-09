@@ -750,15 +750,15 @@ Eingetragen von claude-opus-5-5. Exzerpt: `quellen/exzerpte/Q0039.md`.
       Bitte S. 72/73 mit vollständiger Unterschrift nachfotografieren. Stand das Haus von 1693
       (Q0029, 1939) 1988 noch, oder ist es abgebrochen? Für 1710 ändert das nichts, aber für die
       Bildvorlage.
-- [ ] **Süderstraße 97 (Handwerkerhaus):** Um 1735 waren dort „drei Grundstücke mit kleinen
+- [x] **Süderstraße 97 (Handwerkerhaus):** Entschieden 2026-12-09: ja, angelegt als GEB-0353–0355 (Existenz wahrscheinlich, Lage historisch_erfunden). Ursprüngliche Frage: Um 1735 waren dort „drei Grundstücke mit kleinen
       Häusern“, der Giebel stammt von 1743 (S. 53). Für 1710 also drei Kleinhäuser statt eines
       Hauses. Soll an der Stelle (OSM way 422378972) ein Feature mit drei Kleinhäusern angelegt
       bzw. die Mejer-Reihe dort entsprechend geteilt werden (`historisch_erfunden`)?
-- [ ] **Klostergang / Lämmerfennengang:** Ein Gang „vom Kloster über die Süderstraße hinweg“
+- [x] **Klostergang / Lämmerfennengang:** Entschieden 2026-12-09: ja, angelegt als STR-0020 (Verlauf nach OSM, historisch_erfunden). Mejer noch nicht geprüft. Ursprüngliche Frage: Ein Gang „vom Kloster über die Süderstraße hinweg“
       zwischen Nr. 80 und 84 „zu den Lämmerfennen“, Wirtschaftsweg fürs Vieh (S. 52, 78). Zeit
       unbekannt. Als Weg-Feature (STR) anlegen? Mejer (Q0001) prüfen, ob dort ein Durchgang
       eingezeichnet ist.
-- [ ] **Luusmarkt (Kleinmarkt):** Platz mit Pumpe vor Süderstraße 15/17 (S. 37), Zeit
+- [x] **Luusmarkt (Kleinmarkt):** Entschieden 2026-12-09: ja, angelegt als PLA-0007 (ohne Fläche). Ursprüngliche Frage: Platz mit Pumpe vor Süderstraße 15/17 (S. 37), Zeit
       unbekannt; Nr. 17 „aus dem 18. Jahrhundert“, 1785 Kirchenwohnungen. Als Platz-Feature
       anlegen, oder erst nach einem älteren Beleg?
 - [x] **Tast-Haus Süderstraße 13:** Entschieden 2026-12-09: kein eigenes Feature, bis ein Beleg vorliegt. Tradition „Hermann Tast lebte in diesem Haus um 1530“
@@ -771,5 +771,5 @@ Eingetragen von claude-opus-5-5. Exzerpt: `quellen/exzerpte/Q0039.md`.
       Für `parzelle` (höchstens `wahrscheinlich`) georeferenzieren, oder lieber ALKIS bzw. das
       Urkataster (um 1870) beschaffen? Hielmcrone vermutet im dichten Parzellengefüge bei
       Süderstraße/Plan den Kern von Osterhusum (S. 29).
-- [ ] **Faule Rinne:** Unterirdischer Wasserlauf von Nordhusum zur Au beim Klosterkirchhof
+- [x] **Faule Rinne:** Entschieden 2026-12-09: ja, angelegt als WAS-0012 (ohne Geometrie). Ursprüngliche Frage: Unterirdischer Wasserlauf von Nordhusum zur Au beim Klosterkirchhof
       (S. 30). Lag er 1710 offen? Als Gewässer (WAS) anlegen, wenn eine ältere Quelle ihn nennt.

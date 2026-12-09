@@ -3,6 +3,30 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-09 – Q0039: neue Features Süderstraße 97, Klostergang, Luusmarkt, Faule Rinne
+
+Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (`offene_fragen.md` §20).
+
+- **GEB-0353–0355:** drei Kleinhäuser an der Stelle des Handwerkerhauses Süderstraße 97 („um 1735
+  … drei Grundstücke mit kleinen Häusern“, Q0039 S. 53). Existenz wahrscheinlich, Lage
+  historisch_erfunden (heutige Front gedrittelt), Gestalt erfunden (Seed).
+- **STR-0020 Klostergang:** Gang vom Kloster über die Süderstraße zu den Lämmerfennen, Verlauf
+  nach dem heutigen Fußweg (OSM), alles historisch_erfunden.
+- **PLA-0007 Luusmarkt (Kleinmarkt):** Platz mit Pumpe vor Süderstraße 15/17, ohne Fläche.
+- **WAS-0012 Faule Rinne:** Wasserlauf von Nordhusum zur Au, ohne Geometrie.
+- Foto S. 72/73 als zweite Datei zu Q0039; Tast-Haus (Nr. 13) bleibt ohne Feature.
+
+Belegstufen (`report.py --vergleich d8bdcf4`):
+
+| Belegstufe | vorher | nachher | Δ |
+|---|---|---|---|
+| `gesichert` | 314 (7 %) | 314 (7 %) | +0 |
+| `wahrscheinlich` | 752 (18 %) | 755 (17 %) | +3 |
+| `historisch_erfunden` | 1362 (32 %) | 1383 (32 %) | +21 |
+| `erfunden` | 1846 (43 %) | 1866 (43 %) | +20 |
+| **gesamt** | 4274 | 4318 | +44 |
+| gewichtet | 0,29 | 0,29 | −0,00 |
+
 ## 2026-12-07 – Q0039 Erichsen, Die Husumer Süderstraße (1996)
 
 Autor: claude-opus-5-5. Registriert auf Vorschlag V-032 (Freigabe Projektleitung). Abgelegt ist
