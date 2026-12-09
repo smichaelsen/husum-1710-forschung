@@ -392,6 +392,7 @@ uv run tools/export_unity.py          # Features → unity/Assets/Husum/Generier
 uv run blender/build.py               # Landmarken (Blender, ohne Oberfläche) → FBX für Unity
 tools/build_unity.sh [--test]         # Blender, Export, Szene, Mac-App (unity/Build/), optional Selbsttest
 uv run tools/georef.py Q0001          # Georeferenzierung (TPS) aus gis/georef/Q0001_passpunkte.yaml, --geotiff
+uv run tools/georef.py Q0039_vorsatz_vorn  # mehrere Karten je Quelle: eigener Name, `bild` in der YAML
 tools/gis_aktualisieren.sh            # GeoTIFF, features.geojson, gis/husum1700.qgz für QGIS
 uv run tools/modellgrenze.py          # Modellgrenze (E-039) aus Q0032 → gis/modellgrenze.geojson
 ```

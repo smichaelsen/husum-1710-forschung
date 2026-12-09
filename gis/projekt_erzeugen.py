@@ -6,6 +6,7 @@ Aufruf:
 
 Ebenen:
 - Q0001 Mejer 1651, georeferenziert (gis/georef/Q0001_georef.tif)
+- Q0039 Flurkarte Süderstraße um 1990 (Vorsatzblätter Erichsen 1996), georeferenziert
 - Q0002 OSM-Auszug (Linien, Flächen)
 - Features (gis/features.geojson), nach Belegstufe eingefärbt
 """
@@ -44,6 +45,14 @@ mejer = QgsRasterLayer(str(GIS / "georef" / "Q0001_georef.tif"), "Q0001 Mejer 16
 mejer.setCrs(QgsCoordinateReferenceSystem("EPSG:25832"))
 mejer.renderer().setOpacity(0.75)
 projekt.addMapLayer(mejer)
+
+for teil, titel in (("vorn", "vorn: Markt bis Plan, Polynom 2. Ordnung"), ("hinten", "hinten: Plan bis Schöneweg, affin")):
+    flur = QgsRasterLayer(str(GIS / "georef" / f"Q0039_vorsatz_{teil}_georef.tif"),
+                          f"Q0039 Flurkarte um 1990 ({titel})")
+    if flur.isValid():
+        flur.setCrs(QgsCoordinateReferenceSystem("EPSG:25832"))
+        flur.renderer().setOpacity(0.6)
+        projekt.addMapLayer(flur)
 
 osm = GIS.parent / "quellen" / "dateien" / "Q0002_osm_husum_markt_2026-11-15.osm"
 for teil, name in (("multipolygons", "Q0002 OSM Flächen"), ("lines", "Q0002 OSM Linien")):

@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
 """Georeferenzierung einer Karte über Passpunkte (gis/georef/<Quelle>_passpunkte.yaml).
 
-Transformationen: `aehnlichkeit`, `affin` (kleinste Quadrate) oder `tps`
+Transformationen: `aehnlichkeit`, `affin`, `polynom2` (kleinste Quadrate) oder `tps`
 (Thin-Plate-Spline: geht exakt durch alle Passpunkte, gleicht örtliche Verzerrungen
 historischer Karten aus). Gemeldet werden Restfehler an Pass- und Prüfpunkten, bei TPS
-die Leave-one-out-Fehler (Punkt weglassen, vorhersagen). Das Ergebnis steht danach im
-Abschnitt `ergebnis` der YAML-Datei.
+und Polynom 2. Ordnung die Leave-one-out-Fehler (Punkt weglassen, vorhersagen). Das
+Ergebnis steht danach im Abschnitt `ergebnis` der YAML-Datei.
 
-Mit --geotiff entsteht gis/georef/<Quelle>_georef.tif (entzerrt, EPSG:25832) über GDAL
+Hat eine Quelle mehrere Karten, heißt die Datei gis/georef/<Name>_passpunkte.yaml mit
+eigenem Namen (z. B. Q0039_vorsatz_vorn); `quelle` nennt die Quellen-ID und `bild` das
+Kartenbild (Pfad relativ zum Repository). Ohne `bild` gilt die erste Datei der Quelle.
+
+Mit --geotiff entsteht gis/georef/<Name>_georef.tif (entzerrt, EPSG:25832) über GDAL
 aus der QGIS-Installation; QGIS lädt die Datei direkt.
 
 Aufruf:  uv run tools/georef.py Q0001 [--geotiff]
+         uv run tools/georef.py Q0039_vorsatz_vorn --geotiff
 
 Als Modul: pixel_zu_ziel("Q0001", (x, y)) → (E, N)
 """
@@ -18,6 +23,7 @@ Als Modul: pixel_zu_ziel("Q0001", (x, y)) → (E, N)
 from __future__ import annotations
 
 import argparse
+import datetime
 import math
 import os
 import subprocess
@@ -79,8 +85,32 @@ def passe(punkte, art):
 
 
 def anwenden(k, p):
+    if len(k) == 12:
+        return polynom2_anwenden(k, p)
     a, b, c, d, e, f = k
     return (a * p[0] + b * p[1] + c, d * p[0] + e * p[1] + f)
+
+
+# --------------------------------------------------------------------------- Polynom 2. Ordnung
+
+POLY_NORM = 1000.0  # Pixel werden für die Numerik durch diesen Wert geteilt
+
+
+def _poly2_zeile(p):
+    x, y = p[0] / POLY_NORM, p[1] / POLY_NORM
+    return [1.0, x, y, x * x, x * y, y * y]
+
+
+def polynom2_anpassen(punkte):
+    """12 Koeffizienten: E = Σ a_i·t_i, N = Σ b_i·t_i mit t = (1, x, y, x², xy, y²), x, y in Pixel/1000."""
+    ze = [_poly2_zeile(p) for p, _ in punkte]
+    return (kleinste_quadrate(ze, [e for _, (e, _) in punkte])
+            + kleinste_quadrate(ze, [n for _, (_, n) in punkte]))
+
+
+def polynom2_anwenden(k, p):
+    t = _poly2_zeile(p)
+    return (sum(a * b for a, b in zip(k[:6], t)), sum(a * b for a, b in zip(k[6:], t)))
 
 
 # --------------------------------------------------------------------------- TPS
@@ -127,7 +157,9 @@ _CACHE = {}
 def pixel_zu_ziel(quelle: str, p):
     if quelle not in _CACHE:
         d = lade(quelle)
-        if d["transformation"] == "tps":
+        if d["transformation"] == "polynom2":
+            _CACHE[quelle] = ("linear", d["ergebnis"]["koeffizienten"])
+        elif d["transformation"] == "tps":
             pp = [(tuple(x["pixel"]), tuple(x["ziel"])) for x in d["passpunkte"] if x.get("verwenden")]
             _CACHE[quelle] = ("tps", tps_anpassen(pp))
         else:
@@ -147,17 +179,20 @@ def main() -> int:
     art = daten["transformation"]
     pp = [p for p in daten["passpunkte"] if p.get("verwenden")]
     punkte = [(tuple(p["pixel"]), tuple(p["ziel"])) for p in pp]
-    if len(pp) < 3:
+    if len(pp) < (6 if art == "polynom2" else 3):
         print("Zu wenige Passpunkte")
         return 1
 
     # Lineare Referenzlösung (Ähnlichkeit) immer mitrechnen: Maßstab, Drehung
-    k = passe(punkte, "aehnlichkeit" if art == "tps" else art)
+    k = passe(punkte, art if art in ("aehnlichkeit", "affin") else "aehnlichkeit")
     massstab = math.hypot(k[0], k[3])
     drehung = math.degrees(math.atan2(-k[3], k[0]))
     if art == "tps":
         modell = tps_anpassen(punkte)
         f = lambda p: tps_anwenden(modell, p)  # noqa: E731
+    elif art == "polynom2":
+        k2 = polynom2_anpassen(punkte)
+        f = lambda p: polynom2_anwenden(k2, p)  # noqa: E731
     else:
         f = lambda p: anwenden(k, p)  # noqa: E731
     print(f"Transformation {art}; lineare Referenz: {massstab:.3f} m/px, Drehung {drehung:+.1f}°")
@@ -166,13 +201,19 @@ def main() -> int:
     for p in daten["passpunkte"]:
         e, n = f(p["pixel"])
         reste[p["id"]] = round(math.dist((e, n), p["ziel"]), 1)
-        if p.get("verwenden") and art == "tps" and len(pp) > 3:
+        if p.get("verwenden") and ((art == "tps" and len(pp) > 3) or (art == "polynom2" and len(pp) > 7)):
             ohne = [(tuple(x["pixel"]), tuple(x["ziel"])) for x in pp if x["id"] != p["id"]]
-            le, ln = tps_anwenden(tps_anpassen(ohne), p["pixel"])
+            if art == "tps":
+                le, ln = tps_anwenden(tps_anpassen(ohne), p["pixel"])
+            else:
+                le, ln = polynom2_anwenden(polynom2_anpassen(ohne), p["pixel"])
             loo[p["id"]] = round(math.dist((le, ln), p["ziel"]), 1)
         rolle = "Passpunkt" if p.get("verwenden") else "Prüfpunkt"
         zusatz = f", Leave-one-out {loo[p['id']]:6.1f} m" if p["id"] in loo else ""
         print(f"  {p['id']:3s} {rolle}: Restfehler {reste[p['id']]:6.1f} m{zusatz}")
+    pruef = [reste[p["id"]] for p in daten["passpunkte"] if not p.get("verwenden")]
+    if pruef:
+        print(f"  RMS Prüfpunkte {math.sqrt(sum(v ** 2 for v in pruef) / len(pruef)):.1f} m ({len(pruef)} Punkte)")
     if loo:
         rms = math.sqrt(sum(v ** 2 for v in loo.values()) / len(loo))
         print(f"  RMS Leave-one-out {rms:.1f} m")
@@ -182,8 +223,11 @@ def main() -> int:
     if "massstab_karte" in daten and art != "tps":
         print(f"  daraus Rute ≈ {massstab * daten['massstab_karte']['pixel_je_rute']:.2f} m")
 
+    alt = daten.get("ergebnis") or {}
+    berechnet_am = (alt.get("berechnet_am") if alt.get("restfehler_m") == reste
+                    else datetime.date.today().isoformat())
     daten["ergebnis"] = {
-        "berechnet_am": "2026-11-15",
+        "berechnet_am": berechnet_am,
         "autor": {"typ": "ki", "name": "claude-opus-5-5"},
         "transformation": art,
         "lineare_referenz": {
@@ -195,7 +239,10 @@ def main() -> int:
         "restfehler_m": reste,
         **({"leave_one_out_m": loo, "rms_leave_one_out_m": round(rms, 1)} if loo else {"rms_passpunkte_m": round(rms, 1)}),
     }
-    if art != "tps":
+    if art == "polynom2":
+        daten["ergebnis"]["koeffizienten"] = [round(x, 9) for x in k2]
+        daten["ergebnis"]["formel"] = "E = a0 + a1·x + a2·y + a3·x² + a4·x·y + a5·y² ; N analog b0…b5 (x, y in Pixel/1000)"
+    elif art != "tps":
         daten["ergebnis"]["koeffizienten"] = daten["ergebnis"]["lineare_referenz"]["koeffizienten"]
     kopf = text.split("\nquelle:")[0] + "\n"
     pfad(args.quelle).write_text(kopf + yaml.safe_dump(daten, sort_keys=False, allow_unicode=True, width=100),
@@ -212,13 +259,13 @@ def main() -> int:
             umgebung.setdefault("PROJ_DATA", str(proj[-1]))
             umgebung.setdefault("PROJ_LIB", str(proj[-1]))
         reg = {q["id"]: q for q in common.lade_quellen()["quellen"]}
-        bild = ROOT / reg[args.quelle]["dateien"][0]
+        bild = ROOT / (daten.get("bild") or reg[daten.get("quelle", args.quelle)]["dateien"][0])
         tmp = ROOT / "gis" / "georef" / f"{args.quelle}_gcp.tif"
         ziel = ROOT / "gis" / "georef" / f"{args.quelle}_georef.tif"
         gcps = [x for p in pp for x in ("-gcp", str(p["pixel"][0]), str(p["pixel"][1]), str(p["ziel"][0]), str(p["ziel"][1]))]
         subprocess.run([str(gdal[-1] / "gdal_translate"), "-q", "-of", "GTiff", "-a_srs", "EPSG:25832", *gcps,
                         str(bild), str(tmp)], check=True, env=umgebung)
-        methode = ["-tps"] if art == "tps" else ["-order", "1"]
+        methode = ["-tps"] if art == "tps" else ["-order", "2" if art == "polynom2" else "1"]
         subprocess.run([str(gdal[-1] / "gdalwarp"), "-q", "-overwrite", *methode, "-r", "bilinear",
                         "-t_srs", "EPSG:25832", "-dstalpha", "-co", "COMPRESS=DEFLATE", "-co", "PREDICTOR=2",
                         str(tmp), str(ziel)], check=True, env=umgebung)

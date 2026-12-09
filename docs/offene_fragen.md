@@ -767,9 +767,20 @@ Eingetragen von claude-opus-5-5. Exzerpt: `quellen/exzerpte/Q0039.md`.
 - [ ] **Bürgerhäuser auf dem Gymnasiumsgelände (Süderstraße 2–8):** Für den Bau 1867 wurde „eine
       Reihe von Bürgerhäusern“ abgerissen (S. 30). 1710 stand dort also eine geschlossene
       Häuserreihe. Die Platzhalter an dieser Stelle prüfen.
-- [ ] **Flurkarte auf den Vorsätzen:** Flurstücksgrenzen um 1990 entlang der ganzen Süderstraße.
-      Für `parzelle` (höchstens `wahrscheinlich`) georeferenzieren, oder lieber ALKIS bzw. das
-      Urkataster (um 1870) beschaffen? Hielmcrone vermutet im dichten Parzellengefüge bei
-      Süderstraße/Plan den Kern von Osterhusum (S. 29).
+- [x] **Flurkarte auf den Vorsätzen:** Entschieden 2026-12-09: erst einmal der Stand um 1990,
+      bessere Quellen (ALKIS, Urkataster um 1870) später. Beide Vorsatzkarten sind
+      georeferenziert (`gis/georef/Q0039_vorsatz_vorn|hinten_*`, im QGIS-Projekt). Vorn
+      Polynom 2. Ordnung, Prüfpunkte RMS 2,0 m (Kirchenecken 0,1–0,5 m). Hinten affin,
+      Prüfpunkte RMS 1,1 m entlang der Süderstraße. Im Norden der hinteren Karte (St. Jürgen,
+      Schöneweg) gibt es keine verlässlichen Passpunkte, weil die Häuser seit 1990 umgebaut
+      wurden; dort ist mit mehreren Metern Fehler zu rechnen. Ursprüngliche Frage:
+      Flurstücksgrenzen um 1990 für `parzelle` georeferenzieren oder ALKIS bzw. Urkataster
+      beschaffen? Hielmcrone vermutet im dichten Parzellengefüge bei Süderstraße/Plan den
+      Kern von Osterhusum (S. 29).
+- [ ] **Parzellen aus der Flurkarte digitalisieren:** Flurstücke entlang der Süderstraße als
+      `parzelle` der Gebäude übernehmen. Wegen Regel 9 höchstens `wahrscheinlich`, und nur
+      dort, wo die Teilung nicht offensichtlich jünger ist (Zusammenlegungen,
+      Gymnasiumsgelände, Neubauten im Norden). Reihenfolge? Vorschlag: zuerst die
+      Süderstraße-Gebäude mit eigenem Feature.
 - [x] **Faule Rinne:** Entschieden 2026-12-09: ja, angelegt als WAS-0012 (ohne Geometrie). Ursprüngliche Frage: Unterirdischer Wasserlauf von Nordhusum zur Au beim Klosterkirchhof
       (S. 30). Lag er 1710 offen? Als Gewässer (WAS) anlegen, wenn eine ältere Quelle ihn nennt.

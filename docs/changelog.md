@@ -3,6 +3,31 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-09 – Q0039: Flurkarten der Vorsatzblätter georeferenziert
+
+Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung („erstmal den Stand von 1990“,
+`offene_fragen.md` §20).
+
+- Kartenbilder verlustfrei aus dem Auswahl-PDF gezogen (`gis/georef/Q0039_vorsatz_vorn.jpg`,
+  `…_hinten.jpg`, eingebettete JPEGs unverändert).
+- Passpunkte automatisch: OSM-Gebäudeumrisse (Q0003) werden einzeln über die Karte geschoben,
+  bis ihre Kanten auf Kartenlinien liegen (Chamfer-Abgleich). Danach folgt eine robuste
+  Ausgleichung (RANSAC), die umgebaute Häuser als Ausreißer verwirft. Je Gebäude gibt es
+  zwei Ecken als Passpunkt mit OSM-Knoten als Fundstelle, verworfene Gebäude bleiben als
+  Prüfpunkte erhalten.
+- **Vorn** (Markt bis Plan): Polynom 2. Ordnung, 28 Passpunkte aus 14 Gebäuden. Prüfpunkte:
+  RMS 2,0 m; die manuell abgelesenen Kirchenecken weichen 0,1–0,5 m ab, die geschätzte
+  Straßeneinmündung am Plan 5,6 m.
+- **Hinten** (Plan bis Schöneweg): affin, 24 Passpunkte, Prüfpunkte RMS 1,1 m. Verlässlich
+  ist die Passung nur entlang der Süderstraße. Im Norden fehlen Passpunkte, weil die Häuser
+  seit 1990 umgebaut wurden.
+- `tools/georef.py`: neue Transformation `polynom2` (GDAL `-order 2`) und mehrere Karten je
+  Quelle über einen eigenen Namen und den Schlüssel `bild`. `berechnet_am` bleibt erhalten,
+  solange sich das Ergebnis nicht ändert (vorher fest eingetragen).
+- Die Ebenen sind im QGIS-Projekt; `tools/gis_aktualisieren.sh` erzeugt sie mit.
+- Keine Änderung an Features, die Belegstufen-Statistik ist unverändert. Die Parzellen sind
+  noch nicht digitalisiert (§20).
+
 ## 2026-12-09 – Q0039: neue Features Süderstraße 97, Klostergang, Luusmarkt, Faule Rinne
 
 Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (`offene_fragen.md` §20).

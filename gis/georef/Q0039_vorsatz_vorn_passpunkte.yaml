@@ -1,0 +1,666 @@
+# Passpunkte für die Georeferenzierung von Q0039 (Erichsen 1996), vorderes Vorsatzblatt (Süderstraße West, Markt, Norderstraße).
+# Flurkarte der Süderstraße, Stand um 1990 (Vorsatzblatt des Buchs).
+# Bild: gis/georef/Q0039_vorsatz_vorn.jpg – verlustfrei mit `pdfimages -j` aus
+# quellen/dateien/Q0039_erichsen_1996_auswahl.pdf gezogen (eingebettetes JPEG, unverändert).
+# Pixel: Ursprung oben links, x nach rechts, y nach unten. Ziel EPSG:25832 aus Q0003 (OSM-Knoten).
+# Passpunkte G..: automatischer Abgleich der OSM-Gebäudeumrisse mit den Kartenlinien
+# (Chamfer-Abgleich, robuste Polynomausgleichung mit RANSAC), je Gebäude zwei
+# gegenüberliegende Ecken. Weitere Punkte mit verwenden: false sind Prüfpunkte.
+# Erfasst: claude-opus-5-5, 2026-12-09, ungeprüft.
+
+quelle: Q0039
+bild: gis/georef/Q0039_vorsatz_vorn.jpg
+ziel_quelle: Q0003
+transformation: polynom2
+passpunkte:
+- id: G01
+  beschreibung: Gebäudeecke OSM way 26216987 (Großstraße 21), erste Ecke
+  pixel:
+  - 217.8
+  - 1214.0
+  ziel:
+  - 503380.68
+  - 6036594.62
+  ziel_fundstelle: Q0003 way 26216987 node 287074338
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 96 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 0.7 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G02
+  beschreibung: Gebäudeecke OSM way 26216987 (Großstraße 21), gegenüberliegende Ecke
+  pixel:
+  - 499.1
+  - 994.8
+  ziel:
+  - 503415.15
+  - 6036620.61
+  ziel_fundstelle: Q0003 way 26216987 node 287074340
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 96 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 0.7 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G03
+  beschreibung: Gebäudeecke OSM way 198812262 (ohne Adresse), erste Ecke
+  pixel:
+  - 288.1
+  - 181.1
+  ziel:
+  - 503392.04
+  - 6036716.1
+  ziel_fundstelle: Q0003 way 198812262 node 2088981222
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 81 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 18.9 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert. Als Ausreißer verworfen, nur Prüfpunkt.'
+- id: G04
+  beschreibung: Gebäudeecke OSM way 198812262 (ohne Adresse), gegenüberliegende Ecke
+  pixel:
+  - 444.8
+  - 251.0
+  ziel:
+  - 503410.48
+  - 6036707.85
+  ziel_fundstelle: Q0003 way 198812262 node 2088981242
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 81 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 18.9 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert. Als Ausreißer verworfen, nur Prüfpunkt.'
+- id: G05
+  beschreibung: Gebäudeecke OSM way 199470146 (Markt 21), erste Ecke
+  pixel:
+  - 306.4
+  - 543.0
+  ziel:
+  - 503393.8
+  - 6036673.33
+  ziel_fundstelle: Q0003 way 199470146 node 2094617591
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 74 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.0 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G06
+  beschreibung: Gebäudeecke OSM way 199470146 (Markt 21), gegenüberliegende Ecke
+  pixel:
+  - 432.3
+  - 700.3
+  ziel:
+  - 503408.36
+  - 6036654.95
+  ziel_fundstelle: Q0003 way 199470146 node 2094617536
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 74 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.0 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G07
+  beschreibung: Gebäudeecke OSM way 199483109 (Norderstraße 11), erste Ecke
+  pixel:
+  - 868.9
+  - 283.0
+  ziel:
+  - 503462.45
+  - 6036702.34
+  ziel_fundstelle: Q0003 way 199483109 node 2094706980
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 77 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 4.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G08
+  beschreibung: Gebäudeecke OSM way 199483109 (Norderstraße 11), gegenüberliegende Ecke
+  pixel:
+  - 894.2
+  - 495.7
+  ziel:
+  - 503464.58
+  - 6036677.94
+  ziel_fundstelle: Q0003 way 199483109 node 2094706941
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 77 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 4.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G09
+  beschreibung: Gebäudeecke OSM way 199487014 (Süderstraße 9), erste Ecke
+  pixel:
+  - 1119.8
+  - 1178.3
+  ziel:
+  - 503488.55
+  - 6036599.41
+  ziel_fundstelle: Q0003 way 199487014 node 2094752625
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 85 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.9 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G10
+  beschreibung: Gebäudeecke OSM way 199487014 (Süderstraße 9), gegenüberliegende Ecke
+  pixel:
+  - 1082.5
+  - 966.5
+  ziel:
+  - 503484.49
+  - 6036624.11
+  ziel_fundstelle: Q0003 way 199487014 node 2094752666
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 85 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.9 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G11
+  beschreibung: Gebäudeecke OSM way 199487018 (Süderstraße 11), erste Ecke
+  pixel:
+  - 1143.8
+  - 1021.7
+  ziel:
+  - 503492.35
+  - 6036617.56
+  ziel_fundstelle: Q0003 way 199487018 node 2094752654
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 94 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 3.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G12
+  beschreibung: Gebäudeecke OSM way 199487018 (Süderstraße 11), gegenüberliegende Ecke
+  pixel:
+  - 1265.1
+  - 1146.7
+  ziel:
+  - 503506.49
+  - 6036603.01
+  ziel_fundstelle: Q0003 way 199487018 node 2094752629
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 94 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 3.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G13
+  beschreibung: Gebäudeecke OSM way 199483105 (Norderstraße 19), erste Ecke
+  pixel:
+  - 1154.6
+  - 189.5
+  ziel:
+  - 503496.11
+  - 6036713.14
+  ziel_fundstelle: Q0003 way 199483105 node 2094707003
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 92 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.0 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G14
+  beschreibung: Gebäudeecke OSM way 199483105 (Norderstraße 19), gegenüberliegende Ecke
+  pixel:
+  - 1155.0
+  - 381.1
+  ziel:
+  - 503495.36
+  - 6036691.35
+  ziel_fundstelle: Q0003 way 199483105 node 2094706961
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 92 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.0 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G15
+  beschreibung: Gebäudeecke OSM way 199487015 (Süderstraße 13), erste Ecke
+  pixel:
+  - 1235.9
+  - 1010.9
+  ziel:
+  - 503502.66
+  - 6036619.04
+  ziel_fundstelle: Q0003 way 199487015 node 2094752658
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 83 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G16
+  beschreibung: Gebäudeecke OSM way 199487015 (Süderstraße 13), gegenüberliegende Ecke
+  pixel:
+  - 1342.7
+  - 1129.2
+  ziel:
+  - 503515.07
+  - 6036605.28
+  ziel_fundstelle: Q0003 way 199487015 node 2094752634
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 83 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G17
+  beschreibung: Gebäudeecke OSM way 199483104 (Norderstraße 21), erste Ecke
+  pixel:
+  - 1245.1
+  - 18.6
+  ziel:
+  - 503507.29
+  - 6036732.41
+  ziel_fundstelle: Q0003 way 199483104 node 2094707028
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 79 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.5 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G18
+  beschreibung: Gebäudeecke OSM way 199483104 (Norderstraße 21), gegenüberliegende Ecke
+  pixel:
+  - 1248.7
+  - 329.8
+  ziel:
+  - 503506.34
+  - 6036697.18
+  ziel_fundstelle: Q0003 way 199483104 node 2094706967
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 79 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.5 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G19
+  beschreibung: Gebäudeecke OSM way 259451301 (28), erste Ecke
+  pixel:
+  - 1686.3
+  - 1468.9
+  ziel:
+  - 503555.21
+  - 6036565.55
+  ziel_fundstelle: Q0003 way 259451301 node 2648619457
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 72 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.3 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G20
+  beschreibung: Gebäudeecke OSM way 259451301 (28), gegenüberliegende Ecke
+  pixel:
+  - 1621.3
+  - 1582.0
+  ziel:
+  - 503547.63
+  - 6036552.24
+  ziel_fundstelle: Q0003 way 259451301 node 2648619460
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 72 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.3 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G21
+  beschreibung: Gebäudeecke OSM way 409968002 (Herzog-Adolf-Straße 37), erste Ecke
+  pixel:
+  - 1892.0
+  - 1625.5
+  ziel:
+  - 503579.89
+  - 6036547.51
+  ziel_fundstelle: Q0003 way 409968002 node 4118366526
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 79 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.8 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G22
+  beschreibung: Gebäudeecke OSM way 409968002 (Herzog-Adolf-Straße 37), gegenüberliegende Ecke
+  pixel:
+  - 1820.6
+  - 1722.8
+  ziel:
+  - 503571.65
+  - 6036536.02
+  ziel_fundstelle: Q0003 way 409968002 node 4118366528
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 79 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.8 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G23
+  beschreibung: Gebäudeecke OSM way 409968022 (Süderstraße 49), erste Ecke
+  pixel:
+  - 2377.0
+  - 1017.9
+  ziel:
+  - 503634.92
+  - 6036617.16
+  ziel_fundstelle: Q0003 way 409968022 node 4118366697
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 86 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 7.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert. Als Ausreißer verworfen, nur Prüfpunkt.'
+- id: G24
+  beschreibung: Gebäudeecke OSM way 409968022 (Süderstraße 49), gegenüberliegende Ecke
+  pixel:
+  - 2406.7
+  - 883.0
+  ziel:
+  - 503638.46
+  - 6036632.52
+  ziel_fundstelle: Q0003 way 409968022 node 4118366699
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 86 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 7.4 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert. Als Ausreißer verworfen, nur Prüfpunkt.'
+- id: G25
+  beschreibung: Gebäudeecke OSM way 409968026 (ohne Adresse), erste Ecke
+  pixel:
+  - 2527.0
+  - 828.1
+  ziel:
+  - 503652.85
+  - 6036639.01
+  ziel_fundstelle: Q0003 way 409968026 node 4118366711
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 90 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.8 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G26
+  beschreibung: Gebäudeecke OSM way 409968026 (ohne Adresse), gegenüberliegende Ecke
+  pixel:
+  - 2557.9
+  - 728.8
+  ziel:
+  - 503656.51
+  - 6036650.2
+  ziel_fundstelle: Q0003 way 409968026 node 4118366713
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 90 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.8 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G27
+  beschreibung: Gebäudeecke OSM way 224662121 (Süderstraße 46), erste Ecke
+  pixel:
+  - 2944.8
+  - 1412.3
+  ziel:
+  - 503700.59
+  - 6036572.85
+  ziel_fundstelle: Q0003 way 224662121 node 2334613952
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 72 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 4.3 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert. Als Ausreißer verworfen, nur Prüfpunkt.'
+- id: G28
+  beschreibung: Gebäudeecke OSM way 224662121 (Süderstraße 46), gegenüberliegende Ecke
+  pixel:
+  - 2866.6
+  - 1633.0
+  ziel:
+  - 503691.96
+  - 6036547.46
+  ziel_fundstelle: Q0003 way 224662121 node 2334613954
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 72 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 4.3 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert. Als Ausreißer verworfen, nur Prüfpunkt.'
+- id: G29
+  beschreibung: Gebäudeecke OSM way 422389615 (Süderstraße 69), erste Ecke
+  pixel:
+  - 3263.2
+  - 1023.4
+  ziel:
+  - 503736.28
+  - 6036617.06
+  ziel_fundstelle: Q0003 way 422389615 node 4221254160
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 74 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 3.8 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G30
+  beschreibung: Gebäudeecke OSM way 422389615 (Süderstraße 69), gegenüberliegende Ecke
+  pixel:
+  - 3168.5
+  - 1092.3
+  ziel:
+  - 503725.62
+  - 6036609.33
+  ziel_fundstelle: Q0003 way 422389615 node 4221254142
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 74 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 3.8 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G31
+  beschreibung: Gebäudeecke OSM way 422389631 (ohne Adresse), erste Ecke
+  pixel:
+  - 3357.0
+  - 1023.4
+  ziel:
+  - 503746.47
+  - 6036616.45
+  ziel_fundstelle: Q0003 way 422389631 node 4221254158
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 77 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.6 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G32
+  beschreibung: Gebäudeecke OSM way 422389631 (ohne Adresse), gegenüberliegende Ecke
+  pixel:
+  - 3301.5
+  - 1106.2
+  ziel:
+  - 503740.24
+  - 6036607.14
+  ziel_fundstelle: Q0003 way 422389631 node 4221254138
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 77 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 2.6 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G33
+  beschreibung: Gebäudeecke OSM way 422389663 (ohne Adresse), erste Ecke
+  pixel:
+  - 3414.0
+  - 1054.0
+  ziel:
+  - 503753.18
+  - 6036612.98
+  ziel_fundstelle: Q0003 way 422389663 node 4221254149
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 84 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.3 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: G34
+  beschreibung: Gebäudeecke OSM way 422389663 (ohne Adresse), gegenüberliegende Ecke
+  pixel:
+  - 3354.1
+  - 1108.1
+  ziel:
+  - 503746.48
+  - 6036606.91
+  ziel_fundstelle: Q0003 way 422389663 node 4221254137
+  verwenden: true
+  belegstufe: wahrscheinlich
+  begruendung: 'Automatischer Kantenabgleich: OSM-Umriss als Ganzes verschoben, 84 % der Kantenpunkte
+    liegen höchstens 1,5 px neben einer Kartenlinie; Restfehler zur Gesamtpassung 1.3 px. Annahme: Gebäude
+    zwischen 1990 und 2026 im Umriss unverändert.'
+- id: K1
+  beschreibung: Marienkirche, Ecke (manuell abgelesen)
+  pixel:
+  - 182
+  - 1078
+  ziel:
+  - 503376.5
+  - 6036610.2
+  ziel_fundstelle: Q0003 way 26216987 (Marienkirche), Ecke NW
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: Manuell abgelesene Ecke des Kirchengrundrisses; Kirchengrundriss auf der Karte (1990) und
+    in OSM (2026) gleich.
+- id: K2
+  beschreibung: Marienkirche, Ecke (manuell abgelesen)
+  pixel:
+  - 496
+  - 996
+  ziel:
+  - 503415.1
+  - 6036620.6
+  ziel_fundstelle: Q0003 way 26216987 (Marienkirche), Ecke NO
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: Manuell abgelesene Ecke des Kirchengrundrisses.
+- id: K3
+  beschreibung: Marienkirche, Ecke (manuell abgelesen)
+  pixel:
+  - 537
+  - 1127
+  ziel:
+  - 503419.4
+  - 6036605.1
+  ziel_fundstelle: Q0003 way 26216987 (Marienkirche), Ecke SO
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: Manuell abgelesene Ecke des Kirchengrundrisses.
+- id: K4
+  beschreibung: Marienkirche, Ecke (manuell abgelesen)
+  pixel:
+  - 215
+  - 1214
+  ziel:
+  - 503380.7
+  - 6036594.6
+  ziel_fundstelle: Q0003 way 26216987 (Marienkirche), Ecke SW
+  verwenden: false
+  belegstufe: wahrscheinlich
+  begruendung: Manuell abgelesene Ecke des Kirchengrundrisses.
+- id: S1
+  beschreibung: Straßenkreuzung Süderstraße × Herzog-Adolf-Straße
+  pixel:
+  - 1665
+  - 1130
+  ziel:
+  - 503552.6
+  - 6036603.1
+  ziel_fundstelle: Q0003 Kreuzung Süderstraße/Herzog-Adolf-Straße (Straßenachsen)
+  verwenden: false
+  belegstufe: historisch_erfunden
+  begruendung: Achsenkreuzung, auf der Karte zwischen den Fluchtlinien geschätzt; ungenauer als Gebäudeecken.
+- id: S2
+  beschreibung: Einmündung des Gangs zum Plan in die Süderstraße
+  pixel:
+  - 2665
+  - 1080
+  ziel:
+  - 503672.1
+  - 6036606.3
+  ziel_fundstelle: Q0003 Einmündung Gang Hinter dem Plan in die Süderstraße (Straßenachsen)
+  verwenden: false
+  belegstufe: historisch_erfunden
+  begruendung: Achsenpunkt, auf der Karte geschätzt; ungenauer als Gebäudeecken.
+ergebnis:
+  berechnet_am: '2026-12-09'
+  autor:
+    typ: ki
+    name: claude-opus-5-5
+  transformation: polynom2
+  lineare_referenz:
+    koeffizienten:
+    - 0.115488788
+    - -0.000438877
+    - 503360.532782841
+    - -0.000438877
+    - -0.115488788
+    - 6036735.936974649
+    formel: E = a·x + b·y + c ; N = d·x + e·y + f  (x, y in Pixel)
+    massstab_m_je_pixel: 0.1155
+    drehung_grad: 0.22
+  restfehler_m:
+    G01: 0.2
+    G02: 0.1
+    G03: 2.2
+    G04: 2.0
+    G05: 0.2
+    G06: 0.0
+    G07: 0.5
+    G08: 0.6
+    G09: 0.3
+    G10: 0.4
+    G11: 0.4
+    G12: 0.4
+    G13: 0.1
+    G14: 0.1
+    G15: 0.3
+    G16: 0.3
+    G17: 0.3
+    G18: 0.2
+    G19: 0.3
+    G20: 0.3
+    G21: 0.2
+    G22: 0.2
+    G23: 0.9
+    G24: 0.8
+    G25: 0.3
+    G26: 0.3
+    G27: 0.4
+    G28: 0.6
+    G29: 0.4
+    G30: 0.4
+    G31: 0.2
+    G32: 0.3
+    G33: 0.2
+    G34: 0.1
+    K1: 0.5
+    K2: 0.3
+    K3: 0.1
+    K4: 0.5
+    S1: 2.0
+    S2: 5.6
+  leave_one_out_m:
+    G01: 0.6
+    G02: 0.1
+    G05: 0.4
+    G06: 0.0
+    G07: 0.6
+    G08: 0.7
+    G09: 0.3
+    G10: 0.4
+    G11: 0.4
+    G12: 0.5
+    G13: 0.1
+    G14: 0.1
+    G15: 0.4
+    G16: 0.3
+    G17: 0.6
+    G18: 0.3
+    G19: 0.3
+    G20: 0.3
+    G21: 0.3
+    G22: 0.4
+    G25: 0.3
+    G26: 0.4
+    G29: 0.5
+    G30: 0.5
+    G31: 0.2
+    G32: 0.4
+    G33: 0.2
+    G34: 0.2
+  rms_leave_one_out_m: 0.4
+  koeffizienten:
+  - 503360.691196937
+  - 119.806979934
+  - -7.363050931
+  - -1.452097671
+  - 1.747122048
+  - 1.559763122
+  - 6036736.040045879
+  - -1.16424071
+  - -114.557877603
+  - -0.185781067
+  - 1.608133629
+  - -1.669286201
+  formel: E = a0 + a1·x + a2·y + a3·x² + a4·x·y + a5·y² ; N analog b0…b5 (x, y in Pixel/1000)
