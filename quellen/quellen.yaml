@@ -1107,7 +1107,7 @@ quellen:
     urheber: "Margareta Erichsen (Zeichnungen, Bildunterschriften, Hausbeschreibungen); Beiträge Gerd Kühnast, Klaus-Ove Kahrmann, Ulf von Hielmcrone"
     datierung: "1996"
     bezugszeit: "1962-1996"
-    standort: "Stadtbibliothek Husum (Signatur SH 487 HUS, Barcode 30392139735). Scans der Projektleitung 2026-12-06/07 (OCRmyPDF) und Fotos S. 62–65; abgelegt ist eine Auswahl (15 PDF-Seiten, etwa 29 Buchseiten von rund 100)"
+    standort: "Stadtbibliothek Husum (Signatur SH 487 HUS, Barcode 30392139735). Scans der Projektleitung 2026-12-06/07 (OCRmyPDF) und Fotos S. 62–65, 72–73; abgelegt ist eine Auswahl (15 PDF-Seiten, etwa 29 Buchseiten von rund 100) und ein Foto S. 72/73 (2026-12-09), weil der Scan dieser Seite unten abgeschnitten ist"
     zuverlaessigkeit: gering
     anmerkung: >
       Kunstband: Zeichnungen und Aquarelle aller Häuser der Süderstraße (1962–1996) mit kurzen
@@ -1122,8 +1122,10 @@ quellen:
       geschützt, nur intern; Auswahl nach § 60c Abs. 2 UrhG unter 75 %. Registriert auf
       Vorschlag V-032, Freigabe Projektleitung 2026-12-07.
       SHA-256 Q0039_erichsen_1996_auswahl.pdf: 482ea9cef3589014ff21f68f0a091f49927548ee32f4169110b1530b9d8df162
+      SHA-256 Q0039_erichsen_1996_S072-073.jpg: 6aa380d04ee1dadabbcfa146f61c81c065f38f27938bc552889f424b4a0a8aaf
     dateien:
       - quellen/dateien/Q0039_erichsen_1996_auswahl.pdf
+      - quellen/dateien/Q0039_erichsen_1996_S072-073.jpg
     exzerpt: quellen/exzerpte/Q0039.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-07
