@@ -14,9 +14,11 @@ person:
           zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
           (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
           „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -33,23 +35,11 @@ person:
           zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
           (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
           „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -69,9 +59,11 @@ person:
           zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
           (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
           „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -86,54 +78,10 @@ person:
           zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
           (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
           „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
-    anwesend_stichjahr:
-      wert: true
-      text: '1700: offen; Amtmann zwischen Reventlow (ab 1684) und Bannier (1711), ohne Jahre. 1710: vermutlich
-        in Husum und Amtmann; seine Frau wurde 1709 in Husum mit allen Glocken beläutet.'
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung aus Laß’ Amtmännerliste (Q0008) und der Beisetzung der „Frau Land-Räthin
-        von Wohnsfleth“ in Husum 1709 (Q0006 S. 168, Fußnote q, am Bild); siehe GEB-0002 amtmann. Wert
-        und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700:
-        null (offen), Belegstufe erfunden. Kandidat 1710: true, Belegstufe historisch_erfunden.'
-      quellen:
-      - &id001
-        id: Q0008
-        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
-        aussage: 'Nach dem Tod der Herzogin Maria Elisabeth „um Iohannis 1684“ wurde „Graf Friedr. Reventlow
-          zum Amtmann verordnet: welchem succediret sind nachfolgende Herren“: „Der Land-Rath von Wohnsfleth“
-          (ohne Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“
-          „von 1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722.'
-      - id: Q0006
-        fundstelle: S. 168 (Scan 170), Fußnote q
-        aussage: „In diesem Jahre [1709] ist die verstorbene Frau Land-Räthin von Wohnsfleth mit allen
-          Glocken 8 Pulßweise beläutet worden“ (am Bild geprüft)
-        bezugszeit: '1709'
-      autor: &id002 {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie:
-      - wert: null
-        text: '1700: offen; Amtmann zwischen Reventlow (ab 1684) und Bannier (1711), ohne Jahre. Einer
-          von zwei möglichen Amtmännern des Jahres. 1710: offen; Amtmann zwischen Reventlow (ab 1684)
-          und Bannier (1711), ohne Jahre. Einer von zwei möglichen Amtmännern des Jahres.'
-        belegstufe: erfunden
-        begruendung: 'Laß nennt für Reventlow nur den Beginn 1684 und für von Wohnsfleth gar kein Jahr;
-          die Grenze zwischen beiden und zu Bannier (1711) ist unbekannt. Wer 1700 und wer 1710 Amtmann
-          war, bleibt deshalb offen. Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit
-          2026-12-03: 1710). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen),
-          Belegstufe erfunden. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs
-          umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden:
-          es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
-        quellen:
-        - *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: *id002
-        grund: Indiz Beisetzung Frau von Wohnsfleth 1709

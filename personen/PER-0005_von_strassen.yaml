@@ -15,9 +15,11 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Joh. von Strassen“ 1706 – 1739.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -37,24 +39,11 @@ person:
         fundstelle: S. 14 (Scan 22)
         aussage: „Johann von Strassen“ am 13. April 1706 auf dem Rathaus zum Diakon gewählt (248 Stimmen),
           eingeführt 11. Juni in Gegenwart des Hauptpastors S. Rachelius (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt. Krafft nennt nur die Herkunft („Von Gebuhrt ein Hamburger“);
-        Laß' Liste endet 1739 ohne Sterbekreuz.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -80,9 +69,11 @@ person:
         fundstelle: S. 14 (Scan 22)
         aussage: „Johann von Strassen“ am 13. April 1706 auf dem Rathaus zum Diakon gewählt (248 Stimmen),
           eingeführt 11. Juni in Gegenwart des Hauptpastors S. Rachelius (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -95,9 +86,11 @@ person:
         fundstelle: S. 292 (Scan 328)
         aussage: „XVI. Johannes von Strassen“, „Von Gebuhrt ein Hamburger“; 1705 Diakon in Heide, „1706.
           zu dem Diaconat dieser Stadt beruffen, und im Junio introduciret“.
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     wohnort:
@@ -116,9 +109,11 @@ person:
         fundstelle: S. 20–21 (Scan 28–29)
         aussage: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude; das Diakonatshaus
           wird 1709 repariert.
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -139,9 +134,11 @@ person:
       - id: Q0006
         fundstelle: S. 12 (Scan 14)
         aussage: 'Liste der Diakone: „Joh. von Strassen“ 1706 – 1739.'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: false
@@ -154,8 +151,12 @@ person:
           1710: true, Belegstufe gesichert. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe
           dieses Attributs umzustellen.'
         quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

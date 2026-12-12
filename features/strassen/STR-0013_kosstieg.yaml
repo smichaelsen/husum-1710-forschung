@@ -3,7 +3,10 @@ feature:
   typ: strasse
   name: Kohſtieg (heute Kuhsteig)
   schema_version: 0.1
-  beschreibung: Weg von der Norderstraße nach Norden zwischen Feldern; entspricht dem heutigen Kuhsteig.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Der Kuhsteig besteht 1572, 1604/1609 und 1651 und ist 1739 wieder genannt; vermutlich auch im Stichjahr.
+    Name in der Schreibung von Q0001 (1651). Bei Laß „Kuhesteig“ (1572), „Kuhe-Weg“, „Kuhweg“ (1604, 1609),
+    „Kuh-Steig“ (1739). Heute Kuhsteig. Heutige Achse des Kuhsteigs zwischen Norderstraße und Asmussenstraße.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -27,9 +30,11 @@ feature:
       - id: Q0007
         fundstelle: S. 137–138 (Scan 145–146)
         aussage: 'Sägens-Artikel, bestätigt 1739: „Kuh-Steig“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -42,10 +47,14 @@ feature:
           id: Q0001
           fundstelle: Grundriss, Wegband bei x ≈ 1215–1250 von Pixel (1215, 1040) bis (1250, 600)
           aussage: Weg nach Norden, außerhalb der Bebauung zwischen Feldern
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Kohſtieg
@@ -70,9 +79,11 @@ feature:
       - id: Q0007
         fundstelle: S. 137–138 (Scan 145–146)
         aussage: 'Sägens-Artikel, bestätigt 1739: „Kuh-Steig“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Koßtieg
@@ -84,10 +95,14 @@ feature:
         - id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel (1275–1300, 630–780), senkrecht
           aussage: Beschriftung „Koßtieg“ (Lesung unsicher)
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: 'Lesung korrigiert: Kohſtieg statt Koßtieg'
       - wert: Kohſtieg
         text: 'Name in der Schreibung von Q0001 (normiert: Kuhstieg; heute Kuhsteig).'
@@ -99,18 +114,26 @@ feature:
         - id: Q0001
           fundstelle: Grundriss, Beschriftung senkrecht bei Pixel (1275–1300, 630–780)
           aussage: Beschriftung „Kohſtieg“
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
-        - - [503660.2, 6036849.3]
-          - [503674.7, 6036758.6]
-          - [503674.9, 6036757.0]
-          - [503676.0, 6036750.9]
+        - - - 503660.2
+            - 6036849.3
+          - - 503674.7
+            - 6036758.6
+          - - 503674.9
+            - 6036757.0
+          - - 503676.0
+            - 6036750.9
         beschreibung: Weg von der Norderstraße nach Norden zwischen Feldern; entspricht dem heutigen Kuhsteig.
       text: Heutige Achse des Kuhsteigs zwischen Norderstraße und Asmussenstraße.
       belegstufe: wahrscheinlich
@@ -125,17 +148,23 @@ feature:
       - id: Q0003
         fundstelle: way 8026051
         aussage: heutiger Kuhsteig zwischen Norderstraße/Osterende und Asmussenstraße
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: '2026-11-15'
       widersprueche: []
       historie:
       - wert:
           linien:
-          - - [503527.9, 6036676.8]
-            - [503514.6, 6036757.9]
-            - [503514.1, 6036822.2]
-            - [503495.9, 6036921.0]
+          - - - 503527.9
+              - 6036676.8
+            - - 503514.6
+              - 6036757.9
+            - - 503514.1
+              - 6036822.2
+            - - 503495.9
+              - 6036921.0
           beschreibung: Weg von der Norderstraße nach Norden östlich des Schlossbezirks
         text: Verlauf nach Q0001, über die Georeferenzierung übertragen.
         belegstufe: wahrscheinlich
@@ -145,34 +174,14 @@ feature:
           belegt, daher höchstens wahrscheinlich (Regel 9).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Georeferenzierung korrigiert (Kohſtieg = Kuhsteig statt Schulstraße, TPS); Zuordnung zu
           heutigen Straßen
       unsicherheit: Lage ±15 m
-    breite:
-      wert: 5.0
-      text: Darstellungsbreite 5 m.
-      belegstufe: erfunden
-      begruendung: Lückenfüller für die Darstellung, keine Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-      unsicherheit: ±2 m
-    belag:
-      wert: unbefestigt
-      text: Unbefestigt (Erde, Sand, Kies).
-      belegstufe: historisch_erfunden
-      begruendung: Q0001 zeigt den Weg zwischen Feldern außerhalb der Bebauung; Feldwege waren um 1700
-        unbefestigt.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []

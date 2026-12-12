@@ -15,9 +15,11 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -36,23 +38,11 @@ person:
       - id: Q0007
         fundstelle: S. 75 (Scan 83)
         aussage: Ratsverwandter Andr. Goldschmid tritt Dez. 1719 ab.
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -92,9 +82,11 @@ person:
         fundstelle: S. 156–157 (PDF 166–167), am Bild
         aussage: „172. Andreas Petersen Goldschmidt führt 1699 die Gasth.-Rechn.“ (stützt Goldschmied
           als Beruf); Liste der Gasthausvorsteher nach Rechnungen und Urkunden
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -109,9 +101,11 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -133,9 +127,11 @@ person:
       - id: Q0007
         fundstelle: S. 75 (Scan 83)
         aussage: Ratsverwandter Andr. Goldschmid tritt Dez. 1719 ab.
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -148,8 +144,12 @@ person:
           der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts
           behauptet.'
         quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

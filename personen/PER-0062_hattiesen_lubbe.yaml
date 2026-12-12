@@ -22,9 +22,11 @@ person:
         aussage: 'Kirchgeschworener des Jahres 1713 in der Glockengeld-Liste: „Lubbe Hattieſen (r)“ (am
           Bild geprüft)'
         bezugszeit: '1713'
-      autor: &id001 {typ: ki, name: claude-opus-5-5}
+      autor: &id001
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: Lubbe Matthiesen
@@ -37,9 +39,11 @@ person:
           fundstelle: S. 48 (Scan 56)
           aussage: '12. Dez. 1713: Kirchenbaumeister Lubbe Matthiesen (Lesung unsicher) lässt „den obersten
             Orgel-Boden unterstützen“ und die Kanzel mit grünem Laken ausschlagen (nur OCR).'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
         ersetzt_von: *id001
         grund: 'Bildprüfung: „Hatthieſen“ statt OCR „Matthiesen“'
     name_normiert:
@@ -55,7 +59,7 @@ person:
       - *id003
       autor: *id001
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: Matthiesen, Lubbe
@@ -69,26 +73,14 @@ person:
           fundstelle: S. 48 (Scan 56)
           aussage: '12. Dez. 1713: Kirchenbaumeister Lubbe Matthiesen (Lesung unsicher) lässt „den obersten
             Orgel-Boden unterstützen“ und die Kanzel mit grünem Laken ausschlagen (nur OCR).'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
         ersetzt_von: *id001
         grund: 'Bildprüfung: „Hatthieſen“ statt OCR „Matthiesen“; Projektleitung hielt Matthiesen für
           plausibler, die Drucke zeigen H (Rückfrage im Chat 2026-12-03)'
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
     beruf:
       wert:
         original: Kirchenbaumeister
@@ -106,7 +98,7 @@ person:
       - *id003
       autor: *id001
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -122,9 +114,11 @@ person:
           fundstelle: S. 48 (Scan 56)
           aussage: '12. Dez. 1713: Kirchenbaumeister Lubbe Matthiesen (Lesung unsicher) lässt „den obersten
             Orgel-Boden unterstützen“ und die Kanzel mit grünem Laken ausschlagen (nur OCR).'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
         ersetzt_von: *id001
         grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
           offene_fragen §9)
@@ -139,44 +133,10 @@ person:
         fundstelle: S. 48 (Scan 56)
         aussage: '12. Dez. 1713: Kirchenbaumeister Lubbe Matthiesen (Lesung unsicher) lässt „den obersten
           Orgel-Boden unterstützen“ und die Kanzel mit grünem Laken ausschlagen (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
-    anwesend_stichjahr:
-      wert: null
-      text: '1700: offen; erst 1713 genannt. 1710: offen; erst 1713 genannt (Kirchenbaumeister und Kirchgeschworener),
-        1723 Deputierter.'
-      belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
-        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
-        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
-        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
-        für das Jahr, es wird aber auch nichts behauptet.'
-      quellen:
-      - *id002
-      - *id003
-      autor: *id001
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie:
-      - wert: null
-        text: '1700: offen; erst 1713 genannt. 1710: offen; erst 1713 genannt.'
-        belegstufe: erfunden
-        begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03:
-          1710). Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe
-          erfunden. Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen.
-          Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen
-          Beleg für das Jahr, es wird aber auch nichts behauptet.'
-        quellen:
-        - id: Q0007
-          fundstelle: S. 48 (Scan 56)
-          aussage: '12. Dez. 1713: Kirchenbaumeister Lubbe Matthiesen (Lesung unsicher) lässt „den obersten
-            Orgel-Boden unterstützen“ und die Kanzel mit grünem Laken ausschlagen (nur OCR).'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: *id001
-        grund: Quellen nach Bildprüfung

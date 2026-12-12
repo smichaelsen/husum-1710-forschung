@@ -15,9 +15,11 @@ person:
       - id: Q0007
         fundstelle: S. 64–65 (Scan 72–73)
         aussage: '1717: Kommission „in des Post Meister Friedrich Jovers Haus“.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -40,23 +42,11 @@ person:
           1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
           Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
           (bis auf Scan 327 nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -84,9 +74,11 @@ person:
           1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
           Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
           (bis auf Scan 327 nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -102,9 +94,11 @@ person:
       - id: Q0007
         fundstelle: S. 64–65 (Scan 72–73)
         aussage: '1717: Kommission „in des Post Meister Friedrich Jovers Haus“.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     familie:
@@ -125,9 +119,11 @@ person:
           1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
           Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
           (bis auf Scan 327 nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     wohnort:
@@ -148,37 +144,10 @@ person:
       - id: Q0007
         fundstelle: S. 64–65 (Scan 72–73)
         aussage: '1717: Kommission „in des Post Meister Friedrich Jovers Haus“.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    anwesend_stichjahr:
-      wert: null
-      text: '1700: offen; Sohn eines Husumer Ratsverwandten, erst 1713 selbst genannt. 1710: offen; 1713
-        mit eigenem Haus in Husum genannt.'
-      belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
-        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
-        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
-        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
-        für das Jahr, es wird aber auch nichts behauptet.'
-      quellen:
-      - id: Q0007
-        fundstelle: S. 64–65 (Scan 72–73)
-        aussage: '1717: Kommission „in des Post Meister Friedrich Jovers Haus“.'
-      - id: Q0007
-        fundstelle: S. 41 (Scan 49)
-        aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
-          Menschikow „bey Friedrich Jensen“.'
-      - id: Q0005
-        fundstelle: S. 286–291 (Scan 322–327)
-        aussage: 'Ratsverwandter Joachim Jovers: geboren 1634 in Geversdorf, Kaufmann, Hochzeit 5. Juli
-          1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
-          Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
-          (bis auf Scan 327 nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

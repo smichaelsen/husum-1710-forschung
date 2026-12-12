@@ -2,10 +2,18 @@ feature:
   id: GEB-0298
   typ: armenhaus
   name: Langes weißes Armenhaus am St.-Jürgens-Kirchhof
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Langes weißes Armenhaus östlich des St.-Jürgens-Kirchhofs, nach 1571 vom Herzog an Stelle
-    älterer Armenhäuser und Katen gebaut, 1750 noch stehend (Q0006). Liegt beim Gasthaus St. Jürgen (GEB-0006).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Vor dem Schlossbau ließ der Herzog „die bey Osten St. Jürgens Kirchhofes stehenden Armenhäuser und
+    Kathen abbrechen“ und „darauf das jetzo annoch stehende lange weise Armenhaus erbauen“. Es steht also
+    in beiden Stichjahr-Kandidaten. Östlich des St.-Jürgens-Kirchhofs, auf dem Platz älterer Armenhäuser
+    und eines dazugetauschten Bürgerhauses. Koordinaten sind nicht belegt. Mejer (Q0001) zeichnet östlich
+    des „Cloſters“ zwei Höfe (siehe GEB-0006, grundriss); ob das Armenhaus dort zu suchen ist, ist nicht
+    geprüft. Gebaut auf Befehl des Herzogs, als er 1571 den Schlossbau beschloss; das Jahr nennt Laß nicht
+    (null). Zahlmeister war der Hardesschreiber Eler Lovedanz. Laß nennt es 1750 das „lange weise Armenhaus“:
+    ein langgestreckter, weißer Bau. Länge, Geschosse und Dach sind nicht belegt. Armenhaus, Nachfolger
+    der älteren Armenhäuser und Katen am St.-Jürgens-Kirchhof. Wie es sich zum Gasthaus (GEB-0006) verhält,
+    ob Teil der Anlage oder eigene Stiftung, sagt die Stelle nicht.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -24,9 +32,11 @@ feature:
           getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
           Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
         bezugszeit: 1571-1750
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0030
         fundstelle: S. 61 (PDF 71), am Bild; S. 139 (PDF 149), OCR
@@ -39,8 +49,10 @@ feature:
           Armenhaus. Für eine Doppelung spricht auch, dass Laß den Bau unmittelbar vor dem Schlossbau
           setzt, wie Voss den Gasthausbau. Nicht zusammengeführt; die Entscheidung liegt bei der Projektleitung
           (docs/offene_fragen.md §14). Wert unverändert.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-04
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-04'
       historie: []
     lage:
       wert:
@@ -60,9 +72,11 @@ feature:
           getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
           Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
         bezugszeit: 1571-1750
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     bauzeit:
@@ -81,9 +95,11 @@ feature:
           stehenden Armenhäuser und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich
           getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
           Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     fassade_details:
@@ -102,9 +118,11 @@ feature:
           stehenden Armenhäuser und Kathen abbrechen, den Ort durch das nächst dabey gelegene und an sich
           getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
           Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     nutzung:
@@ -122,8 +140,10 @@ feature:
           getauschte Bürgerhaus erweitern, darauf das jetzo annoch stehende lange weise Armenhaus erbauen“;
           Zahlmeister Hardesschreiber Eler Lovedanz (am Bild geprüft)
         bezugszeit: 1571-1750
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

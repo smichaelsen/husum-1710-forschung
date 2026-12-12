@@ -14,9 +14,11 @@ person:
         aussage: '1706, Schreiben von Bürgermeister und Rat an den Gottorfer Hof: „dem H. Rittmeister
           Hartewig, alß der anitzo alß chef commandieret“; Bitte, „an den H. Rittmeister Hartewig als
           Chef der Cavallerie gnädigst zu rescribieren“. (Zitat aus Akten des Kreisarchivs, ohne Signatur.)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     name_normiert:
@@ -27,22 +29,11 @@ person:
         Bearbeiters.
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in Q0024; kein Wert ohne Grundlage (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     beruf:
@@ -56,9 +47,11 @@ person:
       begruendung: Nach dem in Q0024 zitierten Ratsschreiben von 1706; Sekundärliteratur.
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     stand:
@@ -68,20 +61,10 @@ person:
       begruendung: Aus dem Rang abgeleitet; Bezeichnung wie bei PER-0071.
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-    anwesend_stichjahr:
-      wert: null
-      text: '1710: offen. 1706 in Husum als Chef der Kavallerie belegt.'
-      belegstufe: erfunden
-      begruendung: Kein Beleg für 1710; Wert null (offen).
-      quellen:
-      - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []

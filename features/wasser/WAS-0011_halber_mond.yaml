@@ -3,10 +3,9 @@ feature:
   typ: wehle
   name: Wehle zum Halben Mond (Südermarsch-Deich)
   schema_version: 0.1
-  beschreibung: Ausgekolkte Wasserfläche (Wehle) im Seedeich der Südermarsch südlich der Au, gegenüber
-    der Porrenkoog-Schleuse. Entstanden 1483 beim Deichbruch, 1634 vertieft und vergrößert; der Deich
-    führt halbkreisförmig um sie herum, daher der Name. Am Deich lag das Rödemisser Siel der Südermarsch
-    (Q0034).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Wehle besteht im Stichjahr, mit dem halbkreisförmig herumgeführten Deich. „Halber Mond“, „Wehle
+    zum Halben Mond“. Laß nennt 1719 einen „halben Mond“ (siehe WAS-0004).'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -29,53 +28,13 @@ feature:
       - id: Q0033
         fundstelle: S. 36, Abb. 1 (Messtischblatt)
         aussage: „Halber Mond“ als Ringdeich südlich der Au gegenüber der Schleuse
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
-    lage:
-      wert:
-        punkt: [502361.5, 6035761.0]
-        ringdeich:
-        - [502653.9, 6035919.1]
-        - [502621.2, 6035899.8]
-        - [502558.6, 6035844.6]
-        - [502521.4, 6035809.2]
-        - [502493.8, 6035778.0]
-        - [502448.7, 6035718.7]
-        - [502423.8, 6035689.3]
-        - [502393.9, 6035671.8]
-        - [502353.9, 6035661.7]
-        - [502320.3, 6035659.8]
-        - [502235.5, 6035665.3]
-        - [502199.2, 6035678.6]
-        - [502168.8, 6035714.0]
-        - [502160.5, 6035747.0]
-        - [502143.4, 6035863.2]
-        - [502087.2, 6035855.4]
-      text: Mitte der Wehle und Bogen des heutigen Ringdeichs (Q0032) südlich der Au, etwa 1 km westlich
-        des Hafens.
-      belegstufe: historisch_erfunden
-      begruendung: Bogen aus dem heutigen Deich (Q0032, way 1081318925); Q0033 Abb. 1 und Q0034 Abb. 10.2/10.3
-        zeigen den Halbmond an derselben Stelle gegenüber der Porrenkoog-Schleuse. Form und Größe 1710
-        sind unbekannt; der Deich wurde 1972–1977 beim Bau des Schöpfwerks verändert (Q0034 S. 83).
-      quellen:
-      - id: Q0032
-        fundstelle: way 1081318925 (Version 1), Bogen zwischen Knoten 1902824587 und 1902824579
-        aussage: heutiger Deich der Südermarsch mit halbkreisförmigem Bogen
-      - id: Q0033
-        fundstelle: S. 36, Abb. 1
-        aussage: „Halber Mond“ südlich der Au gegenüber der Schleuse
-      - id: Q0034
-        fundstelle: S. 57, Abb. 8.1
-        aussage: Porrenkoog „direkt gegenüber dem Halbmond“
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-      unsicherheit: ±100 m (Schätzung)
     name_stichjahr:
       wert: Halber Mond
       text: „Halber Mond“, „Wehle zum Halben Mond“. Laß nennt 1719 einen „halben Mond“ (siehe WAS-0004).
@@ -89,20 +48,10 @@ feature:
       - id: Q0034
         fundstelle: S. 82
         aussage: „Wehle zum Halben Mond“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-    jurisdiktion:
-      wert: amt
-      text: Außerhalb der Stadt, im Seedeich der Südermarsch.
-      belegstufe: historisch_erfunden
-      begruendung: Die Südermarsch lag außerhalb der Stadtfeldmark; Deichsachen der Südermarsch stehen
-        bei den Gottorfer Amtsakten (V-152). Nicht direkt belegt.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []

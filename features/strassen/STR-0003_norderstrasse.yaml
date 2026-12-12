@@ -3,9 +3,14 @@ feature:
   typ: strasse
   name: Norderstraße
   schema_version: 0.1
-  beschreibung: Lange Hauptstraße der Stadt, bei Mejer 1651 beschriftet. 1629 Schwerpunkt der Pest, 1696
-    Brand mit 9 Häusern und 13 Ställen (Q0006, S. 94, 143). 1713 und 1754 Einzugsweg zum Markt bzw. zum
-    Schloss (Q0007, S. 46; Q0008, Scan 300).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Norderstraße besteht im Stichjahr: genannt 1629, 1651 (Q0001), 1696, 1713, 1726 und 1754. Pontoppidan
+    nennt die Straße 1781 in der Quartierliste (2. Quartier „Nørregade“). „Norderstrasse“ (1629, 1713),
+    „Norderſtraße“ (Q0001, 1651), „Norder Strasse“ (1726), „Norder-Strasse“ (1754). Heutige Straßenachse
+    „Norderstraße“ als Platzhalter für den Verlauf im Stichjahr. 1696 brannten 9 Häuser und 13 Ställe
+    ab, nach Q0006 „in der Norderstrasse“. Ob die Brandstellen im Stichjahr wieder bebaut waren, sagt
+    keine Quelle; im früheren Kandidatenjahr liegt der Brand vier, im späteren vierzehn Jahre zurück.
+    Siehe auch STR-0009.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -45,9 +50,11 @@ feature:
           til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
           Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
           „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: true
@@ -55,10 +62,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0001
       - wert: true
         text: Die Norderstraße besteht 1651 und vermutlich auch im Stichjahr.
@@ -74,10 +85,14 @@ feature:
           id: Q0001
           fundstelle: Grundriss, Straßenband von Pixel (920, 1080) über (1215, 1040) bis (1880, 1000)
           aussage: beidseitig bebaute Straße von der Kirche nach Ostnordost
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
       - wert: true
         text: 'Die Norderstraße besteht im Stichjahr: genannt 1629, 1651 (Q0001), 1696, 1713, 1726 und
@@ -109,10 +124,14 @@ feature:
           fundstelle: S. „262“ (Scan 300)
           aussage: '20. Juni 1754: Einzug des Königs „durch die Norder-Strasse nach dem hiesigen Schloß
             hinauf“'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Norderstrasse
@@ -140,9 +159,11 @@ feature:
         fundstelle: S. „262“ (Scan 300)
         aussage: '20. Juni 1754: Einzug des Königs „durch die Norder-Strasse nach dem hiesigen Schloß
           hinauf“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Norderstraße
@@ -151,10 +172,14 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
           zu klären
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Name aus Q0001 statt heutigem Namen
       - wert: Norderſtraße
         text: 'Name in der Schreibung von Q0001 (normiert: Norderstraße).'
@@ -163,32 +188,54 @@ feature:
           ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
-        - - [503526.1, 6036697.6]
-          - [503522.4, 6036695.9]
-        - - [503676.0, 6036750.9]
-          - [503669.4, 6036746.4]
-          - [503659.8, 6036742.3]
-          - [503652.3, 6036740.0]
-          - [503636.0, 6036735.9]
-          - [503609.4, 6036727.3]
-          - [503598.7, 6036724.3]
-          - [503581.7, 6036719.5]
-          - [503564.6, 6036713.4]
-          - [503526.1, 6036697.6]
-        - - [503522.4, 6036695.9]
-          - [503472.4, 6036671.9]
-          - [503419.2, 6036646.4]
-          - [503413.2, 6036644.3]
-          - [503390.8, 6036635.5]
-          - [503360.1, 6036623.3]
+        - - - 503526.1
+            - 6036697.6
+          - - 503522.4
+            - 6036695.9
+        - - - 503676.0
+            - 6036750.9
+          - - 503669.4
+            - 6036746.4
+          - - 503659.8
+            - 6036742.3
+          - - 503652.3
+            - 6036740.0
+          - - 503636.0
+            - 6036735.9
+          - - 503609.4
+            - 6036727.3
+          - - 503598.7
+            - 6036724.3
+          - - 503581.7
+            - 6036719.5
+          - - 503564.6
+            - 6036713.4
+          - - 503526.1
+            - 6036697.6
+        - - - 503522.4
+            - 6036695.9
+          - - 503472.4
+            - 6036671.9
+          - - 503419.2
+            - 6036646.4
+          - - 503413.2
+            - 6036644.3
+          - - 503390.8
+            - 6036635.5
+          - - 503360.1
+            - 6036623.3
         beschreibung: Ausfallstraße von der Altstadt nach Norden
       text: Heutige Straßenachse „Norderstraße“ als Platzhalter für den Verlauf im Stichjahr.
       belegstufe: wahrscheinlich
@@ -204,9 +251,11 @@ feature:
         fundstelle: way 23376780, way 253518471, way 807759459
         aussage: heutige Achse „Norderstraße“
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: '2026-11-15'
       widersprueche: []
       historie:
       - wert:
@@ -216,31 +265,53 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
       - wert:
           linien:
-          - - [503526.1, 6036697.6]
-            - [503522.4, 6036695.9]
-          - - [503676.0, 6036750.9]
-            - [503669.4, 6036746.4]
-            - [503659.8, 6036742.3]
-            - [503652.3, 6036740.0]
-            - [503636.0, 6036735.9]
-            - [503609.4, 6036727.3]
-            - [503598.7, 6036724.3]
-            - [503581.7, 6036719.5]
-            - [503564.6, 6036713.4]
-            - [503526.1, 6036697.6]
-          - - [503522.4, 6036695.9]
-            - [503472.4, 6036671.9]
-            - [503419.2, 6036646.4]
-            - [503413.2, 6036644.3]
-            - [503390.8, 6036635.5]
-            - [503360.1, 6036623.3]
+          - - - 503526.1
+              - 6036697.6
+            - - 503522.4
+              - 6036695.9
+          - - - 503676.0
+              - 6036750.9
+            - - 503669.4
+              - 6036746.4
+            - - 503659.8
+              - 6036742.3
+            - - 503652.3
+              - 6036740.0
+            - - 503636.0
+              - 6036735.9
+            - - 503609.4
+              - 6036727.3
+            - - 503598.7
+              - 6036724.3
+            - - 503581.7
+              - 6036719.5
+            - - 503564.6
+              - 6036713.4
+            - - 503526.1
+              - 6036697.6
+          - - - 503522.4
+              - 6036695.9
+            - - 503472.4
+              - 6036671.9
+            - - 503419.2
+              - 6036646.4
+            - - 503413.2
+              - 6036644.3
+            - - 503390.8
+              - 6036635.5
+            - - 503360.1
+              - 6036623.3
           beschreibung: Ausfallstraße von der Altstadt nach Norden
         text: Heutige Straßenachse „Norderstraße“ als Platzhalter für den Verlauf im Stichjahr.
         belegstufe: historisch_erfunden
@@ -249,36 +320,16 @@ feature:
           nicht eingearbeitet.
         quellen:
         - *id003
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0001
       unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
-    breite:
-      wert: 9.0
-      text: Darstellungsbreite 9 m.
-      belegstufe: erfunden
-      begruendung: Lückenfüller für die Darstellung, keine Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-      unsicherheit: ±3 m
-    belag:
-      wert: feldsteinpflaster
-      text: Mit Feldsteinen gepflastert.
-      belegstufe: historisch_erfunden
-      begruendung: Hauptstraßen norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
-        für Husum unbelegt. Quelle ausstehend (z. B. Stadtrechnungen, Pflastergeld).
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
     ereignisse:
       wert:
       - jahr: 1696
@@ -302,9 +353,11 @@ feature:
         fundstelle: S. 91 (Scan 99)
         aussage: '4. Okt. 1725: Brand in der Oster-Ende, er „fing … bey dem Norder Thor (1696 brannten
           9 Häuser und 13 Ställe auch auf dieser Gegend ab) auf der Süderseite an“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0007
         fundstelle: S. 91 (Scan 99)
@@ -314,6 +367,8 @@ feature:
           Ende der Norderstraße lag und „Oster-Ende“ diesen Stadtteil meint. Das ist nicht belegt. Der
           Brand wird deshalb bei STR-0003 und STR-0009 vermerkt, bis die Lage des Norder Thors geklärt
           ist.'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       historie: []

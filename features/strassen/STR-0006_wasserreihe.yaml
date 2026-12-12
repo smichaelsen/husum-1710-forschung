@@ -3,9 +3,9 @@ feature:
   typ: strasse
   name: Wasserreihe
   schema_version: 0.1
-  beschreibung: Häuserreihe bzw. Straße am Wasser. 1652 brannte hier die Salzbude ab (Q0006, S. 115);
-    1756 stand sie mit der Krämerstraße und der Gasse bei der Brücke unter Wasser (Q0008, S. 310). Lage
-    nicht aus einer Karte belegt.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Wasser-Reihe besteht im Stichjahr: genannt 1652 (Salzbude), 1724 und 1756. Pontoppidan nennt die
+    Straße 1781 in der Quartierliste (5. Quartier „Vandrekken“). „Wasser-Reihe“ (1652, 1724, 1756).'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -38,9 +38,11 @@ feature:
           til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
           Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
           „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: true
@@ -48,10 +50,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
       - wert: true
         text: 'Die Wasser-Reihe besteht im Stichjahr: genannt 1652 (Salzbude), 1724 und 1756.'
@@ -74,10 +80,14 @@ feature:
           fundstelle: S. 310 (Scan 352)
           aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
             völlig unter Wasser gesetzet“'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Wasser-Reihe
@@ -101,9 +111,11 @@ feature:
         fundstelle: S. 310 (Scan 352)
         aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
           völlig unter Wasser gesetzet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Wasserreihe
@@ -112,21 +124,12 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
           zu klären
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    verlauf:
-      wert:
-        linie: null
-        beschreibung: Straße parallel zum Binnenhafen
-      text: Straße parallel zum Binnenhafen.
-      belegstufe: erfunden
-      begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []

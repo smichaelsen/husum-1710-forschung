@@ -12,9 +12,11 @@ person:
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
           im Druck unvollständig).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -32,23 +34,11 @@ person:
         fundstelle: S. 12 (Scan 20)
         aussage: '1705: Stadtsekretär D. Kirchmann; der Stadtsekretär führt „die Kirchen- Armen- und Gasthauses
           Register“ (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -70,9 +60,11 @@ person:
       - id: Q0007
         fundstelle: S. 12 (Scan 20)
         aussage: '1705: Stadtsekretär D. Kirchmann (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -85,9 +77,11 @@ person:
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
           im Druck unvollständig).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     wohnort:
@@ -104,48 +98,10 @@ person:
         fundstelle: S. 60 (Scan 68)
         aussage: '1716: Haus des Dr. Kirchmann für 5100 Mk. an die Stadt (Kämmerer von Langenberg) (nur
           OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
-    anwesend_stichjahr:
-      wert: null
-      text: '1700: ja, Stadtsekretär (seit 1692). 1710: offen; 1705 noch im Amt (nur OCR), Endjahr unvollständig
-        gedruckt.'
-      belegstufe: erfunden
-      begruendung: 'Der Amtsantritt 1692 und ein Ende nach 1700 („biß 17..“) sind am Bild geprüft. Wert
-        und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710). Kandidat 1700:
-        true, Belegstufe gesichert. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel
-        des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
-        trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
-        wird aber auch nichts behauptet.'
-      quellen: &id001
-      - id: Q0006
-        fundstelle: S. 9 (Scan 11)
-        aussage: 'Ratsliste: „D. Bernhard Casp. Kirchmann“, Secretarius ab 20. Febr. 1692 „biß 17“ (Endjahr
-          im Druck unvollständig).'
-      - id: Q0007
-        fundstelle: S. 12 (Scan 20)
-        aussage: '1705: Stadtsekretär D. Kirchmann (nur OCR).'
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie:
-      - wert: true
-        text: '1700: ja, Stadtsekretär (seit 1692). 1710: offen; 1705 noch im Amt (nur OCR), Endjahr unvollständig
-          gedruckt.'
-        belegstufe: gesichert
-        begruendung: 'Der Amtsantritt 1692 und ein Ende nach 1700 („biß 17..“) sind am Bild geprüft. Wert
-          und Belegstufe gelten für das Stichjahr aus projekt.yaml (bei Erfassung 1700). Kandidat 1700:
-          true, Belegstufe gesichert. Kandidat 1710: null (offen), Belegstufe erfunden. Bei einem Wechsel
-          des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein offener Wert (null)
-          trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es
-          wird aber auch nichts behauptet.'
-        quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

@@ -2,10 +2,16 @@ feature:
   id: GEB-0303
   typ: waage
   name: Stadtwaage
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Waage der Stadt am Markt mit herrschaftlich bestelltem Waagemeister; 1753 durch einen
-    Neubau ersetzt (Q0006, Q0007, Q0008). Gestalt im Stichjahr unbekannt.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Waage ist 1582 (herrschaftlich bestellter „Wagmeister“ bei „der Wage“), 1637 („Husumer Stadts-Wage“)
+    und um 1680 („Wag-Meister“) belegt; 1717 und 1720 steht die „Stadts-Wage“ am Markt. 1753 wird ein
+    neues Waagehaus gebaut. 1717 steht das Wasser „aufm Marckte biß an die Stadts-Wage“; 1720 treiben
+    Balken „von der Brücken ab biß an der Stadts-Wage“. Die Waage steht demnach am Markt (PLA-0001), an
+    dem Rand, den das Wasser von der Schiffbrücke her zuerst erreicht (Schluss des Bearbeiters). Ob das
+    Waagehaus von 1753 am selben Ort steht, sagt Laß nicht. 1637 werden zugunsten der „Husumer Stadts-Wage“
+    private Waagschalen über 28 Pfund abgeschafft. 1716 wird Mehl allerdings „auf das Rath-Hauß gebracht
+    und alda gewogen“.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -41,9 +47,11 @@ feature:
         aussage: Waagemeister Bangert musste nach der Konzession vom 8. Sept. 1752 „auf seine eigene Kosten,
           ein neues Waage-Haus mit Brand-Mauren aufführen“ und ließ es 1753 bauen, mit Stein „FRIED. V.“
           und „Königl. Wage“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     lage:
@@ -65,9 +73,11 @@ feature:
         fundstelle: S. 79 (Scan 87)
         aussage: '31. Dez. 1720: „Die Balcken trieben von der Brücken ab biß an der Stadts-Wage“ (am Bild
           geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     nutzung:
@@ -84,26 +94,10 @@ feature:
       - id: Q0007
         fundstelle: S. 62 (Scan 70)
         aussage: '1716: Mehl wird „auf das Rath-Hauß gebracht und alda gewogen“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    bautyp:
-      wert: null
-      text: Gestalt des Waagehauses im Stichjahr unbekannt. Der Neubau von 1753 („mit Brand-Mauren“, Stein
-        mit „FRIED. V.“ und „Königl. Wage“) ist jünger und darf nicht auf das Stichjahr übertragen werden.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
-        nicht beschrieben.'
-      quellen:
-      - id: Q0008
-        fundstelle: S. 264–265 (Scan 292–293)
-        aussage: Waagemeister Bangert musste nach der Konzession vom 8. Sept. 1752 „auf seine eigene Kosten,
-          ein neues Waage-Haus mit Brand-Mauren aufführen“ und ließ es 1753 bauen, mit Stein „FRIED. V.“
-          und „Königl. Wage“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

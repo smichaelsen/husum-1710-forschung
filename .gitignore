@@ -6,16 +6,12 @@ __pycache__/
 # Lokale Arbeitsdateien: Quelldateien und davon abgeleitete Bilder, nicht veröffentlichen (E-040)
 workbench/
 
-# Blender
-*.blend1
-blender/export/
-
 # QGIS
 *.qgz~
 gis/*.qgs~
 
-# Welt-Export für das Spiel (tools/export_unity.py, blender/build.py), Inhalt des Release-Archivs
-export/
+# Release-Archive (tools/release.py)
+dist/
 
 # GIS: erzeugt (tools/gis_aktualisieren.sh)
 gis/husum1700.qgz

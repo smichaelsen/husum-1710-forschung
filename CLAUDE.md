@@ -1,12 +1,25 @@
-# CLAUDE.md – Husum um 1700
+# CLAUDE.md – Husum 1710, Forschung
 
 ## Projektziel
 
-Wir bauen in Unity ein begehbares 3D-Modell der Stadt Husum zu einem festen
-**Stichjahr** (siehe unten). Dazu gehören auch die Einwohner als NPCs.
-Oberstes Ziel ist **nachvollziehbare historische Genauigkeit**. Das Modell darf Lücken
-haben, die mit Erfindungen gefüllt werden. Jede Aussage muss aber erkennbar machen, wie
-gut sie belegt ist und wer sie verfasst hat.
+Das Gesamtprojekt baut ein begehbares 3D-Modell der Stadt Husum zu einem festen
+**Stichjahr** (siehe unten), mit den Einwohnern als NPCs. Oberstes Ziel ist
+**nachvollziehbare historische Genauigkeit**. Es ist auf drei Repositories verteilt
+(`docs/entscheidungen.md` E-040):
+
+| Repository | Inhalt |
+|---|---|
+| **husum-1710-forschung** (hier) | Quellen sammeln und auswerten; nur belegte Aussagen (`gesichert`, `wahrscheinlich`) und ausdrücklich offene Lücken |
+| husum-1710-welt | ein mögliches, vollständiges Husum 1710: diese Forschung plus gekennzeichnete Erfindungen, Haustyp-Parameter, Blender, NPCs |
+| husum-1710-spiel | Engine-Projekt (derzeit Unity-Prototyp) |
+
+Daten fließen nur in diese Richtung. Jedes Repository veröffentlicht versionierte
+Release-Archive (Git-Tags). Das nachgelagerte Repository bindet eine feste Version ein und
+wechselt nur bewusst, mit Migration der eigenen Daten.
+
+**In dieses Repository gehört nichts Erfundenes.** Was du aus Weltwissen oder als
+Lückenfüller beitragen würdest, gehört ins Welt-Repository. Hier bleibt die Lücke offen:
+Wert `null` mit Begründung, oder ein Eintrag in `docs/offene_fragen.md`.
 
 ### Stichjahr: 1710 (entschieden 2026-12-03)
 
@@ -57,7 +70,9 @@ verändert, dass es von den Daten abweicht.
 
 ## Belegstufen
 
-Jedes **Attribut** eines Features (nicht das Feature als Ganzes) trägt genau eine Stufe:
+Jedes **Attribut** eines Features (nicht das Feature als Ganzes) trägt genau eine Stufe.
+Die Skala ist für alle drei Repositories gemeinsam und hier definiert; in diesem Repository
+sind nur `gesichert` und `wahrscheinlich` zulässig (der Validator prüft das).
 
 | Stufe | Bedeutung |
 |---|---|
@@ -91,10 +106,10 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
    `quellen/quellen.yaml` existieren. Du legst **nie selbst** eine neue Quellen-ID an.
    Stößt du auf einen Hinweis auf eine mögliche Quelle (z. B. in einem gelieferten Text),
    trägst du ihn in `docs/quellen_vorschlaege.md` ein. Die Projektleitung entscheidet.
-2. **Weltwissen ist kein Beleg.** Alles, was du aus deinem Trainingswissen beiträgst,
-   wird als `erfunden` eingetragen, mit `begruendung: "KI-Weltwissen, Quelle ausstehend"`.
-   Ist es eine plausible typologische Ableitung aus belegten Fakten, nimmst du
-   `historisch_erfunden` und nennst die Herleitung.
+2. **Weltwissen ist kein Beleg.** Was du aus deinem Trainingswissen beitragen würdest,
+   kommt nicht in dieses Repository. Hinweise auf mögliche Belege trägst du in
+   `docs/quellen_vorschlaege.md` ein, Erfindungen gehören ins Welt-Repository
+   (dort `erfunden` bzw. `historisch_erfunden`).
 3. **Fundstellen sind Pflicht.** Jede Quellenreferenz hat eine `fundstelle` (Seite,
    Blatt, Bildausschnitt, Signatur) und eine kurze `aussage`: was genau die Quelle zeigt
    oder sagt. Ohne Fundstelle gibt es höchstens `wahrscheinlich`.
@@ -104,8 +119,7 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
    der Urheber der Erfindung, sonst derjenige, der den Eintrag erfasst hat.
 5. **`geprueft` setzen nur Menschen.** Du setzt `pruefstatus` nie auf `geprueft`.
 6. **Keine Zahlen ohne Grundlage.** Maße, Höhen und Jahreszahlen ohne Quelle trägst du
-   als `null` ein und begründest das. Willst du für die Darstellung trotzdem einen Wert,
-   kennzeichnest du ihn als `erfunden` und gibst eine Unsicherheit an.
+   als `null` ein und begründest das. Werte für die Darstellung setzt das Welt-Repository.
 7. **Nichts geht verloren.** Ersetzte Werte verschiebst du nach `historie`, mit Datum,
    altem Autor und Grund. Einträge in `historie` werden nie gelöscht.
 8. **Widersprüche dokumentieren statt auflösen.** Widersprechen sich Quellen, trägst du
@@ -123,9 +137,11 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
     nur lokal (`workbench/` ist gitignored, E-040) und werden nie veröffentlicht, auch keine
     daraus abgeleiteten Bilder (die gehören nach `workbench/abgeleitet/`).
 11. **Reale Personen respektvoll behandeln.** Für belegte Personen werden keine
-    Charakterzüge, Handlungen oder Dialoge als Tatsache eingetragen. Erfundenes zu einer
-    realen Person steht ausschließlich in `darstellung` (siehe Personen) und ist dort
-    als `erfunden` gekennzeichnet.
+    Charakterzüge, Handlungen oder Dialoge als Tatsache eingetragen. Die `darstellung`
+    für NPCs steht ausschließlich im Welt-Repository.
+12. **Abgegebene IDs nicht neu vergeben.** IDs in `schema/ids_welt.yaml` gehören dem
+    Welt-Repository. Wird ein solches Feature belegt, übernimmst du es mit derselben ID und
+    streichst sie dort (eigener Commit, Hinweis im Changelog für das Welt-Repository).
 
 ---
 
@@ -133,55 +149,45 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
 
 ```
 /CLAUDE.md
-/projekt.yaml                  # zentrale Einstellungen, u. a. stichjahr
+/projekt.yaml                  # zentrale Einstellungen, u. a. stichjahr, repository.rolle
 /schema/
     attribut.schema.json       # gemeinsame Bausteine: Attribut, Quellenreferenz, Autor
     feature.schema.json        # JSON-Schema für Feature-Dateien
     person.schema.json         # JSON-Schema für Personen
     statistik.schema.json      # JSON-Schema für Bevölkerungs- und Berufsstatistik
     quellen.schema.json        # JSON-Schema für quellen.yaml
-    belegstufen.yaml           # zentrale Definition der Belegstufen
-    haustypen.yaml             # Haustypen und ihre Parameter
+    belegstufen.yaml           # zentrale Definition der Belegstufen (alle Repositories)
+    haustypen.yaml             # Haustypen (IDs für das Attribut haustyp)
+    ids_welt.yaml              # an das Welt-Repository abgegebene IDs (E-040)
 /quellen/
     quellen.yaml               # Quellenregister (nur Menschen legen IDs an)
     pruefsummen.sha256         # SHA-256 der Quelldateien (Regel 10)
     exzerpte/                  # Transkriptionen/Exzerpte, je Quelle eine Datei Q0001.md
-/features/
+/workbench/                    # nur lokal, gitignored, nie veröffentlichen (E-040)
+    quellen/                   # gelieferte Scans, PDFs, Bilder (unveränderlich)
+    abgeleitet/                # daraus abgeleitete Arbeitsbilder (z. B. Kartenausschnitte)
+/features/                     # nur belegte Attribute
     gebaeude/   GEB-0001_marienkirche.yaml
     strassen/   STR-....yaml
     plaetze/    PLA-....yaml
     wasser/     WAS-....yaml   # Hafen, Au, Gräben, Deiche, Schleusen
     bruecken/   BRU-....yaml
     gelaende/   GEL-....yaml   # Gärten, Freiflächen, Gelände, Befestigungen
-/personen/      PER-....yaml   # belegte und erfundene Einwohner
+/personen/      PER-....yaml   # in Quellen nachgewiesene Einwohner
 /statistik/     STA-....yaml   # Zählungen: Einwohner, Haushalte, Berufsstände …
-/workbench/                    # nur lokal, gitignored (E-040)
-    quellen/                   # gelieferte Scans, PDFs, Bilder (unveränderlich)
-    abgeleitet/                # daraus abgeleitete Arbeitsbilder (z. B. Kartenausschnitte)
 /gis/
-    husum1700.qgz              # QGIS-Projekt
-    georef/                    # georeferenzierte Karten
+    husum1700.qgz              # QGIS-Projekt (erzeugt)
+    georef/                    # Passpunkte georeferenzierter Karten
 /tools/
     validate.py                # prüft Schema und Regeln
     report.py                  # Statistik der Belegstufen, offene Lücken
-    export_unity.py            # erzeugt den Welt-Export (JSON) für das Spiel nach /export
-    npc_generator.py           # erzeugt NPCs aus /statistik (reproduzierbar per Seed)
-/blender/
-    landmarken/                # Einzelmodelle signifikanter Gebäude (Python-Skripte)
-    haustypen/                 # Geometry-Nodes-Bäume, je Haustyp einer
-    bauteile/                  # gemeinsamer Teilebaukasten
-    build.py                   # baut alle Gebäude aus den Feature-Dateien
-/beschreibung/
-    husum1700.md               # aus den Features erzeugte Gesamtbeschreibung
-/export/                       # Welt-Export für das Spiel (gitignored, Inhalt der Release-Archive)
+    release.py                 # Release-Archiv zu einem Git-Tag
 /docs/
     entscheidungen.md          # Projektentscheidungen mit Datum und Begründung
     offene_fragen.md           # Fragen an die Projektleitung, Lücken, Quellenbedarf
     quellen_vorschlaege.md     # mögliche Quellen, die noch nicht im Register stehen
     changelog.md
 ```
-
----
 
 ## Feature-Format
 
@@ -199,7 +205,7 @@ feature:
     <attributname>:
       wert: ...                # strukturierter Wert (oder null)
       text: "..."              # Beschreibung des Attributs in Prosa
-      belegstufe: gesichert | wahrscheinlich | historisch_erfunden | erfunden
+      belegstufe: gesichert | wahrscheinlich
       begruendung: "..."
       quellen:                 # leer, wenn keine
         - id: Q0001
@@ -219,38 +225,18 @@ Personen-IDs).
 Für Straßen: `existenz_stichjahr`, `verlauf`, `breite`, `belag`, `name_stichjahr`.
 Weitere Attribute sind erlaubt, wenn sie im Schema ergänzt werden.
 
-Das Beispiel `husum1700_schema_beispiel.yaml` verwendet noch `existenz_1700`. Beim
-Übernehmen wird es auf `existenz_stichjahr` umbenannt.
+Ein Feature steht hier nur, wenn seine Existenz im Stichjahr belegt ist
+(`existenz_stichjahr` mindestens `wahrscheinlich`). `modell`, `seed` und `darstellung`
+gehören ins Welt-Repository.
 
 ### Haustypen
 
-Signifikante Gebäude (Kirche, Schloss, Rathaus, Schule, markante Bürgerhäuser) werden
-als Einzelmodelle gebaut (`typ: landmarke`). Alle übrigen Gebäude bekommen einen
-parametrischen Haustyp. Ausgangsliste, noch ohne Belege und daher selbst
-`historisch_erfunden`:
-
-| ID | Haustyp | Kennzeichen |
-|---|---|---|
-| `buergerhaus_giebel` | Giebelständiges Bürgerhaus | schmal, 2–3 Geschosse, Backstein, Giebel zur Straße, Brandmauern; Hauptstraßen, Markt |
-| `kleinhaus_trauf` | Traufständiges Kleinhaus | 1–1½ Geschosse, Traufe zur Straße; Handwerker, Nebenstraßen |
-| `bude` | Bude / Hinterhaus | sehr klein, in Gängen und Höfen hinter der Straßenbebauung |
-| `speicher` | Speicher / Packhaus | am Hafen, hoch, wenige Fenster, Ladeluken, Aufzugsbalken |
-| `laendlich_wohnwirtschaft` | Ländliches Wohn-Wirtschafts-Haus | Stadtrand, Wohnen und Stall unter einem Reetdach; regionale Form durch Quellen zu klären (Übergang Geest/Marsch) |
-| `nebengebaeude` | Scheune, Stall, Schuppen | einfache Wirtschaftsbauten |
-
-Regeln:
-- Jeder Haustyp ist ein eigener Geometry-Nodes-Baum. Alle nutzen denselben
-  Teilebaukasten (Fenster, Türen, Giebelformen, Dachdeckungen, Mauerwerk).
-- `haustyp` ist ein Attribut mit eigener Belegstufe. Typ und Stellung sind oft besser
-  belegt als Details, z. B. durch eine Stadtansicht.
-- In der dichten Innenstadt ergibt sich die Hausbreite aus der `parzelle`. Spätere
-  Katasterkarten können Parzellen als `wahrscheinlich` belegen, weil sich
-  Parzellenstrukturen oft über Jahrhunderte kaum ändern.
-- Details, die nur per Zufallswert innerhalb der Typgrenzen gestreut werden, gelten als
-  `erfunden`. Der Seed wird im Feature gespeichert, damit das Ergebnis reproduzierbar
-  ist.
-- Neue Haustypen werden in `schema/haustypen.yaml` angelegt und in
-  `docs/entscheidungen.md` begründet.
+`schema/haustypen.yaml` definiert die Haustypen, auf die das Attribut `haustyp` verweist.
+Ein Haustyp ist hier nur eingetragen, wenn er belegt ist (z. B. E-034). Parameter für die
+Darstellung (Geometry Nodes, Seeds, Streuung) gehören ins Welt-Repository. In der dichten
+Innenstadt ergibt sich die Hausbreite aus der `parzelle`; spätere Katasterkarten können
+Parzellen als `wahrscheinlich` belegen, weil sich Parzellenstrukturen oft über
+Jahrhunderte kaum ändern.
 
 ---
 
@@ -262,7 +248,7 @@ Features (Belegstufe, Quellen, Autor, Prüfstatus, Historie pro Attribut).
 ```yaml
 person:
   id: PER-0001
-  art: belegt | generiert        # belegt = in Quellen nachgewiesen
+  art: belegt                    # generierte Personen stehen im Welt-Repository
   attribute:
     name:          {wert: "...", ...}   # Originalschreibung der Quelle
     lebensdaten:   {wert: {geboren: null, gestorben: null}, ...}
@@ -271,12 +257,9 @@ person:
     familie:       {wert: [{rolle: ehefrau, person: PER-0002}], ...}
     wohnort:       {wert: [{gebaeude: GEB-0042, von: null, bis: null}], ...}
     anwesend_stichjahr: {wert: true, ...}
-  darstellung:                    # nur für die NPC-Darstellung, immer erfunden
-    erscheinung: "..."
-    tagesablauf: "..."
-    dialoge: []
-    autor: {typ: ki, name: "..."}
 ```
+
+Die `darstellung` für NPCs (Erscheinung, Tagesablauf, Dialoge) steht im Welt-Repository.
 
 - Der Wohnort verweist auf eine Gebäude-ID und hat einen Zeitraum.
 - Wichtige Quellentypen: Kirchenbücher (Taufen, Trauungen, Bestattungen),
@@ -308,47 +291,18 @@ statistik:
 - Weicht das `bezugsjahr` vom Stichjahr ab, gilt der Wert für das Stichjahr höchstens
   als `wahrscheinlich`. Eine Hochrechnung auf das Stichjahr ist eine eigene Statistik
   mit eigener Begründung.
-- `tools/npc_generator.py` erzeugt aus den Statistiken generierte Personen
-  (`art: generiert`). Belegt ist dann die **Verteilung**, nicht der einzelne NPC:
-  Name, Wohnhaus und Darstellung eines generierten NPCs sind `historisch_erfunden`.
-  Namen werden aus den in Quellen belegten Namen der Region gezogen.
-- Belegte Personen gehen den generierten vor: Ist ein Bäcker namentlich bekannt,
-  ersetzt er einen generierten Bäcker. Die Gesamtzahl bleibt erhalten.
-- Der Generator arbeitet mit festem Seed und ist reproduzierbar.
+- Generierte NPCs entstehen im Welt-Repository aus diesen Statistiken. Belegte Personen
+  gehen dort den generierten vor.
 
 Koordinaten: **EPSG:25832** (ETRS89 / UTM 32N), Meter. Geometrien kommen aus
 georeferenzierten Karten in QGIS. Eine Geometrie, die nur geschätzt ist, bekommt
-die entsprechend niedrige Belegstufe.
+die entsprechend niedrige Belegstufe; ist sie nur erfunden, gehört sie ins Welt-Repository.
 
 ---
 
 ## Arbeitsablauf
 
-### Phase 1 – Grundgerüst (erste Aufgabe)
-
-1. Lege die Repository-Struktur an und initialisiere Git.
-2. Lege `projekt.yaml` an (Stichjahr vorläufig 1700, als offen markiert). Schreibe
-   die Schemata für Features, Personen, Statistik und Quellen sowie
-   `schema/belegstufen.yaml` und `schema/haustypen.yaml`.
-3. Schreibe `tools/validate.py`. Es prüft das Schema und zusätzlich die harten Regeln:
-   - Quellen-IDs existieren in `quellen.yaml`.
-   - Jede Quellenreferenz hat eine Fundstelle.
-   - `gesichert` hat mindestens eine Quelle.
-   - Ein Autor ist vorhanden.
-   - KI-Autoren haben keinen `pruefstatus: geprueft`.
-   - IDs sind eindeutig.
-4. Schreibe `tools/report.py`: Anteil der Belegstufen insgesamt, pro Feature-Typ und
-   pro Attribut; Liste der Attribute mit `erfunden`.
-5. Übernimm das Beispiel Marienkirche (`GEB-0001`) als erstes Feature.
-6. Erstelle eine **Featureliste** der Stadt im Stichjahr aus deinem Weltwissen (Kirche,
-   Schloss vor Husum, Markt, Hafen, Hauptstraßen, Au, Deiche usw.), als knappe
-   Feature-Dateien, durchgehend `erfunden` oder `historisch_erfunden`.
-7. Trage in `docs/offene_fragen.md` ein, welche Quellen die größten Lücken schließen
-   würden (z. B. Stadtkarte für Straßenverlauf, Stadtansicht für Silhouette).
-
-Erst wenn Validator und Report laufen, beginnt die inhaltliche Ausarbeitung.
-
-### Phase 2 – Quellen einarbeiten (wiederkehrend)
+### Quellen einarbeiten (wiederkehrend)
 
 Für jede neu gelieferte Quelle:
 1. Prüfe, ob sie im Register steht. Wenn nicht, bitte die Projektleitung um den
@@ -360,31 +314,22 @@ Für jede neu gelieferte Quelle:
    - Hochstufung, wenn die Quelle ein Attribut stützt.
    - Korrektur des Werts, wenn die Quelle widerspricht. Der alte Wert kommt in `historie`.
    - Eintrag unter `widersprueche`, wenn die Lage unklar ist.
-   - Neue Features, die die Quelle zeigt.
+   - Neue Features, die die Quelle zeigt. Steht die ID in `schema/ids_welt.yaml`,
+     übernimmst du das Feature mit dieser ID (Regel 12).
 4. Lass `validate.py` und `report.py` laufen.
 5. Committe pro Quelle und fasse die Änderungen in `docs/changelog.md` zusammen,
    mit Vorher/Nachher-Statistik der Belegstufen.
 
-### Phase 3 – Blender und Unity
+### Releases
 
-- Gebäude entstehen in **Blender**, gesteuert über Python-Skripte:
-  - Landmarken als Einzelmodelle unter `blender/landmarken/`.
-  - Alle übrigen Gebäude über die parametrischen Haustypen unter `blender/haustypen/`,
-    mit Parametern aus den Feature-Dateien.
-  - `blender/build.py` baut alles reproduzierbar neu. Jedes erzeugte Objekt trägt die
-    Feature-ID und die Attributnamen als Custom Properties, damit die Belegstufen bis
-    nach Unity verknüpft bleiben.
-  - KI-generierte freie Meshes nur nach Absprache.
-- `tools/export_unity.py` erzeugt aus Features und Personen Importdaten (JSON) nach
-  `export/`, zusammen mit den Blender-Exporten. Das Unity-Projekt liegt seit 2026-12-12 im
-  eigenen Spiel-Repository `husum-1710-spiel` (E-040) und übernimmt diesen Export.
-- Es gibt einen **Belegstufen-Modus**, der Bauteile nach der Belegstufe des
-  zugehörigen Attributs einfärbt. Beim Anklicken eines Objekts zeigt er Attribute,
-  Quellen und Autoren an.
-- NPCs werden aus `/personen/` erzeugt. Beim Ansprechen oder Anklicken ist erkennbar,
-  ob eine Person belegt oder generiert ist.
-- Änderungen am Modell entstehen immer über die Feature-Dateien, nie direkt in Blender
-  oder Unity.
+- Ein Release ist ein annotierter Git-Tag mit Release-Archiv (`tools/release.py`), dazu
+  ein GitHub-Release mit dem Archiv.
+- Versionsnummern nach Semantic Versioning, auf Daten übertragen (E-040):
+  - MAJOR: Schemabruch, entfernte oder zusammengelegte IDs.
+  - MINOR: neue Features oder Attribute, geänderte Werte oder Belegstufen.
+  - PATCH: Korrekturen ohne inhaltliche Wirkung.
+- Das Archiv enthält eine maschinenlesbare Änderungsliste (`MANIFEST.yaml`). Das
+  Welt-Repository stellt beim Upgrade daran fest, was es migrieren muss.
 
 ---
 
@@ -396,9 +341,7 @@ uv run tools/validate.py --streng     # Warnungen zählen als Fehler
 uv run tools/report.py                # Belegstufen-Statistik und Lücken (Markdown)
 uv run tools/report.py --vergleich REF  # Vorher/Nachher für docs/changelog.md
 git config core.hooksPath tools/hooks # einmal pro Klon: validate.py vor jedem Commit
-uv run tools/export_unity.py          # Features → export/husum_lowfi.json (Welt-Export für das Spiel)
-uv run blender/build.py               # Landmarken und Häuser (Blender, ohne Oberfläche) → export/*.fbx
-# Unity-Build: im Spiel-Repository husum-1710-spiel, tools/build_unity.sh [--test] [EXPORT]
+uv run tools/release.py v0.2.0        # Release-Archiv zum Tag v0.2.0 → dist/
 uv run tools/georef.py Q0001          # Georeferenzierung (TPS) aus gis/georef/Q0001_passpunkte.yaml, --geotiff
 uv run tools/georef.py Q0039_vorsatz_vorn  # mehrere Karten je Quelle: eigener Name, `bild` in der YAML
 tools/gis_aktualisieren.sh            # GeoTIFF, features.geojson, gis/husum1700.qgz für QGIS
@@ -410,7 +353,7 @@ uv run tools/modellgrenze.py          # Modellgrenze (E-039) aus Q0032 → gis/m
 ## Commits
 
 - Ein Commit pro logischer Änderung (eine Quelle eingearbeitet, ein Feature angelegt …).
-- Format der Nachricht: `[GEB-0001] turm: erfunden → wahrscheinlich (Q0007)`.
+- Format der Nachricht: `[GEB-0001] turm: wahrscheinlich → gesichert (Q0007)`.
   Bei mehreren Features: `[Q0007] Stadtansicht eingearbeitet: 12 Attribute aktualisiert`.
 - Vor jedem Commit muss `tools/validate.py` fehlerfrei laufen.
 
@@ -429,8 +372,8 @@ möglich bleibt:
 ## Zusammenarbeit mit der Projektleitung
 
 - Quellen liefert die Projektleitung nach und nach. Fehlt eine, notierst du sie in
-  `docs/offene_fragen.md` und arbeitest mit klar gekennzeichneten Erfindungen weiter,
-  statt zu warten.
+  `docs/offene_fragen.md`. Erfindungen, mit denen weitergearbeitet wird, entstehen im
+  Welt-Repository.
 - Grundsätzliche Entscheidungen (Schemaänderungen, neue Belegstufen, Stilfragen
   der Darstellung) trägst du mit Datum und Begründung in `docs/entscheidungen.md` ein
   und legst sie der Projektleitung vor.

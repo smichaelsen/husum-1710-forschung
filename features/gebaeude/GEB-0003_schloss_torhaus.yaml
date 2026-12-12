@@ -2,12 +2,27 @@ feature:
   id: GEB-0003
   typ: torhaus
   name: Torhaus des Schlosses
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Torhaus des Schlosses am Vorhof, auf der Stadtseite; nach Haupt „von 1612“ (Q0011), 1887
-    noch stehend. Zweigeschossiger Bau mit zwei geschweiften Staffelgiebeln und rundbogiger Durchfahrt
-    (Fig. 684). Mejers Plan von 1651 zeigt an der vermuteten Stelle einen Bau mit Bogenöffnung (Q0001,
-    Q0009).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Das Torhaus steht im Stichjahr: Haupt nennt 1887 „das wertvolle Torhaus von 1612“ auf der linken (Stadt-)Seite
+    des Vorhofs und bildet es ab (Fig. 684); Mejers Plan zeigt 1651 an der Zufahrt zum Vorhof einen Bau
+    mit Bogenöffnung, der das Torhaus sein kann. Thurah (1740er) zeigt nur die Insel und sagt über ein
+    Torhaus vor dem Graben nichts. Q0029 beschreibt 1939 denselben Bau mit den Mauerankern „A 612“ am
+    Ostgiebel; im 18. Jahrhundert wurden nur Torbogen und Portalbekrönung verändert. Mejer zeigt westlich
+    des Graben-Quadrats einen Vorhof (x 800–850, y 800–870), nördlich und westlich davon Nebengebäude,
+    südlich eine Gebäudezeile am Weg. In dieser Zeile steht ein kleiner heller Giebelbau mit dunkler Öffnung;
+    er ist der einzige Kandidat für ein Tor. Q0009 (derselbe Druck unkoloriert) zeigt an dieser Stelle
+    einen Bau mit Bogenöffnung (x 4773–4786, y 1285–1300) und stützt den Kandidaten. Haupt setzt das Torhaus
+    „auf der linken (Stadt-)Seite“ des Vorhofs, vom Schloss aus gesehen; das passt zu einer Lage am Zugang
+    von der Stadt, legt aber keine Koordinate fest. Q0029 bestätigt die Richtung: Das Torhaus liegt „Im
+    Südwesten des Schlosses“ und begrenzt im Süden den großen westlich an die Schlossinsel anschließenden
+    Platz. Das Torhaus ist 1612 gebaut: Am Ostgiebel stehen die Maueranker „A 612“ (Anno 1612), der Fries
+    des Südportals nennt Herzog Johann Adolf und anscheinend noch einmal 1612 (Q0029). Haupt nennt das
+    Jahr ohne Beleg. Zweigeschossiger Rechteckbau mit Durchfahrt in der Mitte der Breitseite und Renaissancegiebeln
+    an beiden Schmalseiten und in der Mitte beider Breitseiten (Q0029); Haupts Abbildung (Q0011 Fig. 684)
+    zeigt davon zwei. Die Durchfahrt war rundbogig; erst im 18. Jahrhundert wurde der Bogen verengt und
+    die Mitte der Portalbekrönung durch ein Fenster zerstört. Das Südportal aus Sandstein trägt zwei Statuen
+    (Venus, Athena). 1939 ist der Bau weiß verputzt.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -52,9 +67,11 @@ feature:
           Südportal aus Sandstein, Fries mit „Name und Titel Herzog Johann Adolfs und anscheinend noch
           einmal die Zahl 1612“; „im 18. Jhdt.“ Mitte der Bekrönung durch ein Fenster zerstört, „Damals
           auch der runde Torbogen verengert“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie:
       - wert: true
@@ -62,10 +79,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
       - wert: true
         text: 'Das Torhaus steht im Stichjahr: Haupt nennt 1887 „das wertvolle Torhaus von 1612“ auf der
@@ -82,14 +103,20 @@ feature:
         - *id001
         - *id002
         - *id003
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
-        ersetzt_am: 2026-12-04
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
+        ersetzt_am: '2026-12-04'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet
     lage:
       wert:
-        referenzpunkt: [503304.7, 6036815.0]
+        referenzpunkt:
+        - 503304.7
+        - 6036815.0
         beschreibung: 'Kandidat: kleiner Giebelbau in der Gebäudezeile am Weg südlich des Vorhofs, südwestlich
           des Graben-Quadrats'
       text: 'Mejer zeigt westlich des Graben-Quadrats einen Vorhof (x 800–850, y 800–870), nördlich und
@@ -133,9 +160,11 @@ feature:
           im Westen durch ein in Nord-Süd-Richtung sich erstreckendes Kavalierhaus und im Norden durch
           Mauer mit einem Portal begrenzt.“
       - *id004
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche:
       - quelle: Q0003
         fundstelle: way 26216990 (Schwerpunkt)
@@ -143,15 +172,19 @@ feature:
           von Mejers Graben-Quadrat (Prüfpunkt S1 der Georeferenzierung, Restfehler 139 m). Die Lage des
           Torhauses relativ zum Schloss hängt an diesem Widerspruch.
         wert:
-          referenzpunkt: [503249.0, 6036906.0]
+          referenzpunkt:
+          - 503249.0
+          - 6036906.0
         bewertung: 'Nicht aufgelöst. Gewählt ist die Lage nach Q0001, weil Q0001 die einzige registrierte
           Quelle nahe am Stichjahr ist und Q0003 den heutigen Zustand zeigt (Kontinuität nicht belegt,
           Regel 9). Gegen Q0001 spricht: Der Norden des Plans ist gestaucht, der Leave-one-out-Fehler
           des nächsten Passpunkts K1 beträgt 112 m, also die Größenordnung der Abweichung. Für einen echten
           Unterschied spricht: Mejer zeichnet das Graben-Quadrat östlich der Nord-Süd-Straße und am heutigen
           Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       - quelle: Q0010
         fundstelle: Tab. CLI (n580), Tordurchfahrt x 1350–1500, y 1405–1475; Brücke x 1500–1595
         aussage: Thurah zeigt die Zufahrt über eine Brücke vor der Tordurchfahrt des Torflügels, aber
@@ -161,8 +194,10 @@ feature:
         bewertung: Schlussfolgerung der KI (claude-opus-5-5) aus dem Formvergleich, keine Aussage der
           Quelle. Stützt die Lage des Torhauses am heutigen Standort nur mittelbar (über den Schlossstandort,
           siehe GEB-0002 lage) und entscheidet den Widerspruch zu Q0001 nicht. Wert unverändert.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
       unsicherheit: Lage ±20 m (innerhalb der Passpunkte (E-021))
       historie:
       - wert:
@@ -172,13 +207,19 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Q0001 (Mejer 1651) eingearbeitet
       - wert:
-          referenzpunkt: [503304.7, 6036815.0]
+          referenzpunkt:
+          - 503304.7
+          - 6036815.0
           beschreibung: 'Kandidat: kleiner Giebelbau in der Gebäudezeile am Weg südlich des Vorhofs, südwestlich
             des Graben-Quadrats'
         text: Mejer zeigt westlich des Graben-Quadrats einen Vorhof (x 800–850, y 800–870), nördlich und
@@ -194,13 +235,19 @@ feature:
           fundstelle: Grundriss, Pixel (785, 885)
           aussage: kleiner heller Giebelbau mit dunkler Öffnung in der Gebäudezeile am Weg südlich des
             Vorhofs (x 775–795, y 873–895)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
       - wert:
-          referenzpunkt: [503304.7, 6036815.0]
+          referenzpunkt:
+          - 503304.7
+          - 6036815.0
           beschreibung: 'Kandidat: kleiner Giebelbau in der Gebäudezeile am Weg südlich des Vorhofs, südwestlich
             des Graben-Quadrats'
         text: Mejer zeigt westlich des Graben-Quadrats einen Vorhof (x 800–850, y 800–870), nördlich und
@@ -220,10 +267,14 @@ feature:
         - *id005
         - *id006
         - *id007
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
-        ersetzt_am: 2026-12-04
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
+        ersetzt_am: '2026-12-04'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet
     bauzeit:
       wert:
@@ -256,9 +307,11 @@ feature:
       - id: Q0031
         fundstelle: S. 134, Obj.-Nr. 1417
         aussage: 'ehem. Torhaus, sog. Cornilssches Haus, Schloßstraße 7: „bez. 1612“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie:
       - wert:
@@ -271,10 +324,14 @@ feature:
         quellen:
         - *id008
         - *id009
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
-        ersetzt_am: 2026-12-04
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
+        ersetzt_am: '2026-12-04'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet
     bautyp:
       wert:
@@ -308,9 +365,11 @@ feature:
           mit Portalrahmung in der Langseite, links ein niedriger Anbau mit Bogenöffnung und Walmdach;
           am Giebelfries Zeichen oder Ziffern, nicht lesbar'
       - *id004
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie:
       - wert:
@@ -331,8 +390,12 @@ feature:
           Daher höchstens wahrscheinlich (Regel 9). Fenster- und Staffelzahlen sind nicht sicher zählbar.
         quellen:
         - *id010
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
-        ersetzt_am: 2026-12-04
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
+        ersetzt_am: '2026-12-04'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet

@@ -16,9 +16,11 @@ person:
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
           OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -36,23 +38,11 @@ person:
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
           OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -88,9 +78,11 @@ person:
         fundstelle: S. 156–157 (PDF 166–167), am Bild
         aussage: „179. R. v. Langenberg führt 1706 die Gasth.-Rechn.“; Liste der Gasthausvorsteher nach
           Rechnungen und Urkunden
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -107,9 +99,11 @@ person:
         fundstelle: S. 9 (Scan 11)
         aussage: 'Ratsliste: Robertus von Langenberg unter den Ratsverwandten von 1704, 1707, 1708 (nur
           OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     wohnort:
@@ -127,9 +121,11 @@ person:
         fundstelle: S. 41 (Scan 49)
         aussage: '9. Febr. 1713: der Zar logiert „bey Friedrich Jouers“, Feldmarschall Flemming „bey Langenberg“,
           Menschikow „bey Friedrich Jensen“.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -158,9 +154,11 @@ person:
       - id: Q0007
         fundstelle: S. 60 (Scan 68)
         aussage: '1716: Kämmerer von Langenberg (nur OCR).'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -173,8 +171,12 @@ person:
           Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für
           das Jahr, es wird aber auch nichts behauptet.'
         quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

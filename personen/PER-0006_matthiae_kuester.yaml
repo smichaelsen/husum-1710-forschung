@@ -14,9 +14,11 @@ person:
         aussage: Küster Petrus Matthiæ, aus Husum, Vater gleichen Namens Bürger; folgte Schultetus (seit
           1. März 1653 „über 40. Jahren“ im Amt), „nahm aber 1702. seine Dimission, und ward gleich drauf
           zum Diaconat in Schwesingen befördert“.
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -36,23 +38,11 @@ person:
         fundstelle: S. 3–4 (Scan 11–12)
         aussage: Bestallung des Küsters Albert Carstensen vom 2. Nov. 1701 (Vorgänger Peter Matthiae);
           der Küster hat „freye Behausung an der Kirche“ (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt. Krafft nennt nur die Herkunft aus Husum.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -74,9 +64,11 @@ person:
         aussage: Küster Petrus Matthiæ, aus Husum, Vater gleichen Namens Bürger; folgte Schultetus (seit
           1. März 1653 „über 40. Jahren“ im Amt), „nahm aber 1702. seine Dimission, und ward gleich drauf
           zum Diaconat in Schwesingen befördert“.
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0005
         fundstelle: S. 317 (Scan 353)
@@ -87,8 +79,10 @@ person:
           auf Herbst 1701; Laß datiert die Bestallung auf den 2. Nov. 1701. Entweder ist 1702 ungenau
           oder der Abschied wurde erst 1702 förmlich. Für die Stichjahr-Kandidaten 1700 und 1710 ist der
           Unterschied ohne Folge.
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       - quelle: Q0007
         fundstelle: S. 3–4 (Scan 11–12)
         aussage: Bestallung des Nachfolgers Albert Carstensen vom 2. Nov. 1701 (nur OCR).
@@ -98,8 +92,10 @@ person:
           auf Herbst 1701; Laß datiert die Bestallung auf den 2. Nov. 1701. Entweder ist 1702 ungenau
           oder der Abschied wurde erst 1702 förmlich. Für die Stichjahr-Kandidaten 1700 und 1710 ist der
           Unterschied ohne Folge.
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       historie: []
     stand:
       wert: Kirchenbedienter
@@ -113,9 +109,11 @@ person:
         aussage: Küster Petrus Matthiæ, aus Husum, Vater gleichen Namens Bürger; folgte Schultetus (seit
           1. März 1653 „über 40. Jahren“ im Amt), „nahm aber 1702. seine Dimission, und ward gleich drauf
           zum Diaconat in Schwesingen befördert“.
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     familie:
@@ -132,9 +130,11 @@ person:
         aussage: Küster Petrus Matthiæ, aus Husum, Vater gleichen Namens Bürger; folgte Schultetus (seit
           1. März 1653 „über 40. Jahren“ im Amt), „nahm aber 1702. seine Dimission, und ward gleich drauf
           zum Diaconat in Schwesingen befördert“.
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     wohnort:
@@ -156,9 +156,11 @@ person:
         fundstelle: S. 3–4 (Scan 11–12)
         aussage: Bestallung des Küsters Albert Carstensen vom 2. Nov. 1701 (Vorgänger Peter Matthiae);
           der Küster hat „freye Behausung an der Kirche“ (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -177,9 +179,11 @@ person:
         aussage: Küster Petrus Matthiæ, aus Husum, Vater gleichen Namens Bürger; folgte Schultetus (seit
           1. März 1653 „über 40. Jahren“ im Amt), „nahm aber 1702. seine Dimission, und ward gleich drauf
           zum Diaconat in Schwesingen befördert“.
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: true
@@ -192,8 +196,12 @@ person:
           wahrscheinlich. Kandidat 1710: false, Belegstufe wahrscheinlich. Bei einem Wechsel des Stichjahrs
           sind nur wert und belegstufe dieses Attributs umzustellen.'
         quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

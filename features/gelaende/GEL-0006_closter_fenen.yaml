@@ -3,8 +3,10 @@ feature:
   typ: niederung
   name: Closter fenen
   schema_version: 0.1
-  beschreibung: Niederung zwischen den Gärten südlich der Suderſtraße und der Au, in Q0001 (1651) als
-    „Cloſter fen̄en“ beschriftet.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Fläche besteht 1651 als unbebaute Niederung, vermutlich auch im Stichjahr. Fläche nach Q0001.
+    Unbebaut, ohne Ackersignatur, von Gräben durchzogen. Name in der Schreibung von Q0001 (aufgelöst:
+    Closter fennen; normiert: Klosterfennen).'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -21,33 +23,54 @@ feature:
         id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 1055–1295, y 1295–1335
         aussage: Beschriftung „Cloſter fen̄en“ (Kürzungsstrich über dem n)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     lage:
       wert:
         flaeche:
-        - [503378.3, 6036513.1]
-        - [503648.1, 6036582.7]
-        - [503650.3, 6036596.1]
-        - [503760.8, 6036615.6]
-        - [503856.5, 6036618.7]
-        - [503865.0, 6036507.8]
-        - [503824.4, 6036475.5]
-        - [503773.3, 6036452.4]
-        - [503740.9, 6036439.4]
-        - [503714.5, 6036467.5]
-        - [503677.0, 6036500.2]
-        - [503623.5, 6036481.4]
-        - [503584.2, 6036456.0]
-        - [503541.9, 6036460.0]
-        - [503500.1, 6036459.7]
-        - [503464.3, 6036443.8]
-        - [503439.0, 6036469.5]
-        - [503412.5, 6036490.3]
-        - [503381.7, 6036501.1]
+        - - 503378.3
+          - 6036513.1
+        - - 503648.1
+          - 6036582.7
+        - - 503650.3
+          - 6036596.1
+        - - 503760.8
+          - 6036615.6
+        - - 503856.5
+          - 6036618.7
+        - - 503865.0
+          - 6036507.8
+        - - 503824.4
+          - 6036475.5
+        - - 503773.3
+          - 6036452.4
+        - - 503740.9
+          - 6036439.4
+        - - 503714.5
+          - 6036467.5
+        - - 503677.0
+          - 6036500.2
+        - - 503623.5
+          - 6036481.4
+        - - 503584.2
+          - 6036456.0
+        - - 503541.9
+          - 6036460.0
+        - - 503500.1
+          - 6036459.7
+        - - 503464.3
+          - 6036443.8
+        - - 503439.0
+          - 6036469.5
+        - - 503412.5
+          - 6036490.3
+        - - 503381.7
+          - 6036501.1
         beschreibung: zwischen dem Graben am Südrand der Gärten der Suderſtraße und dem Nordufer der Au;
           im Westen bis zur Gasse an der Au-Querung, im Osten bis zum Graben bei x 1410; östlich schließt
           das „Milſteder Kirchenlandt“ an
@@ -62,9 +85,11 @@ feature:
         fundstelle: Grundriss, Pixel x 880–1410, y 1233–1470
         aussage: 'Cloſter fen̄en: Niederung zwischen den Gärten südlich der Suderſtraße und der Au, im
           Osten bis zum Graben bei x 1410'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
       unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
@@ -76,22 +101,10 @@ feature:
         ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    nutzung:
-      wert: Weide
-      text: Vermutlich Weide- oder Wiesenland des Klosters.
-      belegstufe: historisch_erfunden
-      begruendung: Aus dem Namen gefolgert (Fenne = eingehegtes Grünland, KI-Weltwissen) und aus dem Fehlen
-        der Ackersignatur in Q0001. Die grüne Farbe zählt nicht, weil die Kolorierung nicht zwingend zeitgenössisch
-        ist.
-      quellen:
-      - *id001
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

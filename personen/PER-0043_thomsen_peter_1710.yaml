@@ -14,9 +14,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -32,23 +34,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -70,9 +60,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -89,9 +81,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -111,9 +105,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -126,8 +122,12 @@ person:
           dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber
           auch nichts behauptet.'
         quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

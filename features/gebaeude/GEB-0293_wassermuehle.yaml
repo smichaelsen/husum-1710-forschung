@@ -2,10 +2,24 @@ feature:
   id: GEB-0293
   typ: wassermuehle
   name: Wassermühle am Mühlendamm
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Herrschaftliche Wassermühle in Osterhusum am stadtseitigen Ende des Mühlenteichs (WAS-0007),
-    1587 gebaut (Q0006); in Q0001 (1651) als „Waſſermuhll“ beschriftet.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Wassermühle wurde 1587 gebaut, steht 1651 bei Mejer und wird 1716 („bey der Wasser-Mühle in Osterhusum“)
+    und 1752 („eine schöne Wasser-Mühle“) genannt; sie steht also im Stichjahr. Herrschaftliche Wassermühle
+    mit Mahlzwang, 1752 zusammen mit den Windmühlen verpachtet. 1598 wird eine „Süder Thüre“ über der
+    „Rinne“ genannt; 1756 steht das Salzwasser „bis an die unterste Treppe in der Husumer Wasser-Mühle“.
+    Bezeichnung in der Schreibung von Q0001 (normiert: Wassermühle). „Husumer Wasser-Mühle, welche 1587.
+    durch den Hertzog Friedrich II. erbauet worden“. Eine ältere „Wasser-Mühle zu Husum“ soll 1413 von
+    Dithmarschern abgebrannt worden sein. Die Au läuft „durch den Mühlen Teich (eine See so ¼ Meile lang
+    und am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat) nach der Stadts Schleuse“. 1716 heißt
+    sie „Wasser-Mühle in Osterhusum“. Zwischen ihr und „Rosendahl“ lag der befestigte „Immenhoff“. Das
+    passt zur Lage bei Mejer (Attribut lage, nicht geändert). Danckwerth (1652) setzt die Mühle ebenso
+    an das Ende des Mühlenteichs („zu Ende desselben eine schöne Wassermühle“) und nach Osterhusum („worin
+    auch ein Freyhauß und eine schöne grosse Wassermühle“); Mejers Amtskarte von 1649 zeigt das Mühlrad
+    am Westende des Teichs bei „Oſterhuſum“. Reetdach: Die Mühle war bis zum Umbau 1867 „retgedeckt“ (Q0029).
+    Zwei oberschlächtige Wasserräder, vor 1850 durch Turbinen ersetzt (Q0029). Zur (später königlichen)
+    Wassermühle gehörten im 18. Jahrhundert vier Windmühlen, im 19. drei (Q0029). Ob es die vier Windmühlen
+    GEB-0294 bis GEB-0297 sind, sagt die Quelle nicht.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -40,9 +54,11 @@ feature:
         fundstelle: S. 302 (Scan 330)
         aussage: '20. Jan. 1756: „Der Mühlen-Damm ward weggespület: und das saltze Wasser stunde bis an
           die unterste Treppe in der Husumer Wasser-Mühle.“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -58,35 +74,15 @@ feature:
         - id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel x 2195–2415, y 1295–1335
           aussage: Beschriftung „Waſſermuhll“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
-    lage:
-      wert:
-        referenzpunkt: [504714.3, 6036699.2]
-        beschreibung: am Nordende des Damms am Westufer des Mühlenteichs, am Ausfluss der Au; östlich
-          von „Oſter huſum“
-      text: Lage nach Q0001.
-      belegstufe: historisch_erfunden
-      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: wassermuehle) und mit der Georeferenzierung
-        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
-        nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen aber
-        weit außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und
-        bekommt die niedrigere Stufe.'
-      quellen:
-      - id: Q0001
-        fundstelle: Grundriss, Pixel (2450, 1315)
-        aussage: Gebäude mit Wasserrad am Ausfluss des Teichs, Beschriftung Waſſermuhll (x 2419–2485,
-          y 1292–1335)
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-      unsicherheit: Lage ±300 m (weit außerhalb der Passpunkte, Transformation extrapoliert; nur größenordnungsmäßig,
-        Schätzung)
     nutzung:
       wert: Wassermühle
       text: Herrschaftliche Wassermühle mit Mahlzwang, 1752 zusammen mit den Windmühlen verpachtet. 1598
@@ -122,9 +118,11 @@ feature:
         fundstelle: S. 302 (Scan 330)
         aussage: '20. Jan. 1756: „Der Mühlen-Damm ward weggespület: und das saltze Wasser stunde bis an
           die unterste Treppe in der Husumer Wasser-Mühle.“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Wassermühle
@@ -140,10 +138,14 @@ feature:
         - id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel x 2195–2415, y 1295–1335
           aussage: Beschriftung „Waſſermuhll“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
     name_stichjahr:
       wert: Waſſermuhll
@@ -153,9 +155,11 @@ feature:
         ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
       - *id002
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     bauzeit:
@@ -183,9 +187,11 @@ feature:
         fundstelle: S. 237, am Foto gelesen
         aussage: „Nach von Schröder – Ausgabe 1834 – ist die Osterhusumer Wassermühle 1587 neu errichtet
           worden.“ (abgeleitet aus von Schröder, kein unabhängiger Beleg)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0030
         fundstelle: S. 61 (PDF 71), am Bild
@@ -197,8 +203,10 @@ feature:
         bewertung: Voss beruft sich auf die Amtsrechnung von 1590, Laß (Q0006) und Q0029 auf Heimreich
           (1587). Vielleicht wurde 1587 begonnen und 1590 gemauert. Nicht aufgelöst; der Wert bleibt 1587.
           Für das Stichjahr ohne Folgen.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-04
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-04'
       historie: []
     lagebeschreibung:
       wert:
@@ -241,9 +249,11 @@ feature:
           etwa x 5565–5928, y 3929–4028
         aussage: Der Mühlenteich ist „Mohlendick“ beschriftet (Lesung sicher); Mühlrad-Symbol am Westende
           des Teichs (x 5541–5579, y 3928–3953) bei „Oſterhuſum“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert:
@@ -269,10 +279,14 @@ feature:
           aussage: „Husumer Wasser-Mühle, welche 1587. durch den Hertzog Friedrich II. erbauet worden“
             (nach Heimreich S. 149); zwischen ihr und „Rosendahl“ lag der befestigte „Immenhoff“ (am Bild
             geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     dachdeckung:
       wert: reet
@@ -290,9 +304,11 @@ feature:
           Wasserräder. Diese wurden vor 1850 durch Turbinen ersetzt, die bis 1866 bestanden. 1867 Umbau
           zur Dampfmühle, Erhöhung der bis dahin retgedeckten Mühle um ein Stockwerk.“
         bezugszeit: 1587-1867
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
     wasserraeder:
@@ -311,9 +327,11 @@ feature:
           der unteren Geschosse des heutigen langgestreckten Mühlenhauses alt. Die Mühle hatte zwei oberschlächtige
           Wasserräder. Diese wurden vor 1850 durch Turbinen ersetzt, die bis 1866 bestanden. 1867 Umbau
           zur Dampfmühle, Erhöhung der bis dahin retgedeckten Mühle um ein Stockwerk.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
     zugehoerige_windmuehlen:
@@ -336,23 +354,27 @@ feature:
           Wasserräder. Diese wurden vor 1850 durch Turbinen ersetzt, die bis 1866 bestanden. 1867 Umbau
           zur Dampfmühle, Erhöhung der bis dahin retgedeckten Mühle um ein Stockwerk.“
         bezugszeit: 1700-1799
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche:
       - quelle: Q0037
         fundstelle: S. 237 und S. 238, am Foto gelesen
         aussage: Nach von Schröder (1834) gehörten zur 1587 neu errichteten Wassermühle „3 Windmühlen,
-          die überwiegend zum Vermahlen von Malz dienten“; 1804 und 1830 wird die Wassermühle „nebst 3 Windmühlen“
-          verpachtet. „Über die Standorte und Abbruchzeiten der ehemals 3 vorhandenen Windmühlen liegen unterschiedliche
-          Ansichten vor.“
+          die überwiegend zum Vermahlen von Malz dienten“; 1804 und 1830 wird die Wassermühle „nebst 3
+          Windmühlen“ verpachtet. „Über die Standorte und Abbruchzeiten der ehemals 3 vorhandenen Windmühlen
+          liegen unterschiedliche Ansichten vor.“
         wert:
           anzahl: 3
         bewertung: Die Zahl 3 für 1587 ist aus einer Quelle von 1834 zurückgeschrieben; für 1804 und 1830
-          passt sie zu Q0029 (19. Jh. drei). Für das 18. Jh. stehen Laß 1752 (Q0008 S. 63–64, „nebst 4 Wind-Mühlen“,
-          am Bild geprüft) und Q0029 mit vier. Laß nennt 1755 zwei Windmühlen in Osterhusum und die Rödemisser
-          Windmühle, also drei; vielleicht zählen die Quellen die Rödemisser Mühle verschieden. Nicht aufgelöst;
-          der Wert bleibt bei vier im 18. Jh.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-05
+          passt sie zu Q0029 (19. Jh. drei). Für das 18. Jh. stehen Laß 1752 (Q0008 S. 63–64, „nebst 4
+          Wind-Mühlen“, am Bild geprüft) und Q0029 mit vier. Laß nennt 1755 zwei Windmühlen in Osterhusum
+          und die Rödemisser Windmühle, also drei; vielleicht zählen die Quellen die Rödemisser Mühle
+          verschieden. Nicht aufgelöst; der Wert bleibt bei vier im 18. Jh.
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-05'
       historie: []

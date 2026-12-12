@@ -15,9 +15,11 @@ person:
         aussage: 'Rechelius: „Von 1705 an konnte er wegen Schwäche des Gedächtnisses und des Gesichtes
           nicht mehr die Kanzel betreten; sein Vicarius war bis 1711 Zacharias Hasselmann, der Diac. zu
           Oldenburg wurde.“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     name_normiert:
@@ -27,22 +29,11 @@ person:
       begruendung: Folgt der einzigen Schreibung; Setzung des Bearbeiters.
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in Q0025; kein Wert ohne Grundlage (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     beruf:
@@ -69,9 +60,11 @@ person:
         fundstelle: S. 206 (Scan 242)
         aussage: Rechelius konnte „aus Mangel des Gesichts und Gedächtnisses die letzten 7. Jahre die
           Cantzel nicht mehr betreten“ (ohne Namen eines Vertreters).
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     stand:
@@ -81,26 +74,11 @@ person:
       begruendung: Aus dem Amt abgeleitet.
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-    wohnort:
-      wert:
-      - gebaeude: null
-        bezeichnung: Husum (Haus unbekannt)
-        von: '1705'
-        bis: '1711'
-      text: Wohnort in Husum während der Vikarszeit anzunehmen; das Haus ist unbekannt.
-      belegstufe: historisch_erfunden
-      begruendung: Ein Vikar des Hauptpastors musste in der Stadt predigen; dass er dort wohnte, ist eine
-        Herleitung, nicht belegt.
-      quellen:
-      - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -111,8 +89,10 @@ person:
         false, wahrscheinlich.'
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []

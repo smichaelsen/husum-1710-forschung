@@ -3,10 +3,14 @@ feature:
   typ: grube
   name: Kleykuhle
   schema_version: 0.1
-  beschreibung: Fläche am Nordufer westlich des Hafens, in Q0001 (1651) als „Kleÿkuhle“ beschriftet; hier
-    endet der Porrenkooger Deich. Bis zur Eisflut vom 25. Febr. 1718 standen bei der Kleikuhle einige
-    Häuser auf dem Deich (Q0007, S. 68). 1549 reichte der Brand der Großen Straße bis hierher (Q0006,
-    S. 52 f.).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Kleikuhle besteht im Stichjahr: genannt 1549, 1651 (Q0001), 1718 und 1721. Fläche nach Q0001:
+    gelb laviert, am Ufer Schilf- oder Röhrichtsignatur, unbebaut. Ob die Beschriftung die Fläche oder
+    die Bucht davor meint, ist nicht sicher. „Kley-Kuhle“ (1549, 1718, 1721), „Kleÿkuhle“ (Q0001, 1651).
+    Bei der Kleikuhle stehen im Stichjahr „einige Häuser“ auf dem Purrenkooger Deich. Sie wurden am 25.
+    Febr. 1718 vom Eis weggespült und nicht wieder aufgebaut, standen also in beiden Kandidatenjahren.
+    Ihre Zahl ist nicht genannt. 1721 wird an Brücke und Kleikuhle ein Bataillon eingeschifft; die Kleikuhle
+    war also vom Wasser aus zugänglich.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -33,9 +37,11 @@ feature:
       - id: Q0007
         fundstelle: S. 82 (Scan 90)
         aussage: '3. Mai 1721: Ein Bataillon wird „bey der Brücke und Kley-Kuhle eingeschiffet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -52,21 +58,32 @@ feature:
           id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel x 395–520, y 1235–1270
           aussage: Beschriftung „Kleÿkuhle“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     lage:
       wert:
         flaeche:
-        - [503050.2, 6036495.5]
-        - [503073.4, 6036516.0]
-        - [503140.6, 6036512.1]
-        - [503144.2, 6036467.9]
-        - [503119.0, 6036463.0]
-        - [503063.1, 6036461.7]
-        - [503051.7, 6036472.8]
+        - - 503050.2
+          - 6036495.5
+        - - 503073.4
+          - 6036516.0
+        - - 503140.6
+          - 6036512.1
+        - - 503144.2
+          - 6036467.9
+        - - 503119.0
+          - 6036463.0
+        - - 503063.1
+          - 6036461.7
+        - - 503051.7
+          - 6036472.8
         beschreibung: am Nordufer zwischen dem westlichsten Häuserblock am Hafen und dem Ende des nördlichen
           Deichbands
       text: 'Fläche nach Q0001: gelb laviert, am Ufer Schilf- oder Röhrichtsignatur, unbebaut. Ob die
@@ -81,9 +98,11 @@ feature:
         fundstelle: Grundriss, Pixel x 385–517, y 1220–1298
         aussage: gelb lavierte Fläche am Nordufer westlich der Hafenbebauung, Beschriftung Kleÿkuhle,
           am Ufer Schilf
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
       unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
@@ -109,9 +128,11 @@ feature:
       - id: Q0007
         fundstelle: S. 82 (Scan 90)
         aussage: '3. Mai 1721: Ein Bataillon wird „bey der Brücke und Kley-Kuhle eingeschiffet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Kleÿkuhle
@@ -121,24 +142,15 @@ feature:
           ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    nutzung:
-      wert: Kleientnahme
-      text: Vermutlich Grube zur Entnahme von Klei.
-      belegstufe: historisch_erfunden
-      begruendung: Nur aus dem Namen in Q0001 gefolgert (Kuhle = Grube, Klei = Marschboden); die Karte
-        zeigt keine Grube.
-      quellen:
-      - *id001
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
     bebauung:
       wert:
         haeuser_auf_dem_deich: true
@@ -160,9 +172,11 @@ feature:
       - id: Q0007
         fundstelle: S. 82 (Scan 90)
         aussage: '3. Mai 1721: Ein Bataillon wird „bey der Brücke und Kley-Kuhle eingeschiffet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0001
         fundstelle: Grundriss, Pixel x 385–517, y 1220–1298
@@ -170,6 +184,8 @@ feature:
         bewertung: 'Kein zwingender Widerspruch: Die Häuser können zwischen 1651 und 1718 gebaut worden
           sein, oder Mejers schematischer Plan lässt sie weg. Für das Stichjahr bleibt ihre Existenz deshalb
           nur wahrscheinlich.'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       historie: []

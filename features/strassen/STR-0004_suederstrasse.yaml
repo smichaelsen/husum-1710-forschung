@@ -3,12 +3,13 @@ feature:
   typ: strasse
   name: Süderstraße
   schema_version: 0.1
-  beschreibung: 'Lange Hauptstraße der Stadt, bei Mejer 1651 beschriftet; an ihr lag nach einer Urkunde
-    von 1477 die Wedeme (Pastorat) (Q0006, S. 27, nur OCR). Liegt zur Au hin tief: 1610 und 1720 drang
-    Hochwasser in Ställe und Häuser (Q0006, S. 84; Q0007, S. 79). Nach Hielmcrone (Q0039 S. 28 f., ohne
-    Belege) ursprünglich der Weg des Fernverkehrs nach Süden (über Kropp nach Hamburg), Straße der Handwerker
-    und kleinen Leute, mit schmalen, tiefen Gärten nach hinten; im Westteil bei der Kirche („Papenstraat“)
-    wohnten Lehrer und Geistliche.'
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Süderstraße besteht im Stichjahr: genannt 1477, 1610, 1651 (Q0001), für 1705 bei Krafft und 1720.
+    Pontoppidan nennt die Straße 1781 in der Quartierliste (4. Quartier „Syndergade“). „Süder Strasse“
+    (1720), „Süder-Strasse“ (Laß zu 1610), „Suderſtraße“ (Q0001, 1651), niederdeutsch „Süder Straten“
+    (1477). Laß nennt 1720 daneben eine „Strasse bey Süden der Kirchen“; ob das der Westteil der Süderstraße
+    oder eine eigene Gasse ist, ist offen. Heutige Straßenachse „Süderstraße“ als Platzhalter für den
+    Verlauf im Stichjahr.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -50,9 +51,11 @@ feature:
           til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
           Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
           „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: true
@@ -60,10 +63,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0001
       - wert: true
         text: Die Süderstraße besteht 1651 und vermutlich auch im Stichjahr.
@@ -79,10 +86,14 @@ feature:
           id: Q0001
           fundstelle: Grundriss, Straßenband von Pixel (950, 1150) bis (1300, 1165) und weiter nach Osten
           aussage: beidseitig bebaute Straße südlich des Klosters
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
       - wert: true
         text: 'Die Süderstraße besteht im Stichjahr: genannt 1477, 1610, 1651 (Q0001), für 1705 bei Krafft
@@ -115,10 +126,14 @@ feature:
           fundstelle: S. 79 (Scan 87)
           aussage: '31. Dez. 1720: Wasser „mitten in der Strasse bey Süden der Kirchen“; „Das Wasser lief
             durch die Häuser in der Süder Strasse biß auf den Plan.“'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Süder Strasse
@@ -146,20 +161,24 @@ feature:
         fundstelle: S. 79 (Scan 87)
         aussage: '31. Dez. 1720: Wasser „mitten in der Strasse bey Süden der Kirchen“; „Das Wasser lief
           durch die Häuser in der Süder Strasse biß auf den Plan.“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0039
         fundstelle: S. 29 (Beitrag U. v. Hielmcrone); S. 24 (Bildunterschrift Süderstraße Nr. 57)
-        aussage: '„in ihrem unteren Teil wohnten Lehrer und Geistliche, das war die Papenstraat“ (S. 29);
+        aussage: „in ihrem unteren Teil wohnten Lehrer und Geistliche, das war die Papenstraat“ (S. 29);
           das alte Kompastorat „konnte dort in der Paapenstraße nicht bleiben“, als 1867 die Hermann-Tast-Schule
-          gebaut wurde (S. 24).'
+          gebaut wurde (S. 24).
         bewertung: Kein Widerspruch zum Namen der ganzen Straße, sondern ein Name für den Westteil bei
-          der Kirche, ohne Zeitangabe und ohne Beleg. Passt zur Wedeme an der Süderstraße 1477 (Q0006 S.
-          27) und vielleicht zu Laß' „Strasse bey Süden der Kirchen“ (1720). Wert unverändert; ob „Papenstraße“
+          der Kirche, ohne Zeitangabe und ohne Beleg. Passt zur Wedeme an der Süderstraße 1477 (Q0006
+          S. 27) und vielleicht zu Laß' „Strasse bey Süden der Kirchen“ (1720). Wert unverändert; ob „Papenstraße“
           im Stichjahr gebräuchlich war, ist offen.
-        autor: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
       historie:
       - wert: Süderstraße
         text: Heutiger Name „Süderstraße“. Ob die Straße im Stichjahr so hieß, ist ungeprüft.
@@ -167,10 +186,14 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
           zu klären
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Name aus Q0001 statt heutigem Namen
       - wert: Suderſtraße
         text: 'Name in der Schreibung von Q0001 (normiert: Süderstraße).'
@@ -179,28 +202,46 @@ feature:
           ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
-        - - [503406.3, 6036579.2]
-          - [503437.0, 6036584.9]
-          - [503465.2, 6036588.7]
-          - [503480.7, 6036591.1]
-          - [503508.4, 6036596.1]
-          - [503523.5, 6036598.8]
-          - [503552.6, 6036603.1]
-        - - [503552.6, 6036603.1]
-          - [503591.0, 6036608.0]
-          - [503628.1, 6036607.8]
-          - [503647.9, 6036607.2]
-          - [503672.1, 6036606.3]
-          - [503684.6, 6036605.0]
-          - [503702.8, 6036603.6]
+        - - - 503406.3
+            - 6036579.2
+          - - 503437.0
+            - 6036584.9
+          - - 503465.2
+            - 6036588.7
+          - - 503480.7
+            - 6036591.1
+          - - 503508.4
+            - 6036596.1
+          - - 503523.5
+            - 6036598.8
+          - - 503552.6
+            - 6036603.1
+        - - - 503552.6
+            - 6036603.1
+          - - 503591.0
+            - 6036608.0
+          - - 503628.1
+            - 6036607.8
+          - - 503647.9
+            - 6036607.2
+          - - 503672.1
+            - 6036606.3
+          - - 503684.6
+            - 6036605.0
+          - - 503702.8
+            - 6036603.6
         beschreibung: Ausfallstraße von der Altstadt nach Süden
       text: Heutige Straßenachse „Süderstraße“ als Platzhalter für den Verlauf im Stichjahr.
       belegstufe: wahrscheinlich
@@ -216,9 +257,11 @@ feature:
         fundstelle: way 16235035, way 16306159
         aussage: heutige Achse „Süderstraße“
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: '2026-11-15'
       widersprueche: []
       historie:
       - wert:
@@ -228,27 +271,45 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
       - wert:
           linien:
-          - - [503406.3, 6036579.2]
-            - [503437.0, 6036584.9]
-            - [503465.2, 6036588.7]
-            - [503480.7, 6036591.1]
-            - [503508.4, 6036596.1]
-            - [503523.5, 6036598.8]
-            - [503552.6, 6036603.1]
-          - - [503552.6, 6036603.1]
-            - [503591.0, 6036608.0]
-            - [503628.1, 6036607.8]
-            - [503647.9, 6036607.2]
-            - [503672.1, 6036606.3]
-            - [503684.6, 6036605.0]
-            - [503702.8, 6036603.6]
+          - - - 503406.3
+              - 6036579.2
+            - - 503437.0
+              - 6036584.9
+            - - 503465.2
+              - 6036588.7
+            - - 503480.7
+              - 6036591.1
+            - - 503508.4
+              - 6036596.1
+            - - 503523.5
+              - 6036598.8
+            - - 503552.6
+              - 6036603.1
+          - - - 503552.6
+              - 6036603.1
+            - - 503591.0
+              - 6036608.0
+            - - 503628.1
+              - 6036607.8
+            - - 503647.9
+              - 6036607.2
+            - - 503672.1
+              - 6036606.3
+            - - 503684.6
+              - 6036605.0
+            - - 503702.8
+              - 6036603.6
           beschreibung: Ausfallstraße von der Altstadt nach Süden
         text: Heutige Straßenachse „Süderstraße“ als Platzhalter für den Verlauf im Stichjahr.
         belegstufe: historisch_erfunden
@@ -257,33 +318,13 @@ feature:
           nicht eingearbeitet.
         quellen:
         - *id003
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0001
       unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
-    breite:
-      wert: 9.0
-      text: Darstellungsbreite 9 m.
-      belegstufe: erfunden
-      begruendung: Lückenfüller für die Darstellung, keine Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-      unsicherheit: ±3 m
-    belag:
-      wert: feldsteinpflaster
-      text: Mit Feldsteinen gepflastert.
-      belegstufe: historisch_erfunden
-      begruendung: Hauptstraßen norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
-        für Husum unbelegt. Quelle ausstehend (z. B. Stadtrechnungen, Pflastergeld).
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []

@@ -2,12 +2,14 @@ feature:
   id: GEB-0313
   typ: schuetzenhof
   name: Schützenhof
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Schützenhof an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs „mitten im Flecken“
-    (Q0006, Zustand 1750). Nach Erichsen (Q0039) das Gildehaus der Schützengilde, Süderstraße 42, „aus
-    dem 16. Jahrhundert“ mit Fassade von 1850; 1974 vom Abbruch bedroht, 1996 mit veränderter Fassade
-    erhalten.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Laß schreibt 1750, der „Schützen Hof“ stehe an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
+    „mitten im Flecken“. Erichsen nennt den Schützenhof Süderstraße 42 „das Gildehaus aus dem 16. Jahrhundert“.
+    Zusammen ergibt das eine Klammer um das Stichjahr, deren frühes Ende aber nur eine unbelegte Angabe
+    von 1996 ist. Erichsen und Hielmcrone verorten den Schützenhof (Gildehaus) an der Süderstraße, Erichsen
+    genau auf Nr. 42. Laß'' „mitten im Flecken“ (1750) passt dazu. Referenzpunkt ist der Schwerpunkt des
+    heutigen Gebäudes Süderstraße 42.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -16,10 +18,10 @@ feature:
         Jahrhundert“. Zusammen ergibt das eine Klammer um das Stichjahr, deren frühes Ende aber nur eine
         unbelegte Angabe von 1996 ist.
       belegstufe: wahrscheinlich
-      begruendung: 'Klammer aus Erichsens Datierung „16. Jahrhundert“ (Q0039 S. 15, ohne Nachweis, Text
+      begruendung: Klammer aus Erichsens Datierung „16. Jahrhundert“ (Q0039 S. 15, ohne Nachweis, Text
         der Künstlerin) und Laß 1750 (Q0006, am Bild geprüft); dazu die Schützengilde bei Laß 1586 und
         1619 (Q0006, nur OCR). Für gesichert (E-033) reicht das nicht, weil die frühe Datierung keinen
-        Beleg hat und Laß kein Baujahr nennt.'
+        Beleg hat und Laß kein Baujahr nennt.
       quellen:
       - id: Q0006
         fundstelle: S. 61 f. (Scan 63/64)
@@ -33,33 +35,41 @@ feature:
         fundstelle: S. 28 (Beitrag U. v. Hielmcrone)
         aussage: „In der Süderstraße waren die Herberge für wandernde Handwerksgesellen, und dort befand
           sich das Gildehaus der Schützengilde.“ (ohne Zeitangabe)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-07
+      erfasst_am: '2026-12-07'
       widersprueche: []
       historie:
       - wert: true
         text: Laß schreibt 1750, der „Schützen Hof“ stehe an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
-          „mitten im Flecken“. Wann der Schützenhof gebaut wurde, sagt er nicht; dass er im Stichjahr steht,
-          ist eine Annahme.
+          „mitten im Flecken“. Wann der Schützenhof gebaut wurde, sagt er nicht; dass er im Stichjahr
+          steht, ist eine Annahme.
         belegstufe: historisch_erfunden
         begruendung: 'Herleitung: Eine Schützengilde nennt Laß für 1586 und 1619 (Q0006, im Exzerpt ohne
-          Fundstelle und nur OCR), den Schützenhof für 1750 (am Bild geprüft). Zwischen 1561 und 1750 fehlt
-          jeder Beleg für das Gebäude; der Abstand zum Stichjahr beträgt 40 bis 50 Jahre. Das reicht nicht
-          für wahrscheinlich.'
+          Fundstelle und nur OCR), den Schützenhof für 1750 (am Bild geprüft). Zwischen 1561 und 1750
+          fehlt jeder Beleg für das Gebäude; der Abstand zum Stichjahr beträgt 40 bis 50 Jahre. Das reicht
+          nicht für wahrscheinlich.'
         quellen:
         - id: Q0006
           fundstelle: S. 61 f. (Scan 63/64)
           aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
             „mitten im Flecken“ (am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-07
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-07'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0039 (Erichsen 1996) datiert das Gildehaus Süderstraße 42 ins 16. Jahrhundert
     lage:
       wert:
-        referenzpunkt: [503641.9, 6036596.6]
+        referenzpunkt:
+        - 503641.9
+        - 6036596.6
         adresse_heute: Süderstraße 42
         strasse: STR-0004
         seite: Südseite
@@ -86,13 +96,15 @@ feature:
         fundstelle: S. 71 (Bildunterschrift Süderstraße Nr. 40, 42, 1996)
         aussage: „Nr. 40 Der ehemalige Schützenhof hat ein neues Nachbarhaus bekommen“; „Nr. 42 die etwas
           veränderte Fassade des Schützenhofes“
-        bezugszeit: "1996"
+        bezugszeit: '1996'
       - id: Q0003
         fundstelle: way 409968005 (addr:street=Süderstraße, addr:housenumber=42)
         aussage: heutiges Gebäude mit der Adresse Süderstraße 42
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-07
+      erfasst_am: '2026-12-07'
       widersprueche: []
       historie:
       - wert:
@@ -108,21 +120,13 @@ feature:
           fundstelle: S. 61 f. (Scan 63/64)
           aussage: Der „Schützen Hof“ steht (1750) an der Stelle des 1561 abgebrochenen Kirchen-Ziegelhofs
             „mitten im Flecken“ (am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-07
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-07'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0039 (Erichsen 1996) nennt Süderstraße 42 als Standort des Schützenhofs
       unsicherheit: ±15 m entlang der Straße
-    bautyp:
-      wert: null
-      text: Gestalt unbekannt.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
-        nicht beschrieben.'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []

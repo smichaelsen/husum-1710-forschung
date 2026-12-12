@@ -3,10 +3,19 @@ feature:
   typ: teich
   name: Mühlenteich mit Mühlendamm
   schema_version: 0.1
-  beschreibung: Großer Stauteich östlich der Stadt, aus dem die Au abfließt; in Q0001 (1651) als „Muhlen
-    dam“ beschriftet. Am Westufer der „Mühlen-Damm“ mit Umlauf und der Wassermühle (GEB-0293). Der Damm
-    brach 1610 und wurde 1756 weggespült; 1674 regelten Stadt und Amt die Reparaturen (Q0006, S. 84, 132;
-    Q0008, S. 302). Laß nennt den Teich 1752 „eine See“ von etwa ¼ Meile Länge (Q0008, S. 4).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Der Mühlenteich mit seinem Damm besteht im Stichjahr: Damm 1610 gebrochen, 1674 Gegenstand eines Reparaturvergleichs,
+    Teich 1651 gezeichnet (Q0001) und 1752 beschrieben; 1756 wird der Damm weggespült. Teich: „Mühlen-Teich“
+    (1619), „Mühlen Teich“ (1752). Die Beschriftung „Muhlen dam“ in Q0001 (1651) steht in der Wasserfläche
+    und meint wohl den Damm, der bei Laß „Mühlen-Damm“ heißt (siehe Attribut damm). Danckwerth (1652)
+    schreibt „Mühlenteich“, Mejers Amtskarte von 1649 „Mohlendick“ (Lesung sicher). Der Teich wird vom
+    „Mühlen-Damm“ gestaut („Oster Husumer Mühlen-Damm“ 1610). Zum Damm gehört 1674 ein „Umlauf“; 1610
+    lagen Schleusen im Damm, die das Hochwasser wegriss. Ob im Stichjahr wieder Schleusen im Damm lagen,
+    ist nicht gesagt. Unterhalt nach dem Vergleich von 1674 zwischen Stadt und Amt geteilt. 1756 wird
+    der Damm weggespült (nach beiden Kandidatenjahren). Danckwerth (1652): Die Au nimmt „durch den Mühlenteich
+    einen See/ beynah 1. vierteil Meil lang seinen Lauff“. Laß (1752) schreibt fast gleichlautend „eine
+    See so ¼ Meile lang“. Welche Meile gemeint ist, sagt keine der Stellen; nicht in Meter umgerechnet
+    (meile_m null).'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -46,9 +55,11 @@ feature:
         fundstelle: S. 302 (Scan 330)
         aussage: '20. Jan. 1756: „Der Mühlen-Damm ward weggespület: und das saltze Wasser stunde bis an
           die unterste Treppe in der Husumer Wasser-Mühle.“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -65,74 +76,15 @@ feature:
           id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
           aussage: Beschriftung „Muhlen dam“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    lage:
-      wert:
-        flaeche:
-        - [504761.4, 6036716.8]
-        - [504768.7, 6036753.0]
-        - [504788.1, 6036779.2]
-        - [504803.3, 6036816.5]
-        - [504823.1, 6036839.8]
-        - [504862.6, 6036849.6]
-        - [504980.8, 6036883.3]
-        - [505108.4, 6036899.5]
-        - [505143.1, 6036872.9]
-        - [505180.5, 6036815.8]
-        - [505331.4, 6036791.8]
-        - [505371.3, 6036325.1]
-        - [505270.5, 6036328.0]
-        - [505189.8, 6036330.1]
-        - [505154.4, 6036339.0]
-        - [505105.3, 6036308.6]
-        - [505031.8, 6036289.1]
-        - [505012.1, 6036242.8]
-        - [504875.3, 6036221.2]
-        - [504795.3, 6036206.3]
-        - [504741.3, 6036232.1]
-        - [504723.8, 6036339.7]
-        - [504781.2, 6036385.1]
-        - [504859.7, 6036416.9]
-        - [504876.7, 6036495.8]
-        - [504851.2, 6036520.3]
-        - [504802.8, 6036546.5]
-        - [504782.5, 6036566.2]
-        linien:
-        - - [504757.4, 6036716.2]
-          - [504769.7, 6036641.2]
-          - [504784.0, 6036577.9]
-          - [504797.2, 6036535.8]
-        beschreibung: östlich von „Oſter huſum“; flaeche = Wasserfläche bis zum östlichen Blattrand (der
-          Teich reicht darüber hinaus), linien = Damm am Westufer
-      text: Wasserfläche und Damm nach Q0001. Am Nordende des Damms fließt die Au an der Wassermühle ab;
-        bei y ≈ 1490 zeigt Mejer einen zweiten Auslass mit kleinem Bauwerk (x 2500–2515, y 1480–1500),
-        der über einen Nebenarm in die Au führt.
-      belegstufe: historisch_erfunden
-      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: muehlenteich, muehlendamm) und mit
-        der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS
-        70 m) nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen
-        aber weit außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt
-        und bekommt die niedrigere Stufe.'
-      quellen:
-      - id: Q0001
-        fundstelle: Grundriss, Pixel x 2425–3225, y 1120–1971
-        aussage: 'Muhlen dam: großer Teich im Osten, reicht über den östlichen Blattrand hinaus (Ostkante
-          = Blattrand)'
-      - id: Q0001
-        fundstelle: Grundriss, Pixel x 2505–2535, y 1300–1542
-        aussage: Damm am Westufer des Teichs (Doppellinie mit Schraffur) von der Wassermühle nach Süden;
-          bei y ≈ 1490 ein zweiter Auslass mit kleinem Bauwerk
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-      unsicherheit: Lage ±300 m (weit außerhalb der Passpunkte, Transformation extrapoliert; nur größenordnungsmäßig,
-        Schätzung)
     name_stichjahr:
       wert: Mühlen Teich
       text: 'Teich: „Mühlen-Teich“ (1619), „Mühlen Teich“ (1752). Die Beschriftung „Muhlen dam“ in Q0001
@@ -166,9 +118,11 @@ feature:
           etwa x 5565–5928, y 3929–4028
         aussage: Der Mühlenteich ist „Mohlendick“ beschriftet (Lesung sicher); Mühlrad-Symbol am Westende
           des Teichs (x 5541–5579, y 3928–3953) bei „Oſterhuſum“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert: Muhlen dam
@@ -179,10 +133,14 @@ feature:
           ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
       - wert: Mühlen Teich
         text: 'Teich: „Mühlen-Teich“ (1619), „Mühlen Teich“ (1752). Die Beschriftung „Muhlen dam“ in Q0001
@@ -205,10 +163,14 @@ feature:
           aussage: '1752: Die Au nimmt ihren Lauf „durch den Mühlen Teich (eine See so ¼ Meile lang und
             am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat)“; Lesung des Bruchs ¼ nicht ganz
             sicher'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     damm:
       wert:
@@ -240,9 +202,11 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 2730–3000, y 1470–1510
         aussage: Beschriftung „Muhlen dam“
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     abmessungen:
@@ -268,9 +232,11 @@ feature:
         aussage: '1752: Die Au nimmt ihren Lauf „durch den Mühlen Teich (eine See so ¼ Meile lang und
           am Ende nach der Stadt Husum eine schöne Wasser-Mühle hat)“; Lesung des Bruchs ¼ nicht ganz
           sicher'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche:
       - quelle: Q0037
         fundstelle: S. 236 und S. 238, am Foto gelesen
@@ -279,11 +245,13 @@ feature:
         wert:
           laenge_km: 3
           flaeche_ha: 100
-        bewertung: Petersen nennt keinen Beleg und keinen Zeitpunkt; gemeint ist vermutlich der Zustand vor
-          dem Ablassen 1867. Eine Viertelmeile (Danckwerth, Laß) wäre je nach Meile rund 1,9 km (Umrechnung
-          des Bearbeiters, deutsche oder dänische Meile um 7,5 km), also deutlich kürzer. Ob der Teich bis
-          1867 gewachsen ist oder die Angaben nur grob sind, ist offen. Wert unverändert; die Fläche kann
-          später an der Geometrie (lage) geprüft werden.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-05
+        bewertung: Petersen nennt keinen Beleg und keinen Zeitpunkt; gemeint ist vermutlich der Zustand
+          vor dem Ablassen 1867. Eine Viertelmeile (Danckwerth, Laß) wäre je nach Meile rund 1,9 km (Umrechnung
+          des Bearbeiters, deutsche oder dänische Meile um 7,5 km), also deutlich kürzer. Ob der Teich
+          bis 1867 gewachsen ist oder die Angaben nur grob sind, ist offen. Wert unverändert; die Fläche
+          kann später an der Geometrie (lage) geprüft werden.
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-05'
       historie: []

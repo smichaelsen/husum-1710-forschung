@@ -3,10 +3,11 @@ feature:
   typ: bruecke
   name: Brücke über die Au (aufgegangen in WAS-0005)
   schema_version: 0.1
-  beschreibung: Aufgegangen in WAS-0005 (Entscheidung Projektleitung 2026-12-03, E-032). Die Querung der
-    Au im Damm nach Rödemis war im Stichjahr das Schleusenbauwerk mit Überweg, keine eigene Brücke. Die
-    früheren Attribute lage und material stehen samt Historie in WAS-0005 (lage, material); der frühere
-    Inhalt von existenz_stichjahr steht dort als ueberweg. Die ID bleibt bestehen und wird nicht wiederverwendet.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Keine eigene Brücke über die Au im Stichjahr: Die Querung im Damm nach Rödemis ist das Schleusenbauwerk
+    WAS-0005 mit Überweg (Attribut ueberweg dort). Die ältere Brücke südlich der Hohlen Gasse bestand
+    nur bis 1483/84, die Holzbrücke bei Braun/Hogenberg nach Iben nur bis 1582. Verschoben nach WAS-0005
+    (lage). Wert, Quellen, Widersprüche und Historie stehen dort.'
   attribute:
     existenz_stichjahr:
       wert: false
@@ -31,9 +32,11 @@ feature:
         aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
           (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
           eine Häuserzeile und der Weg nach Rodemiß
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: true
@@ -42,10 +45,14 @@ feature:
         begruendung: 'Gefolgert: Die Au teilt das Stadtgebiet, also muss es eine Querung geben. Lage und
           Zahl unbelegt.'
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Q0001 (Mejer 1651) eingearbeitet
       - wert: true
         text: 1651 führt am Ostende des Hafenbeckens ein Bauwerk über die Au; vermutlich besteht die Querung
@@ -61,10 +68,14 @@ feature:
           aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
             (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
             eine Häuserzeile und der Weg nach Rodemiß
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
       - wert: true
         text: 'Über die Au führt im Stichjahr der Damm nach Rödemis mit einer Brücke bzw. Schleuse: nach
@@ -105,10 +116,14 @@ feature:
         - id: Q0007
           fundstelle: S. 77 (Scan 85)
           aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
       - wert: true
         text: 'Über die Au führt im Stichjahr der Damm nach Rödemis mit einer Brücke bzw. Schleuse: nach
@@ -148,15 +163,18 @@ feature:
         - id: Q0007
           fundstelle: S. 77 (Scan 85)
           aussage: '4./5. Nov. 1720: Sandsäcke „bey Rödemisser Damm“'
-        - &id003
-          id: Q0014
+        - id: Q0014
           fundstelle: Husum-Ansicht, Brücke um x 2700–2830, y 2570–2750 px; Damm bis x ≈ 3060, y ≈ 3150
           aussage: lange hölzerne Brücke mit Geländern schräg über die Au, südlich ein Damm zu den Häusern
             von Rödemis (Zustand um 1582–1599)
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: BRU-0001 und WAS-0005 zusammengelegt (Entscheidung Projektleitung 2026-12-03, E-032)
     lage:
       wert: null
@@ -168,22 +186,30 @@ feature:
       quellen:
       - *id001
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       historie:
       - wert: null
         text: Lage unbekannt.
         belegstufe: erfunden
         begruendung: Keine Angabe ohne Quelle.
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Q0001 (Mejer 1651) eingearbeitet
       - wert:
-          referenzpunkt: [503332.0, 6036487.8]
+          referenzpunkt:
+          - 503332.0
+          - 6036487.8
           beschreibung: am Ostende des Hafenbeckens, wo die Au einmündet; in der Verlängerung einer Gasse
             südlich der Suderſtraße
         text: Lage des Bauwerks nach Q0001.
@@ -198,46 +224,13 @@ feature:
           aussage: Bauwerk mit Bogenöffnung und rotem Dach quer über dem Wasserlauf am Ostende des Hafenbeckens
             (x 795–815, y 1262–1292); nördlich ein Steg oder eine Gasse (x 800–815, y 1205–1262), südlich
             eine Häuserzeile und der Weg nach Rodemiß
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: BRU-0001 und WAS-0005 zusammengelegt (Entscheidung Projektleitung 2026-12-03, E-032)
-      widersprueche: []
-    material:
-      wert: null
-      text: Verschoben nach WAS-0005 (material). Wert, Quellen, Widersprüche und Historie stehen dort.
-      belegstufe: historisch_erfunden
-      begruendung: 'Zusammenlegung (E-032): Das Bauwerk wird nur noch in WAS-0005 geführt; die Belegstufe
-        entspricht dem Attribut material dort. BRU-0001 ist im Stichjahr nicht vorhanden (existenz_stichjahr
-        false) und wird nicht exportiert.'
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      historie:
-      - wert: Holz
-        text: Holzbrücke.
-        belegstufe: erfunden
-        begruendung: Lückenfüller für die Darstellung.
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
-      - wert: Holz
-        text: Holz. Braun/Hogenberg zeigt um 1582–1599 eine hölzerne Brücke mit Geländern; Mejer zeigt
-          1651 ein Bauwerk mit Bogenöffnung, dessen Material nicht erkennbar ist.
-        belegstufe: historisch_erfunden
-        begruendung: Q0014 zeigt eine Holzbrücke rund 100 Jahre vor dem Stichjahr. Ob sie bis 1700/1710
-          so blieb, ist nicht belegt; Mejers Bogen könnte auch einen Steinbau oder die Schleuse meinen.
-          Holz ist damit eine plausible Ableitung, kein Beleg für das Stichjahr.
-        quellen:
-        - *id003
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: BRU-0001 und WAS-0005 zusammengelegt (Entscheidung Projektleitung 2026-12-03, E-032)
       widersprueche: []

@@ -2,11 +2,13 @@ feature:
   id: GEB-0324
   typ: kaserne
   name: Baracke in Rödemis
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Kaserne der Gottorfer Truppen in Rödemis südlich der Au, gebaut zusammen mit den Husumer
-    Baracken ab 1704 (Q0017, Q0023). Zweigeschossiger Steinbau mit Hof; heute erinnert der Straßenname
-    „Bracken“ daran. Besteht 1710, nicht 1700.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Baracke in Rödemis entstand zusammen mit den Husumer Baracken (ab 1704), also vor dem Stichjahr.
+    In Rödemis südlich der Au; der heutige Straßenname „Bracken“ erinnert an die Kaserne. Das Anwesen
+    stand „verhältnismäßig frei“. Koordinaten nicht belegt. Etwa 50 bis 60 m lang und 10 m breit (Hielmcrone
+    nach Knüppel). Zweigeschossig. Massivbau („steinerne“ Gebäude); Backstein als regional übliches Mauermaterial.
+    Kaserne, in der auch die Familien der Soldaten wohnten.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -28,9 +30,11 @@ feature:
         fundstelle: S. 1
         aussage: '„Aber nicht nur in Husum gab es eine Kaserne, sondern auch im nahen Rödemis.“ Überschrift:
           „Schon kurz nach 1700 entstanden Kasernenanlagen in Husum und Rödemis“.'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
       alternativen:
@@ -40,8 +44,10 @@ feature:
         begruendung: Bau zusammen mit den Husumer Baracken ab der Verfügung vom 31. Mai 1704 (Q0017).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
     lage:
       wert:
         referenzpunkt: null
@@ -52,14 +58,15 @@ feature:
       begruendung: Ort nach Q0017 und Q0023; die genaue Stelle nur über den heutigen Straßennamen erschlossen
         (Q0023), keine Karte.
       quellen:
-      - &id003
-        id: Q0023
+      - id: Q0023
         fundstelle: S. 2
         aussage: Straßenname „Bracken“ in Rödemis als Verballhornung von „Baracke“; Pumpe am „Bracken“
           Ende der 1960er Jahre entfernt; Foto „Bracken“ um 1900 (S. 1).
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     abmessungen:
@@ -80,9 +87,11 @@ feature:
           etwa 50 bis 60 Meter lange und 10 Meter breite, zweigeschossige (steinerne) Gebäude, in denen
           auch die Familien der Soldaten wohnten“; Wäscheplatz vor, Torfschuppen und Toiletten hinter
           dem Haus, Brunnen in der Nähe, Abflussgraben an der Rückwand.'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche:
       - quelle: Q0017
         fundstelle: S. 2
@@ -92,8 +101,10 @@ feature:
           gibt außerdem für Husum „ebenfalls“ 148 × 34 Fuß (≈ 43,8 × 10,1 m) an, was zu 50–60 m nicht
           passt. Gewählt: Q0023, weil es die einzige Quelle zu Rödemis ist; bis zur Einsicht in Knüppel
           unsicher.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       historie: []
     geschosse:
       wert: 2
@@ -103,9 +114,11 @@ feature:
         ist nicht berichtet.
       quellen:
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     material:
@@ -116,9 +129,11 @@ feature:
         (Massivbau in der Region), die Quelle sagt nur „steinern“.
       quellen:
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     nutzung:
@@ -128,31 +143,10 @@ feature:
       begruendung: Nach Q0023 (Knüppel).
       quellen:
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-    hofanlage:
-      wert:
-        einfriedung: Reihe holländischer Weißpappeln; schwarzer Lattenzaun mit weißen Köpfen um den Hof
-        eingang: zwei rot gestrichene Schilderhäuschen
-        nebengebaeude:
-        - Torfschuppen
-        - Toiletten
-        wasser: Brunnen mit hölzerner Pumpe in der Nähe; Abflussgraben an der Rückwand
-        sonstiges: Wäscheplatz vor der Kaserne
-      text: Hof mit Pappelreihe, schwarzem Lattenzaun mit weißen Köpfen, zwei roten Schilderhäuschen am
-        Eingang, Wäscheplatz vorn, Torfschuppen und Toiletten hinten, Brunnen und Abflussgraben.
-      belegstufe: historisch_erfunden
-      begruendung: Beschreibung nach Q0023 (Knüppel), aber ohne Zeitangabe; sie kann einen späteren Zustand
-        zeigen (Anstrich, Zaun und Bäume ändern sich schneller als der Bau). Für 1710 als stimmige Darstellung
-        übernommen, nicht als Beleg.
-      quellen:
-      - *id002
-      - *id003
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []

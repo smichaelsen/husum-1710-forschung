@@ -2,13 +2,120 @@ feature:
   id: GEB-0001
   typ: kirche
   name: Marienkirche (alte Kirche St. Marien)
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: 'Gotische Kirche am Markt, Hauptkirche der Stadt: dreischiffiges Langhaus (Halle nach
-    Q0004, nach Haupt „unwahrscheinlich“ eine Halle; siehe bautyp) mit Westturm, hoher Chor mit Obergaden,
-    niedrigen Seitenschiffen und Polygonschluss (1510), Dachreiter über dem Chorbogen. Der Turm trägt
-    im Stichjahr keine hohe Spitze (1669 abgebrannt, neuer Aufsatz erst 1731; Q0005, Q0008, Q0011). 1807
-    abgebrochen (Q0004, Q0011).'
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Kirche steht im Stichjahr. Ihr mittlerer Teil geht auf die Kapelle von 1436 zurück; 1723 beschreibt
+    Krafft Chor, Altar und Orgel als vorhanden. Im April 1700 dient der Turm als Wachposten, 1708 wird
+    ein Vertrag über den Bücherschrank unter dem Turm geschlossen. Abgebrochen wurde sie laut Titel von
+    Q0004 1807. Danckwerth (1652): „ümbs Jahr 1500“ erbaut; Haupt (1887): 1807 abgerissen. Langhaus als
+    Halle unter einem großen Satteldach; höherer Chor mit Obergaden und niedrigeren Seitenschiffen. Westturm,
+    um 1500 errichtet. Im Stichjahr trägt er keine hohe Spitze: Die erste Spitze fiel 1602 bis an das
+    Gitterwerk herab (84 Fuß), die 1604 aufgesetzte zweite (95 Fuß) wurde am 27. April 1669 vom Blitz
+    entzündet und abgenommen. Seitdem misst der Turm 240 Fuß vom Fundament bis an das Gitterwerk. Erst
+    1731 kam darüber ein 12 Fuß hohes Gehäuse mit vergoldetem Knopf (danach 252 Fuß). Der Zustand ist
+    für 1700 und 1710 derselbe. Welches Fußmaß gemeint ist, sagt Laß nicht; hoehe_m bleibt deshalb null
+    (Umrechnung als Annahme in turm_hoehe_umrechnung). Was über dem Gitterwerk lag, steht in turm_abschluss.
+    Im April 1700 dient der Turm als Wachposten. Haupt (1887) gibt dieselbe Folge in Metern: Turm 92,90
+    m, Spitze 24 m 1602 vom Sturm herabgeworfen, neue Spitze 27,20 m 1604 (Jürgen Bahrenburg aus Stade),
+    1669 vom Blitz entzündet, erst 1731 eine 3,40 m hohe Bedachung; rechnerisch bleibt für 1669–1731,
+    also für beide Stichjahr-Kandidaten, ein Stumpf von 68,90 m (siehe turm_hoehe_umrechnung, alternativen).
+    Mejers Ansicht von 1651 (Q0009, unkoloriert) zeigt den Westturm mit Zifferblatt und einem sehr hohen,
+    schlanken Spitzhelm; sie bestätigt nur den Zustand vor dem Blitzschlag 1669. Der Kirchhof an der Kirche
+    ist der „grosse Kirchhof“, einer von drei Begräbnisplätzen der Stadt (1637). Er ist eingefriedet und
+    hat Durchgänge („Steigel“) an der Süder- und an der Norderseite; am nördlichen steht eine große Linde
+    (siehe kirchhof_linde). Der Küster hält ihn sauber (1701). Beim Steigel steht 1714 eine „Kirchen-Wohnung“.
+    Woraus die Einfriedung besteht, sagt keine Quelle. Fläche siehe PLA-0002. Braun/Hogenberg zeigt um
+    1582–1594 eine Mauer um den Kirchhof mit einem Torbau, an der Südseite einen langen niedrigen Bau
+    und am Ostrand einen kleinen Bau mit Walmdach (beide unbezeichnet). Ob die Mauer im Stichjahr noch
+    stand, ist nicht belegt. Dachreiter auf dem First über dem Chorbogen. Mejers Ansicht von 1651 zeigt
+    im unkolorierten Druck (Q0009) zwei übereinanderliegende Zwiebeln oder Knäufe mit Spitze und Wetterfahne,
+    der Grundriss eine zweite, kleinere Spitze östlich des Turms; Q0004 (nach 1731) eine Laterne mit Zwiebelhaube;
+    Haupt nennt ihn „Kupfergedeckt“ und „über dem Chorbogen“. Vermutlich ist er der „Schüler-Glockethurm
+    auf der Husumischen Kirche“, der am 22. Mai 1591 gerichtet (nach Heimreich schon 1588) und 1592 mit
+    Kupfer gedeckt wurde; in ihm hinge dann die 1717 genannte Schülerglocke. Braun/Hogenberg zeigt den
+    Dachreiter in zwei verschiedenen Ansichten (Q0013, Q0014; um 1582–1599) mit schlanker Spitze statt
+    Zwiebel; vermutlich wurde er zwischen etwa 1590 und 1651 umgebaut (Deutung). Spitzbogenfenster: sechs
+    je Langhausseite, drei unten und vier im Obergaden je Chorseite; Portale im Turm (nicht sichtbar,
+    angenommen) sowie an der Südseite unter dem zweiten Langhausfenster und im Chor. Strebepfeiler am
+    Chor, am Langhaus nur vereinzelt. Am oberen Ende des Turms sitzt das Gitterwerk („Tralligwerck“),
+    1602 erneuert. Ob darüber im Stichjahr eine niedrige Abdeckung lag, ist widersprüchlich überliefert:
+    Q0006 lässt das „jezund annoch“ sichtbare Verdeck schon nach 1669 entstehen, Q0008 und Q0007 datieren
+    Verdeck und Gehäuse auf 1731. Eingetragen ist deshalb kein Aufsatz (null). Der Turm ist 1500 und 1752
+    mit Kupfer gedeckt. 240 Fuß bis zum Gitterwerk entsprechen mit dem Husumer Fuß (0,29573 m, nach Iben)
+    71,0 m. Die Spanne der in Frage kommenden Fußmaße reicht von 68,8 m (Hamburger Fuß) bis 75,3 m (rheinländischer
+    Fuß). Mit demselben Maß ergeben Laß'' 324 Fuß bis zum Wetterhahn 95,8 m, also Pantens „96 Metern“
+    (Q0015). Der Wert dient der Darstellung (abmessungen). Der mittlere Teil der Kirche ist die 1431 vereinbarte,
+    1436 gebaute Kapelle zu Ehren des Heiligen Kreuzes, der Jungfrau Maria und St. Lamberti. Laß nennt
+    1432 als Baubeginn des Mauerwerks, 1470 bis 1474 das Gewölbe und 1495 den Abschluss; danach wurde
+    die Kirche nach Westen bis an den Turm verlängert (um 1500), dieses Stück sei „künstlicher, als das
+    übrige gemachet“. Zwei alte Türen der Kapelle, „unter der Orgel und nach dem Süden zu“, sind 1750
+    zugemauert. Chor im Osten, 1510 samt „Sacristey oder Kusterey“ begonnen. 1656 wird das Gewölbe im
+    Chor repariert. Im Chor stehen der Altar, die große Monstranz, an der Südseite Bildnisse früherer
+    Prediger und Begräbnisse (1694 genannt; Begräbnis Wedderkopp über der Erde mit eiserner Tür von 1692,
+    Inschrift 1701). Die Fenster hinter dem Altar trugen die Namen von Predigern und Ratspersonen; ein
+    Sturm warf sie 1670 aus, im Stichjahr fehlen sie. Laß unterscheidet einen „Neuen Chor“ und einen „alten
+    Chor“; was er damit meint, ist offen. Haupt (1887) beschreibt den Chor vor dem Abbruch: „in 3 Jochen
+    von niederen Seitenschiffen oder Kapellen, über denen er Oberlichtfenster zeigt, begleitet“, „sehr
+    stattlich und hoch“, „es scheint vierjochig, mit Polygonschluss und abgesetzten Strebepfeilern, an
+    seiner Südwestecke ein kleiner Treppenturm“. Die Jochzahl erschließt Haupt aus der Abbildung („es
+    scheint“). Er überliefert auch die Inschrift in der Sakristei von 1510 („Ist gebuwet dat Chor und
+    Sacristyen“). Fig. 676 zeigt Obergaden, niedrigeres Seitenschiff, Strebepfeiler und polygonalen Schluss.
+    An der Nordseite ist eine Kapelle angebaut, die Hardesvogt Hans Knudsen um 1522 errichten ließ. 1587
+    wird außerdem eine „Süder Capelle“ der Kirche genannt (frühere Einsegnung der Kinder). Größe und genaue
+    Lage sind nicht beschrieben; Q0004 zeigt nur die Südseite. Genannt werden eine „Norder Kirch-Thür“
+    (1692, mit Windfang), eine „süderste Kirchenthüre“ (1588) und „die westerste Thür“ (1634). Zwei alte
+    Türen der Kapelle von 1436, „unter der Orgel und nach dem Süden zu“, sind 1750 zugemauert. Wo die
+    Türen am Bau sitzen und wie sie aussehen, sagt keine der Stellen. Die Portale im Attribut oeffnungen
+    stammen aus Q0004 und sind nicht geändert; eine Nordtür fehlt dort, weil Q0004 die Nordseite nicht
+    zeigt. 1692 setzt der Baumeister der Kirche, Friedrich Jensen, „ein neuer Windfang inwendig bey der
+    Norder Kirch-Thür“. Er ist abnehmbar, weil er über dem Begräbnis des Perlstickers Peter Nickelsen
+    steht. Die Kirche hat Emporen („Böden“). 1702 wird „der Herrschaftl. Boden“ zur Landestrauer schwarz
+    bezogen. Der „neue Boden“ wird 1705/06 erweitert (Stuhlnummern auf dem neuen Boden 363–368, auf der
+    Norderseite 421–427); im Stichjahr ist er erweitert. 1713 wird „der oberste Orgel-Boden“ unterstützt,
+    1716 gibt es Gestühle „auf dem Wester-Orgel-Boden“; die Orgel steht demnach auf einer Empore, vermutlich
+    im Westen. Die Orgel wurde „gegen 1580“ gebaut und 1632 für 4316 Mark 14 ß grundlegend repariert.
+    Krafft nennt sie „bey unsern Zeiten nach und nach sehr verdorben, und fast gantz unbrauchbar“; 1723
+    wurde sie durchgehend repariert. Im Stichjahr steht also die Orgel von etwa 1580 in schlechter werdendem
+    Zustand. Sie steht auf einem Orgelboden (siehe emporen); „unter der Orgel“ liegt eine zugemauerte
+    alte Tür. Im Chor steht ein Flügelaltar. Nach Laß begann Meister Hans Brüggemann ihn 1521; er stehe
+    „annoch in der Husum. Kirche heut zu Tage“ (1750). Am äußeren Teil des linken Flügels ist der Archidiakon
+    Elias Coldehofius „wie ein Apostel mit einem langen Creutz in den Händen gemahlet“. Von den 18 Altären
+    der Kirche blieb 1527 nur einer in Gebrauch. Im „Neuen Chor“ steht außerdem ein Sakramentshäuslein
+    von Brüggemann mit Marienbild; beim Altar stehen Gemälde (1725 gefirnisst). Die Kanzel ist ein Geschenk
+    der Herzogin Augusta, eingeweiht am Allerheiligentag 1634; Laß nennt sie 1750 „die jezige“. Der Klappsitz
+    von 1602 wurde 1670 durch einen Stuhl ersetzt. 1702 wird sie zur Landestrauer schwarz bezogen. Gestalt
+    und Platz in der Kirche sind nicht beschrieben. Taufe (bei Laß Taufstein) „mit den 4 Evangelisten
+    in Meßing gegossen“, 1643 von Marcus Lüders gestiftet. 1642 liegt das Erbbegräbnis Danckwarth „unter
+    der Taufe und der Hrn. Prediger Stuhl“; 1591 hing ein Epitaph „an dem nordersten Pfeiler vor der Taufe“
+    (damals die ältere Taufe). Stundenglocke von 1602, gegossen nach dem Sturz der Turmspitze („Anno 1602.
+    M. Melcher Lucas Brant hefft mi im Nahmen Gads gegaten“), mit den Namen der Prediger, des Präsidenten,
+    der Ratsverwandten und Kirchgeschworenen „Auf der Süder Seiten zwischen dem Marien-Bild und dem Crucifix
+    mit den 2. Löwen“; zugleich wurde die Halbstundenglocke gegossen. Zwei große Glocken von 1506 (Bet-
+    oder Marienglocke, Sonntags- oder Annenglocke; Gießer Johannes de Wou). Die Wächterglocke von 1569
+    hing außen an der Nordseite des Turms, seit 1602 im Turm; 1713 wird sie wieder gezogen, 1729 umgegossen.
+    Dazu die Schülerglocke (siehe dachreiter). Die Kirche hat eine Uhr mit Stundenglocke: 1559 wird bezahlt,
+    „was zur Stunden-Glocke und zur Besoldung dessen, der den Zeiger stellet“ nötig ist; zur Zeit des
+    Pastors Tetzlevius (ab 1604) gibt es eine Zeigerscheibe „unter dem Thurm“. 1723 wird „die grosse Stadts
+    Uhre“ repariert; ob das die Kirchenuhr ist, sagt Laß nicht. In der Kirche hängt seit 1604 „der Zeiger“
+    (Predigtuhr). 1708 schließen die Kirchenvorsteher einen Vertrag über den „grün angestrichenen Bücher-Schrancken
+    unter dem Thurm in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg; die Witwe zahlt, „so
+    offt Sie oder Ihr Diener hier zu Marckte kommen“). Im Stichjahr steht der Schrank. Ratsgestühl mit
+    Jahreszahl 1617 und Stadtwappen („so wie sie anitzo sind“, 1750); Stuhl der Armenvorsteher von 1630;
+    „München Gestülte“ im Chor (1694 genannt); drei Messingkronen in der mittleren Reihe der Kirche (1630,
+    1643, 1655); Epitaphien, darunter das „Petersche“ in hölzernem Gehäuse mit zwei Türen (zwölf Apostel)
+    „unter dem Thurm nach dem Süden zu“; Bildnisse früherer Prediger im Chor an der Südseite. Die Gestühle
+    sind 1705/06 nummeriert; 1703 wird ein privates Gestühl erlaubt. Am Steigel der Norderseite steht
+    eine große Linde, „die Mutter“. Ihr Gegenstück „an dem Steigel der Süder Seiten“, „die Tochter“, ist
+    „etwa vor 50. Jahren“ (von 1723 gerechnet also um 1673) umgefallen und fehlt im Stichjahr. An der
+    Kirche steht die Küsterei mit der Küsterwohnung (eigenes Feature GEB-0299); Laß nennt 1510 „Sacristey
+    oder Kusterey“ als Anbau des Chors. Südöstlich des Turms stand 1602 ein „altes Leich-Haus“; ob es
+    im Stichjahr noch steht, ist nicht belegt (null). Bauabschnitte nach Haupt: 1431 gestattet und bis
+    1436 der Ostteil des Schiffs gebaut; 1470–74 das „niedrige Gewölbe der »mittleren Kirche«“; ab 1495
+    die Kirche ausgebaut und nach Westen erweitert, dann der Turm begonnen, sein Gewölbe 1500 geschlossen,
+    er selbst 1506/7 vollendet; 1510 der neue Chor und die Sakristei (Inschrift); um 1522 eine Nordkapelle.
+    Danckwerth (1652): die Bürger hätten „ümbs Jahr 1500“ ihre große Kirche erbaut. Abbruch 1807. Haupts
+    „Ostteil des Schiffes“ für den Bau von 1431–36 und Kraffts „mittelsten Theil dieser Kirchen“ widersprechen
+    sich nicht: Westlich lagen Erweiterung und Turm, östlich der Chor.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -56,9 +163,11 @@ feature:
         fundstelle: S. 454/455 (n485, n486)
         aussage: Der Bau „ward 1807, weil einige Steine im Turmgewölbe abbröckelten, abgerissen. Der Erlös
           betrug 48 000 M.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert: true
@@ -66,10 +175,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
       - wert: true
         text: Die Kirche steht im Stichjahr. Ihr mittlerer Teil geht auf die Kapelle von 1436 zurück;
@@ -106,254 +219,15 @@ feature:
         - id: Q0004
           fundstelle: Titel des Blatts
           aussage: „Den gamle Kirke i Husum (nedrevet 1807.)“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
-    lage:
-      wert:
-        referenzpunkt: [503376.9, 6036601.5]
-        beschreibung: am Markt; Westturm etwa am heutigen Tinebrunnen, Chor im Bereich der heutigen Kirche
-      text: Die Kirche steht am Markt. Der Westturm steht etwa dort, wo heute der Tinebrunnen steht; Langhaus
-        und Chor reichen nach Osten über den Platz der heutigen Kirche. Referenzpunkt ist die Mitte des
-        Langhauses.
-      belegstufe: erfunden
-      begruendung: 'KI-Weltwissen und unregistrierte Hinweise, Quelle ausstehend: Laut Gemeindeseite stand
-        der alte Turm am Platz des Tinebrunnens; laut Wikipedia ist die heutige Kirche etwa halb so groß
-        wie die alte, der Marktplatz entstand vor ihrer Westfassade, und Teile des alten Fundaments wurden
-        wiederverwendet (Georadar 2006, nach Iben). Position des Brunnens aus Q0003.'
-      quellen:
-      - id: Q0003
-        fundstelle: node 253257724
-        aussage: Lage des Tinebrunnens (Asmussen-Woldsen-Denkmal) E 503348.4, N 6036593.9
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie:
-      - wert:
-          referenzpunkt: null
-          beschreibung: am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche
-        text: Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht.
-        belegstufe: erfunden
-        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Referenzpunkt für den Low-Fi-Build aus Q0002 gesetzt
-      - wert:
-          referenzpunkt: [503397.7, 6036606.9]
-          beschreibung: am Marktplatz, Lage etwa im Bereich der heutigen Marienkirche
-        text: 'Die Kirche steht am Markt, ungefähr dort, wo heute die Marienkirche steht. Als Referenzpunkt
-          (Mitte des Langhauses) dient der Schwerpunkt der heutigen Kirche.
-
-          '
-        belegstufe: erfunden
-        begruendung: 'KI-Weltwissen, Quelle ausstehend: Die alte Kirche stand am Platz der heutigen. Der
-          Referenzpunkt ist der Schwerpunkt der heutigen Kirche aus Q0002. Q0001 zeigt die Kirche dort,
-          wo Norder- und Suderstraße im Westen zusammenlaufen; das passt dazu, ist aber noch nicht eingearbeitet.
-
-          '
-        quellen:
-        - id: Q0002
-          fundstelle: way 26216987
-          aussage: Grundriss der heutigen Marienkirche; Schwerpunkt E 503397.7, N 6036606.9
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Westturm an den Tinebrunnen gelegt (Hinweise auf die Größe der alten Kirche)
-      unsicherheit: ±25 m
-    abmessungen:
-      wert:
-        achse_grad: 75
-        langhaus_laenge_m: 48
-        langhaus_breite_m: 30
-        traufhoehe_m: 13
-        dachneigung_grad: 55
-        chor_laenge_m: 30
-        chor_breite_m: 26
-        chor_mittelschiff_breite_m: 16
-        chor_obergaden_traufhoehe_m: 21
-        chor_seitenschiff_traufhoehe_m: 11
-        chor_dachneigung_grad: 60
-        turm_breite_m: 11
-        turm_mauerhoehe_m: 34
-        helm_hoehe_m: 37
-        dachreiter_hoehe_m: 14
-      text: 'Darstellungswerte für das Blender-Modell: Hallenlanghaus 48 × 30 m, Traufe 13 m; basilikaler
-        Chor 30 × 26 m mit Obergaden (Traufe 21 m) und Seitenschiffen (Traufe 11 m); Westturm 11 m breit,
-        Mauerwerk 34 m, darüber Helmstumpf 37 m bis zum Gitterwerk (gesamt 71 m, siehe turm_hoehe_umrechnung);
-        Dachreiter 14 m. Über dem Gitterwerk steht im Stichjahr keine Spitze (Attribut turm). helm_hoehe_m
-        meint jetzt den Helmstumpf bis zum Gitterwerk; das Modell zeichnet ihn bisher als spitze Pyramide,
-        was nur ein Behelf ist.'
-      belegstufe: erfunden
-      begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle in Metern (Regel 6). Gliederung
-        und Proportionen grob nach Q0004 (gezeichnet, nicht gemessen). Turm: Gesamthöhe 71 m aus der Umrechnung
-        der belegten 240 Fuß bis zum Gitterwerk (Q0008 S. 15; Attribut turm_hoehe_umrechnung, Husumer
-        Fuß nach Q0019). Die Teilung in 34 m Mauerwerk und 37 m Helmstumpf ist erfunden; wo das Mauerwerk
-        endet, sagt keine Quelle. Der bisherige Wert (Helm 46 m, gesamt 80 m) ging von einer Spitze aus,
-        die seit 1669 fehlt. Achse wie die heutige Kirche (Q0002).'
-      quellen:
-      - id: Q0008
-        fundstelle: S. 15, Fußnote (Scan 25)
-        aussage: 'Turmhöhe nach Abnahme der Spitze 1669 und bis zum Aufsatz von 1731: 240 Fuß bis an das
-          Gitterwerk (Zahlen am Bild geprüft)'
-      - id: Q0002
-        fundstelle: way 26216987
-        aussage: Längsachse der heutigen Kirche etwa 75°
-      - id: Q0004
-        fundstelle: gesamte Ansicht
-        aussage: 'Proportionen: niedrige Traufe, sehr hohes Langhausdach, Chorfirst etwa auf Höhe des
-          Langhausfirsts'
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie:
-      - wert:
-          achse_grad: 75
-          langhaus_laenge_m: 42
-          langhaus_breite_m: 20
-          traufhoehe_m: 12
-          dachneigung_grad: 55
-          chor_laenge_m: 12
-          chor_breite_m: 13
-          turm_breite_m: 9
-          turm_mauerhoehe_m: 26
-          helm_hoehe_m: 24
-        text: 'Darstellungswerte für den Low-Fi-Build: Langhaus 42 × 20 m, Traufe 12 m, Chor 12 × 13 m
-          im Osten, Westturm 9 m breit, Mauerwerk 26 m, Helm 24 m.
-
-          '
-        belegstufe: erfunden
-        begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle (Regel 6). Die Achse folgt der
-          heutigen Kirche (Q0002), also etwa geostet. Die Turmhöhe ist grob an die Proportion in der Ansicht
-          von Q0001 angelehnt: Turm mit Helm etwa 3,5- bis 4-mal so hoch wie die Traufe des Langhauses
-          (Schätzung nach Augenmaß).
-
-          '
-        quellen:
-        - id: Q0001
-          fundstelle: Ansicht oben rechts, Kirche um x 2470–2670, y 90–430 px
-          aussage: Kirche mit sehr hohem, schlankem Turm mit Spitzhelm; Turm etwa 3,5–4× Traufhöhe des
-            Langhauses
-        - id: Q0002
-          fundstelle: way 26216987
-          aussage: Längsachse der heutigen Kirche etwa 75°
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Gliederung und Maße für das Blender-Einzelmodell überarbeitet
-      - wert:
-          achse_grad: 75
-          langhaus_laenge_m: 48
-          langhaus_breite_m: 30
-          traufhoehe_m: 13
-          dachneigung_grad: 55
-          chor_laenge_m: 30
-          chor_breite_m: 26
-          chor_mittelschiff_breite_m: 16
-          chor_obergaden_traufhoehe_m: 21
-          chor_seitenschiff_traufhoehe_m: 11
-          chor_dachneigung_grad: 60
-          turm_breite_m: 11
-          turm_mauerhoehe_m: 34
-          helm_hoehe_m: 46
-          dachreiter_hoehe_m: 14
-        text: 'Darstellungswerte für das Blender-Modell: Hallenlanghaus 48 × 30 m, Traufe 13 m; basilikaler
-          Chor 30 × 26 m mit Obergaden (Traufe 21 m) und Seitenschiffen (Traufe 11 m); Westturm 11 m breit,
-          Mauerwerk 34 m, Helm 46 m (gesamt 80 m); Dachreiter 14 m.'
-        belegstufe: erfunden
-        begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle (Regel 6). Gliederung und Proportionen
-          grob nach Q0004 (gezeichnet, nicht gemessen). Turmhöhe als Kompromiss: Q0001 legt etwa 3,5–4×
-          Traufhöhe nahe (≈ 50 m), der Hinweis „zuletzt fast hundert Meter“ (Wikipedia, nicht registriert)
-          betrifft einen späteren Zustand. Achse wie die heutige Kirche (Q0002).'
-        quellen:
-        - id: Q0001
-          fundstelle: Ansicht oben rechts, Kirche um x 2470–2670, y 90–430 px
-          aussage: Kirche mit sehr hohem, schlankem Turm mit Spitzhelm; Turm etwa 3,5–4× Traufhöhe des
-            Langhauses
-        - id: Q0002
-          fundstelle: way 26216987
-          aussage: Längsachse der heutigen Kirche etwa 75°
-        - id: Q0004
-          fundstelle: gesamte Ansicht
-          aussage: 'Proportionen: niedrige Traufe, sehr hohes Langhausdach, Chorfirst etwa auf Höhe des
-            Langhausfirsts'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
-        grund: 'Q0005–Q0008 eingearbeitet: im Stichjahr keine hohe Turmspitze, Höhe bis zum Gitterwerk
-          240 Fuß'
-      - wert:
-          achse_grad: 75
-          langhaus_laenge_m: 48
-          langhaus_breite_m: 30
-          traufhoehe_m: 13
-          dachneigung_grad: 55
-          chor_laenge_m: 30
-          chor_breite_m: 26
-          chor_mittelschiff_breite_m: 16
-          chor_obergaden_traufhoehe_m: 21
-          chor_seitenschiff_traufhoehe_m: 11
-          chor_dachneigung_grad: 60
-          turm_breite_m: 11
-          turm_mauerhoehe_m: 34
-          helm_hoehe_m: 38
-          dachreiter_hoehe_m: 14
-        text: 'Darstellungswerte für das Blender-Modell: Hallenlanghaus 48 × 30 m, Traufe 13 m; basilikaler
-          Chor 30 × 26 m mit Obergaden (Traufe 21 m) und Seitenschiffen (Traufe 11 m); Westturm 11 m breit,
-          Mauerwerk 34 m, darüber Helmstumpf 38 m bis zum Gitterwerk (gesamt 72 m, siehe turm_hoehe_umrechnung);
-          Dachreiter 14 m. Über dem Gitterwerk steht im Stichjahr keine Spitze (Attribut turm). helm_hoehe_m
-          meint jetzt den Helmstumpf bis zum Gitterwerk; das Modell zeichnet ihn bisher als spitze Pyramide,
-          was nur ein Behelf ist.'
-        belegstufe: erfunden
-        begruendung: 'Lückenfüller für die Darstellung, keine Maßquelle in Metern (Regel 6). Gliederung
-          und Proportionen grob nach Q0004 (gezeichnet, nicht gemessen). Turm: Gesamthöhe 72 m aus der
-          Umrechnung der belegten 240 Fuß bis zum Gitterwerk (Q0008 S. 15; Attribut turm_hoehe_umrechnung,
-          Fußmaß offen). Die Teilung in 34 m Mauerwerk und 38 m Helmstumpf ist erfunden; wo das Mauerwerk
-          endet, sagt keine Quelle. Der bisherige Wert (Helm 46 m, gesamt 80 m) ging von einer Spitze
-          aus, die seit 1669 fehlt. Achse wie die heutige Kirche (Q0002).'
-        quellen:
-        - id: Q0008
-          fundstelle: S. 15, Fußnote (Scan 25)
-          aussage: 'Turmhöhe nach Abnahme der Spitze 1669 und bis zum Aufsatz von 1731: 240 Fuß bis an
-            das Gitterwerk (Zahlen am Bild geprüft)'
-        - id: Q0002
-          fundstelle: way 26216987
-          aussage: Längsachse der heutigen Kirche etwa 75°
-        - id: Q0004
-          fundstelle: gesamte Ansicht
-          aussage: 'Proportionen: niedrige Traufe, sehr hohes Langhausdach, Chorfirst etwa auf Höhe des
-            Langhausfirsts'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: 'Turmhöhe an turm_hoehe_umrechnung angepasst (Husumer Fuß, Q0019): 72 → 71 m'
-    grundriss:
-      wert:
-        polygon: null
-        ausrichtung: geostet
-        gliederung: Langhaus mit Chor, Westturm
-      text: Geostetes Langhaus mit Chor im Osten und Turm im Westen.
-      belegstufe: historisch_erfunden
-      begruendung: 'Die Ostung und der Westturm sind bei gotischen Stadtkirchen der Region die Regel.
-        Grundriss und Maße dieser Kirche sind nicht belegt.
-
-        '
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
     bautyp:
       wert: Hallenlanghaus mit basilikalem Chor
       text: Langhaus als Halle unter einem großen Satteldach; höherer Chor mit Obergaden und niedrigeren
@@ -367,9 +241,11 @@ feature:
         fundstelle: Langhaus x 165–1290, Chor x 1290–2020, y 1030–1745 px
         aussage: Langhaus als Halle unter einem Satteldach; Chor basilikal mit Obergaden und niedrigerem
           Seitenschiff
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: '2026-11-15'
       widersprueche:
       - quelle: Q0011
         fundstelle: S. 456 (n487)
@@ -383,8 +259,10 @@ feature:
           am Langhaus. Das spricht für eine Halle oder eine Stufenhalle, schließt eine Basilika ohne Obergaden
           („ohne Oberlicht“) aber nicht aus. Der Wert bleibt „Hallenlanghaus“, weil er auf einer Ansicht
           beruht; Haupts Urteil ist ein Einwand ohne erkennbare Grundlage.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
       - quelle: Q0029
         fundstelle: S. 105 (PDF 112), nur OCR; Abb. 15 (PDF 111) am Bild
         aussage: „Langhaus als Pseudobasilika mit Schleppdach, Fenster in den Seitenschiffen. Chor vierjochig,
@@ -396,18 +274,24 @@ feature:
           mit Haupts „Basilika ohne Oberlicht“ (Q0011) und sieht von außen so aus wie die Halle aus Q0004:
           ein großes Dach, keine Obergadenfenster am Langhaus. Das Innere zeigt keine Ansicht. Nicht aufgelöst;
           der Wert bleibt, weil sich am Außenbau nichts ändert. Den basilikalen Chor bestätigt Q0029.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-04
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-04'
       historie:
       - wert: gotische Hallenkirche
         text: Gotische Kirche, vermutlich als Hallenkirche angelegt.
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Gliederung nach Hinweis V-016
       - wert: Hallenlanghaus mit basilikalem Chor
         text: Langhaus als Halle unter einem großen Satteldach; höherer Chor mit Obergaden und niedrigeren
@@ -416,33 +300,15 @@ feature:
         begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
           nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0004 (vorher Hinweis aus V-016)
-    material:
-      wert:
-        mauerwerk: Backstein, rot
-        dach: Ziegel
-      text: Rotes Backsteinmauerwerk, Ziegeldach.
-      belegstufe: historisch_erfunden
-      begruendung: Backsteingotik ist im Nordseeraum üblich; das Dachmaterial ist unbelegt.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche:
-      - quelle: Q0001
-        fundstelle: Ansicht oben rechts, Kirchendach um x 2480–2670, y 270–380 px
-        aussage: Das Kirchendach ist blau koloriert (Schiefer oder Blei?), nicht ziegelrot.
-        wert:
-          dach: blau (Schiefer oder Blei?)
-        bewertung: Die Kolorierung des Digitalisats ist nicht sicher zeitgenössisch (Q0001 ist ein Internetfund).
-          Der Wert „Ziegel“ bleibt vorerst stehen; eine Quelle zur Dachdeckung wird gebraucht.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-      historie: []
     turm:
       wert:
         hoehe_m: null
@@ -550,9 +416,11 @@ feature:
         aussage: '„Die Spitze des 92,90 m hohen Turmes 1602 vom Sturm zerstört, neue Turmspitze 1604 von
           Jürgen Bahrenburg aus Stade, durch Blitz 1669 zerstört, neue Turmbedachung erst 1731.“ Stützt:
           keine Spitze im Stichjahr. Nicht unabhängig von Haupt (Q0011 S. 455), Meterwert wie dort'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche:
       - quelle: Q0004
         fundstelle: Turmhelm x 155–455, y 40–870 px
@@ -564,8 +432,10 @@ feature:
           Nachtrag 2026-11-16 (claude-fable-5-2): Q0008 S. 15 und Q0007 S. 103 datieren den Aufsatz über
           dem Gitterwerk auf 1731. Q0004 zeigt also einen Zustand nach dem Stichjahr. Q0001 zeigt die
           1669 abgenommene Spitze und ist für das Stichjahr ebenfalls nicht mehr maßgeblich.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
       - quelle: Q0006
         fundstelle: S. 79 (Scan 81)
         aussage: 1604 neue Spitze, „10 Fuß länger, aber nicht so schön als die alte“; bei 84 Fuß der alten
@@ -575,8 +445,10 @@ feature:
         bewertung: Q0008 S. 15 und Q0006 S. 129 nennen 95 Fuß. Unterschied von 1 Fuß, vermutlich Rundung
           („10 Fuß länger“). Nicht aufgelöst; für das Stichjahr ohne Folge, weil die Spitze seit 1669
           fehlt. Q0006 S. 79 nur OCR.
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       - quelle: Q0006
         fundstelle: S. 38 (Scan 40), Fußnote
         aussage: Die Spitze sei 1602 „abgebrannt“.
@@ -585,8 +457,10 @@ feature:
           wint und storm“). Der Sturm ist dreifach genannt, davon zweimal am Bild geprüft; „abgebrannt“
           ist vermutlich eine Verwechslung mit 1669. Nicht aufgelöst; für das Stichjahr ohne Folge. Nur
           OCR.'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       historie:
       - wert:
           hoehe_m: null
@@ -597,10 +471,14 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; die Höhe muss aus einer Stadtansicht abgeleitet
           werden
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0001; Helmform präzisiert
       - wert:
           hoehe_m: null
@@ -614,10 +492,14 @@ feature:
         - id: Q0001
           fundstelle: Ansicht oben rechts, Turm um x 2470–2500, y 90–430 px
           aussage: sehr hoher, schlanker Turm mit Spitzhelm
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
       - wert:
           hoehe_m: null
@@ -688,10 +570,14 @@ feature:
           fundstelle: Ansicht oben rechts, Turm um x 2470–2500, y 90–430 px
           aussage: 'sehr hoher, schlanker Turm mit Spitzhelm (Zustand 1651: die 1604 aufgesetzte, 1669
             abgenommene Spitze)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
       alternativen:
       - wert:
@@ -707,8 +593,10 @@ feature:
         - id: Q0004
           fundstelle: Turmhelm x 155–455, y 40–870 px
           aussage: geschweifter Achteckhelm mit offener Laterne und zwei Zwiebelhauben
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
     kirchhof:
       wert:
         einfriedung: vorhanden, Bauart unbelegt
@@ -758,9 +646,11 @@ feature:
         fundstelle: Husum-Ansicht, Kirchhof um x 2190–2720, y 1080–1260 px
         aussage: ummauerter Kirchhof mit Torbau, langer niedriger Bau an der Südseite, kleiner Walmdachbau
           am Ostrand (Zustand um 1582–1594)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -770,10 +660,14 @@ feature:
         belegstufe: historisch_erfunden
         begruendung: Innerstädtische Kirchhöfe als Begräbnisplätze waren um 1700 üblich.
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
       - wert:
           einfriedung: vorhanden, Bauart unbelegt
@@ -815,24 +709,15 @@ feature:
         - id: Q0001
           fundstelle: Grundriss, Pixel x 888–965, y 1107–1152
           aussage: Einfriedung (Linie) um das Kirchensymbol (Zustand 1651)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
-    fassade_details:
-      wert:
-        fenster: Spitzbogenfenster, Bleiverglasung
-        portal: Westportal im Turm
-      text: Spitzbogige, bleiverglaste Fenster; der Haupteingang liegt im Turm.
-      belegstufe: erfunden
-      begruendung: Gattungstypischer Lückenfüller für die Darstellung.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
     dachreiter:
       wert:
         vorhanden: true
@@ -892,9 +777,11 @@ feature:
           Form einer barocken Laterne.“ Die Abbildung zeigt eine Laterne mit Zwiebelhaube auf dem First
           am Chorbogen'
         bezugszeit: '1669'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 71 (Scan 73)
@@ -904,8 +791,10 @@ feature:
         bewertung: Laß nennt beide Daten nebeneinander (22. Mai 1591 im Haupttext, 1588 nach Heimreich).
           Nicht aufgelöst; gewählt ist 1591, weil Laß es mit Tagesdatum gibt. Für das Stichjahr ohne Folge.
           Nur OCR.
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       - quelle: Q0013
         fundstelle: Husum-Ansicht, Kirche x 2230–2720, Dachreiter über dem Ostteil um x 2485, y 720–850
           px
@@ -917,8 +806,10 @@ feature:
           die Errichtung des Schüler-Glockenturms auf 1591 (nach Heimreich 1588); die Vorlage von Q0013
           kann davor entstanden sein und einen Vorgänger zeigen. Für das Stichjahr gilt Mejers Form, die
           näher liegt und von Q0004 (nach 1731) gestützt wird.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       - quelle: Q0014
         fundstelle: Husum-Ansicht, Dachreiter um x 3095–3125, y 1980–2170 px
         aussage: Um 1582–1599 trägt das Dach über dem Übergang zum Chor einen Dachreiter mit schlanker,
@@ -929,8 +820,10 @@ feature:
           dafür, dass der Dachreiter um 1590 eine Spitze trug und erst vor 1651 die Zwiebelform erhielt;
           vielleicht ist die Spitze der Bau von 1588/1591 selbst. Für das Stichjahr bleibt Mejers Form
           (1651) gewählt.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       historie:
       - wert:
           vorhanden: true
@@ -948,10 +841,14 @@ feature:
         - id: Q0004
           fundstelle: x 1270–1360, y 685–1060 px
           aussage: Dachreiter mit Laterne und Zwiebelhaube auf dem First am Übergang Langhaus/Chor
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
       - wert:
           vorhanden: true
@@ -984,10 +881,14 @@ feature:
         - id: Q0007
           fundstelle: S. 65–66 (Scan 73–74)
           aussage: '1717: „Schüler Glocke“ genannt (Scan 73 am Bild geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
       - wert:
           vorhanden: true
@@ -1038,10 +939,14 @@ feature:
           aussage: 'Südansicht nach Trap: Westturm mit hohem, spitzem, schlankem Helm (Zustand mit Spitze,
             also vor 1669), Langhaus unter einem hohen Satteldach, Chor mit Obergaden, niedrigerem Seitenschiff
             mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
       - wert:
           vorhanden: true
@@ -1092,10 +997,14 @@ feature:
           aussage: 'Südansicht nach Trap: Westturm mit hohem, spitzem, schlankem Helm (Zustand mit Spitze,
             also vor 1669), Langhaus unter einem hohen Satteldach, Chor mit Obergaden, niedrigerem Seitenschiff
             mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
     oeffnungen:
       wert:
@@ -1122,9 +1031,11 @@ feature:
           x 1520–1600
         aussage: 'Südseite: sechs Spitzbogenfenster im Langhaus, Portal unter dem zweiten Fenster; drei
           Fenster im Seitenschiff, vier im Obergaden; kleines Chorportal'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: '2026-11-15'
       widersprueche: []
       historie:
       - wert:
@@ -1143,10 +1054,14 @@ feature:
         begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
           nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0004 (vorher Hinweis aus V-016)
       unsicherheit: Nordseite und Westportal angenommen
     strebepfeiler:
@@ -1162,9 +1077,11 @@ feature:
       - id: Q0004
         fundstelle: Strebepfeiler am Chor x 1290–2020 und am Langhaus beiderseits des Portals x 420–620
         aussage: Strebepfeiler am Chor; am Langhaus zwei Strebepfeiler beiderseits des Südportals
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: '2026-11-15'
       widersprueche: []
       historie:
       - wert: *id002
@@ -1173,10 +1090,14 @@ feature:
         begruendung: Hinweis aus Quellenvorschlag V-016 (Stich „Den gamle Kirke i Husum (nedrevet 1807.)“,
           nicht registriert, zeigt den Zustand vor dem Abbruch); Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0004 (vorher Hinweis aus V-016)
     turm_abschluss:
       wert:
@@ -1213,9 +1134,11 @@ feature:
         fundstelle: S. 104 (PDF 111), nur OCR
         aussage: „neue Turmbedachung erst 1731“; ein Verdeck nach 1669 erwähnt Q0029 nicht (wie Q0008,
           nach Haupt)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 129 (Scan 131)
@@ -1228,8 +1151,10 @@ feature:
           1731 durch das Verdeck ersetzt, das Laß 1750 sieht; (b) Laß zieht in Q0006 die Ereignisse zusammen.
           Nicht aufgelöst. Für das Modell folgt in beiden Fällen: keine hohe Spitze, höchstens eine niedrige
           Abdeckung. Q0006 S. 129 nur OCR.'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       historie: []
       alternativen:
       - wert:
@@ -1243,8 +1168,10 @@ feature:
           fundstelle: S. 129 (Scan 131)
           aussage: '27. April 1669, 23 Uhr: Blitzschlag in den Turm; die 95 Fuß hohe Spitze muss herunter
             und kann nicht wieder errichtet werden (nur OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
     turm_hoehe_umrechnung:
       wert:
         hoehe_bis_gitterwerk_m: 71.0
@@ -1272,9 +1199,11 @@ feature:
       - id: Q0015
         fundstelle: S. 276 (4)
         aussage: 'Turm der Marienkirche: 1507 „die endgültige Höhe von 96 Metern“ erreicht (ohne Herleitung)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -1294,10 +1223,14 @@ feature:
           fundstelle: S. 15, Fußnote (Scan 25)
           aussage: 240 Fuß vom Fundament bis an das Gitterwerk; welcher Fuß gemeint ist, sagt Laß nicht
             (Zahlen am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0019 (Iben, Hafeneinrichtungen) eingearbeitet
       unsicherheit: ±1 m bei Husumer Fuß; ±4 m über alle in Frage kommenden Fußmaße; die 240 Fuß sind
         selbst ein runder Rechenwert
@@ -1320,8 +1253,10 @@ feature:
             Blitz entzündete sie 1669, und der Stumpf erhielt erst 1731 eine nur 3,40 m hohe Bedachung
             (h also nun 72,30).“ Meterwerte ohne Quellenangabe, offenbar aus Laß’ Fußangaben umgerechnet
             (92,90 m ↔ 324 Fuß)
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
     mittelkirche:
       wert:
         ursprung: Kapelle
@@ -1353,9 +1288,11 @@ feature:
         aussage: Die Kapelle von 1432 ist der Teil „zwischen dem Glockthurm und dem Chor“; Beweis seien
           „die beyden alte Kirchthüren, unter der Orgel und nach dem Süden zu, so beyde zugemauret“ (Zustand
           1750) (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 36 (Scan 38)
@@ -1365,8 +1302,10 @@ feature:
           abschluss: 1495
         bewertung: 'Kein harter Widerspruch: Krafft nennt mit 1436 die Ausführung des Vertrags von 1431,
           Laß Baubeginn und Abschluss. Gewählt ist 1436, weil am Bild geprüft; Q0006 S. 36 nur OCR.'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       historie: []
     chor:
       wert:
@@ -1443,9 +1382,11 @@ feature:
         aussage: 'Südansicht nach Trap: Westturm mit hohem, spitzem, schlankem Helm (Zustand mit Spitze,
           also vor 1669), Langhaus unter einem hohen Satteldach, Chor mit Obergaden, niedrigerem Seitenschiff
           mit Pultdach, Strebepfeilern und polygonalem Schluss, Dachreiter am Übergang Langhaus/Chor'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert:
@@ -1493,10 +1434,14 @@ feature:
           fundstelle: S. 248, Fußnote (Scan 276)
           aussage: Die Namen der Prediger standen „in denen Fenstern, die hinter dem Altar in der Kirche
             zu finden, und erst Anno 1670 durch einem starken Wind ausgeworfen worden“ (am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     kapellen:
       wert:
@@ -1517,9 +1462,11 @@ feature:
       - id: Q0006
         fundstelle: S. 72 (Scan 74)
         aussage: '1587: „Süder Capelle“ der Kirche (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     tueren:
@@ -1559,9 +1506,11 @@ feature:
         fundstelle: S. 10 (Scan 18)
         aussage: '1703: privates Gestühl, nicht höher als „die oberste Hengen der dabey befindlichen Kirchen-Thüre“
           (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     windfang:
@@ -1581,9 +1530,11 @@ feature:
         fundstelle: S. 141 (Scan 143)
         aussage: '1692: Baumeister Friedrich Jensen setzt „ein neuer Windfang inwendig bey der Norder
           Kirch-Thür“, abnehmbar, über dem Begräbnis des Perlstickers Peter Nickelsen (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     emporen:
@@ -1614,9 +1565,11 @@ feature:
       - id: Q0007
         fundstelle: S. 59–61 (Scan 67–69)
         aussage: '1716: Gestühle „auf dem Wester-Orgel-Boden“ (nur OCR)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -1648,10 +1601,14 @@ feature:
         - id: Q0007
           fundstelle: S. 59–61 (Scan 67–69)
           aussage: '1716: Gestühle „auf dem Wester-Orgel-Boden“ (nur OCR)'
-        autor: &id004 {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor: &id004
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
           übernommen'
       alternativen:
@@ -1681,7 +1638,7 @@ feature:
           fundstelle: S. 59–61 (Scan 67–69)
           aussage: '1716: Gestühle „auf dem Wester-Orgel-Boden“ (nur OCR)'
         autor: *id004
-        erfasst_am: 2026-11-16
+        erfasst_am: '2026-11-16'
     orgel:
       wert:
         baujahr_circa: 1580
@@ -1708,17 +1665,21 @@ feature:
         aussage: Die Kapelle von 1432 ist der Teil „zwischen dem Glockthurm und dem Chor“; Beweis seien
           „die beyden alte Kirchthüren, unter der Orgel und nach dem Süden zu, so beyde zugemauret“ (Zustand
           1750) (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 62 (Scan 64), Fußnote
         aussage: Baujahr der Orgel in der OCR „1180“; Reparatur 1632, starke Verbesserung 1723.
         bewertung: Sicher ein Lesefehler der OCR für 1580; Laß verweist an der Stelle selbst auf Krafft
           S. 317 f. Am Bild zu prüfen.
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       - quelle: Q0011
         fundstelle: S. 456 (n487)
         aussage: Orgel „1573 gebaut, 1632 für 5180 M. gebessert, war sehr schön. Das Rückpositiv hatte
@@ -1734,8 +1695,10 @@ feature:
           ähnelt; möglicherweise gehört die OCR-Zahl gar nicht zum Baujahr (Vermutung der KI). Krafft
           nennt für 1632 4316 Mark 14 ß, Haupt 5180 M. Am Bild von Q0006 S. 62 zu prüfen. Gewählt bleibt
           „gegen 1580“, weil am Bild geprüft; für das Stichjahr ohne Folge.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
       historie: []
     altar:
       wert:
@@ -1778,9 +1741,11 @@ feature:
         fundstelle: S. 91 (Scan 99)
         aussage: '1725: Die Magistra Chröcheln lässt „die bey dem Altar stehende Gemählte renoviren und
           mit Fernis überstreichen“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     kanzel:
@@ -1806,9 +1771,11 @@ feature:
       - id: Q0007
         fundstelle: S. 9 (Scan 17)
         aussage: '1702: „der Cantzel“ wird schwarz bezogen (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     taufe:
@@ -1831,9 +1798,11 @@ feature:
       - id: Q0006
         fundstelle: S. 69 f. (Scan 71/72)
         aussage: '1591: Epitaph Schulze „an dem nordersten Pfeiler vor der Taufe“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     glocken:
@@ -1886,9 +1855,11 @@ feature:
       - id: Q0007
         fundstelle: S. 65–66 (Scan 73–74)
         aussage: '1717: „Schüler Glocke“ genannt (Scan 73 am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     turmuhr:
@@ -1917,9 +1888,11 @@ feature:
       - id: Q0007
         fundstelle: S. 87 (Scan 95)
         aussage: 'Sommer 1723: Orgel und „die grosse Stadts Uhre“ repariert (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     buecherschrank:
@@ -1940,9 +1913,11 @@ feature:
         fundstelle: S. 16–17 (Scan 24–25)
         aussage: Vertrag vom 18. Juni 1708 über den „grün angestrichenen Bücher-Schrancken unter dem Thurm
           in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg) (nur OCR)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -1963,10 +1938,14 @@ feature:
           fundstelle: S. 16–17 (Scan 24–25)
           aussage: Vertrag vom 18. Juni 1708 über den „grün angestrichenen Bücher-Schrancken unter dem
             Thurm in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg) (nur OCR)
-        autor: &id005 {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor: &id005
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
           übernommen'
       alternativen:
@@ -1985,7 +1964,7 @@ feature:
           aussage: Vertrag vom 18. Juni 1708 über den „grün angestrichenen Bücher-Schrancken unter dem
             Thurm in der Husumschen Kirche“ (Buchhändler Liebernickel, Hamburg) (nur OCR)
         autor: *id005
-        erfasst_am: 2026-11-16
+        erfasst_am: '2026-11-16'
     ausstattung:
       wert:
         ratsgestuehl: von 1617, mit Stadtwappen
@@ -2033,9 +2012,11 @@ feature:
         fundstelle: S. 13–14 (Scan 21–22)
         aussage: '1705–1706: Der „neue Boden“ in der Kirche wird erweitert; Stuhlnummern auf dem neuen
           Boden 363–368, auf der Norderseite 421–427 (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     kirchhof_linde:
@@ -2056,9 +2037,11 @@ feature:
         aussage: Linde „an dem Steigel der Süder Seiten“, „etwa vor 50. Jahren umgefallen“, genannt „die
           Tochter“; „die an der Norder-Seite am Steigel noch jetzt stehende“ heißt „die Mutter“ (am Bild
           geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anbauten:
@@ -2088,9 +2071,11 @@ feature:
       - id: Q0006
         fundstelle: S. 75 (Scan 77)
         aussage: '1602: Die Turmspitze fällt nach Südosten „bey dem alten Leich-Hause“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     bauzeit:
@@ -2141,8 +2126,10 @@ feature:
         fundstelle: S. 102–103 (Scan 138–139)
         aussage: 1431 Vertrag über eine eigene Kapelle, „so auch 1436. geschehen, und den mittelsten Theil
           dieser Kirchen ausmachet“ (Scan 139 am Bild geprüft)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie: []

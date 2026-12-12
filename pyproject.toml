@@ -1,7 +1,7 @@
 [project]
-name = "husum-stichjahr"
+name = "husum-1710-forschung"
 version = "0.1.0"
-description = "Daten und Werkzeuge für das 3D-Modell Husum um 1700"
+description = "Husum 1710: Quellen, Auswertung und belegte Fakten"
 requires-python = ">=3.11"
 dependencies = [
     "pyyaml>=6.0",

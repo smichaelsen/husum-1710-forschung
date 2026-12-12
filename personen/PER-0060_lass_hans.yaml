@@ -12,9 +12,11 @@ person:
         fundstelle: S. 17 (Scan 25)
         aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
           Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -29,23 +31,11 @@ person:
         fundstelle: S. 17 (Scan 25)
         aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
           Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -74,9 +64,11 @@ person:
         aussage: 'Kirchgeschworener des Jahres 1709 in der Glockengeld-Liste: „Hans Laſſ (q)“ (am Bild
           geprüft)'
         bezugszeit: '1709'
-      autor: &id002 {typ: ki, name: claude-opus-5-5}
+      autor: &id002
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -91,9 +83,11 @@ person:
         begruendung: Nur OCR, am Bild zu prüfen; daher höchstens wahrscheinlich.
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
         ersetzt_von: *id002
         grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
           offene_fragen §9)
@@ -108,9 +102,11 @@ person:
         fundstelle: S. 17 (Scan 25)
         aussage: 'Bücherschrank-Vertrag vom 18. Juni 1708, Unterzeichner (Kirchenvorsteher): Raetie Richters,
           Johannes Jansen, Niß Lorenzen Fischer, Hans Laß, Michael Petersen (Kurator) (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -131,7 +127,7 @@ person:
       - *id003
       autor: *id002
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -144,9 +140,11 @@ person:
           Beleg für das Jahr, es wird aber auch nichts behauptet.'
         quellen:
         - *id004
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
         ersetzt_von: *id002
         grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
           offene_fragen §9)

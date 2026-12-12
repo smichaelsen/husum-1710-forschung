@@ -12,9 +12,11 @@ person:
         fundstelle: S. 23 (Scan 31)
         aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
           alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -29,23 +31,11 @@ person:
         fundstelle: S. 23 (Scan 31)
         aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
           alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -64,21 +54,11 @@ person:
         fundstelle: S. 23 (Scan 31)
         aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
           alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    stand:
-      wert: null
-      text: Stand nicht belegt.
-      belegstufe: erfunden
-      begruendung: 'Nicht belegt; die Quelle nennt Herkunft und Handwerk, keinen Rechtsstand. Ob Einwohner
-        oder Durchreisender, ist offen (Regel 2: nichts ergänzt).'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -97,9 +77,11 @@ person:
         fundstelle: S. 23 (Scan 31)
         aussage: „d. 10 Juny soll ein Jude Samuel Levi aus Prag gebürtig / seines Handwerckes ein Schneider
           alhier nach der Vesper getaufet / und mit dem Nahmen Peter Christian beleget worden seyn.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -113,8 +95,12 @@ person:
           offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
           für das Jahr, es wird aber auch nichts behauptet.'
         quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

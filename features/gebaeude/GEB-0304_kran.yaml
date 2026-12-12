@@ -2,11 +2,20 @@ feature:
   id: GEB-0304
   typ: kran
   name: Kran am Hafen
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: 'Hafenkran der Stadt („Krahn oder Wippe“): Privileg von 1526, 1671 in Betrieb, 1734 erneut
-    der Stadt überlassen (Q0006, Q0007). Drehkran mit Handspaken (Inventar 1710), Maße nach dem Plan von
-    1784 (Q0019).'
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    1526 erhält der Flecken das Recht, „das Hövet beym Wasser zu bauen, auch einen Krahn oder Wippe daselbst
+    aufzurichten“; 1592 darf der „baufällige Krahn“ neu gebaut werden. 1671 haben sich Schiffer „bey dem
+    Krahnmeister“ anzugeben und „das Krahn Pfahl- und Brücken-Geld“ zu erlegen. 1734 überlässt die Herrschaft
+    der Stadt „den Krahn wiederum aufs neue auf 20 Jahre“. Nach dem Privileg von 1526 am „Hövet beym Wasser“,
+    bei dem die Häuser „bis an die Holle Gate“ abgebrochen werden durften; 1671 wird Krangeld zusammen
+    mit Pfahl- und Brückengeld erhoben. Der Kran steht also am Hafen bei der Schiffbrücke (STR-0007, WAS-0002);
+    die Stelle ist nicht genauer belegt. Jakobsen nennt 1775 den „Landes-Herrschaftliche[n] Krahn bey
+    der Schiff-Brücke“; nach dem Bollwerksriss 1784 ragte der Kranstandort aus der Uferwand hervor, was
+    Iben für den ursprünglichen Standort hält. Ein Drehkran: Nach einem Inventar vom 26. Juni 1710 musste
+    er „zum Drehen mit Handspaken bewegt werden“. Ibens Rekonstruktion nach dem Bollwerksriss von 1784
+    zeigt ein Kranhaus mit Satteldach auf einer Königswelle mit Drehkranz. Material nicht ausdrücklich
+    genannt (null); Holz liegt nahe.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -36,9 +45,11 @@ feature:
         fundstelle: S. 117 (Scan 125)
         aussage: '20. April 1734: Die Herrschaft überlässt der Kommune „den Krahn wiederum aufs neue auf
           20 Jahre“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     lage:
@@ -72,9 +83,11 @@ feature:
         fundstelle: S. 9
         aussage: „Der Standort des Krans ragt aus der Uferwand hervor. Dies zeigt auch der Bollwerksentwurf
           von 1784 … Es scheint, dass der Kranstandort ursprünglich ist“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -97,10 +110,14 @@ feature:
           fundstelle: S. 130 (Scan 132)
           aussage: '1671: Schiffer haben sich „bey dem Krahnmeister“ anzugeben und „das Krahn Pfahl- und
             Brücken-Geld“ zu erlegen (am Bild geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0019 (Iben, Hafeneinrichtungen) eingearbeitet
     bautyp:
       wert:
@@ -117,16 +134,17 @@ feature:
         (1592 Neubau erlaubt, 1671 in Betrieb). Die Bauform (Königswelle, Dach) stammt aus dem Plan von
         1784.
       quellen:
-      - &id001
-        id: Q0019
+      - id: Q0019
         fundstelle: S. 9, Abb. 48
         aussage: 'Kran nach Bollwerksriss 1784, Fußmaß „Husumer Fuß = 0,29573 m“: „Kranlänge = 5,30 m,
           Kranhöhe bis zur Traufe = 5,40 m, Giebelhöhe = 2,70 m, Fundamenthölzer für die Königswelle –
           4,20 m, Drehkranz = 0,55 m“; Breite und Ausleger geschätzt. „Inventarium“ vom 26. Juni 1710
           (Stadtarchiv Husum CM 2100): „dass der Kran zum Drehen mit Handspaken bewegt werden musste“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -140,28 +158,12 @@ feature:
           aussage: 'Privileg 1526: „das Hövet beym Wasser zu bauen, auch einen Krahn oder Wippe daselbst
             aufzurichten“, dazu „die nächst dem Hövet stehenden Hauser bis an die Holle Gate abzubrechen“
             (nur OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0019 (Iben, Hafeneinrichtungen) eingearbeitet
-    abmessungen:
-      wert:
-        laenge_m: 5.3
-        traufhoehe_m: 5.4
-        giebelhoehe_m: 2.7
-        drehkranz_m: 0.55
-        breite_m: null
-      text: Länge 5,30 m, Traufhöhe 5,40 m, Giebel 2,70 m, Drehkranz 0,55 m nach Ibens Rekonstruktion
-        aus dem Bollwerksriss von 1784; Breite und Ausleger hat Iben geschätzt (hier null).
-      belegstufe: historisch_erfunden
-      begruendung: Maße von 1784, umgerechnet mit 0,29573 m je Fuß. Für das Stichjahr nur unter der Annahme,
-        dass der Kran zwischen 1710 und 1784 nicht ersetzt wurde (nicht belegt); daher historisch_erfunden.
-      quellen:
-      - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-      unsicherheit: Maße gelten für 1784; Umrechnung nach Iben.

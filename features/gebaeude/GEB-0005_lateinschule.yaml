@@ -2,10 +2,30 @@ feature:
   id: GEB-0005
   typ: schule
   name: Lateinschule (Gelehrtenschule)
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: 'Stadtschule (Lateinschule): Schulgebäude um 1531 aus dem Material des Grauen Klosters
-    gebaut (Q0005, Q0006), fünf Klassen; der Kantor wohnt „auf der Schule“. Lage nicht belegt.'
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Stadtschule besteht im Stichjahr in einem eigenen Schulgebäude: Es wurde um 1531 gebaut; 1717
+    und 1718 wohnt der Kantor „auf der Schule“. Rektor ist von 1688 bis 1712 Christianus Prætorius; 1710
+    schützt der Rat die „ordentliche Stadt-Schule“ gegen Klippschulen. Pontoppidan zählt 1781 „begge Skolerne“
+    (die Lateinschule und die Freischule) zum 4. Quartier, zu dem auch „nogle Huse ved Torvet“ gehören.
+    Das Schulgebäude ist nach ihm dasselbe, das um 1531 errichtet wurde; also stand die Schule im Stichjahr
+    an derselben Stelle. In der Ansicht (Tafel bei S. 772) bezeichnet er mit „4. Latinsk Skole“ ein Haus
+    zwischen Schloss und Kirche; die Tafel ist aber nach Mejer 1651 gezeichnet, die Zuordnung stammt von
+    Pontoppidan. Ein genauer Standort ist nicht belegt. Q0029 nennt den Standort genauer: im Garten des
+    Grundstücks Norderstraße 2, mit der Schmalseite an der Süderstraße; das Gebäude stand bis zum Abbruch
+    1873, „neben der Marienkirche“. Aus dem Material des abgebrochenen Grauen Klosters „ward daraus um
+    die Zeit, da das Gast-Haus 1531. aufgebauet worden, auch zugleich die Schule erbauet“ (Krafft); „Circa
+    1531 wurde das hiesige Schul-Gebäude aufgeführet“ (Laß). 1533 schenkt Christian III. der Schule 1100
+    Mk. Seit der neuen Schulfundation Herzog Friedrichs vom 8. Oktober 1632 hat die Schule fünf Schulkollegen
+    und ebenso viele Klassen; 1722 werden „5 Classen“ genannt. Die fünf Stellen (Rektor, Konrektor, Subrektor,
+    Kantor, Schreib- und Rechenmeister) sind für 1700 und 1710 namentlich besetzt. Der Kantor wohnt im
+    Schulgebäude: 1717 erhält er 10 Rthlr. „zur Reparation seiner Wohn-Stube auf der Schulen“, 1718 stirbt
+    Cantor Heinsius „auf seiner Cammer auf der Schule“. Laß schreibt 1750, die früheren Kantoren hätten
+    „auf der Schule gewohnet: so nicht mehr geschicht“. Rektor und Konrektor haben 1750 freie Häuser,
+    Subrektor und Kantor nicht; 1705 erhält der abgehende Konrektor Kistener „ein freyes Haus“. Der Rat
+    nennt sie 1710 die „ordentliche Stadt-Schule“ und „grose Stadts-Schule“; Laß schreibt um 1750 „Stadts-Schule“,
+    „Latein. Schule“ und „Lycaeum“. Ein nicht großer Backsteinbau mit Treppengiebel, mit der Schmalseite
+    an der Süderstraße (Q0029, nach Grelstorffs Aquarell, vor dem Abbruch 1873).'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -40,9 +60,11 @@ feature:
       - id: Q0007
         fundstelle: S. 69 (Scan 77)
         aussage: '1718: Cantor Heinsius stirbt „auf seiner Cammer auf der Schule“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -51,10 +73,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
     lage:
       wert:
@@ -116,10 +142,12 @@ feature:
         aussage: Für das 1867 eingeweihte „königliche Gymnasium“ an der Süderstraße riss man „eine Reihe
           von Bürgerhäusern“ ab; es sollte „das alte und viel zu kleine Gebäude unmittelbar hinter der
           Kirche ersetzen“.
-        bezugszeit: "1867"
-      autor: {typ: ki, name: claude-opus-5-5}
+        bezugszeit: '1867'
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche:
       - quelle: Q0039
         fundstelle: S. 65 (Bildunterschrift Süderstraße Nr. 6)
@@ -128,7 +156,9 @@ feature:
         bewertung: Kein echter Widerspruch. „vorher“ meint die Vorgängerinstitution, nicht den Standort
           Süderstraße 6; Hielmcrone im selben Band (S. 30) und Q0029 (S. 124) legen das alte Gebäude hinter
           die Kirche. Für 1710 standen auf dem Gelände Süderstraße 6 Bürgerhäuser (S. 30). Wert unverändert.
-        autor: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
       unsicherheit: Lage auf das Grundstück Norderstraße 2 (Zählung 1939) genau; Grundstücksgrenzen 1710
         und Koordinate offen.
       historie:
@@ -138,10 +168,14 @@ feature:
         begruendung: Keine Angabe ohne Quelle. Kraffts Kirchen- und Schulhistorie (1723) dürfte Auskunft
           geben.
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
       - wert:
           referenzpunkt: null
@@ -164,10 +198,14 @@ feature:
         - *id002
         - *id003
         - *id004
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-04
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-04'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0029 (Kunstdenkmäler des Kreises Husum, 1939) eingearbeitet
     bauzeit:
       wert:
@@ -188,9 +226,11 @@ feature:
         fundstelle: S. 95 (Scan 97)
         aussage: „Circa 1531 wurde das hiesige Schul-Gebäude aufgeführet“ (am Bild geprüft)
       - *id005
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     klassen:
@@ -218,9 +258,11 @@ feature:
         aussage: Rektor Prætorius 1688–1712; Konrektor Kistener 1669–1705, Bendel ab 1706; Subrektor Ebio
           1674–1704/05, Brodersen ab 1704; Kantor Steinbrecher 1687–1702, Laurentius 1702–1712; Schreib-
           und Rechenmeister Petersen 1697–1722 (Scan 375, 386, 389, 393, 397, 401 am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     kantorwohnung:
@@ -252,9 +294,11 @@ feature:
         fundstelle: S. 350 (Scan 386)
         aussage: '1705: Kistener nimmt seine Dimission, „da ihm, nebst einem freyen Haus, ein gewisses
           an Geld jährlich gereichet ward“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_stichjahr:
@@ -273,9 +317,11 @@ feature:
       - id: Q0008
         fundstelle: S. 17, Fußnote (Scan 27)
         aussage: „Stadts-Schule“, „Latein. Schule“, „Lycaeum“ mit Rector und vier Kollegen (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     bautyp:
@@ -292,8 +338,10 @@ feature:
         ausgeschlossen; daher wahrscheinlich (Regel 9). Grelstorffs Aquarell selbst liegt nicht vor.
       quellen:
       - *id005
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []

@@ -2,9 +2,22 @@ feature:
   id: GEB-0306
   typ: stadttor
   name: Oster Thor
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Stadttor, 1712 als „Oster Thor“ genannt (Q0007). Lage und Gestalt unbekannt.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Dass die Stadt Tore hat, ist für 1700 (Bürgerwachen „bey den Thoren“) und 1711 (Tore abends verschlossen,
+    Schlüssel bei Magistratspersonen) belegt. Mit Namen erscheint das Oster Tor nur 1712: „3 Galgen bey
+    dem Norder- Oster- und Südersten Thor“. Gestalt des Tores unbekannt (torbau null). Belegt ist, dass
+    die Tore 1711 abends verschlossen und die Schlüssel abgeliefert werden, sie also Torflügel haben.
+    Eine Stadtmauer gab es nicht: Danckwerth (1652) schreibt nach Ranzovius, Husum sei nicht „mit Mauren/
+    Wällen und Graben umbgeben“ worden; Haupt (1887): „Eigentliche Befestigungen hat sie nicht gehabt“,
+    und 1465 „durfte sich [Husum] mit einem Zaun befestigen“; Laß nennt nirgends Mauer oder Wall. Mejers
+    Ansicht von 1651 zeigt am Stadtrand einen langen Planken- oder Palisadenzaun und dort, wo die Straße
+    auf die Stadt trifft, einen Holzbau mit dunkler Öffnung (Tor? Bude?). Haupt liest in derselben Ansicht:
+    „Tore schliessen daselbst die Ausgänge“ (am Hafen). Die Tore sind demnach Durchlässe in einer Zaun-
+    oder Häuserlinie, keine Mauertore; ob an diesem Tor ein Zaun anschloss, ist nicht belegt. Schlagbäume
+    „bey allen Thoren“ (1712) und Galgen vor den Toren (1711/1712) liegen nach den Stichjahr-Kandidaten
+    und gehören nicht ins Modell. Braun/Hogenberg zeigt um 1582–1594 einen langen Zaun am ganzen Südrand
+    der Stadt, im Westen am Hafen keinen; das stützt den Zaun als Stadtgrenze für das 16. und 17. Jahrhundert.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -29,22 +42,11 @@ feature:
         aussage: '1712: „Die zum Anfang dieses Jahrs eingenommene 3 Galgen bey dem Norder- Oster- und
           Südersten Thor / wurden wieder aufgerichtet“; Bürgerwache „bey den Thoren auch den Schlagbäumen“
           (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lage:
-      wert: null
-      text: Lage nicht belegt. Dem Namen nach im Osten der Stadt. Weil das Norder Tor bei der Osterende
-        liegt (GEB-0305), ist offen, an welcher Straße das Oster Tor steht.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Q0005–Q0008 nennen die Lage nicht. Koordinaten
-        kann erst eine Karte liefern.'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     bautyp:
@@ -106,9 +108,11 @@ feature:
         fundstelle: Husum-Ansicht, Zaun am Südrand um x 1970–4330, y 1490–1600 px
         aussage: Planken- oder Palisadenzaun mit Versprüngen entlang der Gärten am Südrand der Stadt;
           im Westen am Hafen kein Zaun (Zustand um 1582–1594)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche:
       - quelle: Q0014
         fundstelle: Husum-Ansicht, Nordufer der Au um x 700–3790, y 2350–2550 px
@@ -118,8 +122,10 @@ feature:
           beide schließen sich nicht aus. Auch Mejer zeigt den Zaun nur für einen Abschnitt. Der Wert
           (Zaun an Abschnitten des Stadtrands) bleibt; dass an jedem Tor ein Zaun anschloss, ist nicht
           belegt.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       historie:
       - wert: null
         text: Gestalt unbekannt. Belegt ist nur, dass die Tore 1711 abends verschlossen und die Schlüssel
@@ -139,10 +145,14 @@ feature:
           fundstelle: S. 38 (Scan 46)
           aussage: '1712: „Zu mehrerer Sicherheit sind bey allen Thoren Schlagbäume gemachet worden.“
             (am Bild geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
       - wert:
           torbau: null
@@ -195,10 +205,14 @@ feature:
           fundstelle: S. 454 (n485)
           aussage: „Danckwerths Ansicht von 1651 (Danckw. 79) zeigt die zahlreichen Giebelhäuser am Hafen.
             Tore schliessen daselbst die Ausgänge.“
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
       - wert:
           torbau: null
@@ -258,8 +272,12 @@ feature:
           fundstelle: Husum-Ansicht, Zaun am Südrand um x 1970–4330, y 1490–1600 px
           aussage: Planken- oder Palisadenzaun mit Versprüngen entlang der Gärten am Südrand der Stadt;
             im Westen am Hafen kein Zaun (Zustand um 1582–1594)
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet

@@ -3,9 +3,15 @@ feature:
   typ: marsch
   name: Marsch westlich der Stadt
   schema_version: 0.1
-  beschreibung: Der Porrenkoog westlich und nördlich der Stadt, eingedeicht um 1480–1508, von der Kleikuhle
-    bis Hockensbüll. Q0001 (1651) nennt ihn „Purren Koeg“ und zeigt Parzellen, teils mit Tieren. Grünland
-    ohne Höfe (Q0033).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Der Porrenkoog westlich der Stadt besteht im Stichjahr: Beliebung von 1529, genannt 1634, 1651 (Q0001),
+    1700 (Graben „nach dem Porren-Koege“), 1702 (Deichbruch), 1718 und 1756. Anfang 1702 brach der Deich
+    und der Koog wurde überflutet; bis 1718 folgten weitere Schäden (siehe WAS-0004). Im früheren Kandidatenjahr
+    liegt der Koog vor diesen Einbrüchen, im späteren mitten in der Schadenszeit. Grünland für Weide und
+    Heu, ohne Höfe; der Koog war die Weide der Husumer Bürger mit Kühen. Ackerbau war wegen der tiefen
+    Lage und des moorigen Bodens nicht möglich. „Purren Koeg“ (Q0001, 1651; ebenso in „Purren Koegs-Teich“
+    zu 1634). Später „Porren-Koeg“ (1700), „Purrenkoog“ (1702), „Purrenkooger“ (1718), „Porrenkoog“ (Laß
+    1750). Heute Porrenkoog.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -51,9 +57,11 @@ feature:
       - id: Q0008
         fundstelle: S. 310 (Scan 352)
         aussage: '7. Okt. 1756: Der Koog „an der Wester-Seite der Stadt Husum“ wird überflutet'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -61,10 +69,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Q0001 (Mejer 1651) eingearbeitet
       - wert: true
         text: Westlich der Stadt liegt 1651 der „Purren Koeg“, vermutlich auch im Stichjahr.
@@ -82,10 +94,14 @@ feature:
           id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel x 60–260, y 930–1070
           aussage: Beschriftung „Purren Koeg“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     nutzung:
       wert: Grünland (Weide und Wiese), unbesiedelt
@@ -103,9 +119,11 @@ feature:
       - id: Q0033
         fundstelle: S. 35 f.
         aussage: rund 500 Demat; Koogfläche im Süden fast einen Meter unter dem Meeresspiegel
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie:
       - wert: Weideland
@@ -113,135 +131,15 @@ feature:
         belegstufe: historisch_erfunden
         begruendung: Marschen der Westküste dienten um 1700 vor allem der Viehweide; für Husum unbelegt.
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-12-04
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-12-04'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0033 eingearbeitet
-    lage:
-      wert:
-        flaeche:
-        - [501117.4, 6037625.9]
-        - [501097.5, 6037846.0]
-        - [501082.0, 6037928.1]
-        - [501010.1, 6038098.9]
-        - [500943.5, 6038345.7]
-        - [501228.3, 6038402.0]
-        - [501427.4, 6038419.4]
-        - [501479.9, 6038432.6]
-        - [501612.8, 6038530.2]
-        - [501646.8, 6038543.8]
-        - [501774.3, 6038518.9]
-        - [501805.4, 6038521.2]
-        - [501884.4, 6038496.2]
-        - [501937.9, 6038510.9]
-        - [501973.9, 6038537.8]
-        - [502052.1, 6038539.9]
-        - [502061.1, 6038515.0]
-        - [502233.2, 6038402.5]
-        - [502284.5, 6038381.3]
-        - [502474.2, 6038381.6]
-        - [502597.0, 6038397.9]
-        - [502835.9, 6038388.0]
-        - [502911.0, 6038395.7]
-        - [502879.1, 6038145.9]
-        - [502834.1, 6037977.5]
-        - [502773.3, 6037843.1]
-        - [502598.1, 6037543.7]
-        - [502558.3, 6037460.2]
-        - [502540.8, 6037403.9]
-        - [502514.7, 6037174.9]
-        - [502535.8, 6037038.5]
-        - [502573.1, 6036937.7]
-        - [502764.9, 6036500.8]
-        - [502831.9, 6036393.4]
-        - [502904.3, 6036317.0]
-        - [502737.1, 6036218.1]
-        - [502536.1, 6036117.5]
-        - [502297.0, 6036052.2]
-        - [502195.1, 6036061.6]
-        - [501906.4, 6036065.4]
-        - [501690.1, 6036129.6]
-        - [501668.9, 6036119.8]
-        - [501659.3, 6036079.8]
-        - [501632.7, 6036087.5]
-        - [501643.9, 6036127.6]
-        - [501583.8, 6036159.0]
-        - [501608.0, 6036240.2]
-        - [501679.1, 6036219.3]
-        - [501709.9, 6036305.2]
-        - [501703.7, 6036340.3]
-        - [501626.9, 6036502.4]
-        - [501620.2, 6036533.5]
-        - [501631.2, 6036579.2]
-        - [501669.5, 6036660.1]
-        - [501298.5, 6037263.2]
-        - [501249.0, 6037330.0]
-        - [501168.5, 6037489.1]
-        beschreibung: heutiger Stadtteil Porrenkoog ohne den späteren Dockkoog (GEL-0014)
-      text: Fläche des Porrenkoogs von der Kleikuhle und dem Nordufer der Au bis an die Geest bei Hockensbüll,
-        im Westen bis an den alten Seedeich (WAS-0004, dritte Linie), im Osten bis an Nordhusum; etwa
-        324 ha.
-      belegstufe: historisch_erfunden
-      begruendung: 'Umriss des heutigen Stadtteils Porrenkoog (Q0032, Relation 8004397) ohne die Fläche
-        des späteren Dockkoogs. Die Westgrenze ist damit der alte Deich, dessen Lage 1710 gut begründet
-        ist (WAS-0004). Nord-, Ost- und Südgrenze sind Verwaltungsgrenzen von heute; dass sie dem Geestrand
-        und der Koogsgrenze von 1710 folgen, ist nicht belegt. Zum Vergleich: Q0033 nennt rund 500 Demat.
-        Die Fläche schließt im Süden heutige Hafen- und Gewerbeflächen ein, die 1710 teils Stadt- oder
-        Hafengelände waren.'
-      quellen:
-      - id: Q0032
-        fundstelle: relation 8004397 (Version 2), admin_level 10
-        aussage: Stadtteil Porrenkoog
-      - id: Q0033
-        fundstelle: S. 35 f., Abb. 1
-        aussage: Porrenkoog zwischen Hockensbüll und Husum, rund 500 Demat, im Westen der Seedeich
-      - id: Q0033
-        fundstelle: S. 38 f., Abb. 1.3 (Mejer 1642)
-        aussage: „Purren Koeg“ zwischen Geest, Seedeich und Hallig
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-05
-      widersprueche: []
-      historie:
-      - wert:
-          flaeche:
-          - [502736.3, 6037275.4]
-          - [502803.5, 6037226.5]
-          - [502858.1, 6037141.5]
-          - [502909.8, 6037036.9]
-          - [502950.1, 6036927.8]
-          - [502977.5, 6036837.2]
-          - [502995.9, 6036699.3]
-          - [503012.8, 6036612.1]
-          - [503017.2, 6036571.6]
-          - [503001.1, 6036485.4]
-          - [502919.7, 6036463.3]
-          - [502895.4, 6036444.2]
-          - [502790.9, 6036415.4]
-          beschreibung: zwischen westlichem Blattrand, der schraffierten Linie im Nordosten (dahinter
-            der Streifen „die Maas“ und die Häuserreihe von „Northuſum“) und dem Band am Nordufer des
-            Stroms
-        text: Fläche des „Purren Koeg“ nach Q0001; die Westgrenze ist der Blattrand, nicht die wirkliche
-          Grenze.
-        belegstufe: historisch_erfunden
-        begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: purren_koeg) und mit der Georeferenzierung
-          gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70
-          m) nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen
-          aber außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt
-          und bekommt die niedrigere Stufe. Unsicherheit: Lage ±150 m (außerhalb der Passpunkte, Transformation
-          extrapoliert; Schätzung).'
-        quellen:
-        - id: Q0001
-          fundstelle: Grundriss, Pixel x 20–345, y 330–1355
-          aussage: 'Purren Koeg: Fläche zwischen westlichem Blattrand, der schraffierten Linie im Nordosten
-            („die Maas“) und dem Band am Hewer ſtroem'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-05
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: '§17 (d): Fläche bis an den Deich und die Geest bei Hockensbüll erweitert'
-      unsicherheit: West- und Südgrenze ±50 m; Nord- und Ostgrenze ±200 m (Schätzung)
     name_stichjahr:
       wert: Purren Koeg
       text: „Purren Koeg“ (Q0001, 1651; ebenso in „Purren Koegs-Teich“ zu 1634). Später „Porren-Koeg“
@@ -276,9 +174,11 @@ feature:
         fundstelle: S. 61 f. (Scan 63/64)
         aussage: 'Laß zu 1561: Wester-Ziegelhof „in der Wester-Ende zu Ausgang der Fischer- König- oder
           Pracher-Strasse, nahe am Porrenkoog“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Purren Koeg
@@ -288,8 +188,12 @@ feature:
           ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet

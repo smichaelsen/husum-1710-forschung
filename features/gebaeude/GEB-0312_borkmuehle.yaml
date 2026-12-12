@@ -2,10 +2,15 @@ feature:
   id: GEB-0312
   typ: muehle
   name: Borkmühle vor dem Norder Tor
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Borkmühle vor dem Norder Tor, 1713 erstmals genannt (Q0007, Q0008). Antrieb und Gestalt
-    unbekannt.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    1713 werden Geschütze „bey der Borck Mühle niedergesetzet“; die Sägens-Artikel (bestätigt 1739) nennen
+    die „Borck Mühlen“; 1752 gehört „die Borck-Mühle vor dem Husumer Norder-Thor“ Hans Hinrich Erichsen.
+    Vor dem Norder Tor (GEB-0305), also außerhalb der Stadt bei der Osterende. Möglich ist, dass Mejers
+    Windmühle nordöstlich der Stadt (GEB-0294) diese Mühle ist; belegt ist das nicht. Pontoppidans Grundplan
+    setzt „10. Bark-Møllen“ an die Wegekreuzung nordöstlich der Stadt, dorthin, wo Mejer 1651 Windmühlen
+    zeichnet. Das stützt die Gleichsetzung mit GEB-0294, belegt sie aber nicht: Das Kartenbild folgt Mejer,
+    nur die Legende stammt von Pontoppidan (Bezugszeit 1781).'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -27,9 +32,11 @@ feature:
         fundstelle: S. 63–64 (Scan 73–74)
         aussage: '1752: „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (am
           Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     lage:
@@ -53,19 +60,23 @@ feature:
           (300 dpi)
         aussage: Legende „10. Bark-Møllen“ an der Wegekreuzung nordöstlich der Stadt; Kartenbild nach
           Mejer 1651
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche:
       - quelle: Q0028
         fundstelle: S. 122 (OCR)
-        aussage: '„Die Schusterzunft besaß, mit wechselnden Miteigentümern, vor dem Ostertor eine Borkmühle
-          (Windmühle).“ Eigentümer 1769 u. a. Zimmermeister H. H. Erichsen (StA Husum Nr. 1538).'
-        bewertung: 'Vermutlich kein echter Widerspruch: Der Eigentümer H. H. Erichsen ist derselbe wie 1752
-          bei Laß; das „Norder-Thor“ bei Laß liegt am Ende von Norderstraße/Osterende, das Momsen nach den
-          Namen von 1769–1860 „Ostertor“ nennt. Neu ist der Antrieb (Windmühle), Bezugszeit 1769. Wert
-          unverändert; Gleichsetzung von Norder- und Ostertor am Bild der Tafeln prüfen.'
-        autor: {typ: ki, name: claude-opus-5-5}
+        aussage: „Die Schusterzunft besaß, mit wechselnden Miteigentümern, vor dem Ostertor eine Borkmühle
+          (Windmühle).“ Eigentümer 1769 u. a. Zimmermeister H. H. Erichsen (StA Husum Nr. 1538).
+        bewertung: 'Vermutlich kein echter Widerspruch: Der Eigentümer H. H. Erichsen ist derselbe wie
+          1752 bei Laß; das „Norder-Thor“ bei Laß liegt am Ende von Norderstraße/Osterende, das Momsen
+          nach den Namen von 1769–1860 „Ostertor“ nennt. Neu ist der Antrieb (Windmühle), Bezugszeit 1769.
+          Wert unverändert; Gleichsetzung von Norder- und Ostertor am Bild der Tafeln prüfen.'
+        autor:
+          typ: ki
+          name: claude-opus-5-5
       historie:
       - wert:
           referenzpunkt: null
@@ -79,20 +90,12 @@ feature:
           fundstelle: S. 63–64 (Scan 73–74)
           aussage: '1752: „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (am
             Bild geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
-    bautyp:
-      wert: null
-      text: Antrieb (Wind, Wasser oder Pferd) und Gestalt sind nicht belegt.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
-        nicht beschrieben.'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []

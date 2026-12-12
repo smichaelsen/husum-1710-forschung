@@ -3,8 +3,11 @@ feature:
   typ: priel
   name: Hafenzufahrt zur Hever
   schema_version: 0.1
-  beschreibung: Wasserlauf vom Hafen nach Westen. Q0001 (1651) beschriftet ihn als „Hewer ſtroem“ und
-    zeigt ihn als breiter werdenden Strom zwischen zwei schraffierten Bändern (Deichen?).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Ein Strom verbindet den Hafen mit dem Meer: 1651 gezeichnet (Q0001), 1643 als nie zu überdeichende
+    Au zwischen Schobüll und Simonsberg genannt, 1710 mit Tonnen- und Bakenmeister, 1752 als „Hever-Stromm“
+    beschrieben. Name in der Schreibung von Q0001 (1651; normiert: Heverstrom). Laß schreibt 1752 „Hever-Stromm“.
+    Ob der zweite Buchstabe der ersten Silbe in Q0001 als w oder v zu lesen ist, ist nicht sicher.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -34,9 +37,11 @@ feature:
         fundstelle: S. 4 (Scan 6)
         aussage: '1752: Die Au „ergiesset sich endlich in den Hever-Stromm“; Tonnen und Baken auf dem
           Heverstrom, „etwann 5 biß 6 Meilen lang“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -44,10 +49,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Q0001 (Mejer 1651) eingearbeitet
       - wert: true
         text: 1651 verbindet ein Strom den Hafen mit dem Meer, vermutlich auch im Stichjahr.
@@ -62,74 +71,15 @@ feature:
           id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel x 40–270, y 1440–1520
           aussage: Beschriftung „Hewer ſtroem“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    verlauf:
-      wert:
-        linien:
-        - - [503144.7, 6036462.8]
-          - [503103.3, 6036441.1]
-          - [503067.0, 6036408.6]
-          - [503048.1, 6036376.2]
-          - [503000.7, 6036337.9]
-          - [502930.5, 6036304.8]
-          - [502877.7, 6036276.0]
-          - [502801.5, 6036259.0]
-        flaeche:
-        - [503144.5, 6036464.1]
-        - [503098.3, 6036461.0]
-        - [503063.3, 6036459.0]
-        - [503028.5, 6036449.4]
-        - [503013.9, 6036402.8]
-        - [502962.0, 6036372.0]
-        - [502854.4, 6036345.4]
-        - [502796.7, 6036328.0]
-        - [502806.6, 6036189.7]
-        - [502898.7, 6036240.4]
-        - [502969.6, 6036270.9]
-        - [503039.4, 6036305.0]
-        - [503080.3, 6036374.9]
-        - [503095.4, 6036406.8]
-        - [503113.5, 6036444.9]
-        - [503145.0, 6036459.0]
-        beschreibung: vom Hafenbecken nach Westsüdwest bis zum Blattrand; Breite wächst von etwa 50 px
-          am Hafen auf etwa 185 px am Blattrand
-      text: Mittellinie und Wasserfläche nach Q0001. Mejer unterscheidet eine dunkle Rinne im Norden und
-        eine blau lavierte Fläche im Süden; ob das Fahrrinne und Watt meint, ist nicht bezeichnet.
-      belegstufe: historisch_erfunden
-      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: hever_mitte, hever_flaeche) und mit
-        der Georeferenzierung gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS
-        70 m) nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen
-        aber außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und
-        bekommt die niedrigere Stufe.'
-      quellen:
-      - id: Q0001
-        fundstelle: Grundriss, Pixel x 20–517, y 1300–1562
-        aussage: Hewer ſtroem, Mittellinie vom Hafenbecken bis zum westlichen Blattrand
-      - id: Q0001
-        fundstelle: Grundriss, Pixel x 20–517, y 1298–1655
-        aussage: Hewer ſtroem, Wasserfläche (dunkle Rinne im Norden, blau lavierte Fläche im Süden)
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie:
-      - wert:
-          linie: null
-          beschreibung: vom Binnenhafen nach Westen durch das Vorland und Watt zur Hever
-        text: Vom Binnenhafen nach Westen durch das Vorland und Watt zur Hever.
-        belegstufe: erfunden
-        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
-        grund: Q0001 (Mejer 1651) eingearbeitet
-      unsicherheit: am Hafen ±70 m, am westlichen Blattrand ±150 m (extrapoliert, Schätzung)
     name_stichjahr:
       wert: Hewer ſtroem
       text: 'Name in der Schreibung von Q0001 (1651; normiert: Heverstrom). Laß schreibt 1752 „Hever-Stromm“.
@@ -146,9 +96,11 @@ feature:
         fundstelle: S. 4 (Scan 6)
         aussage: '1752: Die Au „ergiesset sich endlich in den Hever-Stromm“; Tonnen und Baken auf dem
           Heverstrom, „etwann 5 biß 6 Meilen lang“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Hewer ſtroem
@@ -159,8 +111,12 @@ feature:
           ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet

@@ -3,8 +3,9 @@ feature:
   typ: strasse
   name: Zingel
   schema_version: 0.1
-  beschreibung: Südausgang der Stadt am „Zingel-Thor“, vor dem der Stein-Damm nach Rödemis beginnt (STR-0015).
-    Belegt erst ab 1713 (Q0007, S. 41, 44); die damals angelegte Batterie gehört nicht zum Stichjahr.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Der Zingel (Sperre mit dem „Zingel-Thor“ am Südausgang der Stadt zum Stein-Damm) ist ab 1713 genannt.
+    „Zingel“ (1718, 1720, 1730), „Zingel-Thor“ (1713).'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -37,9 +38,11 @@ feature:
       - id: Q0007
         fundstelle: S. 101 (Scan 109)
         aussage: '14. Aug. 1730: Blitzschlag „in ein Haus beym Zingel“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -47,10 +50,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Zingel
@@ -82,9 +89,11 @@ feature:
       - id: Q0007
         fundstelle: S. 101 (Scan 109)
         aussage: '14. Aug. 1730: Blitzschlag „in ein Haus beym Zingel“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Zingel
@@ -93,68 +102,12 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
           zu klären
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    verlauf:
-      wert:
-        linien:
-        - - [503305.5, 6036374.2]
-          - [503291.7, 6036404.8]
-          - [503288.1, 6036412.7]
-          - [503286.6, 6036416.2]
-        - - [503286.6, 6036416.2]
-          - [503272.0, 6036444.4]
-        beschreibung: Straßenzug am Rand der Altstadt
-      text: Heutige Straßenachse „Zingel“ als Platzhalter für den Verlauf im Stichjahr.
-      belegstufe: historisch_erfunden
-      begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
-        frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
-        nicht eingearbeitet.
-      quellen:
-      - id: Q0002
-        fundstelle: way 253711387, way 357270982
-        aussage: heutige Achse „Zingel“
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie:
-      - wert:
-          linie: null
-          beschreibung: Straßenzug am Rand der Altstadt
-        text: Straßenzug am Rand der Altstadt.
-        belegstufe: erfunden
-        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
-      unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
-    breite:
-      wert: 7.0
-      text: Darstellungsbreite 7 m.
-      belegstufe: erfunden
-      begruendung: Lückenfüller für die Darstellung, keine Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-      unsicherheit: ±3 m
-    belag:
-      wert: unbefestigt
-      text: Unbefestigt (Erde, Sand, Kies).
-      belegstufe: erfunden
-      begruendung: Nebenwege waren um 1700 meist unbefestigt; Lückenfüller ohne Beleg.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []

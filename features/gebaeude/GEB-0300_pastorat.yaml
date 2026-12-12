@@ -2,10 +2,18 @@ feature:
   id: GEB-0300
   typ: pastorat
   name: Pastorat (Pastorat-Haus)
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Wohnhaus des Hauptpastors, nach Laß in der Süderstraße; nach einer Resolution von 1723
-    seit über 140 Jahren Sitz des Konsistoriums (Q0005, Q0006, Q0007).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    1448 wurde vereinbart, dem Pastor „eine eigene Wedme, oder Pastorat-Haus“ zu bauen. 1723 heißt es,
+    das Konsistorium werde „über die 140 Jahre im Pastorat-Hause“ gehalten; 1712 erklärt Hauptpastor Rechelius
+    „im Pastorat-Hause“ seinen Abschied und behält das Haus auf Lebenszeit. Das Pastorat steht also in
+    beiden Stichjahr-Kandidaten. 1477 liegt ein Haus „in der Süder Straten bi der Wedeme“; Laß schreibt
+    1750, das Pastorat liege „eben an dem Ort, da selbiges noch belegen“. Neben der Wedeme lag 1477 eine
+    Hofstelle, die Laß für „des Herrn Rectoris hoff“ hält. Hausstelle und Straßenseite in der Süderstraße
+    (STR-0004) sind nicht belegt. Wohnung des Hauptpastors, von 1685 bis 1713 Simon Rechelius (in beiden
+    Stichjahr-Kandidaten); hier tagt das Konsistorium. 1712 verlangt das Stadt-Reglement, „die Prediger-
+    und Schul-Häuser in untadelhaften Stande“ zu bringen; 1752 werden die Häuser der Prediger aus der
+    Stadtkasse repariert.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -35,9 +43,11 @@ feature:
         fundstelle: S. 39 (Scan 47), Fußnote
         aussage: Rachelius nahm 1712 Abschied „im Pastorat-Hause gegen den Hrn. AmtMann von Bassewitz
           und den Hrn. Bürger Meister Friedrich Jensen“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     lage:
@@ -60,9 +70,11 @@ feature:
         fundstelle: S. 28 (Scan 30)
         aussage: '1477: Hofstelle „zwische de Wedeme und des verschreven Kalandes Huse“; Laß dazu: „muß
           des Herrn Rectoris hoff seyn“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     nutzung:
@@ -92,20 +104,10 @@ feature:
         fundstelle: S. 17 (Scan 27)
         aussage: '1752: „Die Häuser so die Prediger bewohnen müssen aus der Stadt Cassa repariret werden“
           (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    bautyp:
-      wert: null
-      text: Gestalt unbekannt.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
-        nicht beschrieben.'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

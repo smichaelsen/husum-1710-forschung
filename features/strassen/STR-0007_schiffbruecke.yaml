@@ -3,9 +3,11 @@ feature:
   typ: strasse
   name: Schiffbrücke
   schema_version: 0.1
-  beschreibung: Anlegestelle der Schiffe am Hafen mit den Häusern und der Gasse „bey der Brücken“. 1643
-    legten hier Schiffe von 100 bis 130 Lasten an (Q0006, S. 110); bei den Fluten 1717 und 1756 liefen
-    Gassen, Keller und Häuser an der Brücke voll (Q0007, S. 67; Q0008, S. 310).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Eine Anlegestelle „Schiffbrücke“ ist 1610, 1731 und 1754 genannt; an der „Brücke“ legen 1643 Seeschiffe
+    an, 1671 wird Brückengeld erhoben, 1717 und 1756 stehen die Häuser und die Gasse „bey der Brücken“
+    unter Wasser. „Schiffbrücke“ (1610, 1731, 1754); häufiger nur „die Brücke“. 1756 „die Gasse bey der
+    Brücken“.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -45,9 +47,11 @@ feature:
         fundstelle: S. 310 (Scan 352)
         aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
           völlig unter Wasser gesetzet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -55,10 +59,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     name_stichjahr:
       wert: Schiffbrücke
@@ -86,9 +94,11 @@ feature:
         fundstelle: S. 310 (Scan 352)
         aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
           völlig unter Wasser gesetzet“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Schiffbrücke
@@ -97,71 +107,12 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
           zu klären
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    verlauf:
-      wert:
-        linien:
-        - - [503272.0, 6036444.4]
-          - [503271.1, 6036446.0]
-          - [503255.4, 6036480.7]
-          - [503253.7, 6036481.9]
-        - - [503253.7, 6036481.9]
-          - [503250.8, 6036482.2]
-          - [503247.8, 6036482.1]
-          - [503182.8, 6036450.2]
-          - [503179.7, 6036449.0]
-        beschreibung: Kai und Straße am Binnenhafen
-      text: Heutige Straßenachse „Schiffbrücke“ als Platzhalter für den Verlauf im Stichjahr.
-      belegstufe: historisch_erfunden
-      begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
-        frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
-        nicht eingearbeitet.
-      quellen:
-      - id: Q0002
-        fundstelle: way 16306160, way 16382685
-        aussage: heutige Achse „Schiffbrücke“
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie:
-      - wert:
-          linie: null
-          beschreibung: Kai und Straße am Binnenhafen
-        text: Kai und Straße am Binnenhafen.
-        belegstufe: erfunden
-        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
-      unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
-    breite:
-      wert: 10.0
-      text: Darstellungsbreite 10 m.
-      belegstufe: erfunden
-      begruendung: Lückenfüller für die Darstellung, keine Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-      unsicherheit: ±4 m
-    belag:
-      wert: feldsteinpflaster
-      text: Mit Feldsteinen gepflastert.
-      belegstufe: historisch_erfunden
-      begruendung: Kai- und Hafenstraßen waren häufig gepflastert; für Husum unbelegt.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []

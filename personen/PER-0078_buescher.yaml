@@ -14,9 +14,11 @@ person:
         aussage: 'Kirchgeschworener des Jahres 1711 in der Glockengeld-Liste: „Hinrich Büſcher“ (am Bild
           geprüft)'
         bezugszeit: '1711'
-      autor: &id002 {typ: ki, name: claude-opus-5-5}
+      autor: &id002
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     name_normiert:
@@ -28,20 +30,7 @@ person:
       - *id001
       autor: *id002
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Quellen; kein Wert ohne Grundlage (Regeln 2 und 6).
-      quellen: []
-      autor: *id002
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     beruf:
@@ -52,13 +41,13 @@ person:
         bis: '1711'
       text: 1711 Kirchgeschworener, der das Glockengeld verzeichnet.
       belegstufe: wahrscheinlich
-      begruendung: Am Bild geprüft; die Liste nennt je Jahr den Kirchgeschworenen. Für 1711 direkt belegt; für
-        das Stichjahr 1710 höchstens wahrscheinlich (Regel 9).
+      begruendung: Am Bild geprüft; die Liste nennt je Jahr den Kirchgeschworenen. Für 1711 direkt belegt;
+        für das Stichjahr 1710 höchstens wahrscheinlich (Regel 9).
       quellen:
       - *id001
       autor: *id002
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     stand:
@@ -70,7 +59,7 @@ person:
       - *id001
       autor: *id002
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -84,6 +73,6 @@ person:
       - *id001
       autor: *id002
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []

@@ -14,9 +14,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -35,23 +37,11 @@ person:
       - id: Q0006
         fundstelle: S. 169 (Scan 171)
         aussage: '1710: Kirchgeschworener (Glockengeld) Christ. Albrecht Woldsen (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -87,9 +77,11 @@ person:
         fundstelle: S. 156–157 (PDF 166–167), am Bild
         aussage: „175. Christian Albrecht Woldsen führt 1702 die Gasth.-Rechn.“; Liste der Gasthausvorsteher
           nach Rechnungen und Urkunden
-      autor: &id002 {typ: ki, name: claude-opus-5-5}
+      autor: &id002
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -110,9 +102,11 @@ person:
         begruendung: Stelle im Exzerpt als am Bild geprüft gekennzeichnet; die Aussage steht direkt da.
         quellen:
         - *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
         ersetzt_von: *id002
         grund: Kirchgeschworene 1707–1713 aus Q0006 S. 168–169 am Bild (Entscheidung Projektleitung 2026-12-03,
           offene_fragen §9)
@@ -130,9 +124,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -152,9 +148,11 @@ person:
           nomine Christian Albrecht Woldsen, Peter Thomsen, Jochim Erich Classen, Johann Prall, Christian
           Moriz, Boy Nommensen, Hans Carstensen, Burchard Jensen, respective Deputirten und Bürgere“;
           Beklagte Bürgermeister und Rat.'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -167,8 +165,12 @@ person:
           dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg für das Jahr, es wird aber
           auch nichts behauptet.'
         quellen: *id003
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

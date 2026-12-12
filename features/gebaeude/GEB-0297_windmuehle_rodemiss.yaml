@@ -2,11 +2,19 @@ feature:
   id: GEB-0297
   typ: windmuehle
   name: Windmühle bei Rodemiß
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Windmühle auf der Anhöhe östlich von Rodemiß, südlich der Au, nach Q0001 (1651); in den
-    Textquellen „Rödemisser Wind-Mühle“. 1722 umgeweht und danach auf dem Galgenberg in Osterhusum wieder
-    errichtet (Q0007).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Mühle steht 1651 bei Mejer. 1722 wirft ein Sturm „die Rödemisser und Norder Wind-Mühle“ um; die
+    Rödemisser Mühle stand also bis dahin, vermutlich auch im Stichjahr, am alten Platz. Windmühle (Symbol
+    mit vier Flügeln auf einem Hügel). Laß nennt sie 1722 „die Rödemisser … Wind-Mühle“ und „Die Rödemisser
+    Mühle“, 1755 „Rödemisser Wind-Mühle“. Mejers Plan beschriftet sie nicht. „Die Rödemisser Mühle ist
+    hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ Die Versetzung liegt nach beiden Stichjahr-Kandidaten:
+    Im Stichjahr steht die Mühle am alten Platz bei Rödemis. Karten und Ansichten nach 1722 zeigen sie
+    dort nicht mehr. Bockmühle, bei der das ganze Mühlenhaus auf dem Bock in den Wind gedreht wird. Holländermühlen
+    kommen im Raum Schleswig erst um 1704 mit den privaten Grütz-und-Graupenmühlen auf; die erste im Amt
+    Husum entsteht 1711 bei Hattstedt. Herrschaftliche Kornmühlen sind um 1710 deshalb sehr wahrscheinlich
+    Bockmühlen. Nach Vergleichsfällen (Tönning, Schwabstedt) mit langen dreiteiligen Ruten um 80 Fuß;
+    Maße der Husumer Mühlen sind nicht überliefert.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -26,9 +34,11 @@ feature:
         fundstelle: S. 85 (Scan 93)
         aussage: '1722: Sturm wirft „die Rödemisser und Norder Wind-Mühle“ um. „Die Rödemisser Mühle ist
           hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -41,33 +51,15 @@ feature:
           fundstelle: Grundriss, Pixel (1285, 1850)
           aussage: Windmühlensymbol auf der Anhöhe östlich der Beschriftung Rodemiß (x 1260–1308, y 1790–1854);
             Punkt = Fuß des Symbols
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
-    lage:
-      wert:
-        referenzpunkt: [503788.3, 6036164.8]
-        beschreibung: auf der Anhöhe östlich der Beschriftung „Rodemiß“, südlich der Au
-      text: Lage nach Q0001.
-      belegstufe: historisch_erfunden
-      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: windmuehle_rodemiss) und mit der Georeferenzierung
-        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
-        nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen aber
-        außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und bekommt
-        die niedrigere Stufe.'
-      quellen:
-      - id: Q0001
-        fundstelle: Grundriss, Pixel (1285, 1850)
-        aussage: Windmühlensymbol auf der Anhöhe östlich der Beschriftung Rodemiß (x 1260–1308, y 1790–1854);
-          Punkt = Fuß des Symbols
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-      unsicherheit: Lage ±150 m (außerhalb der Passpunkte, Transformation extrapoliert; Schätzung)
     nutzung:
       wert: Windmühle
       text: Windmühle (Symbol mit vier Flügeln auf einem Hügel).
@@ -76,9 +68,11 @@ feature:
         Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_stichjahr:
@@ -97,9 +91,11 @@ feature:
         fundstelle: S. 240–242 (Scan 268–270)
         aussage: Pachtvertrag vom 13. Dez. 1755 über „Osters Husumer Wasser- und 2 Wind-Mühlen, wie auch
           der Rödemisser Wind-Mühle“ (zusammen „4 Mühlen“) (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     versetzung:
@@ -118,37 +114,40 @@ feature:
         fundstelle: S. 85 (Scan 93)
         aussage: '1722: Sturm wirft „die Rödemisser und Norder Wind-Mühle“ um. „Die Rödemisser Mühle ist
           hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     bautyp:
       wert: Bockmühle
       text: Bockmühle, bei der das ganze Mühlenhaus auf dem Bock in den Wind gedreht wird. Holländermühlen
-        kommen im Raum Schleswig erst um 1704 mit den privaten Grütz-und-Graupenmühlen auf; die erste im
-        Amt Husum entsteht 1711 bei Hattstedt. Herrschaftliche Kornmühlen sind um 1710 deshalb sehr wahrscheinlich
-        Bockmühlen. Nach Vergleichsfällen (Tönning, Schwabstedt) mit langen dreiteiligen Ruten um 80 Fuß; Maße
-        der Husumer Mühlen sind nicht überliefert.
+        kommen im Raum Schleswig erst um 1704 mit den privaten Grütz-und-Graupenmühlen auf; die erste
+        im Amt Husum entsteht 1711 bei Hattstedt. Herrschaftliche Kornmühlen sind um 1710 deshalb sehr
+        wahrscheinlich Bockmühlen. Nach Vergleichsfällen (Tönning, Schwabstedt) mit langen dreiteiligen
+        Ruten um 80 Fuß; Maße der Husumer Mühlen sind nicht überliefert.
       belegstufe: wahrscheinlich
       begruendung: Regionale Typologie aus Q0037 (S. 79, 81, 236, 252–253), nicht für diese Mühle belegt.
-        Mejers Symbol (Q0009 Scan 113, gleicher Stich wie Q0001) zeigt ein schmales Mühlenhaus mit
-        Giebeldach auf einem Bock mit gespreizten Streben, die Flügel sitzen am Haus selbst; kein Turm,
-        keine Kappe, keine Galerie. Das passt zur Bockmühle, ist aber ein kleines Kartenzeichen (alle
-        vier Mühlen gleich gezeichnet) und zeigt den Zustand 1651, daher keine Hochstufung.
-        Gestalt im Einzelnen nach dem Vergleichsbau Ockholm (Q0038, Zustand bis 1934).
+        Mejers Symbol (Q0009 Scan 113, gleicher Stich wie Q0001) zeigt ein schmales Mühlenhaus mit Giebeldach
+        auf einem Bock mit gespreizten Streben, die Flügel sitzen am Haus selbst; kein Turm, keine Kappe,
+        keine Galerie. Das passt zur Bockmühle, ist aber ein kleines Kartenzeichen (alle vier Mühlen gleich
+        gezeichnet) und zeigt den Zustand 1651, daher keine Hochstufung. Gestalt im Einzelnen nach dem
+        Vergleichsbau Ockholm (Q0038, Zustand bis 1934).
       quellen:
       - id: Q0038
         fundstelle: Tafel „Bockwindmühle Ockholm“ und Modell (Fotos 14–16)
         aussage: 'Bockmühle als Vergleichsbau: „Ein aus starken Balken gezimmerter ‚Bock‘ mit dem senkrechten
-          Hausbaum trägt den drehbaren Mühlenrumpf, einen hölzernen Kasten“; Steert mit Treppe, Pflöcke zum
-          Festmachen; im Modell Mühlenhaus aus senkrechten Brettern, Dach mit Reet, vier Flügel mit Segeltuch.
-          Letzte Bockmühle Nordfrieslands, bis 1934 in Betrieb'
+          Hausbaum trägt den drehbaren Mühlenrumpf, einen hölzernen Kasten“; Steert mit Treppe, Pflöcke
+          zum Festmachen; im Modell Mühlenhaus aus senkrechten Brettern, Dach mit Reet, vier Flügel mit
+          Segeltuch. Letzte Bockmühle Nordfrieslands, bis 1934 in Betrieb'
         bezugszeit: '1934'
       - id: Q0009
-        fundstelle: Scan 113 (unkoloriert, 8267 × 6249 px), Grundriss Husum, Pixel ca. (5280, 2230); in Q0001 dasselbe Symbol
-        aussage: Windmühlensymbol mit schmalem Mühlenhaus und Giebeldach auf einem Bock mit gespreizten Streben,
-          Flügelkreuz am Haus (Bockmühlen-Zeichen), am Bild vergrößert betrachtet
+        fundstelle: Scan 113 (unkoloriert, 8267 × 6249 px), Grundriss Husum, Pixel ca. (5280, 2230); in
+          Q0001 dasselbe Symbol
+        aussage: Windmühlensymbol mit schmalem Mühlenhaus und Giebeldach auf einem Bock mit gespreizten
+          Streben, Flügelkreuz am Haus (Bockmühlen-Zeichen), am Bild vergrößert betrachtet
         bezugszeit: '1651'
       - id: Q0037
         fundstelle: S. 79, am Foto gelesen
@@ -160,10 +159,12 @@ feature:
           1711 errichtet, „eine der ersten holländischen Grütz-und-Graupenmühlen im schleswigschen Raum“
       - id: Q0037
         fundstelle: S. 252–253, am Foto gelesen
-        aussage: 'Tönning: Bockmühle vor 1634 mit Ruten „über 80 Schuh (etwa 24 m)“; lange dreiteilige Flügel
-          „eine Bauart, wie sie hier um 1650 wohl allgemein üblich war“'
-      autor: {typ: ki, name: claude-opus-5-5}
+        aussage: 'Tönning: Bockmühle vor 1634 mit Ruten „über 80 Schuh (etwa 24 m)“; lange dreiteilige
+          Flügel „eine Bauart, wie sie hier um 1650 wohl allgemein üblich war“'
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-05
+      erfasst_am: '2026-12-05'
       widersprueche: []
       historie: []

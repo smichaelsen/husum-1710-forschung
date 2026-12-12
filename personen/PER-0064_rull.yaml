@@ -11,9 +11,11 @@ person:
       - id: Q0007
         fundstelle: S. 10 (Scan 18)
         aussage: '1702: Gabriel Rull Stadtmusikant (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -27,23 +29,11 @@ person:
       - id: Q0007
         fundstelle: S. 10 (Scan 18)
         aussage: '1702: Gabriel Rull Stadtmusikant (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -63,9 +53,11 @@ person:
       - id: Q0007
         fundstelle: S. 24–25 (Scan 32–33)
         aussage: Anordnung des Rats vom 24. Nov. 1710 über die Gebühren des Stadtmusikanten (ohne Namen).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -77,30 +69,10 @@ person:
       - id: Q0007
         fundstelle: S. 10 (Scan 18)
         aussage: '1702: Gabriel Rull Stadtmusikant (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    anwesend_stichjahr:
-      wert: null
-      text: '1700: offen; erst 1702 genannt. 1710: offen; 1702 angenommen, 1710 wird der Stadtmusikant
-        ohne Namen genannt.'
-      belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
-        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
-        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
-        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
-        für das Jahr, es wird aber auch nichts behauptet.'
-      quellen:
-      - id: Q0007
-        fundstelle: S. 10 (Scan 18)
-        aussage: '1702: Gabriel Rull Stadtmusikant (nur OCR).'
-      - id: Q0007
-        fundstelle: S. 24–25 (Scan 32–33)
-        aussage: Anordnung des Rats vom 24. Nov. 1710 über die Gebühren des Stadtmusikanten (ohne Namen).
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

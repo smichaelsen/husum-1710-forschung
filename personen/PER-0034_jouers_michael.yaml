@@ -11,9 +11,11 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -32,23 +34,11 @@ person:
           1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
           Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
           (bis auf Scan 327 nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lebensdaten:
-      wert:
-        geboren: null
-        gestorben: null
-      text: Geburts- und Sterbejahr unbekannt.
-      belegstufe: erfunden
-      begruendung: Keine Angabe in den ausgewerteten Exzerpten (Q0005–Q0008); kein Wert ohne Grundlage
-        (Regeln 2 und 6).
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -81,9 +71,11 @@ person:
         fundstelle: S. 63–64 (Scan 71–72)
         aussage: '1716–17: Quartiere bei Friederich Jensen, Michael Jouers, Friedrich Jouers, Bockelmann
           (nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -95,9 +87,11 @@ person:
       - id: Q0007
         fundstelle: S. 11 (Scan 19)
         aussage: 'Um 1704: Peter Ipsen Bürgermeister; Andreas Petersen und Michael Jouers Ratsverwandte.'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     familie:
@@ -118,9 +112,11 @@ person:
           1665 mit Hedewig Christians, 1681 in den Rat, gestorben April 1708; Sohn Michael Jovers 1723
           Bürgermeister, Sohn Friedrich Jovers Postmeister; Schwiegersohn Peter Dircksen, „gewesenen Postmeisters“
           (bis auf Scan 327 nur OCR).'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     anwesend_stichjahr:
@@ -151,9 +147,11 @@ person:
         fundstelle: S. 63–64 (Scan 71–72)
         aussage: '1716–17: Quartiere bei Friederich Jensen, Michael Jouers, Friedrich Jouers, Bockelmann
           (nur OCR).'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: null
@@ -167,8 +165,12 @@ person:
           Attributs umzustellen. Ein offener Wert (null) trägt nach dem Vorbild der Features die Stufe
           erfunden: es gibt keinen Beleg für das Jahr, es wird aber auch nichts behauptet.'
         quellen: *id001
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03)

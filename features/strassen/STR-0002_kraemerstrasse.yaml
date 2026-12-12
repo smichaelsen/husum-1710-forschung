@@ -3,9 +3,12 @@ feature:
   typ: strasse
   name: Krämerstraße
   schema_version: 0.1
-  beschreibung: 'Straße an Brücke und Schleuse, nach heutiger Lage zwischen Markt und Hafen. 1549 beidseitig
-    abgebrannt; hieß nach Laß früher „Waterstrasse“ (Q0006, S. 52 f.). Liegt tief: Ende 1701, 1718 und
-    1756 stand bei Sturmfluten das Wasser in der Straße (Q0007, S. 6, 68; Q0008, S. 310).'
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Krämerstraße besteht im Stichjahr: Sie ist 1549 (Brand beider Seiten), 1585, Ende 1701, 1718 und
+    1756 genannt. Ende 1701 und 1718 stand bei Sturmfluten das Wasser bis in die Straße. Pontoppidan nennt
+    die Straße 1781 in der Quartierliste (4. Quartier „Kræmmergade (tilforn Vandgade)“). „Kramer Strasse“
+    (Ende 1701), daneben „Krämer-Strasse“ (1718) und „Krämer Strasse“ (1756). Nach Laß hieß sie früher
+    „Waterstrasse“.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -49,9 +52,11 @@ feature:
           til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
           Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
           „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: true
@@ -59,10 +64,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
       - wert: true
         text: 'Die Krämerstraße besteht im Stichjahr: Sie ist 1549 (Brand beider Seiten), 1585, Ende 1701,
@@ -96,10 +105,14 @@ feature:
           fundstelle: S. 310 (Scan 352)
           aussage: '7. Okt. 1756: „waren die Wasser-Reihe, die Krämer Strasse und die Gasse bey der Brücken
             völlig unter Wasser gesetzet“'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
     name_stichjahr:
       wert: Kramer Strasse
@@ -135,9 +148,11 @@ feature:
       - id: Q0006
         fundstelle: S. 78 (Scan 80)
         aussage: '1604: Weg „durch die Kramer Strasse über den Damm“ nach Rödemis (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Krämerstraße
@@ -146,73 +161,12 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
           zu klären
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    verlauf:
-      wert:
-        linien:
-        - - [503253.7, 6036481.9]
-          - [503257.4, 6036489.8]
-          - [503254.7, 6036504.9]
-          - [503255.8, 6036505.5]
-          - [503256.0, 6036505.5]
-          - [503305.2, 6036527.9]
-          - [503319.7, 6036536.9]
-          - [503329.2, 6036545.4]
-          - [503330.8, 6036548.8]
-          - [503330.9, 6036548.9]
-        beschreibung: Straße der Kaufleute nahe dem Markt
-      text: Heutige Straßenachse „Krämerstraße“ als Platzhalter für den Verlauf im Stichjahr.
-      belegstufe: historisch_erfunden
-      begruendung: Heutiger Verlauf aus Q0002 übernommen. Die Altstadtstraßen haben ihre Lage seit der
-        frühen Neuzeit vermutlich wenig verändert; das ist hier nicht belegt (Regel 9). Q0001 ist noch
-        nicht eingearbeitet.
-      quellen:
-      - id: Q0002
-        fundstelle: way 26633452
-        aussage: heutige Achse „Krämerstraße“
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie:
-      - wert:
-          linie: null
-          beschreibung: Straße der Kaufleute nahe dem Markt
-        text: Straße der Kaufleute nahe dem Markt.
-        belegstufe: erfunden
-        begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
-      unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
-    breite:
-      wert: 6.0
-      text: Darstellungsbreite 6 m.
-      belegstufe: erfunden
-      begruendung: Lückenfüller für die Darstellung, keine Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-      unsicherheit: ±2 m
-    belag:
-      wert: feldsteinpflaster
-      text: Mit Feldsteinen gepflastert.
-      belegstufe: historisch_erfunden
-      begruendung: Hauptstraßen norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
-        für Husum unbelegt. Quelle ausstehend (z. B. Stadtrechnungen, Pflastergeld).
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []

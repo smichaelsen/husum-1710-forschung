@@ -2,11 +2,13 @@ feature:
   id: GEB-0322
   typ: apotheke
   name: Ratsapotheke am Markt
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Die ältere der beiden Husumer Apotheken, „die Apotheke am Markt“, seit 1682 „Rathsapotheke“
-    genannt; um 1710 im Besitz von Joachim Buchart oder Dr. med. Marten Ingwersen (Q0022). Gestalt und
-    genaue Lage unbekannt.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Ratsapotheke besteht im Stichjahr: Voss führt ihre Besitzer lückenlos von 1682 über Buchart (ab
+    1697), Ingwersen und Elvers bis 1762 und später. „die Apotheke am Markt“ (Voss zu 1682). Welches Haus
+    am Markt, ist offen; Elvers'' Haus hatte später einen Garten nach hinten, „hinter den Häusern der
+    Groß- und Krämerstraße“. Apotheke (Ratsapotheke); neben Arzneien laut Privileg auch Gewürze, Süßweine
+    und Branntwein.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -30,9 +32,11 @@ feature:
           die ‚älteste und Rathsapotheke‘ häufiger ihren Besitzer. Nach Ingwersen hatte Johann Elvers
           dieselbe in Besitz.“ 1762 Diederich Ludwig Heber
         bezugszeit: 1695-1762
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     lage:
@@ -47,9 +51,11 @@ feature:
       quellen:
       - *id001
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     nutzung:
@@ -64,33 +70,10 @@ feature:
         aussage: 'Privileg: Apotheker darf Simplicia und Composita, Sirupe, Pillen, gebrannte Wasser,
           Spezereien, Gewürze, Süßweine („Lautertrank, Claret … Maluasier, Hispanische undt Reinische
           Weine“) verkaufen; Branntwein gab es damals nur in den Apotheken'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
-    eigentuemer:
-      wert:
-      - PER-0079
-      text: Joachim Buchart (ab 1697) oder schon Dr. med. Marten Ingwersen (PER-0080); das Jahr des Verkaufs
-        nennt Voss nicht.
-      belegstufe: historisch_erfunden
-      begruendung: 'Buchart ist ab 1697 Besitzer, Ingwersen sein Nachfolger; für 1710 ist Buchart gesetzt,
-        weil kein Verkauf vor 1710 belegt ist. Alternative: Ingwersen.'
-      quellen:
-      - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-      alternativen:
-      - wert:
-        - PER-0080
-        text: Dr. med. Marten Ingwersen, falls Buchart vor 1710 verkauft hatte.
-        belegstufe: historisch_erfunden
-        begruendung: Nachfolger Bucharts laut Q0022, Jahr unbekannt.
-        quellen:
-        - *id002
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03

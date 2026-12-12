@@ -3,8 +3,13 @@
 # und programmieren 1700 oder 1710 nirgends fest ein.
 
 projekt:
-  name: "Husum um 1700"
+  name: "Husum 1710 – Forschung"
   schema_version: 0.1
+
+repository:
+  # E-040: Dieses Repository enthält nur Belegtes (gesichert, wahrscheinlich). Erfundenes,
+  # Darstellung und Modellierung stehen im Welt-Repository husum-1710-welt.
+  rolle: forschung
 
 stichjahr: 1710
 stichjahr_status: entschieden    # offen | entschieden
@@ -34,9 +39,3 @@ koordinaten:
 ki_autor_standard:               # Modell-ID, die KI-Einträge in dieser Sitzung tragen
   typ: ki
   name: claude-opus-5-5
-
-unity:
-  # Lokaler Nullpunkt der Unity-Szene in EPSG:25832 (gerundet, nahe der Marienkirche).
-  # Unity: x = Ost − E0, z = Nord − N0, y = Höhe.
-  ursprung_epsg25832: [503400, 6036600]
-  ausgabe: export/husum_lowfi.json   # Welt-Export; das Spiel-Repository übernimmt export/ (E-040)

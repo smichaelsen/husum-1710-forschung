@@ -2,9 +2,15 @@ feature:
   id: GEB-0302
   typ: predigerhaus
   name: Diakonatshaus
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Haus des Diakons, 1709 repariert; dahinter ein Stall (Q0007). Lage unbekannt.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    1709 wird das Diakonatshaus („nebst Regenbach“) repariert; 1724 wird „Der hinter dem Diaconat Hauß
+    gestandene und durch die Wasser-Fluth ruinirte Stall“ wieder aufgebaut. Eine Reparatur 1709 setzt
+    ein älteres Haus voraus. 1709 wird das Diakonatshaus repariert; im Stichjahr ist der reparierte Zustand
+    anzusetzen. Was repariert wurde, gibt das Exzerpt nicht an. Zum Diakonat gehöriges Haus. Diakon ist
+    von 1687 bis zum 10. März 1706 Petrus Richardi, ab Juni 1706 Johannes von Strassen; der Wechsel liegt
+    zwischen den beiden Stichjahr-Kandidaten. Hinter dem Haus steht ein Stall, der von der Wasserflut
+    zerstört und 1724 wieder aufgebaut wird.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -23,26 +29,11 @@ feature:
         fundstelle: S. 89 (Scan 97)
         aussage: '1724: „Der hinter dem Diaconat Hauß gestandene und durch die Wasser-Fluth ruinirte Stall
           wurde wieder erbauet.“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lage:
-      wert: null
-      text: 'Lage unbekannt. Einziger Hinweis: Der Stall hinter dem Haus wurde von einer Wasserflut zerstört;
-        das Grundstück liegt also in einem Teil der Stadt, den die Fluten von 1717 bis 1720 erreichten.'
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Q0005–Q0008 nennen die Lage nicht. Koordinaten
-        kann erst eine Karte liefern.'
-      quellen:
-      - id: Q0007
-        fundstelle: S. 89 (Scan 97)
-        aussage: '1724: „Der hinter dem Diaconat Hauß gestandene und durch die Wasser-Fluth ruinirte Stall
-          wurde wieder erbauet.“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     bauzustand:
@@ -57,9 +48,11 @@ feature:
         fundstelle: S. 20–21 (Scan 28–29)
         aussage: '1709: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude genannt;
           das Diakonatshaus wird repariert (nur OCR)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: vor der Reparatur von 1709
@@ -73,10 +66,14 @@ feature:
           fundstelle: S. 20–21 (Scan 28–29)
           aussage: '1709: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude
             genannt; das Diakonatshaus wird repariert (nur OCR)'
-        autor: &id001 {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor: &id001
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
           übernommen'
       alternativen:
@@ -91,7 +88,7 @@ feature:
           aussage: '1709: Archidiakonatshaus und Diakonatshaus („nebst Regenbach“) als eigene Gebäude
             genannt; das Diakonatshaus wird repariert (nur OCR)'
         autor: *id001
-        erfasst_am: 2026-11-16
+        erfasst_am: '2026-11-16'
     nutzung:
       wert: Haus des Diakons
       text: Zum Diakonat gehöriges Haus. Diakon ist von 1687 bis zum 10. März 1706 Petrus Richardi, ab
@@ -113,9 +110,11 @@ feature:
         fundstelle: S. 291–292 (Scan 327–328)
         aussage: Richardi gestorben „1706. den 10. Martii“; Johannes von Strassen „1706. zu dem Diaconat
           dieser Stadt beruffen, und im Junio introduciret“ (am Bild geprüft)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     nebengebaeude:
@@ -132,20 +131,10 @@ feature:
         fundstelle: S. 89 (Scan 97)
         aussage: '1724: „Der hinter dem Diaconat Hauß gestandene und durch die Wasser-Fluth ruinirte Stall
           wurde wieder erbauet.“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    bautyp:
-      wert: null
-      text: Gestalt unbekannt.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
-        nicht beschrieben.'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

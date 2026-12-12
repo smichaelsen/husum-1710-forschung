@@ -2,14 +2,102 @@ feature:
   id: GEB-0002
   typ: schloss
   name: Schloss vor Husum
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Schloss der Gottorfer Herzöge nördlich der Stadt, 1577 bis 1582 an der Stelle des Grauen
-    Klosters gebaut (Q0005, Q0006, Q0009); Witwensitz, später Wohnung des Amtmanns. Im Stichjahr eine
-    Vierflügelanlage um einen Hof auf einer Grabeninsel, Hauptflügel mit Mittelturm, Treppentürmen und
-    Schweifgiebeln (Thurah 1749, Q0010); 1752 auf den Hauptbau zurückgebaut (Q0011). Wer im Stichjahr
-    Amtmann war, ist offen (Attribut amtmann). Die Lage ist zwischen Mejer (Q0001) und dem heutigen Standort
-    strittig (Attribut lage).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Das Schloss wurde 1577 bis 1582 gebaut und steht im Stichjahr: Im April 1700 liegt das dänische Hauptquartier
+    auf dem Schloss, 1712 wird in der Schlosskirche getauft, 1713 logiert der König von Dänemark „aufm
+    Schloß“. Mejer zeichnet es 1651. Danckwerth beschreibt das Schloss um 1652 als bestehend, Thurah in
+    den 1740er Jahren als „das jetzige Schloß“; erst 1752 wurde es bis auf den Hauptbau abgetragen (Haupt).
+    Lage nach Q0001: Mitte des Gebäudesymbols auf der Grabeninsel. Der Punkt liegt rund 139 m östlich
+    des heutigen Schlosses; der Widerspruch ist offen (siehe widersprueche, alternativen). Herrschaftliches
+    Schloss, den verwitweten Herzoginnen „zu deren Apenage und Witwen-Sitz etliche mal verordnet“: Augusta
+    1616 bis 1639, Maria Elisabeth 1661 bis zu ihrem Tod am 24. Juni 1684. Danach führte Christian V.
+    die Gemahlin Herzog Christian Albrechts „auf das Husumer Schloß“; sie hielt sich „einige Zeitlang“
+    dort auf (Hofprediger Giese bis 1691). 1669 heißt Husum „Hoch-Fürstl. Witthums-Residentz“. Im April
+    1700 liegt das dänische Hauptquartier auf dem Schloss. Der Amtmann wohnt im Schloss: 1712 lässt Amtmann
+    von Bassewitz in der Schlosskirche taufen, am 1. Oktober 1717 hat er „das Schloß geräumet“. 1713 stirbt
+    der Amtsschreiber Jessen „auf dem Fürstlichen Schlosse“; 1713, 1714 und 1717 logiert der König von
+    Dänemark dort. Wer das Schloss 1700 und 1710 bewohnte, sagt keine der Quellen (null); Krafft nennt
+    für diese Jahre keinen Hofprediger und keinen Hofstaat. Vierflügelanlage um einen Innenhof auf einer
+    Grabeninsel (Thurah, Tab. CLI–CLIII). Der Hauptflügel ist zweigeschossig und symmetrisch: in der Mitte
+    ein Turm mit Portal, Wappen, Uhr und doppelter Zwiebelhaube mit offener Laterne, beiderseits Flügelabschnitte
+    mit Gauben, daran Treppentürme mit Zwiebelhauben, an den Enden Kopfbauten mit Schweifgiebeln, Voluten,
+    Obelisken und Laternen. Die übrigen Flügel sind eingeschossig; gegenüber dem Hauptflügel liegt der
+    Torflügel mit einem „reichgegiebelte[n] Torbau“ und einem „niederen fensterreichen Gangbau“ (Haupt),
+    der den inneren Hof gegen den Vorhof abschließt. Haupt nennt die Anlage „dem Friedrichsburger Schloss
+    nicht unähnlich“, Giebel und Türme „reich geschmückt“ und „überall … Gesimse aus Sandstein“. Mejers
+    Ansicht von 1651 zeigt dazu passend einen breiten Bau mit Giebeln, Mittelturm mit gestaffelter Haube
+    und Laterne und Ecktürmchen. Das Mauerwerk ist in keiner Quelle bestimmbar (null); der bisherige Wert
+    „aus Backstein“ war KI-Weltwissen. Im Stichjahr steht die Anlage noch vollständig: Erst 1752 blieb
+    „nur der Hauptbau“ (siehe umbauten). 1571 fiel der Entschluss, „an dem Orte, da vormahls das graue
+    Kloster gestanden, ein Schloß zu bauen“; 1572 wurden die Gebeine vom Klosterkirchhof umgebettet. Am
+    26. Februar 1577 wurde der erste Stein gelegt; „Der Bau hat 5 Jahre gedauret und ist nur erst 1582.
+    völlig fertig geworden.“ Danckwerth (1652) nennt 1582 als Jahr der Errichtung, Haupt (1887) „1577—82“.
+    Thurah nennt kein Baujahr, nur den Abbruch des Hospitals 1571. Das Schloss hat eine Kapelle: Danckwerth
+    nennt 1652 „auff dem Schlosse eine Fürstliche Capell“, Laß 1660 eine Predigt „in der Schloß Kirche“,
+    1712 die Taufe der Tochter des Amtmanns von Bassewitz und 1714 einen Gottesdienst der Miliz dort.
+    Haupt (1887): „Die Kapelle, welche der Grundr. im linken Flügel zeigt, hielt sich bis vor etwa 20
+    Jahren“. Welcher Flügel das ist, bleibt offen: Haupts Grundriss (Fig. 683) ist anders gedreht als
+    Thurahs Tab. CLI, und Thurah bezeichnet keinen Raum (lage_im_bau null). 1725 wird eine Kammerjungfer
+    des Amtmanns „in hiesiger Capelle“ beigesetzt; ob damit die Schlosskirche gemeint ist, ist offen.
+    Danckwerth schreibt 1652, Herzog Adolf habe das Schloss 1582 „mit Schieffer bedecken lassen“. 1721
+    beginnt die „Reparation des hiesigen Schlosses“; dazu kommt aus Kopenhagen „ein Schifer-Decker so
+    1400 Rthlr. haben solte“, und am 9. September 1721 wird „der gröste Fleyer aufm Schloß“ aufgesetzt.
+    Schiefer ist damit für die Bauzeit und für 1721 genannt; das Stichjahr liegt dazwischen. Thurah (1740er)
+    stellt die Deckung nicht unterscheidbar dar. Nach dem Stichjahr wurde das Schloss verändert: 1721
+    Reparatur (siehe dachdeckung). Nach Haupt galt es 1752 „für herstellungsbedürftig und ward gebessert,
+    d. h. verdorben“: Es blieb „nur der Hauptbau, von den Türmen nur der Stumpf des Hauptturmes“; „die
+    Giebel, die Dächer, selbst die Inneneinteilung, wurden geändert oder zerstört“. Im August 1753 bezog
+    Amtmann von Ahlefeld „das hiesige Schloß, so auf Seiner Königl. Mayest. Kosten sehr repariret und
+    geändert worden, als eine beständige Wohnung“; im selben Jahr wurde das Amthaus samt „Jäger-Hof“ und
+    „Hüner-Hof“ verkauft. 1752 und 1753 beschreiben vermutlich dieselbe Maßnahme (Beginn und Bezug). Die
+    Kapelle hielt sich bis um 1867. Folge für das Modell: In beiden Stichjahr-Kandidaten steht die vierflügelige
+    Anlage (bautyp); der heutige Bau (Q0003) ist der 1752 verbliebene Hauptbau und gibt das Schloss des
+    Stichjahrs nicht wieder. Zwischen 1700 und 1710 ist kein Umbau genannt. Die Denkmalliste 2022 (Q0031)
+    bestätigt den Umbau 1751/52 durch Landbaumeister O. J. Müller und nennt den Westflügel unter den abgebrochenen
+    Teilen. Zum Schloss gehören Ställe: 1717 besehen König und Kronprinz „die Ställe“; ein „Herrenstall“
+    wird 1646 und 1750 als Grenze des alten Klosterkirchhofs genannt („füderste“ bzw. „süderste Herrenstall“).
+    1588 werden Hingerichtete „hinter dem Schlosse“ „im Wall begraben“, der einzige Hinweis auf einen
+    Wall (null). 1720 wohnt der Amtsinspektor Jessen auf dem Schloss. Ein Amthaus mit Jägerhof und Hühnerhof
+    ist erst 1753 belegt. Torhaus (GEB-0003), Türme und Gräben des Schlosses beschreiben Q0005–Q0008 nicht.
+    Neu aus Q0009–Q0011: Westlich vor dem Graben liegt ein Vorhof (Mejer 1651); Haupt beschreibt ihn 1887:
+    gegenüber dem früheren Torbau das „noch grosse und stattliche gotisierende Cavalierhaus“, links (zur
+    Stadt) das Torhaus von 1612 (GEB-0003), rechts der „Ausgang nach dem Schlossgarten und dem Lande“.
+    Für das Cavalierhaus nennt Haupt kein Baujahr; ob es im Stichjahr stand, ist offen (null). Am Westrand
+    des Vorhofs zeigt Mejer einen schmalen Turm mit Spitzhelm (Deutung offen). Thurah zeigt in den 1740er
+    Jahren auf der Insel einen Wirtschaftshof mit zwei Gebäuden und Hof (≈ 155 × 74 Einheiten); Mejer
+    zeichnet 1651 auf der Insel nur das Schloss. Ob der Wirtschaftshof im Stichjahr bestand, ist offen
+    (null). Form und Maße der Anlage nach Thurah, Tab. CLI, in Einheiten der Maßstabsleiste (5,26 px je
+    Einheit), ohne Koordinaten. Die Flügel sind nach der Blattseite benannt, weil das Blatt keine Nordrichtung
+    hat. Die Leiste heißt auf Tab. CLI „Fod/Fus“, auf Tab. CLII bei gleicher Zeichenlänge „alen/ellen“;
+    welche Einheit gilt und wie lang sie ist, bleibt offen, Meterwerte werden daher nicht gebildet. Haupt
+    nennt den Bau „125 m lang“, sagt aber nicht, worauf sich die Länge bezieht (null) und woher sie stammt.
+    Rechnerisch entsprächen 125 m auf 323 Einheiten etwa 0,39 m je Einheit; das ist eine Rechnung der
+    KI, keine Bestimmung der Einheit. Die Ausrichtung im Gelände ist offen (Hypothese H1 siehe lage, widersprueche).
+    Thurahs Plan wird ausdrücklich nicht georeferenziert; das Attribut grundriss (Mejers Symbol) bleibt
+    unverändert. Nach Thurah ist nur der Hauptflügel (Blatt links) mit seinen beiden Kopfbauten zweigeschossig,
+    dazu der Eckbau oben rechts und der Aufbau über der Tordurchfahrt; oberer, rechter und unterer Flügel
+    sind eingeschossig (Tab. CLII zeigt dort nur Dachaufsicht, Fassade B einen eingeschossigen Vorderbau).
+    In Fassade A tragen die Giebelbauten drei Fenstergeschosse; ob das ein drittes Vollgeschoss oder Giebelgeschosse
+    sind, ist offen. Höhen über der Bodenlinie nach Thurahs Fassaden, in Einheiten: Hauptflügel Traufe
+    ≈ 32, First ≈ 69; Kopfbauten Traufe ≈ 47, Wetterfahne ≈ 107; Treppentürme ≈ 77; Mittelturm Gesims
+    ≈ 75, Spitze mit Wetterfahne ≈ 142; Torflügel Gesims ≈ 18, Torbau Giebelspitze ≈ 39. Die Leiste der
+    Fassadentafel hat weder Ziffern noch Einheit; dass sie wie die Grundrissleisten 10 Einheiten im geteilten
+    Abschnitt zählt, ist eine Annahme, gestützt dadurch, dass der Hauptbau in Fassade und Grundriss gleich
+    lang gezeichnet ist (1150 bzw. 1145 px). Meterwerte werden nicht gebildet (null). Thurah zeigt am
+    Hauptflügel einen Mittelturm (im Grundriss der quadratische Treppenturm an der Hofseite) mit Portal,
+    Wappenschild, Zifferblatt und doppelter Zwiebelhaube mit offener Laterne und Glocke, zwei achteckige
+    Treppentürme mit Zwiebelhaube und Laterne sowie Laternen auf den Schweifgiebeln der Kopfbauten; am
+    Eckbau des Torflügels eine glockenförmige Haube. Mejer zeigt 1651 einen Mittelturm mit gestaffelter
+    Haube und Laterne und mehrere schlanke Ecktürmchen mit Wimpeln. Haupt: „Die Giebel waren wie die Türme
+    reich geschmückt“; 1752 blieb „von den Türmen nur der Stumpf des Hauptturmes“. Schon Braun/Hogenberg
+    (um 1582–1594) zeigt einen Mittelturm mit Zwiebelhaube und Laterne, mehrere Ecktürme mit Hauben und
+    Zwerchgiebel; damit ist die Turmgruppe von der Bauzeit bis Thurah dreimal dargestellt. Auch die zweite
+    Ansicht bei Braun/Hogenberg (Q0014) zeigt den Mittelturm mit Haube und Laterne. Nach Thurah trägt
+    der Hauptflügel Satteldächer mit zwei Reihen Gauben, die Kopfbauten Schweifgiebel mit Voluten, Obelisken
+    und Laternen; der Torflügel hat ein niedriges Dach, der Torbau einen kleinen Schweifgiebel. Haupt
+    nennt einen „reichgegiebelte[n] Torbau“. Mejer (1651) zeigt Treppen- oder Zwerchgiebel (siehe widersprueche).
+    1752 wurden „die Giebel, die Dächer“ geändert. Deckung siehe dachdeckung.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -72,9 +160,11 @@ feature:
         aussage: „1752 galt es für herstellungsbedürftig und ward gebessert, d. h. verdorben.“ „Vom Schloss
           blieb 1752 nur der Hauptbau, von den Türmen nur der Stumpf des Hauptturmes, Alles traurig vernüchtert,
           stehn; die Giebel, die Dächer, selbst die Inneneinteilung, wurden geändert oder zerstört.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert: true
@@ -82,10 +172,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Q0001 (Mejer 1651) eingearbeitet
       - wert: true
         text: Das Schloss steht 1651 und vermutlich auch im Stichjahr.
@@ -101,10 +195,14 @@ feature:
         - id: Q0001
           fundstelle: Grundriss, Beschriftung bei Pixel x 1020–1230, y 780–840
           aussage: Beschriftung „das Fürſtliche Schlos“
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
       - wert: true
         text: 'Das Schloss wurde 1577 bis 1582 gebaut und steht im Stichjahr: Im April 1700 liegt das
@@ -147,14 +245,20 @@ feature:
           fundstelle: S. 64–65 (Scan 72–73)
           aussage: '31. Aug. 1717: König und Kronprinz „logirten auf dem Schloß“ und besehen die Ställe.
             „Den 1 Octobr. hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“ (Scan 73 am Bild geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     lage:
       wert:
-        referenzpunkt: [503386.0, 6036881.5]
+        referenzpunkt:
+        - 503386.0
+        - 6036881.5
         beschreibung: nördlich der Stadt auf der Insel eines Graben-Quadrats, östlich der Nord-Süd-Straße,
           nördlich des Wegs am Schlossbezirk; ringsum der Schlossgarten, westlich ein Vorhof mit Nebengebäuden
       text: 'Lage nach Q0001: Mitte des Gebäudesymbols auf der Grabeninsel. Der Punkt liegt rund 139 m
@@ -168,24 +272,30 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Pixel (900, 818)
         aussage: Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt S1
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche:
       - quelle: Q0003
         fundstelle: way 26216990 (Schwerpunkt)
         aussage: Das heutige Schloss vor Husum liegt bei E 503249.0, N 6036906.0, rund 139 m westlich
           von Mejers Graben-Quadrat (Prüfpunkt S1 der Georeferenzierung, Restfehler 139 m).
         wert:
-          referenzpunkt: &id001 [503249.0, 6036906.0]
+          referenzpunkt: &id001
+          - 503249.0
+          - 6036906.0
         bewertung: 'Nicht aufgelöst. Gewählt ist die Lage nach Q0001, weil Q0001 die einzige registrierte
           Quelle nahe am Stichjahr ist und Q0003 den heutigen Zustand zeigt (Kontinuität nicht belegt,
           Regel 9). Gegen Q0001 spricht: Der Norden des Plans ist gestaucht, der Leave-one-out-Fehler
           des nächsten Passpunkts K1 beträgt 112 m, also die Größenordnung der Abweichung. Für einen echten
           Unterschied spricht: Mejer zeichnet das Graben-Quadrat östlich der Nord-Süd-Straße und am heutigen
           Standort Nebengebäude. Entscheidung durch die Projektleitung (docs/offene_fragen.md).'
-        autor: &id002 {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor: &id002
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       - quelle: Q0010
         fundstelle: Tab. CLI (n580), ganze Anlage; Vergleich im Exzerpt Q0010, Abschnitt 6
         aussage: 'Thurah gibt weder eine Lage zur Stadt noch eine Nordrichtung. Formvergleich (Exzerpt
@@ -205,8 +315,10 @@ feature:
           Keine registrierte Quelle nennt eine Verlegung des Schlosses zwischen 1651 und 1749; Thurah
           (S. 254) setzt es an die Stelle des Klosters. Der gewählte Wert bleibt unverändert; Entscheidung
           durch die Projektleitung.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
       historie:
       - wert:
           referenzpunkt: null
@@ -215,10 +327,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Q0001 (Mejer 1651) eingearbeitet
       unsicherheit: Lage ±70 m (am Rand der Passpunkte; Leave-one-out-RMS der Georeferenzierung)
       alternativen:
@@ -235,7 +351,7 @@ feature:
           fundstelle: way 26216990 (Schwerpunkt)
           aussage: heutiges Schloss vor Husum
         autor: *id002
-        erfasst_am: 2026-11-16
+        erfasst_am: '2026-11-16'
     nutzung:
       wert:
         art: herrschaftliches Schloss
@@ -305,9 +421,11 @@ feature:
       - id: Q0007
         fundstelle: S. 50 (Scan 58)
         aussage: 'Juni 1714: der König mit Hofstaat „aufs Schloß zu Husum“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Amtssitz des Gottorfer Amtmanns
@@ -316,10 +434,14 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; deckt sich mit der Angabe in CLAUDE.md zu Henning
           Friedrich von Bassewitz (1710)
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 eingearbeitet
     bautyp:
       wert:
@@ -406,9 +528,11 @@ feature:
         aussage: breiter Bau mit Treppengiebeln oder Zwerchgiebeln, Mittelturm mit gestaffelter Haube
           und Laterne und Fahne (x ≈ 6180), mehrere schlanke Ecktürmchen mit Wimpeln (unkolorierter Druck
           derselben Platte wie Q0001)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert: mehrflügelige Renaissanceanlage aus Backstein mit Türmen
@@ -417,29 +541,15 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
-    grundriss:
-      wert:
-        polygon: null
-        beschreibung: Q0001 zeigt keinen Grundriss, sondern ein Gebäudesymbol in Schrägansicht mit mehreren
-          Türmen (33 × 54 px) auf einer rechteckigen Insel (48 × 65 px, siehe WAS-0006)
-      text: Kein Grundriss belegt. Mejers Symbol steht auf der Insel und füllt sie nicht aus.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle: Q0001 zeichnet das Schloss als Symbol, nicht als Grundriss
-        (Regel 6). Die Beschreibung des Symbols stammt aus Q0001.'
-      quellen:
-      - id: Q0001
-        fundstelle: Grundriss, Pixel (900, 818)
-        aussage: Gebäudesymbol mit Türmen auf der Insel (x 882–915, y 793–847); entspricht Prüfpunkt S1
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
     bauzeit:
       wert:
         baubeginn: 1577
@@ -481,9 +591,11 @@ feature:
           „Der stattliche 125 m lange Bau war dem Friedrichsburger Schloss nicht unähnlich (Fig. 682.
           683). Die Giebel waren wie die Türme reich geschmückt, überall waren auch Gesimse aus Sandstein.“
           (ohne Einzelbeleg)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche:
       - quelle: Q0006
         fundstelle: S. 65 f. (Scan 67/68)
@@ -491,8 +603,10 @@ feature:
         bewertung: 'Widerspruch innerhalb von Q0006 (S. 35: Klostergründung 1494) und zu Q0005 S. 293
           (1495 gestiftet und gebaut). „1532“ ist vermutlich ein Druckfehler; auch 1494 und 1495 weichen
           voneinander ab. Betrifft nur den Vorgängerbau, nicht die Bauzeit des Schlosses. Nicht aufgelöst.'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
       - quelle: Q0010
         fundstelle: S. 254 (n261), deutsche Spalte x 1250–1810, y 480–1740
         aussage: Das Franziskanerkloster, an dessen Stelle das Schloss steht, sei „Anno 1400“ gestiftet
@@ -502,8 +616,10 @@ feature:
         bewertung: Betrifft nur den Vorgängerbau. Q0005 und Q0006 nennen 1495 bzw. 1494, Haupt (Q0011
           S. 458) ebenfalls 1494. Thurah ist hier Sekundärquelle ohne Belege; 1400 ist vermutlich falsch.
           Nicht aufgelöst, ohne Folge für die Bauzeit des Schlosses.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
       historie:
       - wert:
           baubeginn: 1577
@@ -530,10 +646,14 @@ feature:
           fundstelle: S. 293 (Scan 329)
           aussage: Schloss an der Stelle des Grauen Klosters; 1572 Gebeine vom Klosterkirchhof umgebettet;
             Schlossbau begonnen 26. Febr. 1577, vollendet 1582 (am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     schlosskirche:
       wert:
@@ -576,9 +696,11 @@ feature:
       - id: Q0011
         fundstelle: S. 464 (n495)
         aussage: „Die Kapelle, welche der Grundr. im linken Flügel zeigt, hielt sich bis vor etwa 20 Jahren.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert:
@@ -606,123 +728,15 @@ feature:
           fundstelle: S. 90–91 (Scan 98–99)
           aussage: '1725: Beisetzung einer Kammerjungfer des Amtmanns Gersdorff „in hiesiger Capelle“
             (am Bild geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
-    amtmann:
-      wert:
-        name: Der Land-Rath von Wohnsfleth
-        kandidaten:
-        - Graf Friedr. Reventlow
-        - Der Land-Rath von Wohnsfleth
-      text: 'Wer 1700 und 1710 Amtmann zu Husum war, ist offen. Laß’ Liste nennt nach dem Tod der Herzogin
-        Maria Elisabeth (1684) „Graf Friedr. Reventlow“, dann ohne Jahre „Der Land-Rath von Wohnsfleth“,
-        dann „Der [G]eneral-Major Bannier“, „1711. jedoch nur ein halb Jahr“, „von Bassewitz“ „von 1711
-        bis 1713“ und „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722. Danach fallen 1700 und 1710
-        in die Amtszeit Reventlows oder Wohnsfleths; die Grenze zwischen beiden nennt Laß nicht. Bassewitz
-        ist erst ab 1711 Amtmann (urkundlich im April 1712: „Henning Friedrich von Bassewiz auf Dalwitz“).
-        Die Lücke besteht für beide Stichjahr-Kandidaten; die Annahme in CLAUDE.md, Bassewitz residiere
-        1710 als Amtmann im Schloss, ist durch Q0005–Q0008 nicht gedeckt. Für 1710 ist Wohnsfleth angesetzt:
-        Laß vermerkt zu 1709, die „Frau Land-Räthin von Wohnsfleth“ sei in Husum mit allen Glocken beläutet
-        worden; der Haushalt des Landrats war also um 1709 in Husum.'
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung: Laß’ Amtmännerliste (Q0008, am Bild) nennt Wohnsfleth als Nachfolger Reventlows
-        und Vorgänger Bannier (1711), ohne Jahre. Die Beisetzung seiner Frau in Husum 1709 (Q0006 Fußnote
-        q, am Bild) spricht dafür, dass er um 1709/10 im Amt und in Husum war, belegt es aber nicht (sie
-        kann auch auf Familiengrab oder Wohnsitz ohne Amt beruhen). Daher historisch_erfunden (Entscheidung
-        Projektleitung 2026-12-03). Reventlow steht als Alternative.'
-      quellen:
-      - &id003
-        id: Q0008
-        fundstelle: S. 53–54, Fußnote a (Scan 63–64)
-        aussage: 'Amtmänner: nach 1684 „Graf Friedr. Reventlow“; „Der Land-Rath von Wohnsfleth“ (ohne
-          Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“ „von
-          1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722; Nicolas Baron von Gersdorff
-          1722 bis 1735 (am Bild geprüft)'
-      - &id004
-        id: Q0008
-        fundstelle: S. 285–286 (Scan 313–314)
-        aussage: Schreiben vom 4. April 1712 an den „Amtmann zu Husum … Henning Friedrich von Bassewiz
-          auf Dalwitz“ (am Bild geprüft)
-      - &id005
-        id: Q0005
-        fundstelle: S. 206 (Scan 242)
-        aussage: '1712: „damahligen Herrn Amtmann und Stadt-Præsidenten, nunmehrigen Hn. geheimten Raht
-          von Bassewitz“ (am Bild geprüft)'
-      - &id006
-        id: Q0007
-        fundstelle: S. 35 (Scan 43)
-        aussage: '21. Juli 1712: Amtmann von Bassewitz erhält den „Characteur als Praesident in Husum“
-          (am Bild geprüft)'
-      - id: Q0006
-        fundstelle: S. 168 (Scan 170), Fußnote q
-        aussage: „In diesem Jahre [1709] ist die verstorbene Frau Land-Räthin von Wohnsfleth mit allen
-          Glocken 8 Pulßweise beläutet worden“ (am Bild geprüft)
-        bezugszeit: '1709'
-      autor: &id007 {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche:
-      - quelle: Q0007
-        fundstelle: S. 64–65 (Scan 72–73)
-        aussage: „Den 1 Octobr. [1717] hat der Herr Amt-Mann Bassewitz das Schloß geräumet.“
-        wert:
-          bassewitz_als_amtmann_genannt_bis: 1717
-        bewertung: 'Q0008 S. 54 lässt Bassewitz nur „von 1711 bis 1713“ amtieren und Sehestedt 1713 bis
-          1722 folgen; Q0007 nennt ihn noch am 1. Oktober 1717 „Amt-Mann“. Beide Stellen am Bild geprüft.
-          Möglich: Laß gibt in Q0007 den früheren Titel weiter, oder die Jahreszahlen der Liste sind ungenau.
-          Nicht aufgelöst. Der Widerspruch betrifft die Zeit nach beiden Stichjahr-Kandidaten, zeigt aber,
-          dass die Liste in Q0008 nicht verlässlich datiert.'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-      historie:
-      - wert:
-          name: null
-          kandidaten:
-          - Graf Friedr. Reventlow
-          - Der Land-Rath von Wohnsfleth
-        text: 'Wer 1700 und 1710 Amtmann zu Husum war, ist offen. Laß’ Liste nennt nach dem Tod der Herzogin
-          Maria Elisabeth (1684) „Graf Friedr. Reventlow“, dann ohne Jahre „Der Land-Rath von Wohnsfleth“,
-          dann „Der [G]eneral-Major Bannier“, „1711. jedoch nur ein halb Jahr“, „von Bassewitz“ „von 1711
-          bis 1713“ und „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722. Danach fallen 1700 und
-          1710 in die Amtszeit Reventlows oder Wohnsfleths; die Grenze zwischen beiden nennt Laß nicht.
-          Bassewitz ist erst ab 1711 Amtmann (urkundlich im April 1712: „Henning Friedrich von Bassewiz
-          auf Dalwitz“). Die Lücke besteht für beide Stichjahr-Kandidaten; die Annahme in CLAUDE.md, Bassewitz
-          residiere 1710 als Amtmann im Schloss, ist durch Q0005–Q0008 nicht gedeckt.'
-        belegstufe: wahrscheinlich
-        begruendung: 'Liste in Q0008 S. 53–54 am Bild geprüft (1711; die OCR liest 1741). Der Name bleibt
-          null, weil die Quelle zwei Amtmänner ohne Jahresgrenze nennt (Regel 6: keine Jahreszahl ohne
-          Grundlage; Regel 8: nicht auflösen). Die beiden Kandidaten sind nur wahrscheinlich, weil die
-          Liste für 1684 bis 1711 lückenhaft ist und an anderer Stelle der Quelle Q0007 widerspricht.
-          An anderer Quelle zu klären.'
-        quellen:
-        - *id003
-        - *id004
-        - *id005
-        - *id006
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: *id007
-        grund: Indiz Beisetzung Frau von Wohnsfleth 1709 (Entscheidung Projektleitung 2026-12-03)
-      alternativen:
-      - wert:
-          name: Graf Friedr. Reventlow
-        text: Reventlow (Amtmann ab 1684) ist 1710 noch im Amt.
-        belegstufe: historisch_erfunden
-        begruendung: Laß nennt für Reventlow kein Ende; möglich, aber durch die Beisetzung der Frau von
-          Wohnsfleth 1709 weniger wahrscheinlich.
-        quellen:
-        - id: Q0008
-          fundstelle: S. 53–54, Fußnote a (Scan 63–64)
-          aussage: 'Amtmänner: nach 1684 „Graf Friedr. Reventlow“; „Der Land-Rath von Wohnsfleth“ (ohne
-            Jahre); „Der [G]eneral-Major Bannier“ „1711. jedoch nur ein halb Jahr“; „von Bassewitz“ „von
-            1711 bis 1713“; „Der Geheime-Rath Christ. von Sehestedt“ 1713 bis 1722; Nicolas Baron von
-            Gersdorff 1722 bis 1735 (am Bild geprüft)'
-        autor: *id007
-        erfasst_am: 2026-12-03
     dachdeckung:
       wert:
         material: Schiefer
@@ -749,9 +763,11 @@ feature:
           dar vorhin ein Kloster gestanden/ von Grunde auff manierlich aufführen/ und mit Schieffer bedecken
           lassen“; „anitzo“ (um 1652) der Gemahlin des Herzogs „zur Residentz destiniret“ (aus Notizen
           der ersten Sitzung, laut Exzerpt nicht erneut am Bild nachgelesen)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert:
@@ -772,10 +788,14 @@ feature:
             Es kahm von Copenhagen ein Schifer-Decker so 1400 Rthlr. haben solte.“ 9. Sept. „der gröste
             Fleyer aufm Schloß“ aufgesetzt; Huldigung vor „Amtmann Christian Seestett“ (nur Scan 90 am
             Bild geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     umbauten:
       wert:
@@ -830,9 +850,11 @@ feature:
         aussage: Schloss „1751/52 von Landbaumeister O. J. Müller zum Amtshaus umgebaut und dabei zahlreiche
           baufällige Teile und nicht mehr benötige Nebengebäude, wie der Westflügel, abgebrochen“
         bezugszeit: 1751-1752
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert:
@@ -866,10 +888,14 @@ feature:
           fundstelle: S. 285 (Scan 313)
           aussage: Kaufvertrag vom 18. Juni 1753 über das „hiesige Amthaus cum Dependentiis“, mit „Jäger-Hof
             Lit. C.“ und „Hüner-Hof Lit. D.“ (am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     nebengebaeude:
       wert:
@@ -932,9 +958,11 @@ feature:
       - id: Q0009
         fundstelle: Scan 113, Grundriss, x 4741–4755, y 1218–1266
         aussage: am Westrand des Vorhofs ein schmaler Turm mit Spitzhelm; Deutung offen (Kapelle? Torturm?)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie:
       - wert:
@@ -972,10 +1000,14 @@ feature:
           fundstelle: S. 285 (Scan 313)
           aussage: Kaufvertrag vom 18. Juni 1753 über das „hiesige Amthaus cum Dependentiis“, mit „Jäger-Hof
             Lit. C.“ und „Hüner-Hof Lit. D.“ (am Bild geprüft)
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-11-17
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-11-17'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0009 (Danckwerth/Mejer 1652), Q0010 (Thurah 1749) und Q0011 (Haupt 1887) eingearbeitet
     grundriss_form:
       wert:
@@ -1047,9 +1079,11 @@ feature:
           „Der stattliche 125 m lange Bau war dem Friedrichsburger Schloss nicht unähnlich (Fig. 682.
           683). Die Giebel waren wie die Türme reich geschmückt, überall waren auch Gesimse aus Sandstein.“
           (ohne Einzelbeleg)
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie: []
       unsicherheit: ±3 bis ±10 px (≈ ±0,6 bis ±2 Einheiten); Einheit und Nordrichtung offen
@@ -1087,9 +1121,11 @@ feature:
           x ≈ 1500–1510); in der Mitte ein Torbau (y 1330–1500) mit rundbogiger Durchfahrt in Rustika-Rahmung,
           einem Geschoss mit drei Fenstern und kleinem Schweifgiebel (Spitze x ≈ 1395); am rechten Ende
           ein zweigeschossiger Eckbau mit glockenförmiger Haube; dahinter der hohe Bau von Fassade A
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche:
       - quelle: Q0029
         fundstelle: S. 129 (PDF 136), nur OCR
@@ -1101,8 +1137,10 @@ feature:
           Der Wert folgt Thurahs Aufrissen von 1746 (Q0010). Welche Bauteile Q0029 mit den „Flügelbauten“
           meint und ob Thurahs Giebelgeschoss als drittes Geschoss zählt, ist am Aufriss zu prüfen. Nicht
           aufgelöst; der Wert bleibt, weil Thurah den Zustand nahe am Stichjahr zeigt.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-04
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-04'
       historie: []
     hoehe:
       wert:
@@ -1142,9 +1180,11 @@ feature:
           x ≈ 1500–1510); in der Mitte ein Torbau (y 1330–1500) mit rundbogiger Durchfahrt in Rustika-Rahmung,
           einem Geschoss mit drei Fenstern und kleinem Schweifgiebel (Spitze x ≈ 1395); am rechten Ende
           ein zweigeschossiger Eckbau mit glockenförmiger Haube; dahinter der hohe Bau von Fassade A
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche: []
       historie: []
       unsicherheit: ±2 Einheiten Ablesung; Maßstab der Fassadentafel angenommen
@@ -1230,9 +1270,11 @@ feature:
         aussage: 'Mittlerer Treppenturm: „Der Turm zeigte bis 1752 eine hohe Laterne.“ „Zwei weitere Treppentürme
           in den Winkeln zwischen Mittelteil und Flügelbauten, achteckig, mit glockenförmigen welschen
           Hauben sind 1752 ganz beseitigt.“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert:
@@ -1299,10 +1341,14 @@ feature:
             Schloss blieb 1752 nur der Hauptbau, von den Türmen nur der Stumpf des Hauptturmes, Alles
             traurig vernüchtert, stehn; die Giebel, die Dächer, selbst die Inneneinteilung, wurden geändert
             oder zerstört.“
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0013 (Braun/Hogenberg, Husum, um 1582–1594) eingearbeitet
       - wert:
           mittelturm:
@@ -1376,10 +1422,14 @@ feature:
           fundstelle: Husum-Ansicht, Schloss „Arx“ um x 1850–2330, y 650–940 px
           aussage: Schloss mit Mittelturm (Zwiebel mit Laterne), Ecktürmen mit Hauben, Zwerchgiebeln,
             blauem Dach (Zustand um 1582–1594)
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0014 (Braun/Hogenberg Bd. 5, um 1582–1599) eingearbeitet
     dachform:
       wert:
@@ -1420,9 +1470,11 @@ feature:
         aussage: „1752 galt es für herstellungsbedürftig und ward gebessert, d. h. verdorben.“ „Vom Schloss
           blieb 1752 nur der Hauptbau, von den Türmen nur der Stumpf des Hauptturmes, Alles traurig vernüchtert,
           stehn; die Giebel, die Dächer, selbst die Inneneinteilung, wurden geändert oder zerstört.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-17
+      erfasst_am: '2026-11-17'
       widersprueche:
       - quelle: Q0009
         fundstelle: Scan 113, Ansicht „HUSUM ao 1651“, Schloss x 6111–6288, y 680–830
@@ -1434,6 +1486,8 @@ feature:
           gestochen sind, Mejers Ansicht dagegen klein und schematisch; aus der Entfernung lassen sich
           gestufte und geschweifte Giebel kaum unterscheiden. Dagegen spricht: Mejer ist dem Stichjahr
           näher, und zwischen 1651 und den 1740er Jahren liegt die Reparatur von 1721.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-17
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-17'
       historie: []

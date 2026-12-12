@@ -957,7 +957,7 @@ Forschung gemacht und stehen dem Ergänzen im Weg. Spielcode und große Binärda
     `export/` (gitignored, Inhalt des Release-Archivs) statt in das Unity-Projekt.
   - B. *Workbench einrichten* (**erledigt 2026-12-12**): Quelldateien verschieben, Werkzeuge auf den neuen Pfad
     umstellen, Validator anpassen.
-  - C. *Forschung und Welt teilen:* per Skript nach Belegstufe. Abnahme: Das Zusammenführen
+  - C. *Forschung und Welt teilen* (**erledigt 2026-12-12**, `husum-1710-forschung` und `husum-1710-welt`): per Skript nach Belegstufe. Abnahme: Das Zusammenführen
     ergibt Attribut für Attribut dieselbe Welt wie vorher.
   - D. *Veröffentlichen:* Historie bereinigen, erste Tags (`v0.1.0`), Release-Archive, Push.
     Ziel (Konto, Namen) legt die Projektleitung fest.

@@ -3,10 +3,23 @@ feature:
   typ: markt
   name: Markt
   schema_version: 0.1
-  beschreibung: 'Marktplatz bei Kirche und Rathaus, verordneter Kauf- und Marktplatz der Stadt. Er liegt
-    höher als Hafen, Krämerstraße und Wasserreihe: Bei der Weihnachtsflut 1717 stand das Wasser auf dem
-    Markt bis an die Stadtwaage, im November 1720 bis an das Haus des Bäckers am Markt (Q0007, S. 67,
-    77); 1756 trieb das Wasser eine Seetonne und Balken von der Brücke zum Marktplatz (Q0008, S. 310).'
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Der Markt besteht im Stichjahr: genannt 1588, 1593 (Bauplatz des Rathauses „am Marckt“), 1658, 1661,
+    1710 (Wochen- und Jahrmärkte), 1713 und 1717. Der Markt ist der verordnete Kauf- und Marktplatz der
+    Stadt (1658); 1710 sind Wochenmarktstage und zwei Jahrmärkte genannt. Außerdem Versammlungsplatz der
+    Bürgerschaft (Huldigung 1661). „Marckt“ (1588, 1593, 1658, 1713, 1717), „Markt“ (1661). Laß nennt
+    1752 außerdem den Namen „Stephans Ort“ für den Marktplatz. Zwei Jahrmärkte (1582, 1708, 1710), nach
+    der Ordnung von 1582 um Pfingsten und Michaelis. Die Wochentage des Wochenmarkts im Stichjahr sind
+    nicht belegt: 1611 Donnerstag, 1752 Dienstag, Donnerstag und Sonnabend; 1710 ist nur von „Wochenmarktstagen“
+    (Mehrzahl) die Rede. Vorkauf der Einwohner bis 10 Uhr (1710). Um 1730 fand donnerstags, besonders
+    im Frühjahr und Herbst, ein Vieh- und Pferdemarkt statt; wo, sagt die Quelle nicht. Pranger auf dem
+    Markt (1614 erstmals gebaut; der nach 1740 ersetzte „alte Pranger“ soll etwa 50 Jahre gestanden haben,
+    wäre also um 1690–1700 errichtet). Schrangen (Fisch-, Brot- und Fleischschrangen von 1589/1601); 1719
+    ist „der Schrang bey der Kirche“ genannt. Ein Brunnen auf dem Markt ist nicht belegt: Die Quellen
+    nennen Brunnen der Stadt nur allgemein (1754) oder an anderem Ort (1717 „bey Berend Tetzens Haus“,
+    1594 auf der Neustadt). Die „Haupt-Wache“ am Markt ist erst im Kriegsjahr 1713 genannt und für das
+    Stichjahr nicht angesetzt. Erst nach beiden Kandidatenjahren: Wachthaus am Schrang (1719), Dreh-Haus
+    der Nachtwächter (1727). Zur Stadtwaage am Markt siehe features/gebaeude.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -43,9 +56,11 @@ feature:
       - id: Q0007
         fundstelle: S. 67 (Scan 75)
         aussage: '25. Dez. 1717: „Das Wasser stunde des Morgends um 6 Uhr aufm Marckte biß an die Stadts-Wage.“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: true
@@ -53,79 +68,15 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    lage:
-      wert:
-        flaeche:
-        - [503314.3, 6036603.8]
-        - [503317.6, 6036593.3]
-        - [503319.8, 6036585.8]
-        - [503320.5, 6036583.5]
-        - [503330.9, 6036548.9]
-        - [503334.8, 6036560.5]
-        - [503336.8, 6036566.2]
-        - [503340.8, 6036567.1]
-        - [503349.3, 6036569.0]
-        - [503356.8, 6036570.7]
-        - [503367.0, 6036572.9]
-        - [503373.0, 6036574.2]
-        - [503371.6, 6036585.1]
-        - [503371.6, 6036588.2]
-        - [503374.9, 6036592.6]
-        - [503372.7, 6036600.8]
-        - [503371.0, 6036607.0]
-        - [503365.5, 6036609.6]
-        - [503363.2, 6036616.1]
-        - [503361.9, 6036620.0]
-        linien:
-        - - [503406.3, 6036579.2]
-          - [503373.0, 6036574.2]
-          - [503367.0, 6036572.9]
-          - [503356.8, 6036570.7]
-          - [503349.3, 6036569.0]
-          - [503340.8, 6036567.1]
-          - [503336.8, 6036566.2]
-          - [503334.8, 6036560.5]
-          - [503330.9, 6036548.9]
-          - [503320.5, 6036583.5]
-          - [503319.8, 6036585.8]
-          - [503317.6, 6036593.3]
-          - [503314.3, 6036603.8]
-          - [503313.2, 6036606.8]
-        - - [503360.1, 6036623.3]
-          - [503313.2, 6036606.8]
-        linien_breite_m: 8.0
-        beschreibung: im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes
-      text: Heutiger Marktplatz und die Straße „Markt“ als Platzhalter für den Markt im Stichjahr.
-      belegstufe: erfunden
-      begruendung: Heutige Platzfläche aus Q0002. Ob der Markt im Stichjahr diese Form hatte, ist offen;
-        nach dem Abbruch der alten Kirche (laut KI-Weltwissen 1807) dürfte sich der Platz verändert haben.
-      quellen:
-      - id: Q0002
-        fundstelle: way 115728817, way 111794088, way 111794090
-        aussage: heutiger Marktplatz (Fußgängerfläche) und Straße „Markt“
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie:
-      - wert:
-          flaeche: null
-          beschreibung: im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes
-        text: Im Zentrum der Altstadt, im Bereich des heutigen Marktplatzes.
-        belegstufe: erfunden
-        begruendung: KI-Weltwissen, Quelle ausstehend; mit Stadtkarte zu prüfen
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Platzhalter-Fläche aus Q0002 für den Low-Fi-Build
-      unsicherheit: Lage ±15 m; Form im Stichjahr unbekannt; Linienbreite 8 m ±3 m erfunden
     nutzung:
       wert: Kauf- und Marktplatz (Wochenmarkt, Jahrmärkte)
       text: Der Markt ist der verordnete Kauf- und Marktplatz der Stadt (1658); 1710 sind Wochenmarktstage
@@ -150,9 +101,11 @@ feature:
       - id: Q0008
         fundstelle: S. 4 (Scan 6)
         aussage: '1752: Markttage Dienstag, Donnerstag und Sonnabend „auf dem Marckte und bey denen Thüren“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Wochenmarkt
@@ -161,23 +114,15 @@ feature:
         begruendung: Ein Stadtmarkt mit Wochen- und Jahrmärkten ist für eine Hafen- und Handelsstadt dieser
           Zeit typisch.
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
-    belag:
-      wert: feldsteinpflaster
-      text: Mit Feldsteinen gepflastert.
-      belegstufe: historisch_erfunden
-      begruendung: Marktplätze norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
-        für Husum unbelegt. Quelle ausstehend (z. B. Stadtrechnungen, Pflastergeld).
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
     name_stichjahr:
       wert: Marckt
       text: „Marckt“ (1588, 1593, 1658, 1713, 1717), „Markt“ (1661). Laß nennt 1752 außerdem den Namen
@@ -207,9 +152,11 @@ feature:
       - id: Q0008
         fundstelle: S. 5 (Scan 7)
         aussage: '1752: „der Marckt Platz alhier Stephans Ort heise“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     markttage:
@@ -256,9 +203,11 @@ feature:
         fundstelle: S. 296, Randnotiz „Marckt“
         aussage: 'um 1730: „alle Donnerstage / bevoraus in Frühling und zu Herbst-Zeiten / ein ziemlich
           guter Vieh- und Pferde-Marckt“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     ausstattung:
@@ -307,8 +256,10 @@ feature:
       - id: Q0008
         fundstelle: S. „263“ (Scan 301)
         aussage: '20. Juni 1754: „Sonsten waren die Brunnen mit Kränzen ausgezieret“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

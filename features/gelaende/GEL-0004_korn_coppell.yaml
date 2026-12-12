@@ -3,7 +3,10 @@ feature:
   typ: koppel
   name: Korn Coppell
   schema_version: 0.1
-  beschreibung: Eingefriedete Koppel nördlich des Schlossgartens, in Q0001 (1651) als „Korn Coppell“ beschriftet.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Koppel besteht 1651, vermutlich auch im Stichjahr. Name in der Schreibung von Q0001 (normiert:
+    Kornkoppel). Q0001 zeichnet in der Koppel mehrere Tiere (Vieh oder Wild) und einen Reiter oder Hirten;
+    die Fläche hat keine Ackersignatur.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -19,39 +22,13 @@ feature:
         id: Q0001
         fundstelle: Grundriss, Beschriftung bei Pixel x 705–925, y 310–350
         aussage: Beschriftung „Korn Coppell:“
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
-    lage:
-      wert:
-        flaeche:
-        - [503220.9, 6037395.2]
-        - [503440.2, 6037397.7]
-        - [503440.4, 6037257.7]
-        - [503436.1, 6037124.3]
-        - [503234.9, 6037129.6]
-        - [503239.0, 6037254.9]
-        beschreibung: nördlich an den Schlossgarten anschließend, ringsum eingefriedet, Tor in der Mitte
-          der Nordseite (x 795–812, y 225–238)
-      text: Fläche nach Q0001.
-      belegstufe: historisch_erfunden
-      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: korn_coppell) und mit der Georeferenzierung
-        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
-        nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen aber
-        außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und bekommt
-        die niedrigere Stufe.'
-      quellen:
-      - id: Q0001
-        fundstelle: Grundriss, Pixel x 689–980, y 231–553
-        aussage: 'Korn Coppell: eingefriedete Fläche nördlich des Schlossgartens, mit Tieren'
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-      unsicherheit: Lage ±150 m (außerhalb der Passpunkte, Transformation extrapoliert; Schätzung)
     name_stichjahr:
       wert: Korn Coppell
       text: 'Name in der Schreibung von Q0001 (normiert: Kornkoppel).'
@@ -60,9 +37,11 @@ feature:
         ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     nutzung:
@@ -77,8 +56,10 @@ feature:
       - id: Q0001
         fundstelle: Grundriss, Pixel x 730–930, y 360–500
         aussage: sechs Tiere und eine Figur in der eingefriedeten Fläche
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

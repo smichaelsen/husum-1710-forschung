@@ -3,6 +3,44 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-12 – Teilung in Forschung und Welt (E-040, Schritt C)
+
+Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (E-040).
+
+Ab hier ist dies das Forschungs-Repository `husum-1710-forschung`. Die Historie bis zur
+Teilung teilt es mit `husum-1710-welt`; Quelldateien, Museumsfotos und das Unity-Projekt
+sind aus der gesamten Historie entfernt (`git filter-repo`). Die Quelldateien selbst liegen
+lokal in `workbench/`.
+
+- **Teilung** nach Belegstufe mit `tools/teilen_e040.py` (Skript in der Historie, Commit
+  vor der Teilung):
+  - 19 Features vollständig hier.
+  - 97 Features geteilt: Der belegte Kern bleibt hier, mit einer Beschreibung aus den Texten
+    der belegten Attribute; Erfundenes, `modell` und `seed` gehen in die Welt.
+  - 294 Features ganz in die Welt, weil ihre Existenz nicht belegt ist. Ihre IDs stehen in
+    `schema/ids_welt.yaml`. Fünf davon tragen Attribute, die nur unter der Annahme der
+    Existenz `wahrscheinlich` sind: GEB-0309 und GEB-0310 `bautyp`, STR-0019 `verlauf`,
+    WAS-0010 `verlauf` und `abmessungen`.
+  - 85 Personen hier, ihre 98 erfundenen Attribute in der Welt.
+  - Alle 122 Statistiken hier.
+- **Abnahme:** Forschung und Welt zusammengeführt (`tools/zusammenfuehren.py` im
+  Welt-Repository) ergeben alle 617 Dateien inhaltlich identisch zum Stand vor der Teilung.
+- **Validator** mit Rolle `forschung`: Erfundenes, `modell`, `seed`, `darstellung`,
+  generierte Personen und abgegebene IDs sind Fehler.
+- **Entfernt**, weil sie zur Welt gehören: `blender/`, `beschreibung/`,
+  `tools/export_unity.py`, `tools/platzhalter_aus_osm.py`, `tools/haeuser_nach_mejer.py`.
+- **Neu:** `tools/release.py` für Release-Archive, README.
+
+Belegstufen (`report.py`):
+
+| Belegstufe | vorher (gemeinsam) | Forschung |
+|---|---|---|
+| `gesichert` | 314 | 314 |
+| `wahrscheinlich` | 755 | 750 |
+| `historisch_erfunden` | 1383 | 0 |
+| `erfunden` | 1866 | 0 |
+| **gesamt** | 4318 | 1064 |
+
 ## 2026-12-12 – Workbench für Quelldateien (E-040, Schritt B)
 
 Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (E-040).

@@ -2,10 +2,15 @@ feature:
   id: GEB-0294
   typ: windmuehle
   name: Windmühle nordöstlich der Stadt
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Windmühle auf einem kleinen Hügel an einem Weg nordöstlich der Stadt, nach Q0001 (1651).
-    Unbeschriftet.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Mühle steht 1651, vermutlich auch im Stichjahr. Windmühle (Symbol mit vier Flügeln auf einem Hügel).
+    Bockmühle, bei der das ganze Mühlenhaus auf dem Bock in den Wind gedreht wird. Holländermühlen kommen
+    im Raum Schleswig erst um 1704 mit den privaten Grütz-und-Graupenmühlen auf; die erste im Amt Husum
+    entsteht 1711 bei Hattstedt. Herrschaftliche Kornmühlen sind um 1710 deshalb sehr wahrscheinlich Bockmühlen.
+    Nach Vergleichsfällen (Tönning, Schwabstedt) mit langen dreiteiligen Ruten um 80 Fuß; Maße der Husumer
+    Mühlen sind nicht überliefert. 1862 steht „im Norden der Stadt“ eine Bockmühle; ob sie diese Mühle
+    ist, ist nicht belegt.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -14,39 +19,17 @@ feature:
       begruendung: Q0001 zeigt den Zustand 1651; Kontinuität bis zum Stichjahr ist nicht belegt, daher
         höchstens wahrscheinlich (Regel 9).
       quellen: &id001
-      - &id002
-        id: Q0001
-        fundstelle: Grundriss, Pixel (2042, 970)
-        aussage: Windmühlensymbol auf kleinem Hügel am Weg nordöstlich der Stadt (x 2020–2065, y 910–980);
-          Punkt = Fuß des Symbols
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lage:
-      wert:
-        referenzpunkt: [504360.6, 6036914.6]
-        beschreibung: an der Südseite eines Wegs, der vom Ostende der Norderſtraße nach Osten führt; nordwestlich
-          von „Oſter huſum“
-      text: Lage nach Q0001.
-      belegstufe: historisch_erfunden
-      begruendung: 'Aus Q0001 abgegriffen (gis/mejer_abgriff.yaml: windmuehle_nordost) und mit der Georeferenzierung
-        gis/georef/Q0001_passpunkte.yaml (Thin-Plate-Spline über 6 Passpunkte, Leave-one-out-RMS 70 m)
-        nach EPSG:25832 umgerechnet. Q0001 zeigt das Objekt (Zustand 1651); die Koordinaten liegen aber
-        außerhalb der Passpunkte und sind extrapoliert, die Geometrie ist deshalb nur geschätzt und bekommt
-        die niedrigere Stufe.'
-      quellen:
       - id: Q0001
         fundstelle: Grundriss, Pixel (2042, 970)
         aussage: Windmühlensymbol auf kleinem Hügel am Weg nordöstlich der Stadt (x 2020–2065, y 910–980);
           Punkt = Fuß des Symbols
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
-      unsicherheit: Lage ±150 m (außerhalb der Passpunkte, Transformation extrapoliert; Schätzung)
     nutzung:
       wert: Windmühle
       text: Windmühle (Symbol mit vier Flügeln auf einem Hügel).
@@ -54,94 +37,47 @@ feature:
       begruendung: Symbol bzw. Beschriftung in Q0001. Q0001 zeigt den Zustand 1651; Kontinuität bis zum
         Stichjahr ist nicht belegt, daher höchstens wahrscheinlich (Regel 9).
       quellen: *id001
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
-    identifikation:
-      wert:
-        name_in_textquellen: Norder Wind-Mühle
-      text: Laß nennt 1714, 1717 und 1722 eine „Norder Wind-Mühle“ (Lager „auf den Kamp bey der Norder
-        Wind-Mühle“; 1722 vom Sturm umgeworfen). Von den vier Windmühlen bei Mejer liegt nur diese nördlich
-        der Linie Norderstraße–Osterhusum; deshalb wird sie hier mit der Norder Windmühle gleichgesetzt.
-        Möglich ist auch, dass Mejers Symbol die „Borck-Mühle vor dem Husumer Norder-Thor“ (GEB-0312)
-        meint. Trifft die Gleichsetzung zu, steht die Mühle im Stichjahr (umgeweht erst 1722; ob wieder
-        aufgebaut, sagt Laß nicht).
-      belegstufe: historisch_erfunden
-      begruendung: 'Zusammenführung durch den Bearbeiter: Keine Quelle sagt, wo die Norder Windmühle stand.
-        Herleitung aus dem Namen und der Lage des Symbols in Q0001 (1651). Q0007 S. 50, S. 65 und S. 85
-        sind am Bild geprüft, belegen aber nur Namen und Bestand 1714 bis 1722.'
-      quellen:
-      - id: Q0007
-        fundstelle: S. 50–51 (Scan 58–59)
-        aussage: '1714: Lager „auf den Kamp bey der Norder Wind-Mühle“; Scheibenschießen ebenda (Scan
-          58 am Bild geprüft)'
-      - id: Q0007
-        fundstelle: S. 65 (Scan 73)
-        aussage: '1717: Segel gestohlen „auf der Oster- und Norder-Wind-Mühle“ (am Bild geprüft)'
-      - id: Q0007
-        fundstelle: S. 85 (Scan 93)
-        aussage: '1722: Sturm wirft „die Rödemisser und Norder Wind-Mühle“ um. „Die Rödemisser Mühle ist
-          hernacher wieder auf dem Galgenberg in Osterhusum errichtet.“ (am Bild geprüft)'
-      - *id002
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-      alternativen:
-      - wert:
-          name_in_textquellen: Borck-Mühle
-        text: Mejers Symbol ist die Borkmühle vor dem Norder Tor (GEB-0312); die Norder Windmühle stünde
-          dann anderswo.
-        belegstufe: historisch_erfunden
-        begruendung: Das Norder Tor liegt nach Q0007 S. 91 bei der Osterende; Mejers Mühle steht an einem
-          Weg, der vom Ostende der Norderstraße ausgeht. Ob die Borkmühle 1651 schon bestand, ist nicht
-          belegt.
-        quellen:
-        - id: Q0008
-          fundstelle: S. 59, 63–64 (Scan 69, 73–74)
-          aussage: '1752, herrschaftliche Pachtstücke: „Die Wasser-Mühle in Oster-Husum nebst 4 Wind-Mühlen“;
-            „die Borck-Mühle vor dem Husumer Norder-Thor“ gehört Hans Hinrich Erichsen (Scan 73–74 am
-            Bild geprüft)'
-        - id: Q0007
-          fundstelle: S. 91 (Scan 99)
-          aussage: '1725: Brand „in der Oster-Ende … bey dem Norder Thor … auf der Süderseite“ (am Bild
-            geprüft)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
     bautyp:
       wert: Bockmühle
       text: Bockmühle, bei der das ganze Mühlenhaus auf dem Bock in den Wind gedreht wird. Holländermühlen
-        kommen im Raum Schleswig erst um 1704 mit den privaten Grütz-und-Graupenmühlen auf; die erste im
-        Amt Husum entsteht 1711 bei Hattstedt. Herrschaftliche Kornmühlen sind um 1710 deshalb sehr wahrscheinlich
-        Bockmühlen. Nach Vergleichsfällen (Tönning, Schwabstedt) mit langen dreiteiligen Ruten um 80 Fuß; Maße
-        der Husumer Mühlen sind nicht überliefert. 1862 steht „im Norden der Stadt“ eine Bockmühle; ob sie diese Mühle ist, ist nicht belegt.
+        kommen im Raum Schleswig erst um 1704 mit den privaten Grütz-und-Graupenmühlen auf; die erste
+        im Amt Husum entsteht 1711 bei Hattstedt. Herrschaftliche Kornmühlen sind um 1710 deshalb sehr
+        wahrscheinlich Bockmühlen. Nach Vergleichsfällen (Tönning, Schwabstedt) mit langen dreiteiligen
+        Ruten um 80 Fuß; Maße der Husumer Mühlen sind nicht überliefert. 1862 steht „im Norden der Stadt“
+        eine Bockmühle; ob sie diese Mühle ist, ist nicht belegt.
       belegstufe: wahrscheinlich
-      begruendung: Regionale Typologie aus Q0037 (S. 79, 81, 236, 252–253), nicht für diese Mühle belegt. Die Bockmühle „im Norden der Stadt“ 1862 liegt lange nach dem Stichjahr und ist dieser Mühle nur vermutlich gleich.
-        Mejers Symbol (Q0009 Scan 113, gleicher Stich wie Q0001) zeigt ein schmales Mühlenhaus mit
-        Giebeldach auf einem Bock mit gespreizten Streben, die Flügel sitzen am Haus selbst; kein Turm,
-        keine Kappe, keine Galerie. Das passt zur Bockmühle, ist aber ein kleines Kartenzeichen (alle
-        vier Mühlen gleich gezeichnet) und zeigt den Zustand 1651, daher keine Hochstufung.
-        Gestalt im Einzelnen nach dem Vergleichsbau Ockholm (Q0038, Zustand bis 1934).
+      begruendung: Regionale Typologie aus Q0037 (S. 79, 81, 236, 252–253), nicht für diese Mühle belegt.
+        Die Bockmühle „im Norden der Stadt“ 1862 liegt lange nach dem Stichjahr und ist dieser Mühle nur
+        vermutlich gleich. Mejers Symbol (Q0009 Scan 113, gleicher Stich wie Q0001) zeigt ein schmales
+        Mühlenhaus mit Giebeldach auf einem Bock mit gespreizten Streben, die Flügel sitzen am Haus selbst;
+        kein Turm, keine Kappe, keine Galerie. Das passt zur Bockmühle, ist aber ein kleines Kartenzeichen
+        (alle vier Mühlen gleich gezeichnet) und zeigt den Zustand 1651, daher keine Hochstufung. Gestalt
+        im Einzelnen nach dem Vergleichsbau Ockholm (Q0038, Zustand bis 1934).
       quellen:
       - id: Q0038
         fundstelle: Tafel „Bockwindmühle Ockholm“ und Modell (Fotos 14–16)
         aussage: 'Bockmühle als Vergleichsbau: „Ein aus starken Balken gezimmerter ‚Bock‘ mit dem senkrechten
-          Hausbaum trägt den drehbaren Mühlenrumpf, einen hölzernen Kasten“; Steert mit Treppe, Pflöcke zum
-          Festmachen; im Modell Mühlenhaus aus senkrechten Brettern, Dach mit Reet, vier Flügel mit Segeltuch.
-          Letzte Bockmühle Nordfrieslands, bis 1934 in Betrieb'
+          Hausbaum trägt den drehbaren Mühlenrumpf, einen hölzernen Kasten“; Steert mit Treppe, Pflöcke
+          zum Festmachen; im Modell Mühlenhaus aus senkrechten Brettern, Dach mit Reet, vier Flügel mit
+          Segeltuch. Letzte Bockmühle Nordfrieslands, bis 1934 in Betrieb'
         bezugszeit: '1934'
       - id: Q0009
-        fundstelle: Scan 113 (unkoloriert, 8267 × 6249 px), Grundriss Husum, Pixel ca. (6050, 1360); in Q0001 dasselbe Symbol
-        aussage: Windmühlensymbol mit schmalem Mühlenhaus und Giebeldach auf einem Bock mit gespreizten Streben,
-          Flügelkreuz am Haus (Bockmühlen-Zeichen), am Bild vergrößert betrachtet
+        fundstelle: Scan 113 (unkoloriert, 8267 × 6249 px), Grundriss Husum, Pixel ca. (6050, 1360); in
+          Q0001 dasselbe Symbol
+        aussage: Windmühlensymbol mit schmalem Mühlenhaus und Giebeldach auf einem Bock mit gespreizten
+          Streben, Flügelkreuz am Haus (Bockmühlen-Zeichen), am Bild vergrößert betrachtet
         bezugszeit: '1651'
       - id: Q0037
         fundstelle: S. 238, am Foto gelesen
-        aussage: '1862 wird mit der Wassermühle „die im Norden der Stadt gelegene Bockmühle“ zum Verkauf ausgeschrieben
-          (LAS 163 – 1547)'
+        aussage: 1862 wird mit der Wassermühle „die im Norden der Stadt gelegene Bockmühle“ zum Verkauf
+          ausgeschrieben (LAS 163 – 1547)
         bezugszeit: '1862'
       - id: Q0037
         fundstelle: S. 79, am Foto gelesen
@@ -153,10 +89,12 @@ feature:
           1711 errichtet, „eine der ersten holländischen Grütz-und-Graupenmühlen im schleswigschen Raum“
       - id: Q0037
         fundstelle: S. 252–253, am Foto gelesen
-        aussage: 'Tönning: Bockmühle vor 1634 mit Ruten „über 80 Schuh (etwa 24 m)“; lange dreiteilige Flügel
-          „eine Bauart, wie sie hier um 1650 wohl allgemein üblich war“'
-      autor: {typ: ki, name: claude-opus-5-5}
+        aussage: 'Tönning: Bockmühle vor 1634 mit Ruten „über 80 Schuh (etwa 24 m)“; lange dreiteilige
+          Flügel „eine Bauart, wie sie hier um 1650 wohl allgemein üblich war“'
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-05
+      erfasst_am: '2026-12-05'
       widersprueche: []
       historie: []

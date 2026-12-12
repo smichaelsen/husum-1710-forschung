@@ -3,8 +3,12 @@ feature:
   typ: strasse
   name: Großstraße
   schema_version: 0.1
-  beschreibung: Hauptstraße von der Stadtmitte nach Westen. 1549 brannte ihre Südseite „biß an die Kley-Kuhle“
-    ab (Q0006, S. 52 f.). Markt, Rathaus und Kirche liegen an ihrem Ostende (Lage nach Q0001/Q0002).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Straße westlich der Kirche besteht 1651 (Q0001). Eine „grosse Strasse“ nennt Laß für 1549 und
+    1642; aus der Zeit nach 1700 gibt es in Q0006–Q0008 keinen Beleg mit diesem Namen. Pontoppidan nennt
+    die Straße 1781 in der Quartierliste (1. Quartier „den store Gade med Raadhuset“). „grosse Strasse“
+    (Laß zu 1549), „in der grossen Straße“ (1642). Heute Großstraße. Heutige Straßenachse „Großstraße“
+    als Platzhalter für den Verlauf im Stichjahr.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -37,9 +41,11 @@ feature:
           til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse ved
           Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“; 6.
           „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: true
@@ -47,10 +53,14 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0001
       - wert: true
         text: Die Straße westlich der Kirche besteht 1651 und vermutlich auch im Stichjahr.
@@ -66,10 +76,14 @@ feature:
           fundstelle: Grundriss, Straßenband von Pixel (300, 1090) über die Kreuzung (686, 1086) bis zum
             Kirchplatz (900, 1090)
           aussage: beidseitig bebaute, unbeschriftete Straße westlich der Kirche
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
       - wert: true
         text: Die Straße westlich der Kirche besteht 1651 (Q0001). Eine „grosse Strasse“ nennt Laß für
@@ -93,10 +107,14 @@ feature:
         - id: Q0006
           fundstelle: S. 110 (Scan 112)
           aussage: '1642: Danckwarths Haus „in der grossen Straße“ (nur OCR)'
-        autor: {typ: ki, name: claude-fable-5-2}
-        erfasst_am: 2026-11-16
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-fable-5-2
+        erfasst_am: '2026-11-16'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Q0012 (Pontoppidan, Danske Atlas VII, 1781) eingearbeitet
       - wert: true
         text: Die Straße westlich der Kirche besteht 1651 (Q0001). Eine „grosse Strasse“ nennt Laß für
@@ -131,10 +149,14 @@ feature:
             til uden for Zingel-Porten, og nogle Huse ved Torvet, samt begge Skolerne“; 5. „nogle Huse
             ved Havnen, Vandrekken, Hans Backsens Gade (1545 Hans Marschers Gade) og Lange Harmens Gade“;
             6. „nogle Huse ved Broen, Holle-Gaden, Fisker-Gaden og Nyestaden“ (am Bild geprüft)'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Klammerregel E-033 (Entscheidung Projektleitung 2026-12-03)
     name_stichjahr:
       wert: grosse Strasse
@@ -151,9 +173,11 @@ feature:
       - id: Q0006
         fundstelle: S. 110 (Scan 112)
         aussage: '1642: Danckwarths Haus „in der grossen Straße“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie:
       - wert: Großstraße
@@ -162,26 +186,42 @@ feature:
         begruendung: KI-Weltwissen, Quelle ausstehend; heutiger Name, historische Namensform aus Quellen
           zu klären
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-16
-        ersetzt_von: {typ: ki, name: claude-fable-5-2}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-16'
+        ersetzt_von:
+          typ: ki
+          name: claude-fable-5-2
         grund: Textquellen Q0005–Q0008 (Krafft 1723; Laß 1750–1752) eingearbeitet
     verlauf:
       wert:
         linien:
-        - - [503313.2, 6036606.8]
-          - [503284.4, 6036598.1]
-          - [503276.4, 6036595.7]
-        - - [503276.4, 6036595.7]
-          - [503249.2, 6036588.2]
-          - [503243.7, 6036586.6]
-          - [503219.9, 6036580.0]
-          - [503194.9, 6036574.6]
-          - [503155.2, 6036566.7]
-          - [503140.0, 6036564.2]
-          - [503132.0, 6036565.2]
-          - [503125.8, 6036568.1]
+        - - - 503313.2
+            - 6036606.8
+          - - 503284.4
+            - 6036598.1
+          - - 503276.4
+            - 6036595.7
+        - - - 503276.4
+            - 6036595.7
+          - - 503249.2
+            - 6036588.2
+          - - 503243.7
+            - 6036586.6
+          - - 503219.9
+            - 6036580.0
+          - - 503194.9
+            - 6036574.6
+          - - 503155.2
+            - 6036566.7
+          - - 503140.0
+            - 6036564.2
+          - - 503132.0
+            - 6036565.2
+          - - 503125.8
+            - 6036568.1
         beschreibung: zentrale Straße der Altstadt mit Markt, Rathaus und Kirche
       text: Heutige Straßenachse „Großstraße“ als Platzhalter für den Verlauf im Stichjahr.
       belegstufe: wahrscheinlich
@@ -197,9 +237,11 @@ feature:
         fundstelle: way 26654453, way 253518465
         aussage: heutige Achse „Großstraße“
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
+      erfasst_am: '2026-11-15'
       widersprueche: []
       historie:
       - wert:
@@ -209,25 +251,41 @@ feature:
         belegstufe: erfunden
         begruendung: KI-Weltwissen, Quelle ausstehend; Verlauf aus georeferenzierter Karte zu übernehmen
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Platzhalter-Verlauf aus Q0002 für den Low-Fi-Build
       - wert:
           linien:
-          - - [503313.2, 6036606.8]
-            - [503284.4, 6036598.1]
-            - [503276.4, 6036595.7]
-          - - [503276.4, 6036595.7]
-            - [503249.2, 6036588.2]
-            - [503243.7, 6036586.6]
-            - [503219.9, 6036580.0]
-            - [503194.9, 6036574.6]
-            - [503155.2, 6036566.7]
-            - [503140.0, 6036564.2]
-            - [503132.0, 6036565.2]
-            - [503125.8, 6036568.1]
+          - - - 503313.2
+              - 6036606.8
+            - - 503284.4
+              - 6036598.1
+            - - 503276.4
+              - 6036595.7
+          - - - 503276.4
+              - 6036595.7
+            - - 503249.2
+              - 6036588.2
+            - - 503243.7
+              - 6036586.6
+            - - 503219.9
+              - 6036580.0
+            - - 503194.9
+              - 6036574.6
+            - - 503155.2
+              - 6036566.7
+            - - 503140.0
+              - 6036564.2
+            - - 503132.0
+              - 6036565.2
+            - - 503125.8
+              - 6036568.1
           beschreibung: zentrale Straße der Altstadt mit Markt, Rathaus und Kirche
         text: Heutige Straßenachse „Großstraße“ als Platzhalter für den Verlauf im Stichjahr.
         belegstufe: historisch_erfunden
@@ -236,44 +294,13 @@ feature:
           nicht eingearbeitet.
         quellen:
         - *id002
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-11-15'
+        ersetzt_am: '2026-11-15'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Hochstufung durch Q0001
       unsicherheit: Lage ±10 m; Verlauf im Stichjahr unbekannt
-    belag:
-      wert: feldsteinpflaster
-      text: Mit Feldsteinen gepflastert.
-      belegstufe: historisch_erfunden
-      begruendung: Hauptstraßen norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
-        für Husum unbelegt. Quelle ausstehend (z. B. Stadtrechnungen, Pflastergeld).
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie:
-      - wert: Feldsteinpflaster
-        text: Mit Feldsteinen gepflastert.
-        belegstufe: historisch_erfunden
-        begruendung: Hauptstraßen norddeutscher Kleinstädte waren um 1700 häufig mit Feldsteinen gepflastert;
-          für Husum unbelegt.
-        quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-11-15
-        ersetzt_am: 2026-11-15
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
-        grund: Belag vereinheitlicht für die Darstellung (Texturen)
-    breite:
-      wert: 16.0
-      text: Darstellungsbreite 16 m.
-      belegstufe: erfunden
-      begruendung: Lückenfüller für die Darstellung, keine Quelle.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-15
-      widersprueche: []
-      historie: []
-      unsicherheit: ±5 m

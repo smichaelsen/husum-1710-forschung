@@ -2,9 +2,12 @@ feature:
   id: GEB-0315
   typ: witwenhaus
   name: Prediger-Witwenhaus
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Witwenhaus für die Witwen der Hauptpastoren und anderer Prediger (Q0005). Lage unbekannt.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Krafft nennt 1723 das „bekandte Witwen-Hause, so absonderlich von je hero für der Haupt-Pastoren Witwen
+    gewidmet gewesen“ und das auch anderen Predigerwitwen „vergönnet wird“. Schon 1561 hat die Gemeinde
+    „die Schulen und Wittwen Gebäude“ baulich zu erhalten. Vor allem den Witwen der Hauptpastoren gewidmet,
+    auch anderen Predigerwitwen überlassen.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -22,21 +25,11 @@ feature:
       - id: Q0006
         fundstelle: S. 62 (Scan 64)
         aussage: '1561: Die Gemeinde hat „die Schulen und Wittwen Gebäude“ baulich zu erhalten (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    lage:
-      wert: null
-      text: Lage unbekannt.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Q0005–Q0008 nennen die Lage nicht. Koordinaten
-        kann erst eine Karte liefern.'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     nutzung:
@@ -49,20 +42,10 @@ feature:
         fundstelle: S. 152 (Scan 188)
         aussage: Das „bekandte Witwen-Hause, so absonderlich von je hero für der Haupt-Pastoren Witwen
           gewidmet gewesen“, auch anderen Predigerwitwen „vergönnet wird“ (Präsens, 1723) (nur OCR)
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    bautyp:
-      wert: null
-      text: Gestalt unbekannt.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
-        nicht beschrieben.'
-      quellen: []
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

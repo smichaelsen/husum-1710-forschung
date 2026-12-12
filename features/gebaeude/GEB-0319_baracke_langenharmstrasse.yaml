@@ -2,10 +2,15 @@ feature:
   id: GEB-0319
   typ: kaserne
   name: Große neue Baracke (Langenharmstraße)
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Kaserne („Baraque“) der Gottorfer Truppen für 200 ledige Soldaten, gebaut ab 1704 nach
-    der Bauverfügung vom 31. Mai 1704, fertig vermutlich Ende 1705 (Q0017). Besteht 1710, nicht 1700.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Baracke steht im Stichjahr: gebaut ab 1704 nach der Bauverfügung vom 31. Mai 1704, fertig vermutlich
+    Ende 1705. In der heutigen Langenharmstraße. Vermutlich dieselbe Gasse wie Pontoppidans „Lange Harmens
+    Gade“ im 5. Quartier bei Hafen und Wasserreihe (STR-0019); die Gleichsetzung ist ein Schluss des Bearbeiters.
+    Koordinaten nicht belegt. Unterkunft für 200 Ledige („große neue Baracke“); die Bauverfügung spricht
+    von „200 Mann“. 1704 wurde das Angebot des Militärarchitekten Domenico Pelli (15 000 Reichstaler)
+    als zu teuer verworfen; die Baracke sollte „auf Rechnung“ gebaut werden. Wer den Bau ausführte, ist
+    nicht überliefert.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -31,9 +36,11 @@ feature:
         fundstelle: S. 4
         aussage: „Bereits im Sommer 1706 war es schließlich so weit, daß die ersten Soldaten ihr Quartier
           in den neu errichteten Baracken bezogen.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche:
       - quelle: Q0024
         fundstelle: S. 4
@@ -41,8 +48,10 @@ feature:
           (Q0017 S. 4).
         bewertung: 'Schumacher zitiert die Akten wörtlich, Sehnert schreibt „vermutlich“; Sommer 1706
           ist wohl genauer. Für das Stichjahr 1710 ohne Folgen: Die Baracke steht in beiden Fällen.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       - quelle: Q0023
         fundstelle: S. 1–2
         aussage: Hielmcrone kennt nur eine Baracke in der Stadt, in der Pracherstraße; die ersten Unterkünfte
@@ -51,8 +60,10 @@ feature:
         bewertung: 'Q0017 nennt beide Baracken mit Straßen und Bauzeiten und beruft sich auf Knüppel 1972;
           Hielmcrones Kurztext ist knapper. Gewählt: zwei Baracken nach Q0017. Ob Hielmcrone die beiden
           verwechselt oder zusammengezogen hat, ist offen.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       historie:
       - wert: false
         text: 'Im Stichjahr laut projekt.yaml (1700) steht die Baracke noch nicht: gebaut ab 1704, fertig
@@ -78,10 +89,14 @@ feature:
           fundstelle: S. 4
           aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
             wurde 1707 fertig.“
-        autor: &id001 {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor: &id001
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
           übernommen'
       alternativen:
@@ -107,7 +122,7 @@ feature:
           aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
             wurde 1707 fertig.“
         autor: *id001
-        erfasst_am: 2026-12-03
+        erfasst_am: '2026-12-03'
     lage:
       wert:
         referenzpunkt: null
@@ -120,9 +135,11 @@ feature:
         Q0017 meist an den Stadtrand gelegt.
       quellen:
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     nutzung:
@@ -133,31 +150,11 @@ feature:
       quellen:
       - *id003
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
-    abmessungen:
-      wert:
-        laenge_m: null
-        breite_m: null
-      text: Maße dieser Baracke sind nicht überliefert. Die Friedrichstädter Baracke nach demselben Bauprogramm
-        war ca. 50–60 m lang und 10 m breit; die Husumer soll „ähnlich aber etwas kleiner“ gewesen sein.
-        Hielmcrone nennt für „die Baracke in Husum“ 148 × 34 Fuß (Q0023 S. 2), verortet sie aber in der
-        Pracherstraße; die Maße stehen daher bei GEB-0320. Ob sie für diese Baracke gelten, ist offen.
-      belegstufe: erfunden
-      begruendung: 'Keine Zahl ohne Grundlage (Regel 6): Q0017 gibt nur die Friedrichstädter Maße und
-        eine Vermutung.'
-      quellen:
-      - id: Q0017
-        fundstelle: S. 2
-        aussage: 'Friedrichstädter Baracke (Zeichnung 1705): ca. 50–60 m lang, 10 m breit, Kammern 4,75
-          × 4,45 m für 6 Soldaten oder 3 Familien; „Die Husumer Baracken werden in der Anlage ähnlich
-          aber etwas kleiner gebaut worden sein.“'
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     bauausfuehrung:
@@ -176,9 +173,11 @@ feature:
         aussage: 'Angebot Domenico Pellis, „die Husumer Baracke“ mit Soldaten und gebrauchten Baumaterialien
           für 15 000 Reichstaler zu errichten, verworfen: „Weilln aber der Preyß zu hoch gefunden wirdt,
           … als gehet unsere unterthänigste Meynung dahin, solche baraquen auf Rechnung erbauen zu laßen“.'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche:
       - quelle: Q0023
         fundstelle: S. 2
@@ -187,6 +186,8 @@ feature:
         bewertung: 'Hielmcrone schreibt „wahrscheinlich“ und gibt keinen Beleg; Schumacher zitiert die
           Ablehnung von Pellis Angebot. Gewählt: nicht an Pelli vergeben. Eine spätere Beteiligung Pellis
           ist damit nicht ausgeschlossen.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       historie: []

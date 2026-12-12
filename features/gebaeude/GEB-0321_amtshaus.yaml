@@ -2,11 +2,21 @@ feature:
   id: GEB-0321
   typ: amtshaus
   name: Amtshaus (heute Kavalierhaus)
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Zweigeschossiger Backsteinbau mit drei Stufengiebeln am unteren Schlossplatz, westlich
-    gegenüber dem Schloss; Wohnung der Amtsschreiber „in fürstl. Zeiten“, 1735 Sitz des Amtmanns, 1753
-    verkauft (Q0020, Q0008). Heute Kavalierhaus.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Das Amtshaus steht im Stichjahr: Das Inventar von 1735 nennt es das Gebäude, in dem „in fürstl. Zeiten“
+    (also vor 1713) der Amtsschreiber Loßeck „gleichwie seine Vorweser“ wohnte. Loseck war von 1702 an
+    Amtsschreiber, sein Vorgänger Iuarus Geritz von 1690 bis 1701. Hielmcrone vermutet einen Bau nach
+    1639 oder 1659. „auf dem untersten Schloß-Platz im Westen gegen das Schloß über“: Das Haus steht an
+    der Westseite des Schlossplatzes, dem Schloss gegenüber, mit einem Giebel zum Schlossplatz (Osten).
+    Es ist das heutige Kavalierhaus; Koordinaten trägt die Quelle nicht. „2 Etagen hoch aufgemauert“.
+    Wände und Giebel „von guten Mauersteinen“. Drei gemauerte Giebel: je einer nach Süden und Norden,
+    der dritte mitten an der Ostseite zum Schlossplatz. Hielmcrone beschreibt sie als Stufengiebel, „der
+    Gotik verpflichtet“, altertümlicher als das Schloss. In fürstlicher Zeit wohnten hier die Amtsschreiber:
+    1700 Iuarus Geritz, 1710 Georg Loseck (Vater oder Sohn; das Inventar unterscheidet nicht). 1735 wohnte
+    der Amtmann darin, bis 1752; danach zog er ins umgebaute Schloss. Bauzeit unsicher: Die Denkmalliste
+    2022 datiert das Kavalierhaus „um 1630, im Kern wohl älter“, Hielmcrone vermutet einen Neubau für
+    die Amtsverwaltung nach 1639 oder 1659. Beide Angaben liegen vor dem Stichjahr.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -39,9 +49,11 @@ feature:
       - id: Q0031
         fundstelle: S. 126, Obj.-Nr. 2707
         aussage: ehem. Kavaliershaus „um 1630, im Kern wohl älter“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     lage:
@@ -62,9 +74,11 @@ feature:
           das Schloß über, mit dem einen Giebel ins Süden und mit dem anderen ins Norden, und dann mit
           dem dritten mitten am Gebäude gegen Osten nach dem Schloß Platz, welche Giebel insgesamt von
           Mauersteinen aufgeführt. Dasselbe Gebäude ist … von guten Mauersteinen 2 Etagen hoch aufgemauert.“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     geschosse:
@@ -74,9 +88,11 @@ feature:
       begruendung: Inventar 1735 (zweite Hand).
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     material:
@@ -89,9 +105,11 @@ feature:
         wie bei GEB-0004).
       quellen:
       - *id001
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     giebel:
@@ -111,9 +129,11 @@ feature:
       quellen:
       - *id001
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     nutzung:
@@ -127,9 +147,11 @@ feature:
       quellen:
       - *id003
       - *id004
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     bauzeit:
@@ -153,15 +175,19 @@ feature:
         fundstelle: S. 3
         aussage: „Es ist deswegen anzunehmen, dass damals [nach 1639/1659] dieses Gebäude für die Amtsverwaltung
           neu errichtet wurde“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche:
       - quelle: Q0020
         fundstelle: S. 3
         aussage: Neubau nach 1639 oder 1659 vermutet
         bewertung: Die Denkmalliste setzt den Bau etwas früher an (um 1630). Beides vor 1710; für das
           Modell ohne Folge.
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-04
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-04'
       historie: []

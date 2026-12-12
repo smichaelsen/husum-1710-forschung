@@ -2,12 +2,11 @@ feature:
   id: GEB-0325
   typ: wohnhaus
   name: Großstraße 9 (1939), „Glommertsches Haus“
-  modell: parametrisch
   schema_version: 0.1
-  seed: 3415438335
-  beschreibung: 'Bürgerhaus nach den Kunstdenkmälern des Kreises Husum (Q0029), Adresse 1939: Großstraße
-    9. Datierung: Maueranker 1582. Abgerissen um 1888 (?). Reepschlägerei (Zeit nicht angegeben); Aquarell
-    von Grelstorff (V-124). Lage über die heutige Hausnummer hergeleitet (E-038); Maße erfunden.'
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Großstraße 9 (1939), „Glommertsches Haus“ steht im Stichjahr. Später abgerissen um 1888 (?). Bauzeit:
+    Maueranker 1582. Datierte oder beschriebene Bauteile: maueranker „1582“; peseltuer 1606. Haustyp Giebelständiges
+    Bürgerhaus. Giebelständig. Staffelgiebel, in der Mitte spitz; vertikale rundbogige Wandgliederung.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -27,9 +26,11 @@ feature:
         fundstelle: S. 469 (n502)
         aussage: '„Grosse Str. 9“ (Nummer von 1887): 1582, „mit hoher Diele, Staffelgiebel; der Pesel
           hat eine schön gezierte Tür (1606) mit korinthischen Säulen“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
     bauzeit:
@@ -51,9 +52,11 @@ feature:
         fundstelle: S. 469 (n502)
         aussage: '„Grosse Str. 9“ (Nummer von 1887): 1582, „mit hoher Diele, Staffelgiebel; der Pesel
           hat eine schön gezierte Tür (1606) mit korinthischen Säulen“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
     datierte_bauteile:
@@ -78,80 +81,13 @@ feature:
         fundstelle: S. 469 (n502)
         aussage: '„Grosse Str. 9“ (Nummer von 1887): 1582, „mit hoher Diele, Staffelgiebel; der Pesel
           hat eine schön gezierte Tür (1606) mit korinthischen Säulen“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
-    lage:
-      wert:
-        referenzpunkt: [503197.0, 6036588.0]
-        adresse_1939: Großstraße 9
-        strasse: STR-0001
-        seite: Nordseite
-        herleitung: heute Großstraße 7–11 (OSM, ein Gebäude für drei Nummern)
-      text: Nordseite der Großstraße; heute Großstraße 7–11 (OSM, ein Gebäude für drei Nummern).
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung nach E-038: Die Hausnummer von 1939 (Q0029) wird der heutigen gleichgesetzt;
-        für Haus Werner (Großstraße 18 in Q0029 und in OSM) ist das bestätigt, allgemein nicht. Dass das
-        Grundstück 1710 an derselben Stelle lag, ist ebenfalls angenommen. Haupts Nummern von 1887 weichen
-        ab (Werner 1887 Nr. 30).'
-      quellen:
-      - id: Q0029
-        fundstelle: S. 120 (PDF 127), am Bild
-        aussage: „*Haus Nr. 9. Fassade mit Staffelgiebel (Mitte mit spitzem Giebel). Maueranker „1582“.
-          Vertikale rundbogige Wandgliederung. „Glommertsches Haus“. Reepschlägerei. … Haupt I erwähnt
-          eine säulengeschmückte Peseltür von 1606. … Das Haus abgerissen um 1888 (?).“
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-      unsicherheit: ±15 m entlang der Straße
-    front:
-      wert:
-        strasse: STR-0001
-        azimut_grad: 167.8
-      text: Front zur Großstraße (Nordseite).
-      belegstufe: historisch_erfunden
-      begruendung: Straßenseite aus der Hausnummer (gerade und ungerade Seite wie heute) und Q0029; Ausrichtung
-        nach dem modellierten Straßenverlauf oder, wo keiner modelliert ist, nach den heutigen Nachbarhäusern
-        (Q0003).
-      quellen:
-      - id: Q0029
-        fundstelle: S. 120 (PDF 127), am Bild
-        aussage: „*Haus Nr. 9. Fassade mit Staffelgiebel (Mitte mit spitzem Giebel). Maueranker „1582“.
-          Vertikale rundbogige Wandgliederung. „Glommertsches Haus“. Reepschlägerei. … Haupt I erwähnt
-          eine säulengeschmückte Peseltür von 1606. … Das Haus abgerissen um 1888 (?).“
-      - id: Q0001
-        fundstelle: Q0001 entzerrt, E 503150–503240, N 6036605–6036630
-        aussage: geschlossene Häuserreihe an der Nordseite der Straße westlich der Nord-Süd-Straße
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-    grundriss:
-      wert:
-        polygon:
-        - [503206.7, 6036585.6]
-        - [503197.4, 6036583.6]
-        - [503194.2, 6036598.3]
-        - [503203.5, 6036600.3]
-      text: Rechteckiger Grundriss, Front an der Straße.
-      belegstufe: erfunden
-      begruendung: Grundriss des an dieser Stelle generierten Reihenhauses GEB-0080 übernommen (Breite
-        und Tiefe per Seed, E-026); dieses entfällt (E-038).
-      quellen:
-      - id: Q0001
-        fundstelle: Q0001 entzerrt, E 503150–503240, N 6036605–6036630
-        aussage: geschlossene Häuserreihe an der Nordseite der Straße westlich der Nord-Süd-Straße
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-      unsicherheit: Lage siehe lage; Breite und Tiefe erfunden
     haustyp:
       wert: buergerhaus_giebel
       text: Haustyp Giebelständiges Bürgerhaus.
@@ -164,9 +100,11 @@ feature:
         aussage: „*Haus Nr. 9. Fassade mit Staffelgiebel (Mitte mit spitzem Giebel). Maueranker „1582“.
           Vertikale rundbogige Wandgliederung. „Glommertsches Haus“. Reepschlägerei. … Haupt I erwähnt
           eine säulengeschmückte Peseltür von 1606. … Das Haus abgerissen um 1888 (?).“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
     stellung:
@@ -180,9 +118,11 @@ feature:
         aussage: „*Haus Nr. 9. Fassade mit Staffelgiebel (Mitte mit spitzem Giebel). Maueranker „1582“.
           Vertikale rundbogige Wandgliederung. „Glommertsches Haus“. Reepschlägerei. … Haupt I erwähnt
           eine säulengeschmückte Peseltür von 1606. … Das Haus abgerissen um 1888 (?).“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []
     giebel:
@@ -203,146 +143,10 @@ feature:
         fundstelle: S. 469 (n502)
         aussage: '„Grosse Str. 9“ (Nummer von 1887): 1582, „mit hoher Diele, Staffelgiebel; der Pesel
           hat eine schön gezierte Tür (1606) mit korinthischen Säulen“'
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-    geschosse:
-      wert: 3
-      text: 3 Geschosse.
-      belegstufe: erfunden
-      begruendung: Per Seed innerhalb der Haustyp-Grenzen gezogen.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-      unsicherheit: ±1 Geschoss
-    traufhoehe_m:
-      wert: 9.3
-      text: Traufhöhe etwa 9.3 m.
-      belegstufe: erfunden
-      begruendung: Aus Geschosszahl und per Seed gezogener Geschosshöhe.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-      unsicherheit: ±2 m
-    dach:
-      wert:
-        form: satteldach
-        neigung_grad: 53
-        firstrichtung_grad: 167.8
-      text: Satteldach, 53° Neigung.
-      belegstufe: erfunden
-      begruendung: Neigung per Seed; Firstrichtung aus der Stellung zur Straße.
-      quellen: []
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche: []
-      historie: []
-      unsicherheit: Neigung ±10°
-    dachdeckung:
-      wert: ziegel
-      text: Ziegeldach.
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung nach E-037: Nach den Bränden 1540 und 1549 wurden laut Voss binnen vier
-        Jahren „alle Strohdächer entfernt und Ziegeldächer an ihre Stelle gesetzt“ (Q0022, ohne Beleg
-        an der Stelle). Das Reskript von 1754 setzt aber noch weiche Dächer voraus (siehe widersprueche).
-        Für das einzelne Haus und das Stichjahr nicht belegt; bei kleinen Häusern ist Reet oder Stroh
-        möglich.'
-      quellen:
-      - id: Q0022
-        fundstelle: S. 6 (Scan 14)
-        aussage: nach dem Brand 1549 „innerhalb 4 Jahren … alle Strohdächer entfernt und Ziegeldächer
-          an ihre Stelle gesetzt“
-        bezugszeit: 1549-1553
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
-      widersprueche:
-      - quelle: Q0008
-        fundstelle: S. 281 (Scan 309), nur OCR
-        aussage: 'Reskript 1754: wer es vermag, soll sein Gebäude „mit Dach Ziegeln“ belegen; neue Wohnungen
-          und Ställe nur mit Ziegeldach. Weiche Dächer gab es also 1754 noch.'
-        bewertung: 'Voss'' „alle“ ist übertrieben oder galt nur für die abgebrannte Kernstadt. Für giebelständige
-          Bürgerhäuser bleibt Ziegel plausibel, für Kleinhäuser ist es unsicherer. Gewählt: Ziegel nach
-          der Darstellungsvorgabe des Haustyps.'
-        autor: {typ: ki, name: claude-opus-5-5}
-      - quelle: Q0026
-        fundstelle: S. 248 (n249), am Bild
-        aussage: 1839 in den Hauptstraßen „auch reichlich viele sehr unansehnliche und schlechte Häuser,
-          worunter selbst mit Stroh gedeckte“.
-        bewertung: Bezugszeit 1839, also lange nach dem Stichjahr; zeigt aber, dass es weiche Dächer in
-          der Stadt auch nach 1754 noch gab. Stützt den Zweifel an Voss' „alle“. Wert unverändert (Darstellungsvorgabe
-          des Haustyps).
-        autor: {typ: ki, name: claude-opus-5-5}
-      - quelle: Q0028
-        fundstelle: S. 124, am Bild
-        aussage: „1754 und 1758 drangen königliche Reskripte darauf, daß in Husum möglichst alle Wohnhäuser
-          mit Ziegeln gedeckt würden“ (LAS Abt. 10 Nr. 299); „1860 besaßen von den 1 418 Gebäuden und
-          Nebengebäuden der Stadt nur noch 4 ein Strohdach.“
-        bewertung: Bestätigt das Reskript von 1754 aus Q0008 (dort nur OCR) aus einer unabhängigen Aktenstelle
-          und ergänzt ein zweites von 1758. Weiche Dächer gab es in der Stadt also um 1754 noch in nennenswerter
-          Zahl; ihr Anteil 1710 ist unbekannt. Wert unverändert (Darstellungsvorgabe des Haustyps), Zweifel
-          an Voss' „alle“ verstärkt.
-        autor: {typ: ki, name: claude-opus-5-5}
-      - quelle: Q0029
-        fundstelle: S. 102–103 (PDF 109–110), am Bild
-        aussage: „Schwere Brände 1540 und 1549 veränderten das Stadtbild; 1550 wird durch herzogliche
-          Feuerordnung für Husum das Strohdach verboten, stattdessen Lehmdeckung. Backstein-Brandmauer
-          verdrängt den Fachwerkbau.“
-        bewertung: Bestätigt ein Strohdachverbot nach den Bränden, nennt als Ersatz aber „Lehmdeckung“,
-          nicht Ziegel wie Voss. Gemeint ist vielleicht ein mit Lehm verstrichenes Weichdach als Brandschutz;
-          die Feuerordnung selbst ist nicht zitiert und liegt nicht vor. Zusammen mit den Reskripten 1754/1758
-          zeigt das, dass die Ziegeldeckung lange nicht durchgesetzt war. Wert unverändert (Darstellungsvorgabe
-          des Haustyps).
-        autor: {typ: ki, name: claude-opus-5-5}
-      - quelle: Q0030
-        fundstelle: S. 85–87 (PDF 95–97), am Bild
-        aussage: Auf die Fennen des Gasthauses „kamen häufig die Besitzer der Strohdachhäuser hierher,
-          um sich für ihre Dachfirst auf Gasthausgrund die nötigen Soden zu stechen.“ Mandat von Bürgermeister
-          und Rat vom 29. April 1693 gegen die „Abstechung der Soden“ auf der Lämmerfenne, bei 10 Rthlr.
-          Strafe.
-        bewertung: 'Nächster Hinweis auf weiche Dächer beim Stichjahr: Das Mandat von 1693 setzt so viel
-          Sodenstechen voraus, dass der Rat es verbieten musste. Dass die Soden für Strohdachfirste gebraucht
-          wurden, ist Voss'' Erläuterung; das Mandat nennt nur das Sodenstechen. Wert unverändert (Darstellungsvorgabe
-          des Haustyps); der Zweifel an Voss'' „alle Strohdächer entfernt“ (Q0022) wird stärker.'
-        autor: {typ: ki, name: claude-opus-5-5}
-      historie: []
-    material:
-      wert:
-        mauer: backstein
-      text: Massiv gemauert (Backstein).
-      belegstufe: historisch_erfunden
-      begruendung: 'Herleitung nach E-035: 1767 waren alle Häuser Husums gemauert (Q0012), 1652 schon
-        viele (Q0009), um 1730 war die Stadt „mit schönen steinern Häusern recht wohl bebauet“ (Q0021);
-        1652 und 1730 klammern das Stichjahr ein (E-033), betreffen aber die Stadt allgemein. Der Haustyp
-        ist als Massivbau beschrieben (Material des Typs wahrscheinlich). Für das einzelne Haus und das
-        Stichjahr ist das nicht belegt; Fachwerk oder Holz ist bei kleinen Häusern möglich.'
-      quellen:
-      - id: Q0009
-        fundstelle: S. 139, re. Sp. unten
-        aussage: nach dem Brand von 1547 „viele grosse steinern Häuser von newen wiederumb auffgeführet“
-      - id: Q0011
-        fundstelle: S. 468/469 (n501, n502)
-        aussage: massive Giebel, Stromschichten, Blenden, Sandstein für Zierteile (Bestand 1887)
-      - id: Q0012
-        fundstelle: S. 786 (PDF 307)
-        aussage: „alle Husene opførte af Grundmuur“, etwa 735 Häuser im Jahr 1767
-      - id: Q0015
-        fundstelle: S. 276
-        aussage: zahlreiche steinerne Bürgerhäuser um Markt und Kirche
-      - id: Q0021
-        fundstelle: S. 295, Randnotiz „Gebäude“
-        aussage: 'um 1730: die Stadt sei „mit schönen steinern Häusern recht wohl bebauet“'
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-04
+      erfasst_am: '2026-12-04'
       widersprueche: []
       historie: []

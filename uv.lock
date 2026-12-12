@@ -12,7 +12,7 @@ wheels = [
 ]
 
 [[package]]
-name = "husum-stichjahr"
+name = "husum-1710-forschung"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

@@ -2,10 +2,17 @@ feature:
   id: GEB-0299
   typ: kuesterei
   name: Küsterei an der Marienkirche
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Küsterwohnung an der Kirche; ihre Oberkammer dient 1653 als „Kirchen-Saal“ (Q0006). 1701
-    hat der Küster „freye Behausung an der Kirche“ (Q0007).
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    1653 liegt die Küsterwohnung „an der Kirchen“; nach der Bestallung vom 2. November 1701 hat der Küster
+    „freye Behausung an der Kirche“. Laß nennt schon für 1510 „Sacristey oder Kusterey“ als Anbau des
+    Chors. An der Kirche (GEB-0001); falls mit der Sakristei von 1510 identisch, am Chor. Seite und Abstand
+    sind nicht belegt. 1714 wird außerdem eine „Kirchen-Wohnung beym Stegel“ (am Durchgang des Kirchhofs)
+    vermietet; ob das die Küsterei oder ein zweites Haus der Kirche ist, ist offen. Wohnung des Küsters.
+    1653 dient ihre „ganze Oberkammer“ als „Kirchen-Saal“ für Sitzungen in Kirchen- und Schulsachen; 1637
+    halten die Kirchenvorsteher Gericht „in der Küsterey“, 1676 sollen die Vorsteher „in der Küsterey
+    oder … auf dem Kloster“ zusammenkommen. Küster ist bis 1701/02 Petrus Matthiæ, danach Albertus Carstens;
+    der Wechsel liegt zwischen den beiden Stichjahr-Kandidaten.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -31,9 +38,11 @@ feature:
       - id: Q0005
         fundstelle: S. 316 (Scan 352)
         aussage: 'Nach 1621: die Witwe des Küsters Graveley ist „in der Küsterey geblieben“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     lage:
@@ -59,9 +68,11 @@ feature:
         fundstelle: S. 50 (Scan 58)
         aussage: '1714: Anna Steffens darf auf Lebenszeit „in der Kirchen-Wohnung beym Stegel“ für 6 Rthlr.
           Heuer bleiben (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     nutzung:
@@ -97,25 +108,10 @@ feature:
         fundstelle: S. 3–4 (Scan 11–12)
         aussage: 'Bestallung des Küsters Albert Carstensen vom 2. Nov. 1701 (Vorgänger Peter Matthiae):
           „freye Behausung an der Kirche“ (nur OCR)'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    bautyp:
-      wert: null
-      text: Gestalt unbekannt; belegt ist nur eine „Oberkammer“ (1653), also ein Obergeschoss oder ausgebauter
-        Dachraum.
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Quelle (Regel 6): Gestalt, Maße und Material sind in Q0005–Q0008
-        nicht beschrieben.'
-      quellen:
-      - id: Q0006
-        fundstelle: S. 117 f. (Scan 119/120)
-        aussage: '1653: Küsterwohnung „an der Kirchen“; ihre „ganze Oberkammer“ dient als „Kirchen-Saal“
-          für Sitzungen in Kirchen- und Schulsachen (am Bild geprüft)'
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

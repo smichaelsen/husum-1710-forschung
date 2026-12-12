@@ -13,9 +13,11 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     name_normiert:
@@ -33,9 +35,11 @@ person:
       - id: Q0007
         fundstelle: S. 48 (Scan 56)
         aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     lebensdaten:
@@ -55,9 +59,11 @@ person:
       - id: Q0007
         fundstelle: S. 48 (Scan 56)
         aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     beruf:
@@ -79,9 +85,11 @@ person:
       - id: Q0007
         fundstelle: S. 48 (Scan 56)
         aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     stand:
@@ -95,9 +103,11 @@ person:
         aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
           Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
           † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []
     wohnort:
@@ -112,32 +122,10 @@ person:
       - id: Q0007
         fundstelle: S. 48 (Scan 56)
         aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
+      autor:
+        typ: ki
+        name: claude-fable-5-2
       pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
-      widersprueche: []
-      historie: []
-    anwesend_stichjahr:
-      wert: null
-      text: '1700: offen; Amtsbeginn nicht genannt. 1710: offen; Amtsbeginn nicht genannt (nach 1708).
-        Möglicher Amtsschreiber des Jahres.'
-      belegstufe: erfunden
-      begruendung: 'Wert und Belegstufe gelten für das Stichjahr aus projekt.yaml (seit 2026-12-03: 1710).
-        Kandidat 1700: null (offen), Belegstufe erfunden. Kandidat 1710: null (offen), Belegstufe erfunden.
-        Bei einem Wechsel des Stichjahrs sind nur wert und belegstufe dieses Attributs umzustellen. Ein
-        offener Wert (null) trägt nach dem Vorbild der Features die Stufe erfunden: es gibt keinen Beleg
-        für das Jahr, es wird aber auch nichts behauptet.'
-      quellen:
-      - id: Q0008
-        fundstelle: S. 54 (Scan 64)
-        aussage: 'Amtsschreiber und Amtsverwalter: „… Brincker Ao. 1689. Iuarus Geritz 1690 † 1701. Georg
-          Loseck 1702 bis 1708. da dessen Sohn gleiches Nahmens ihm adjungiret worden. Hinrich Iessen
-          † 1713. Ioh. Fried. Iessen von 1713 bis 1737 …“'
-      - id: Q0007
-        fundstelle: S. 48 (Scan 56)
-        aussage: Amtsschreiber Jessen stirbt am 12. Dez. 1713 „auf dem Fürstlichen Schlosse“ (nur OCR).
-      autor: {typ: ki, name: claude-fable-5-2}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-11-16
+      erfasst_am: '2026-11-16'
       widersprueche: []
       historie: []

@@ -2,10 +2,14 @@ feature:
   id: GEB-0320
   typ: kaserne
   name: Baracke in der Pracherstraße
-  modell: landmarke
   schema_version: 0.1
-  beschreibung: Zweite Kaserne der Gottorfer Truppen in Husum, in der Pracherstraße (heute Nordbahnhofstraße),
-    20 Stuben, fertig 1707 (Q0017). Besteht 1710, nicht 1700.
+  beschreibung: 'Belegter Kern, bei der Teilung (E-040) aus den Texten der belegten Attribute zusammengestellt:
+    Die Baracke steht im Stichjahr: gebaut ab 1704, fertig 1707. In der Pracherstraße, heute Nordbahnhofstraße.
+    Laß nennt 1561 eine „Fischer- König- oder Pracher-Strasse“ in der Westerende zum Porrenkoog (STR-0017);
+    dass es dieselbe Straße ist, ist ein Schluss des Bearbeiters. Koordinaten nicht belegt. Kaserne mit
+    20 Stuben, nach Sehnert vermutlich für 60 Verheiratete oder 120 Ledige. 148 Fuß lang und 34 Fuß breit
+    (Hielmcrone), mit dem Husumer Fuß (0,29573 m) etwa 43,8 × 10,1 m. Das passt zu Sehnerts Vermutung,
+    die Husumer Baracken seien „etwas kleiner“ als die Friedrichstädter (50–60 × 10 m) gewesen.'
   attribute:
     existenz_stichjahr:
       wert: true
@@ -32,9 +36,11 @@ feature:
         aussage: „Schon kurz nach 1700 wurden hier die ersten Unterkünfte für die Truppen des Herzogs
           von Schleswig-Holstein-Gottorf errichtet. Sie standen damals in der sogenannten Pracherstraße,
           der heutigen Nordbahnhofstraße.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie:
       - wert: false
@@ -55,10 +61,14 @@ feature:
           fundstelle: S. 4
           aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
             wurde 1707 fertig.“
-        autor: &id001 {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor: &id001
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: 'Stichjahr 1710 (E-036, Entscheidung Projektleitung 2026-12-03): Zustand für 1710 aus alternativen
           übernommen'
       alternativen:
@@ -79,7 +89,7 @@ feature:
           aussage: „Die erste Baracke wurde vermutlich Ende 1705 fertig und bezogen. Die zweite Baracke
             wurde 1707 fertig.“
         autor: *id001
-        erfasst_am: 2026-12-03
+        erfasst_am: '2026-12-03'
     lage:
       wert:
         referenzpunkt: null
@@ -92,9 +102,11 @@ feature:
       quellen:
       - *id002
       - *id003
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     nutzung:
@@ -106,9 +118,11 @@ feature:
       begruendung: Stubenzahl nach Q0017; die Belegung ist dort als Vermutung gekennzeichnet.
       quellen:
       - *id002
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche: []
       historie: []
     abmessungen:
@@ -134,9 +148,11 @@ feature:
       - id: Q0019
         fundstelle: S. 9, Abb. 48
         aussage: „Der angegebene Maßstab in Fuß wurde mit dem Maß für ein Husumer Fuß = 0,29573 m umgerechnet.“
-      autor: {typ: ki, name: claude-opus-5-5}
+      autor:
+        typ: ki
+        name: claude-opus-5-5
       pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
+      erfasst_am: '2026-12-03'
       widersprueche:
       - quelle: Q0017
         fundstelle: S. 3
@@ -146,8 +162,10 @@ feature:
           Gewählt: Pracherstraße. Möglich ist, dass sie zur größeren Baracke in der Langenharmstraße gehören;
           20 Stuben à 4,75 m (Friedrichstädter Maß, Q0017 S. 2) passen in zwei Reihen oder zwei Geschossen
           in 43,8 × 10,1 m.'
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
       historie:
       - wert:
           laenge_fuss: null
@@ -157,31 +175,12 @@ feature:
         belegstufe: erfunden
         begruendung: Keine Zahl ohne registrierte Quelle (Regel 1 und 6).
         quellen: []
-        autor: {typ: ki, name: claude-opus-5-5}
-        erfasst_am: 2026-12-03
-        ersetzt_am: 2026-12-03
-        ersetzt_von: {typ: ki, name: claude-opus-5-5}
+        autor:
+          typ: ki
+          name: claude-opus-5-5
+        erfasst_am: '2026-12-03'
+        ersetzt_am: '2026-12-03'
+        ersetzt_von:
+          typ: ki
+          name: claude-opus-5-5
         grund: Maße aus Q0023 (zuvor null, weil V-091 nicht registriert war)
-    bauausfuehrung:
-      wert:
-        unternehmer: null
-      text: Wer die Baracke baute, ist offen. Hielmcrone vermutet Pelli für „die Baracken“; Pellis Angebot
-        für die erste Husumer Baracke wurde 1704 verworfen (Q0024).
-      belegstufe: erfunden
-      begruendung: 'Keine Angabe ohne Grundlage (Regel 6): Die Quellen widersprechen sich, und keine bezieht
-        sich ausdrücklich auf diese zweite Baracke.'
-      quellen:
-      - id: Q0023
-        fundstelle: S. 2
-        aussage: „Gebaut wurden die Baracken wahrscheinlich von dem damals recht bedeutenden Bauunternehmer
-          Pelli.“
-      - id: Q0024
-        fundstelle: S. 4
-        aussage: 'Angebot Domenico Pellis, „die Husumer Baracke“ mit Soldaten und gebrauchten Baumaterialien
-          für 15 000 Reichstaler zu errichten, verworfen: „Weilln aber der Preyß zu hoch gefunden wirdt,
-          … als gehet unsere unterthänigste Meynung dahin, solche baraquen auf Rechnung erbauen zu laßen“.'
-      autor: {typ: ki, name: claude-opus-5-5}
-      pruefstatus: ungeprueft
-      erfasst_am: 2026-12-03
-      widersprueche: []
-      historie: []
