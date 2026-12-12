@@ -3,14 +3,6 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Unity
-unity/[Ll]ibrary/
-unity/[Tt]emp/
-unity/[Oo]bj/
-unity/[Bb]uild/
-unity/[Ll]ogs/
-unity/[Uu]ser[Ss]ettings/
-
 # Blender
 *.blend1
 blender/export/
@@ -19,13 +11,8 @@ blender/export/
 *.qgz~
 gis/*.qgs~
 
-# Unity: erzeugt aus den Feature-Dateien (tools/build_unity.sh)
-unity/Assets/Husum/Generiert/
-unity/Assets/Husum/Generiert.meta
-unity/*.csproj
-unity/*.sln
-unity/.vs/
-unity/.idea/
+# Welt-Export für das Spiel (tools/export_unity.py, blender/build.py), Inhalt des Release-Archivs
+export/
 
 # GIS: erzeugt (tools/gis_aktualisieren.sh)
 gis/husum1700.qgz

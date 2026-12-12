@@ -952,7 +952,7 @@ Forschung gemacht und stehen dem Ergänzen im Weg. Spielcode und große Binärda
   mit `git filter-repo` bereinigt, damit keine Quelldatei mehr in einem alten Commit steckt.
   Das bisherige Repository bleibt als privates Archiv unverändert erhalten.
 - **Reihenfolge:**
-  - A. *Spiel abtrennen:* `unity/` und `tools/build_unity.sh` mit ihrer Historie in ein
+  - A. *Spiel abtrennen* (**erledigt 2026-12-12**, Repository `husum-1710-spiel`): `unity/` und `tools/build_unity.sh` mit ihrer Historie in ein
     eigenes Repository. `blender/build.py` und `tools/export_unity.py` schreiben künftig nach
     `export/` (gitignored, Inhalt des Release-Archivs) statt in das Unity-Projekt.
   - B. *Workbench einrichten:* Quelldateien verschieben, Werkzeuge auf den neuen Pfad

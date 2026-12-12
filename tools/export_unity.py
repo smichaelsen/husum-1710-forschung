@@ -12,7 +12,10 @@ Low-Fi-Regeln (siehe docs/entscheidungen.md, E-014 bis E-016):
 Es wird nichts hinzugefügt, was nicht in den Feature-Dateien steht. Fehlen
 Geometriewerte, wird das Feature übersprungen und gemeldet.
 
-Aufruf:  uv run tools/export_unity.py
+Die Zuordnung von Texturen zu Materialien ist Sache des Spiels; das Spiel-Repository
+ergänzt sie beim Übernehmen des Exports.
+
+Aufruf:  uv run tools/export_unity.py   → export/husum_lowfi.json
 """
 
 from __future__ import annotations
@@ -42,9 +45,11 @@ DACH_MATERIAL = {"ziegel": "dach_ziegel", "reet": "dach_reet"}
 # Belag → Material und Höhe über dem Boden (gegen Z-Fighting an Einmündungen)
 BELAG_MATERIAL = {"feldsteinpflaster": ("belag_feldstein", 0.04), "unbefestigt": ("belag_erde", 0.03)}
 BELAG_STANDARD = ("pflaster", 0.035)
-TEXTUR_HERKUNFT = ROOT / "unity/Assets/Husum/Texturen/herkunft.yaml"
-LANDMARKEN_FBX = "Assets/Husum/Generiert/Landmarken"   # von blender/build.py erzeugt
-HAEUSER_FBX = "Assets/Husum/Generiert/Haeuser/Haeuser.fbx"
+# Export-Ordner (gitignored, Inhalt des Release-Archivs). Das Spiel-Repository kopiert ihn
+# nach unity/Assets/Husum/Generiert/; die FBX-Pfade im JSON sind darauf bezogen.
+EXPORT = ROOT / "export"
+LANDMARKEN_FBX = "Assets/Husum/Generiert/Landmarken"   # von blender/build.py erzeugt (export/Landmarken)
+HAEUSER_FBX = "Assets/Husum/Generiert/Haeuser/Haeuser.fbx"  # export/Haeuser/Haeuser.fbx
 
 
 # Darstellungsregeln für Straßen (E-030, erfunden, schema/haustypen.yaml → darstellung_boden)
@@ -321,7 +326,7 @@ class Export:
         T, Ht, Hs = m["turm_breite_m"], m["turm_mauerhoehe_m"], m["helm_hoehe_m"]
         chor = (c[0] + (L / 2 + Lc / 2) * u[0], c[1] + (L / 2 + Lc / 2) * u[1])
         turm = (c[0] - (L / 2 + T / 2) * u[0], c[1] - (L / 2 + T / 2) * u[1])
-        fbx = ROOT / "unity" / LANDMARKEN_FBX / f"{f['id']}.fbx"
+        fbx = EXPORT / "Landmarken" / f"{f['id']}.fbx"
         if fbx.exists():
             # Einzelmodell aus Blender: Unity setzt es an den Referenzpunkt (Mitte des Langhauses)
             self.landmarken.append({"feature_id": f["id"], "fbx": f"{LANDMARKEN_FBX}/{f['id']}.fbx",
@@ -368,7 +373,7 @@ class Export:
         lokal = [self.lokal(p) for p in poly]
         az = dach["firstrichtung_grad"]
         mitte, laenge, breite = geo.ausgerichtetes_rechteck(lokal, az)
-        if (ROOT / "unity" / HAEUSER_FBX).exists():
+        if (EXPORT / "Haeuser" / "Haeuser.fbx").exists():
             # Geometrie kommt aus Blender (blender/haustypen/haeuser.py)
             self.haus_index.add(len(self.hindernisse))
             self.hindernisse.append((mitte, az, laenge, breite))
@@ -519,14 +524,9 @@ def main() -> int:
         },
         "belegstufen": [{"id": s["id"], "bezeichnung": s["bezeichnung"], "farbe": s["farbe"]}
                         for s in sorted(stufen.stufen, key=lambda s: s["rang"])],
-        "texturen": [{"material": verwendung, "id": t["id"], "kachel_m": t["kachel_m"],
-                      "kachel_y_m": t.get("kachel_y_m", t["kachel_m"]), "toenung": toenung}
-                     for t in common.lade_yaml(TEXTUR_HERKUNFT)["texturen"]
-                     for verwendung, toenung in [(t["verwendung"], t.get("toenung", "#ffffff"))]
-                     + list((t.get("weitere_verwendung") or {}).items())],
         "features": ex.features,
         "landmarken": ex.landmarken,
-        "gruppen": [{"fbx": HAEUSER_FBX}] if (ROOT / "unity" / HAEUSER_FBX).exists() else [],
+        "gruppen": [{"fbx": HAEUSER_FBX}] if (EXPORT / "Haeuser" / "Haeuser.fbx").exists() else [],
         "teile": ex.teile,
     }
     ziel.parent.mkdir(parents=True, exist_ok=True)

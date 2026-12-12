@@ -3,6 +3,20 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-12 – Spiel in eigenes Repository abgespalten (E-040, Schritt A)
+
+Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (E-040).
+
+- `unity/` und `tools/build_unity.sh` liegen mit ihrer Historie (9 Commits, per
+  `git filter-repo`) im neuen Repository `husum-1710-spiel`.
+- `blender/build.py` und `tools/export_unity.py` schreiben nach `export/` (gitignored): JSON,
+  Landmarken- und Häuser-FBX. Das ist der Inhalt des künftigen Release-Archivs der Welt. Die
+  FBX-Pfade im JSON bleiben auf `Assets/Husum/Generiert/` bezogen.
+- Die Zuordnung von Texturen zu Materialien gehört zur Darstellung. Sie fehlt im Export und
+  wird im Spiel ergänzt (`tools/texturen_einbinden.py` dort).
+- Probe: Der Unity-Build im Spiel-Repository aus `export/` mit Selbsttest ergibt `OK`.
+- Keine Änderung an Features; die Belegstufen-Statistik ist unverändert.
+
 ## 2026-12-09 – Q0039: Flurkarten der Vorsatzblätter georeferenziert
 
 Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung („erstmal den Stand von 1990“,

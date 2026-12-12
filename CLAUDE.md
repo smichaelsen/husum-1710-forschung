@@ -158,7 +158,7 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
 /tools/
     validate.py                # prüft Schema und Regeln
     report.py                  # Statistik der Belegstufen, offene Lücken
-    export_unity.py            # erzeugt Unity-Importdaten aus /features und /personen
+    export_unity.py            # erzeugt den Welt-Export (JSON) für das Spiel nach /export
     npc_generator.py           # erzeugt NPCs aus /statistik (reproduzierbar per Seed)
 /blender/
     landmarken/                # Einzelmodelle signifikanter Gebäude (Python-Skripte)
@@ -167,7 +167,7 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
     build.py                   # baut alle Gebäude aus den Feature-Dateien
 /beschreibung/
     husum1700.md               # aus den Features erzeugte Gesamtbeschreibung
-/unity/                        # Unity-Projekt
+/export/                       # Welt-Export für das Spiel (gitignored, Inhalt der Release-Archive)
 /docs/
     entscheidungen.md          # Projektentscheidungen mit Datum und Begründung
     offene_fragen.md           # Fragen an die Projektleitung, Lücken, Quellenbedarf
@@ -368,8 +368,9 @@ Für jede neu gelieferte Quelle:
     Feature-ID und die Attributnamen als Custom Properties, damit die Belegstufen bis
     nach Unity verknüpft bleiben.
   - KI-generierte freie Meshes nur nach Absprache.
-- `tools/export_unity.py` erzeugt aus Features und Personen Importdaten (JSON), die das
-  Unity-Projekt zusammen mit den Blender-Exporten liest.
+- `tools/export_unity.py` erzeugt aus Features und Personen Importdaten (JSON) nach
+  `export/`, zusammen mit den Blender-Exporten. Das Unity-Projekt liegt seit 2026-12-12 im
+  eigenen Spiel-Repository `husum-1710-spiel` (E-040) und übernimmt diesen Export.
 - Es gibt einen **Belegstufen-Modus**, der Bauteile nach der Belegstufe des
   zugehörigen Attributs einfärbt. Beim Anklicken eines Objekts zeigt er Attribute,
   Quellen und Autoren an.
@@ -388,9 +389,9 @@ uv run tools/validate.py --streng     # Warnungen zählen als Fehler
 uv run tools/report.py                # Belegstufen-Statistik und Lücken (Markdown)
 uv run tools/report.py --vergleich REF  # Vorher/Nachher für docs/changelog.md
 git config core.hooksPath tools/hooks # einmal pro Klon: validate.py vor jedem Commit
-uv run tools/export_unity.py          # Features → unity/Assets/Husum/Generiert/husum_lowfi.json
-uv run blender/build.py               # Landmarken (Blender, ohne Oberfläche) → FBX für Unity
-tools/build_unity.sh [--test]         # Blender, Export, Szene, Mac-App (unity/Build/), optional Selbsttest
+uv run tools/export_unity.py          # Features → export/husum_lowfi.json (Welt-Export für das Spiel)
+uv run blender/build.py               # Landmarken und Häuser (Blender, ohne Oberfläche) → export/*.fbx
+# Unity-Build: im Spiel-Repository husum-1710-spiel, tools/build_unity.sh [--test] [EXPORT]
 uv run tools/georef.py Q0001          # Georeferenzierung (TPS) aus gis/georef/Q0001_passpunkte.yaml, --geotiff
 uv run tools/georef.py Q0039_vorsatz_vorn  # mehrere Karten je Quelle: eigener Name, `bild` in der YAML
 tools/gis_aktualisieren.sh            # GeoTIFF, features.geojson, gis/husum1700.qgz für QGIS

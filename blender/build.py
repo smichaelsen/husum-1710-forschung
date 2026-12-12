@@ -4,7 +4,7 @@
 Für jedes Gebäude mit `modell: landmarke`, für das ein Skript in LANDMARKEN eingetragen
 ist, schreibt dieses Programm die Feature-Daten als JSON nach blender/export/ und ruft
 Blender mit dem Skript auf. Ergebnis: FBX-Dateien unter
-unity/Assets/Husum/Generiert/Landmarken/<ID>.fbx
+export/Landmarken/<ID>.fbx (Welt-Export; das Spiel kopiert ihn nach unity/Assets/Husum/Generiert/)
 
 Aufruf:  uv run blender/build.py
 Blender-Pfad über die Umgebungsvariable BLENDER, sonst /Applications/Blender.app.
@@ -27,8 +27,8 @@ LANDMARKEN = {
     "GEB-0001": "landmarken/marienkirche.py",
 }
 EXPORT = WURZEL / "blender" / "export"
-ZIEL = WURZEL / "unity" / "Assets" / "Husum" / "Generiert" / "Landmarken"
-ZIEL_HAEUSER = WURZEL / "unity" / "Assets" / "Husum" / "Generiert" / "Haeuser"
+ZIEL = WURZEL / "export" / "Landmarken"
+ZIEL_HAEUSER = WURZEL / "export" / "Haeuser"
 HAUS_SKRIPT = WURZEL / "blender" / "haustypen" / "haeuser.py"
 MAUER = {"backstein": "mauer_backstein", "backstein_hell": "mauer_backstein_hell", "fachwerk": "mauer_fachwerk",
          "holz": "mauer_holz"}
