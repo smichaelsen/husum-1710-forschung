@@ -3,6 +3,16 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-12 – Lizenzen, Release v0.1.1
+
+Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung.
+
+- Code (`tools/`, `gis/projekt_erzeugen.py`) unter MIT (`LICENSE`), Daten und Texte unter
+  CC BY 4.0 (`LICENSE-DATEN.txt`); Übersicht und Ausnahmen in `LIZENZ.md`.
+- Ausnahmen: aus OpenStreetMap übernommene Geometrien (Q0002, Q0003, Q0032) bleiben ODbL 1.0;
+  Zitate in Exzerpten fallen nicht unter CC BY.
+- Release v0.1.1 enthält die Lizenzdateien; inhaltlich unverändert gegenüber v0.1.0.
+
 ## 2026-12-12 – Veröffentlicht (E-040, Schritt D)
 
 - Forschung: https://github.com/smichaelsen/husum-1710-forschung, Release v0.1.0 (Archiv
