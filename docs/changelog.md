@@ -3,6 +3,14 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-12 – Veröffentlicht (E-040, Schritt D)
+
+- Forschung: https://github.com/smichaelsen/husum-1710-forschung, Release v0.1.0 (Archiv
+  mit MANIFEST.yaml; keine Quelldateien).
+- Welt: https://github.com/smichaelsen/husum-1710-welt, Release v0.1.0 auf Forschung v0.1.0.
+- Spiel: https://github.com/smichaelsen/husum-1710-spiel, v0.1.1 baut gegen Welt v0.1.0
+  (`welt.lock`); Build und Selbsttest OK.
+
 ## 2026-12-12 – Teilung in Forschung und Welt (E-040, Schritt C)
 
 Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (E-040).

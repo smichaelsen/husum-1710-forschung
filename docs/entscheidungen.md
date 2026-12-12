@@ -44,7 +44,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-037 | 2026-12-03 | Dachdeckung als eigenes Attribut | entschieden (Projektleitung 2026-12-03) |
 | E-038 | 2026-12-04 | Datierte Bürgerhäuser als eigene Features, Lage über heutige Hausnummern | entschieden (Projektleitung 2026-12-04) |
 | E-039 | 2026-12-04 | Modellgebiet: heutiges Stadtgebiet Husum | entschieden (Projektleitung 2026-12-04) |
-| E-040 | 2026-12-12 | Aufteilung in Forschungs-, Welt- und Spiel-Repository mit versionierten Paketen | Grundsatz, Paketform, Öffentlichkeit und Engine entschieden (Projektleitung 2026-12-12), Einzelheiten vorgelegt |
+| E-040 | 2026-12-12 | Aufteilung in Forschungs-, Welt- und Spiel-Repository mit versionierten Paketen | Grundsatz, Paketform, Öffentlichkeit und Engine entschieden (Projektleitung 2026-12-12), Einzelheiten vorgelegt; umgesetzt 2026-12-12 |
 
 ---
 
@@ -959,7 +959,7 @@ Forschung gemacht und stehen dem Ergänzen im Weg. Spielcode und große Binärda
     umstellen, Validator anpassen.
   - C. *Forschung und Welt teilen* (**erledigt 2026-12-12**, `husum-1710-forschung` und `husum-1710-welt`): per Skript nach Belegstufe. Abnahme: Das Zusammenführen
     ergibt Attribut für Attribut dieselbe Welt wie vorher.
-  - D. *Veröffentlichen:* Historie bereinigen, erste Tags (`v0.1.0`), Release-Archive, Push.
+  - D. *Veröffentlichen* (**erledigt 2026-12-12**: github.com/smichaelsen/husum-1710-forschung, -welt, -spiel, je mit Release v0.1.0 bzw. v0.1.1 beim Spiel): Historie bereinigen, erste Tags (`v0.1.0`), Release-Archive, Push.
     Ziel (Konto, Namen) legt die Projektleitung fest.
 
 **Begründung:** Getrennte Repositories erlauben eigene Regeln und Prüfungen je Aufgabe, eine
