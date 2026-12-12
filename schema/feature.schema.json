@@ -22,8 +22,8 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^(GEB|STR|PLA|WAS|BRU|GEL)-\\d{4}$",
-          "description": "Präfix nach Typ, fortlaufend, nie wiederverwenden.",
+          "pattern": "^(GEB|STR|PLA|WAS|BRU|GEL)-W?\\d{4}$",
+          "description": "Präfix nach Typ, fortlaufend, nie wiederverwenden. Neue IDs des Welt-Repositorys tragen ein W (GEB-W0001, E-040).",
           "x-cidoc-crm": "E42 Identifier (P1 is identified by)"
         },
         "typ": {

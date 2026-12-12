@@ -6,6 +6,7 @@ damit beides nur an einer Stelle definiert ist (projekt.yaml, schema/belegstufen
 
 from __future__ import annotations
 
+import os
 import subprocess
 from dataclasses import dataclass
 from pathlib import Path
@@ -14,6 +15,21 @@ from typing import Any, Iterator
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+# Datenwurzel: standardmäßig das Repository selbst. Das Welt-Repository setzt HUSUM_DATEN auf
+# die zusammengeführte Welt (build/welt), um dieselben Werkzeuge darauf anzuwenden (E-040).
+
+
+def _datenwurzel() -> Path:
+    if os.environ.get("HUSUM_DATEN"):
+        return Path(os.environ["HUSUM_DATEN"]).resolve()
+    projekt = ROOT / "projekt.yaml"
+    if projekt.exists() and (ROOT / "build" / "welt" / "projekt.yaml").exists():
+        if (yaml.safe_load(projekt.read_text(encoding="utf-8")) or {}).get("repository", {}).get("rolle") == "welt":
+            return ROOT / "build" / "welt"   # zusammengeführte Welt (tools/zusammenfuehren.py)
+    return ROOT
+
+
+DATEN = _datenwurzel()
 
 # Verzeichnis unter /features → ID-Präfix
 FEATURE_VERZEICHNISSE = {
@@ -47,7 +63,12 @@ def lade_yaml(pfad: Path) -> Any:
 
 
 def lade_projekt() -> dict:
-    return lade_yaml(ROOT / "projekt.yaml")
+    return lade_yaml(DATEN / "projekt.yaml")
+
+
+def rolle() -> str:
+    """Rolle des Repositorys (E-040): forschung, welt oder gesamt (vor der Teilung)."""
+    return lade_projekt().get("repository", {}).get("rolle", "gesamt")
 
 
 def stichjahr() -> int:
@@ -80,7 +101,7 @@ class Belegstufen:
 
 def lade_belegstufen() -> Belegstufen:
     projekt = lade_projekt()
-    pfad = ROOT / projekt.get("belegstufen", {}).get("datei", "schema/belegstufen.yaml")
+    pfad = DATEN / projekt.get("belegstufen", {}).get("datei", "schema/belegstufen.yaml")
     daten = lade_yaml(pfad)
     return Belegstufen(
         skala=daten["skala"],
@@ -141,15 +162,17 @@ def _parse(relpfad: str, art: str, text: str) -> Datei:
         return Datei(relpfad, art, None, f"YAML-Fehler: {e}")
 
 
-def lade_entitaeten(ref: str | None = None) -> list[Datei]:
-    """Alle Feature-, Personen- und Statistikdateien, aus der Arbeitskopie oder aus Git-Stand `ref`."""
+def lade_entitaeten(ref: str | None = None, wurzel: Path | None = None) -> list[Datei]:
+    """Alle Feature-, Personen- und Statistikdateien: aus einem Verzeichnis (Standard: DATEN)
+    oder aus Git-Stand `ref` des Repositorys."""
     dateien: list[Datei] = []
     if ref is None:
+        wurzel = wurzel or DATEN
         kandidaten = sorted(
-            [*ROOT.glob("features/*/*.y*ml"), *ROOT.glob("personen/*.y*ml"), *ROOT.glob("statistik/*.y*ml")]
+            [*wurzel.glob("features/*/*.y*ml"), *wurzel.glob("personen/*.y*ml"), *wurzel.glob("statistik/*.y*ml")]
         )
         for pfad in kandidaten:
-            rel = pfad.relative_to(ROOT).as_posix()
+            rel = pfad.relative_to(wurzel).as_posix()
             art = entitaetsart(rel)
             if art:
                 dateien.append(_parse(rel, art, pfad.read_text(encoding="utf-8")))
@@ -166,7 +189,7 @@ def lade_entitaeten(ref: str | None = None) -> list[Datei]:
 
 def lade_quellen(ref: str | None = None) -> Any:
     if ref is None:
-        return lade_yaml(ROOT / "quellen" / "quellen.yaml")
+        return lade_yaml(DATEN / "quellen" / "quellen.yaml")
     inhalt = git("show", f"{ref}:quellen/quellen.yaml")
     return lade_yaml_text(inhalt.stdout) if inhalt.returncode == 0 else {"quellen": []}
 

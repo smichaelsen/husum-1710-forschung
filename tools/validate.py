@@ -25,7 +25,7 @@ from referencing import Registry, Resource
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common  # noqa: E402
-from common import ROOT, AttributRef, Datei  # noqa: E402
+from common import DATEN, ROOT, AttributRef, Datei  # noqa: E402
 
 ID_MUSTER = re.compile(r"^(GEB|STR|PLA|WAS|BRU|GEL|PER|STA)-\d{4,}$")
 JAHR_IM_NAMEN = re.compile(r"(^|_)1\d{3}($|_)")
@@ -56,7 +56,7 @@ class Befunde:
 def lade_validatoren() -> dict[str, Draft202012Validator]:
     ressourcen = []
     schemata = {}
-    for pfad in (ROOT / "schema").glob("*.schema.json"):
+    for pfad in (DATEN / "schema").glob("*.schema.json"):
         inhalt = json.loads(pfad.read_text(encoding="utf-8"))
         ressourcen.append((inhalt["$id"], Resource.from_contents(inhalt)))
         schemata[pfad.name] = inhalt
@@ -132,7 +132,13 @@ def kanonisch(obj) -> str:
 # ---------------------------------------------------------------------------
 
 
-PRUEFSUMMEN = ROOT / "quellen" / "pruefsummen.sha256"
+PRUEFSUMMEN = DATEN / "quellen" / "pruefsummen.sha256"
+
+
+def welt_ids() -> set[str]:
+    """IDs, die bei der Teilung an das Welt-Repository gingen (E-040)."""
+    pfad = DATEN / "schema" / "ids_welt.yaml"
+    return set((common.lade_yaml(pfad) or {}).get("ids", [])) if pfad.exists() else set()
 
 
 def parse_pruefsummen(text: str) -> dict[str, str]:
@@ -181,10 +187,10 @@ def pruefe_quellen(validatoren, b: Befunde, jahr: int) -> dict[str, dict]:
             # Fehler; ihre Prüfsumme muss aber im Register der Prüfsummen stehen (Regel 10).
             soll = pruefsummen.get(datei)
             if soll is None:
-                b.f(ort, f"{qid}: Datei {datei} hat keine Prüfsumme in {PRUEFSUMMEN.relative_to(ROOT)} (Regel 10)")
+                b.f(ort, f"{qid}: Datei {datei} hat keine Prüfsumme in quellen/pruefsummen.sha256 (Regel 10)")
             elif (ROOT / datei).exists() and sha256(ROOT / datei) != soll:
                 b.f(datei, "Originalquelle verändert: Prüfsumme weicht ab (Regel 10)")
-        if q.get("exzerpt") and not (ROOT / q["exzerpt"]).exists():
+        if q.get("exzerpt") and DATEN == ROOT and not (ROOT / q["exzerpt"]).exists():
             b.w(ort, f"{qid}: Exzerpt {q['exzerpt']} fehlt")
     return register
 
@@ -307,13 +313,27 @@ def pruefe_datei(d: Datei, validatoren, register, stufen, jahr: int, haustyp_ids
 
     if not Path(d.relpfad).name.startswith(eid):
         b.f(ort, f"Dateiname beginnt nicht mit der ID {eid}")
+    rolle = common.rolle()
+    if rolle == "forschung":
+        # E-040: Erfundenes, Darstellung und Modellierung gehören ins Welt-Repository.
+        for schluessel in ("modell", "seed", "darstellung"):
+            if schluessel in o:
+                b.f(ort, f"'{schluessel}' gehört ins Welt-Repository (E-040)")
+        if d.art == "person" and o.get("art") == "generiert":
+            b.f(ort, "generierte Personen gehören ins Welt-Repository (E-040)")
+        if eid in welt_ids():
+            b.f(ort, f"ID {eid} ist an das Welt-Repository abgegeben (schema/ids_welt.yaml) und wird nicht neu vergeben")
+        for a in common.attribute(d):
+            if a.attr.get("belegstufe") in stufen.erfindungsstufen:
+                b.f(f"{ort} → {a.name}", f"Stufe '{a.attr['belegstufe']}' gehört ins Welt-Repository (E-040)")
+
     if d.art == "feature":
         verzeichnis = Path(d.relpfad).parts[1]
         praefix = common.FEATURE_VERZEICHNISSE[verzeichnis]
         if not eid.startswith(praefix + "-"):
             b.f(ort, f"ID {eid} passt nicht zum Verzeichnis features/{verzeichnis} (erwartet {praefix}-…)")
         attrs = o.get("attribute", {})
-        if praefix == "GEB":
+        if praefix == "GEB" and rolle != "forschung":
             modell = o.get("modell")
             if modell is None:
                 b.f(ort, "Gebäude ohne 'modell' (landmarke | parametrisch)")
@@ -370,8 +390,11 @@ def pruefe_verweise(dateien: list[Datei], register, b: Befunde) -> None:
                 b.f(d.relpfad, f"Verweis auf unbekannte Statistik {sid}")
 
 
-def pruefe_git(basis: str, dateien: list[Datei], b: Befunde) -> None:
-    """Regeln 7 und 10: Historie bleibt erhalten, Originalquellen bleiben unverändert."""
+def pruefe_git(basis: str, dateien: list[Datei], b: Befunde, gesamt: list[Datei] | None = None) -> None:
+    """Regeln 7 und 10: Historie bleibt erhalten, Originalquellen bleiben unverändert.
+
+    `dateien` sind die Dateien des Repositorys selbst. `gesamt` ist im Welt-Repository die
+    zusammengeführte Welt: Was dort weiter vorhanden ist, gilt nicht als gelöscht (E-040)."""
     if common.git("rev-parse", "--git-dir").returncode != 0:
         b.w("git", "kein Git-Repository; Historie- und Originalprüfung übersprungen")
         return
@@ -379,18 +402,23 @@ def pruefe_git(basis: str, dateien: list[Datei], b: Befunde) -> None:
         return  # erster Commit: nichts zu vergleichen
 
     # Regel 10: Prüfsummen dürfen hinzukommen, aber nicht wegfallen oder sich ändern.
-    pfad = str(PRUEFSUMMEN.relative_to(ROOT))
+    pfad = "quellen/pruefsummen.sha256"
     alt = common.git("show", f"{basis}:{pfad}")
-    if alt.returncode == 0:
+    if alt.returncode == 0 and DATEN == ROOT:
         jetzt = lade_pruefsummen()
         for datei, summe in parse_pruefsummen(alt.stdout).items():
             if jetzt.get(datei) != summe:
                 b.f(pfad, f"Prüfsumme von {datei} entfernt oder geändert; Originalquellen sind unveränderlich (Regel 10)")
 
     # Regel 7
+    stufen = common.lade_belegstufen()
+    abgegeben = welt_ids() if common.rolle() == "forschung" else set()
+    weiter = {d.id: d for d in (gesamt or []) if d.id}
     alt = {d.id: d for d in common.lade_entitaeten(basis) if d.id}
     neu = {d.id: d for d in dateien if d.id}
     for eid, d_alt in alt.items():
+        if eid not in neu and (eid in abgegeben or eid in weiter):
+            continue  # an das andere Repository abgegeben (E-040)
         if eid not in neu:
             b.f(d_alt.relpfad, f"{eid} ist gegenüber {basis} verschwunden; Features werden nicht gelöscht, "
                                "sondern z. B. über existenz_stichjahr: false ausgeschlossen (Regel 7)")
@@ -400,6 +428,10 @@ def pruefe_git(basis: str, dateien: list[Datei], b: Befunde) -> None:
         for name, a_alt in alt_attrs.items():
             ort = f"{neu[eid].relpfad} → {name}"
             if name not in neu_attrs:
+                if common.rolle() == "forschung" and a_alt.get("belegstufe") in stufen.erfindungsstufen:
+                    continue  # Erfundenes ins Welt-Repository verschoben (E-040)
+                if eid in weiter and name in {a.name for a in common.attribute(weiter[eid])}:
+                    continue  # steht weiter in der zusammengeführten Welt (aus der Forschung)
                 b.f(ort, f"Attribut gegenüber {basis} entfernt (Regel 7)")
                 continue
             a_neu = neu_attrs[name]
@@ -428,7 +460,7 @@ def main() -> int:
     jahr = common.stichjahr()
     stufen = common.lade_belegstufen()
     validatoren = lade_validatoren()
-    haustyp_ids = {h["id"] for h in common.lade_yaml(ROOT / "schema" / "haustypen.yaml")["haustypen"]}
+    haustyp_ids = {h["id"] for h in common.lade_yaml(DATEN / "schema" / "haustypen.yaml")["haustypen"]}
 
     register = pruefe_quellen(validatoren, b, jahr)
     dateien = common.lade_entitaeten()
@@ -436,7 +468,10 @@ def main() -> int:
         pruefe_datei(d, validatoren, register, stufen, jahr, haustyp_ids, b)
     pruefe_verweise(dateien, register, b)
     if not args.ohne_git:
-        pruefe_git(args.basis, dateien, b)
+        if DATEN == ROOT:
+            pruefe_git(args.basis, dateien, b)
+        else:
+            pruefe_git(args.basis, common.lade_entitaeten(wurzel=ROOT), b, gesamt=dateien)
 
     for ort, text in b.fehler:
         print(f"FEHLER   {ort}: {text}")
