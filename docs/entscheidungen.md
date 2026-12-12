@@ -44,7 +44,7 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-037 | 2026-12-03 | Dachdeckung als eigenes Attribut | entschieden (Projektleitung 2026-12-03) |
 | E-038 | 2026-12-04 | Datierte Bürgerhäuser als eigene Features, Lage über heutige Hausnummern | entschieden (Projektleitung 2026-12-04) |
 | E-039 | 2026-12-04 | Modellgebiet: heutiges Stadtgebiet Husum | entschieden (Projektleitung 2026-12-04) |
-| E-040 | 2026-12-12 | Aufteilung in Forschungs-, Welt- und Spiel-Repository mit versionierten Paketen | Grundsatz entschieden (Projektleitung 2026-12-12), Einzelheiten vorgelegt |
+| E-040 | 2026-12-12 | Aufteilung in Forschungs-, Welt- und Spiel-Repository mit versionierten Paketen | Grundsatz, Paketform, Öffentlichkeit und Engine entschieden (Projektleitung 2026-12-12), Einzelheiten vorgelegt |
 
 ---
 
@@ -926,20 +926,41 @@ Forschung gemacht und stehen dem Ergänzen im Weg. Spielcode und große Binärda
   Austauschformat (JSON plus glTF oder FBX mit Belegstufen als Metadaten). Dann ist die
   Engine austauschbar.
 
-**Offen (Projektleitung):**
-1. Form der Pakete: Git-Tag mit Release-Archiv und Manifest (Hashes), ein Python-Paket für die
-   Werkzeuge oder beides.
-2. Öffentlich oder privat. Gelieferte Scans stehen teils nur nach §60c UrhG zur Verfügung
-   (z. B. Q0039). Ein öffentliches Forschungs-Repo enthält dann nur Register, Hashes und
-   Exzerpte; die Dateien liegen in einem privaten Speicher.
-3. Engine: Unreal statt Unity. Das ist eine eigene Entscheidung; Unity-Projekt und
-   Build-Pipeline bestehen bereits.
-4. Reihenfolge der Umsetzung. Vorschlag:
-   1. Zuerst das Spiel abtrennen, weil das der einfachste Schnitt ist.
-   2. Dann Forschung und Welt per Skript nach Belegstufe teilen, mit erhaltener Git-Historie
-      (`git filter-repo`).
-   3. Abnahme: Das Zusammenführen ergibt dieselbe Welt wie vor der Teilung (Attribut für
-      Attribut gleich).
+**Entschieden am 2026-12-12 (Projektleitung, im Chat), vorher offen:**
+1. **Paketform:** Git-Tags mit Release-Archiv („Git Tags mit Release-Archiv klingen gut“).
+   Vorschlag zur Umsetzung: Ein Archiv je Tag enthält die Daten, das Schema, ein Manifest mit
+   SHA-256 je Datei und die maschinenlesbare Änderungsliste.
+2. **Öffentlichkeit:** Die Repositories dürfen öffentlich werden. Geschützte oder
+   problematische Werke bleiben in einem lokalen, von Git ausgeschlossenen
+   **Workbench-Ordner** („Die Quellen sind ohnehin nur während der Arbeitssessions nötig und
+   können einfach in einem lokal ignorierten Folder gesammelt werden“). Die Datenqualität
+   leidet nicht, weil die Daten ihre Quellen über Register-ID und Fundstelle referenzieren,
+   egal wo die Datei liegt.
+3. **Engine:** Offen und für jetzt unerheblich. Der bestehende Unity-Teil wird unverändert in
+   ein eigenes Repository abgespalten und ruht, bis Hardware für die Spielentwicklung da ist.
+
+**Umsetzung (vorgelegt):**
+- **Workbench:** Alle Dateien aus `quellen/dateien/` kommen nach `workbench/quellen/`
+  (gitignored), nicht nur die geschützten. So entfällt die Rechteprüfung Datei für Datei, und
+  gemeinfreie Digitalisate sind über ihre URL im Register ohnehin erreichbar. Das Register
+  behält Dateinamen und SHA-256. Der Validator prüft Hash und Unveränderlichkeit (Regel 10),
+  wenn die Datei lokal vorliegt, und sonst nur den Registereintrag. Abgeleitete Bilder
+  geschützter Werke gehören ebenfalls in die Workbench (z. B.
+  `gis/georef/Q0039_vorsatz_*.jpg`). Exzerpte bleiben im Repository; Zitate darin bleiben kurz
+  (Zitatrecht).
+- **Git-Historie:** Vor der ersten Veröffentlichung wird die Historie jedes neuen Repositorys
+  mit `git filter-repo` bereinigt, damit keine Quelldatei mehr in einem alten Commit steckt.
+  Das bisherige Repository bleibt als privates Archiv unverändert erhalten.
+- **Reihenfolge:**
+  - A. *Spiel abtrennen:* `unity/` und `tools/build_unity.sh` mit ihrer Historie in ein
+    eigenes Repository. `blender/build.py` und `tools/export_unity.py` schreiben künftig nach
+    `export/` (gitignored, Inhalt des Release-Archivs) statt in das Unity-Projekt.
+  - B. *Workbench einrichten:* Quelldateien verschieben, Werkzeuge auf den neuen Pfad
+    umstellen, Validator anpassen.
+  - C. *Forschung und Welt teilen:* per Skript nach Belegstufe. Abnahme: Das Zusammenführen
+    ergibt Attribut für Attribut dieselbe Welt wie vorher.
+  - D. *Veröffentlichen:* Historie bereinigen, erste Tags (`v0.1.0`), Release-Archive, Push.
+    Ziel (Konto, Namen) legt die Projektleitung fest.
 
 **Begründung:** Getrennte Repositories erlauben eigene Regeln und Prüfungen je Aufgabe, eine
 zitierfähige Veröffentlichung der Forschung und eine austauschbare Engine. Feste Versionen mit
