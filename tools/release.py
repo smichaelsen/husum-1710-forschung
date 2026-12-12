@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Baut das Release-Archiv der Forschung zu einem Git-Tag (E-040).
 
-Inhalt: projekt.yaml, schema/, quellen/ (Register, Prüfsummen, Exzerpte), features/,
+Inhalt: Lizenzdateien, projekt.yaml, schema/, quellen/ (Register, Prüfsummen, Exzerpte), features/,
 personen/, statistik/ und die gemeinsamen Werkzeuge (common, geo, feature_io, validate,
 report), dazu MANIFEST.yaml mit SHA-256 je Datei und der Änderungsliste gegenüber dem
 vorigen Tag. Quelldateien (workbench/) sind nie enthalten.
@@ -29,7 +29,7 @@ import common  # noqa: E402
 from common import ROOT  # noqa: E402
 
 NAME = "husum-1710-forschung"
-INHALT = ("projekt.yaml", "schema/", "quellen/quellen.yaml", "quellen/pruefsummen.sha256", "quellen/exzerpte/",
+INHALT = ("LICENSE", "LICENSE-DATEN.txt", "LIZENZ.md", "projekt.yaml", "schema/", "quellen/quellen.yaml", "quellen/pruefsummen.sha256", "quellen/exzerpte/",
           "features/", "personen/", "statistik/", "tools/common.py", "tools/geo.py", "tools/feature_io.py",
           "tools/validate.py", "tools/report.py")
 

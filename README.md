@@ -34,3 +34,7 @@ uv run tools/validate.py       # Schema und Regeln
 uv run tools/report.py         # Belegstufen-Statistik
 uv run tools/release.py vX.Y.Z # Release-Archiv zu einem Tag
 ```
+
+## Lizenz
+
+Code MIT, Daten und Texte CC BY 4.0; Einzelheiten und Ausnahmen in `LIZENZ.md`.
