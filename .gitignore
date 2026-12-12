@@ -3,6 +3,9 @@ __pycache__/
 *.pyc
 .DS_Store
 
+# Lokale Arbeitsdateien: Quelldateien und davon abgeleitete Bilder, nicht veröffentlichen (E-040)
+workbench/
+
 # Blender
 *.blend1
 blender/export/

@@ -32,7 +32,7 @@ import geo  # noqa: E402
 from common import ROOT  # noqa: E402
 
 QUELLE = "Q0002"
-OSM_DATEI = ROOT / "quellen/dateien/Q0002_osm_husum_markt_2026-11-15.osm"
+OSM_DATEI = ROOT / "workbench/quellen/Q0002_osm_husum_markt_2026-11-15.osm"
 
 KIRCHE_WAY = 26216987
 MARKTPLATZ_WAY = 115728817

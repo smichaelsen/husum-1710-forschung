@@ -3,6 +3,26 @@
 Neueste Einträge oben. Pro eingearbeiteter Quelle ein Eintrag mit
 Vorher/Nachher-Statistik (`uv run tools/report.py --vergleich <commit-vorher>`).
 
+## 2026-12-12 – Workbench für Quelldateien (E-040, Schritt B)
+
+Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (E-040).
+
+- Alle 125 Dateien aus `quellen/dateien/` liegen jetzt in `workbench/quellen/` (gitignored,
+  nur lokal). Die abgeleiteten Kartenbilder von Q0039 liegen in `workbench/abgeleitet/`.
+- Neue Datei `quellen/pruefsummen.sha256` mit der SHA-256 jeder Quelldatei. Prüfen lässt sie
+  sich mit `shasum -a 256 -c quellen/pruefsummen.sha256`.
+- Pfade im Register, im Schema, in den Exzerpten, Passpunktdateien und Werkzeugen sind
+  umgestellt (`workbench/quellen/…`). Changelog und Entscheidungen bleiben als Historie
+  unverändert.
+- `validate.py` (Regel 10):
+  - Jede registrierte Datei braucht eine Prüfsumme.
+  - Liegt die Datei lokal vor, muss die Prüfsumme stimmen.
+  - Prüfsummen dürfen gegenüber HEAD nicht wegfallen oder sich ändern.
+  - Eine fehlende Datei ist kein Fehler mehr.
+- `georef.py --geotiff` überspringt Karten, deren Bild lokal fehlt.
+- In der Git-Historie stecken die Dateien weiterhin. Sie wird vor der Veröffentlichung
+  bereinigt (Schritt D).
+
 ## 2026-12-12 – Spiel in eigenes Repository abgespalten (E-040, Schritt A)
 
 Autor: claude-opus-5-5. Auf Entscheidung der Projektleitung (E-040).

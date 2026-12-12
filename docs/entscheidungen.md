@@ -955,7 +955,7 @@ Forschung gemacht und stehen dem Ergänzen im Weg. Spielcode und große Binärda
   - A. *Spiel abtrennen* (**erledigt 2026-12-12**, Repository `husum-1710-spiel`): `unity/` und `tools/build_unity.sh` mit ihrer Historie in ein
     eigenes Repository. `blender/build.py` und `tools/export_unity.py` schreiben künftig nach
     `export/` (gitignored, Inhalt des Release-Archivs) statt in das Unity-Projekt.
-  - B. *Workbench einrichten:* Quelldateien verschieben, Werkzeuge auf den neuen Pfad
+  - B. *Workbench einrichten* (**erledigt 2026-12-12**): Quelldateien verschieben, Werkzeuge auf den neuen Pfad
     umstellen, Validator anpassen.
   - C. *Forschung und Welt teilen:* per Skript nach Belegstufe. Abnahme: Das Zusammenführen
     ergibt Attribut für Attribut dieselbe Welt wie vorher.

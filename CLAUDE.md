@@ -117,8 +117,11 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
    Klammer aus Belegen davor und danach (E-033). Bezieht sich eine Fundstelle auf eine
    andere Zeit als die Quelle insgesamt, trägt die Quellenreferenz eine eigene
    `bezugszeit` (E-036).
-10. **Gelieferte Quellen nicht verändern.** Dateien unter `quellen/dateien/` sind
-    unveränderliche Originale.
+10. **Gelieferte Quellen nicht verändern.** Dateien unter `workbench/quellen/` sind
+    unveränderliche Originale. Ihre SHA-256-Prüfsummen stehen in
+    `quellen/pruefsummen.sha256`; dort kommen Zeilen nur hinzu. Die Dateien selbst liegen
+    nur lokal (`workbench/` ist gitignored, E-040) und werden nie veröffentlicht, auch keine
+    daraus abgeleiteten Bilder (die gehören nach `workbench/abgeleitet/`).
 11. **Reale Personen respektvoll behandeln.** Für belegte Personen werden keine
     Charakterzüge, Handlungen oder Dialoge als Tatsache eingetragen. Erfundenes zu einer
     realen Person steht ausschließlich in `darstellung` (siehe Personen) und ist dort
@@ -141,7 +144,7 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
     haustypen.yaml             # Haustypen und ihre Parameter
 /quellen/
     quellen.yaml               # Quellenregister (nur Menschen legen IDs an)
-    dateien/                   # gelieferte Scans, PDFs, Bilder (unveränderlich)
+    pruefsummen.sha256         # SHA-256 der Quelldateien (Regel 10)
     exzerpte/                  # Transkriptionen/Exzerpte, je Quelle eine Datei Q0001.md
 /features/
     gebaeude/   GEB-0001_marienkirche.yaml
@@ -152,6 +155,9 @@ Gegen diese Regeln wird nie verstoßen, auch nicht, um eine Aufgabe schneller ab
     gelaende/   GEL-....yaml   # Gärten, Freiflächen, Gelände, Befestigungen
 /personen/      PER-....yaml   # belegte und erfundene Einwohner
 /statistik/     STA-....yaml   # Zählungen: Einwohner, Haushalte, Berufsstände …
+/workbench/                    # nur lokal, gitignored (E-040)
+    quellen/                   # gelieferte Scans, PDFs, Bilder (unveränderlich)
+    abgeleitet/                # daraus abgeleitete Arbeitsbilder (z. B. Kartenausschnitte)
 /gis/
     husum1700.qgz              # QGIS-Projekt
     georef/                    # georeferenzierte Karten
@@ -346,7 +352,8 @@ Erst wenn Validator und Report laufen, beginnt die inhaltliche Ausarbeitung.
 
 Für jede neu gelieferte Quelle:
 1. Prüfe, ob sie im Register steht. Wenn nicht, bitte die Projektleitung um den
-   Registereintrag und arbeite nicht mit ihr weiter.
+   Registereintrag und arbeite nicht mit ihr weiter. Die Datei kommt nach
+   `workbench/quellen/`, ihre Prüfsumme (`shasum -a 256`) nach `quellen/pruefsummen.sha256`.
 2. Lege ein Exzerpt unter `quellen/exzerpte/<ID>.md` an: Was zeigt oder sagt die
    Quelle, mit Fundstellen? Wo ist sie unzuverlässig?
 3. Gehe alle betroffenen Features durch und schlage Änderungen vor:

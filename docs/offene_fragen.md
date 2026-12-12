@@ -66,7 +66,7 @@ Welche Quelle die meisten Lücken schließt. Konkrete Kandidaten stehen in
   - **Q0004:** Die Laterne stammt nach Q0007/Q0008 von 1731. Bezugszeit von Q0004 auf
     „1731-1807“ geändert (Freigabe 2026-11-16).
 - [x] PDFs: Von Q0005 bis Q0008 liegen nur Auszüge der zitierten Bildbereiche unter
-  `quellen/dateien/` (Entscheidung 2026-11-16, zusammen 51 MB). Weitere MDZ-Seiten
+  `workbench/quellen/` (Entscheidung 2026-11-16, zusammen 51 MB). Weitere MDZ-Seiten
   werden nicht abgelegt (Entscheidung 2026-12-02); Fundstelle mit Scan-Nummer genügt.
 - Kirchenbücher (Nr. 6) sind bei Archion digitalisiert und kostenpflichtig (V-004).
 - **Q0012 Pontoppidan 1781 (registriert und eingearbeitet 2026-12-03)**: 1767 etwa
@@ -339,7 +339,7 @@ Eingetragen von claude-fable-5-2. Einzelheiten stehen in den Features und Exzerp
 ### Quellenarbeit
 
 - [ ] **PDF-Auszüge** der neu zitierten Scans von Q0005 bis Q0008 fehlen unter
-      `quellen/dateien/` (mehrere hundert Scans; MDZ nur nacheinander).
+      `workbench/quellen/` (mehrere hundert Scans; MDZ nur nacheinander).
 - [ ] **Prüfen am Bild:** alle mit „nur OCR“ vermerkten Stellen; besonders Q0007 Scan 32
       (Mandat 14.11.1710, Haustaxierung) und Scan 9–10 (Preistafel 1699/1700).
 - [ ] **Nicht gelesen:** Q0005 S. 105–202 und Beilagen; Q0007 Register und Flut-Anhang;
@@ -718,7 +718,7 @@ Eingetragen von claude-opus-5-5.
 
 ## 19. Rückfragen aus dem Museumsbesuch Nissenhaus (V-159, 2026-12-05)
 
-Eingetragen von claude-opus-5-5. Fotos: `quellen/dateien/Q0038_nissenhaus_*.jpg`.
+Eingetragen von claude-opus-5-5. Fotos: `workbench/quellen/Q0038_nissenhaus_*.jpg`.
 
 - [x] ~~**Tafeln registrieren?**~~ Ja, registriert als Q0038 (Projektleitung 2026-12-05).
       Eingearbeitet in GEB-0294–0297 `bautyp` und `schema/haustypen.yaml`

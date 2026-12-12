@@ -1,5 +1,5 @@
 # Passpunkte für die Georeferenzierung von Q0001 (Mejer, Grundriss Husum 1651).
-# Pixel beziehen sich auf quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg
+# Pixel beziehen sich auf workbench/quellen/Q0001_mejer_grundriss_husum_1651.jpg
 # (Ursprung oben links, x nach rechts, y nach unten). Zielsystem EPSG:25832, Ziel aus
 # Q0002 (OSM-Knoten). Jede Zuordnung ist selbst eine Schlussfolgerung mit Belegstufe.
 # Erfasst: claude-opus-5-5, 2026-11-15, ungeprüft. Ziele aus Q0002 bzw. Q0003 (Schloss).

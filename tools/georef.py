@@ -260,6 +260,10 @@ def main() -> int:
             umgebung.setdefault("PROJ_LIB", str(proj[-1]))
         reg = {q["id"]: q for q in common.lade_quellen()["quellen"]}
         bild = ROOT / (daten.get("bild") or reg[daten.get("quelle", args.quelle)]["dateien"][0])
+        if not bild.exists():
+            # Kartenbilder liegen nur lokal in workbench/ (E-040)
+            print(f"Kartenbild {bild.relative_to(ROOT)} fehlt (workbench/), kein GeoTIFF")
+            return 0
         tmp = ROOT / "gis" / "georef" / f"{args.quelle}_gcp.tif"
         ziel = ROOT / "gis" / "georef" / f"{args.quelle}_georef.tif"
         gcps = [x for p in pp for x in ("-gcp", str(p["pixel"][0]), str(p["pixel"][1]), str(p["ziel"][0]), str(p["ziel"][1]))]

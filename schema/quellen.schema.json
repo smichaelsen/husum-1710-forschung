@@ -30,7 +30,7 @@
           "standort": {"type": ["string", "null"], "description": "Archiv, Signatur / URL / DOI."},
           "zuverlaessigkeit": {"enum": ["hoch", "mittel", "gering", null]},
           "anmerkung": {"type": "string"},
-          "dateien": {"type": "array", "items": {"type": "string", "pattern": "^quellen/dateien/"}},
+          "dateien": {"type": "array", "items": {"type": "string", "pattern": "^workbench/quellen/"}},
           "exzerpt": {"type": "string", "pattern": "^quellen/exzerpte/Q\\d{4}\\.md$"},
           "erfasst_von": {
             "type": "object",

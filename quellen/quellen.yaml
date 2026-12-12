@@ -14,7 +14,7 @@
 #     standort: "Archiv, Signatur / URL / DOI"
 #     zuverlaessigkeit: hoch | mittel | gering
 #     anmerkung: "z. B. Karte schematisch, Maßstab unzuverlässig"
-#     dateien: [quellen/dateien/Q0001_….pdf]   # optional
+#     dateien: [workbench/quellen/Q0001_….pdf]   # optional
 #     exzerpt: quellen/exzerpte/Q0001.md        # optional
 #     erfasst_von: {typ: mensch, name: "…"}
 #     erfasst_am: YYYY-MM-DD
@@ -35,7 +35,7 @@ quellen:
       1651 liegt vor dem Stichjahr, Belege daher höchstens `wahrscheinlich` (Regel 9).
       Soll später durch ein kuratiertes Exemplar ersetzt werden.
       SHA-256 der Datei: 2993520ca7243b23e6af34bd6571a1bf45a73d740b9e13939dcb923aec476143
-    dateien: [quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg]
+    dateien: [workbench/quellen/Q0001_mejer_grundriss_husum_1651.jpg]
     exzerpt: quellen/exzerpte/Q0001.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -56,7 +56,7 @@ quellen:
       Namensnennung „© OpenStreetMap-Mitwirkende“ erforderlich, auch im Unity-Build.
       Jüngste Änderung im Auszug: 2026-11-14T11:40:55Z.
       SHA-256 der Datei: d4e12031c561dd3e8309ac0906f6d05e4fedc47be29c9505accaba9e7382abd7
-    dateien: [quellen/dateien/Q0002_osm_husum_markt_2026-11-15.osm]
+    dateien: [workbench/quellen/Q0002_osm_husum_markt_2026-11-15.osm]
     exzerpt: quellen/exzerpte/Q0002.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -77,7 +77,7 @@ quellen:
       „© OpenStreetMap-Mitwirkende“. Registriert auf Vorschlag V-015, Freigabe
       Projektleitung 2026-11-15. Jüngste Änderung im Auszug: 2026-11-14T11:40:55Z.
       SHA-256 der Datei: b9c388358e28549e76e4a167b9d1c428a5fda78c074e6790fe7fde8ed2612e1c
-    dateien: [quellen/dateien/Q0003_osm_husum_gesamt_2026-11-15.osm]
+    dateien: [workbench/quellen/Q0003_osm_husum_gesamt_2026-11-15.osm]
     exzerpt: quellen/exzerpte/Q0003.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -100,7 +100,7 @@ quellen:
       unter Glas mit Spiegelungen; leichte perspektivische Verzerrung.
       Registriert auf Vorschlag V-016, Freigabe Projektleitung 2026-11-15.
       SHA-256 der Datei: a0eafbdc07d9b47a69b64cf60102bd4a98c121111a44af96589572632593a296
-    dateien: [quellen/dateien/Q0004_stich_alte_marienkirche_commons.jpg]
+    dateien: [workbench/quellen/Q0004_stich_alte_marienkirche_commons.jpg]
     exzerpt: quellen/exzerpte/Q0004.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -134,16 +134,16 @@ quellen:
       SHA-256 Q0005_krafft_1723_mdz_scan0359-0360.pdf: 413a0c3a8cc15c25c2f778e99bf4b77a97601b3a0d3687cbf02c9665c8147eb9
       SHA-256 Q0005_krafft_1723_mdz_scan0368-0368.pdf: 754b6f6f05adc75fc40100744f147f7e8f17ead8541d9a8f2adec6dc62d6dbcd
     dateien:
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0001-0007.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0138-0139.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0181-0181.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0264-0264.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0292-0292.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0312-0312.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0329-0329.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0351-0351.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0359-0360.pdf
-      - quellen/dateien/Q0005_krafft_1723_mdz_scan0368-0368.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0001-0007.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0138-0139.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0181-0181.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0264-0264.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0292-0292.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0312-0312.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0329-0329.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0351-0351.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0359-0360.pdf
+      - workbench/quellen/Q0005_krafft_1723_mdz_scan0368-0368.pdf
     exzerpt: quellen/exzerpte/Q0005.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -175,15 +175,15 @@ quellen:
       SHA-256 Q0006_lass_1089-1700_mdz_scan0145-0149.pdf: 37bcb99caedb697fb4becad88fc8ee3b103727c522c9400df47b12def658b70e
       SHA-256 Q0006_lass_1089-1700_mdz_scan0162-0162.pdf: c1f043c264cf83f69eaf9a90e32534850da5eb4338eaad8d8ae8e1b964a812cf
     dateien:
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0037-0043.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0066-0066.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0073-0073.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0077-0077.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0081-0081.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0109-0109.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0131-0131.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0145-0149.pdf
-      - quellen/dateien/Q0006_lass_1089-1700_mdz_scan0162-0162.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0037-0043.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0066-0066.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0073-0073.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0077-0077.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0081-0081.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0109-0109.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0131-0131.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0145-0149.pdf
+      - workbench/quellen/Q0006_lass_1089-1700_mdz_scan0162-0162.pdf
     exzerpt: quellen/exzerpte/Q0006.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -215,14 +215,14 @@ quellen:
       SHA-256 Q0007_lass_1701-1750_mdz_scan0099-0099.pdf: 0dd9b3db8781767ea449994ce348777f642bc0ab2c541ffa86b5e158c55cc436
       SHA-256 Q0007_lass_1701-1750_mdz_scan0113-0113.pdf: 796a11e032d051e43bf560ba0b030e737753f1bcb4ccda3b6f0048b4aa69fce0
     dateien:
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0009-0029.pdf
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0043-0043.pdf
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0046-0047.pdf
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0074-0074.pdf
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0087-0087.pdf
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0093-0095.pdf
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0099-0099.pdf
-      - quellen/dateien/Q0007_lass_1701-1750_mdz_scan0113-0113.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0009-0029.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0043-0043.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0046-0047.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0074-0074.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0087-0087.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0093-0095.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0099-0099.pdf
+      - workbench/quellen/Q0007_lass_1701-1750_mdz_scan0113-0113.pdf
     exzerpt: quellen/exzerpte/Q0007.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -248,8 +248,8 @@ quellen:
       SHA-256 Q0008_lass_1752_mdz_scan0006-0007.pdf: 2b867b2ca21bfcb88f0206e30aab70a153eac634da51361b3f23f91c44210d5c
       SHA-256 Q0008_lass_1752_mdz_scan0024-0026.pdf: e7830091c7bb44106bd1fd541d7fdd9eaa9b5e3187639a510e76afe9aa38aa58
     dateien:
-      - quellen/dateien/Q0008_lass_1752_mdz_scan0006-0007.pdf
-      - quellen/dateien/Q0008_lass_1752_mdz_scan0024-0026.pdf
+      - workbench/quellen/Q0008_lass_1752_mdz_scan0006-0007.pdf
+      - workbench/quellen/Q0008_lass_1752_mdz_scan0024-0026.pdf
     exzerpt: quellen/exzerpte/Q0008.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -291,19 +291,19 @@ quellen:
       SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0221_2400px.jpg: 505ff2ddc86e66c59e43400eb7ac2f4854560df2813546950246d62f975f343d
       SHA-256 Q0009_danckwerth_1652_ulbhalle_scan0222_2400px.jpg: 64433fe1681eb94b6df436e080223ae2c8e82056c174eeaeaaab365ed2fd9bd9
     dateien:
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0005_titel.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0113_grundriss_husum.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0211_karte_amt_husum.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0213_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0214_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0215_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0216_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0217_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0218_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0219_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0220_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0221_2400px.jpg
-      - quellen/dateien/Q0009_danckwerth_1652_ulbhalle_scan0222_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0005_titel.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0113_grundriss_husum.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0211_karte_amt_husum.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0213_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0214_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0215_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0216_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0217_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0218_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0219_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0220_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0221_2400px.jpg
+      - workbench/quellen/Q0009_danckwerth_1652_ulbhalle_scan0222_2400px.jpg
     exzerpt: quellen/exzerpte/Q0009.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-16
@@ -340,12 +340,12 @@ quellen:
       SHA-256 Q0010_thurah_vitruvius2_1749_archive_n582.jpg: 6893a0fa578d9983cf992e83799a35044727125fa267448a2cfcd87892cc719f
       SHA-256 Q0010_thurah_vitruvius2_1749_archive_n584.jpg: 5c9f80e14247eb969787d9da4b47f89c08eb531cb0a3720c6a8b89f845bd4f19
     dateien:
-      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n006_titel.jpg
-      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n260.jpg
-      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n261.jpg
-      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n580.jpg
-      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n582.jpg
-      - quellen/dateien/Q0010_thurah_vitruvius2_1749_archive_n584.jpg
+      - workbench/quellen/Q0010_thurah_vitruvius2_1749_archive_n006_titel.jpg
+      - workbench/quellen/Q0010_thurah_vitruvius2_1749_archive_n260.jpg
+      - workbench/quellen/Q0010_thurah_vitruvius2_1749_archive_n261.jpg
+      - workbench/quellen/Q0010_thurah_vitruvius2_1749_archive_n580.jpg
+      - workbench/quellen/Q0010_thurah_vitruvius2_1749_archive_n582.jpg
+      - workbench/quellen/Q0010_thurah_vitruvius2_1749_archive_n584.jpg
     exzerpt: quellen/exzerpte/Q0010.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-16
@@ -395,28 +395,28 @@ quellen:
       SHA-256 Q0011_haupt_1887_bd1_archive_n503.jpg: a91911cdcc019a23efc0d633517f7550960b0907429bc2265f7c3fd361aac661
       SHA-256 Q0011_haupt_1887_bd1_archive_n504.jpg: 4d546b4b7f9a2808e2949767e8625b320fadd30818e5199f15028e6bd60cd901
     dateien:
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n003_titel.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n484.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n485.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n486.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n487.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n488.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n489.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n490.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n491.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n492.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n493.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n494.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n495.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n496.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n497.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n498.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n499.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n500.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n501.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n502.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n503.jpg
-      - quellen/dateien/Q0011_haupt_1887_bd1_archive_n504.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n003_titel.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n484.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n485.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n486.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n487.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n488.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n489.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n490.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n491.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n492.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n493.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n494.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n495.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n496.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n497.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n498.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n499.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n500.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n501.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n502.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n503.jpg
+      - workbench/quellen/Q0011_haupt_1887_bd1_archive_n504.jpg
     exzerpt: quellen/exzerpte/Q0011.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-16
@@ -442,7 +442,7 @@ quellen:
       Einwohner) und ist keine Quelle. Registriert auf Vorschlag V-070, Freigabe
       Projektleitung 2026-12-03.
       SHA-256 der Datei: cea2a113ac53172b704b958cecbf868ff480581db7b36627efceb81b9338ca48
-    dateien: [quellen/dateien/Q0012_pontoppidan_danske_atlas_VII_faksimile1972.pdf]
+    dateien: [workbench/quellen/Q0012_pontoppidan_danske_atlas_VII_faksimile1972.pdf]
     exzerpt: quellen/exzerpte/Q0012.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -469,7 +469,7 @@ quellen:
       Quelle. Registriert auf Vorschlag V-085 (vgl. V-003, V-014), Freigabe Projektleitung
       2026-12-03.
       SHA-256 der Datei: 3e42d073eb18da1f8f54ea33e70ebd41914e336ed89d475c7128b6b427df6165
-    dateien: [quellen/dateien/Q0013_braun_hogenberg_bd4_heidelberg_0077.jpg]
+    dateien: [workbench/quellen/Q0013_braun_hogenberg_bd4_heidelberg_0077.jpg]
     exzerpt: quellen/exzerpte/Q0013.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -496,7 +496,7 @@ quellen:
       geladen (Bot-Schutz). Registriert auf Vorschlag V-085 (Bd. 5), Freigabe
       Projektleitung 2026-12-03.
       SHA-256 der Datei: 0468d4af024939af945ab82d0500a5e6dc42d27f7f8374ea01b43d763c6ccc66
-    dateien: [quellen/dateien/Q0014_braun_hogenberg_bd5_heidelberg_0129.jpg]
+    dateien: [workbench/quellen/Q0014_braun_hogenberg_bd5_heidelberg_0129.jpg]
     exzerpt: quellen/exzerpte/Q0014.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -523,7 +523,7 @@ quellen:
       ein Projekt-PDF online verschwinden kann. Registriert auf Vorschlag V-086, Freigabe
       Projektleitung 2026-12-03.
       SHA-256 der Datei: 064923a0176f5dc871dff69754aa4e2c17c826a39c97561b4f757b9979ef455a
-    dateien: [quellen/dateien/Q0015_panten_residenzstaedte_husum_adw.pdf]
+    dateien: [workbench/quellen/Q0015_panten_residenzstaedte_husum_adw.pdf]
     exzerpt: quellen/exzerpte/Q0015.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -547,7 +547,7 @@ quellen:
       die Website offline ist. Registriert auf Vorschlag V-041, Freigabe Projektleitung
       2026-12-03.
       SHA-256 der Datei: a580fb500ed564228cdc3a30ecb159517cc1db14ad8f53f10efb062f495ad76b
-    dateien: [quellen/dateien/Q0016_hielmcrone_rathaus_1601_beitraege1988.pdf]
+    dateien: [workbench/quellen/Q0016_hielmcrone_rathaus_1601_beitraege1988.pdf]
     exzerpt: quellen/exzerpte/Q0016.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -570,7 +570,7 @@ quellen:
       1710. Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline ist.
       Registriert auf Vorschlag V-092, Freigabe Projektleitung 2026-12-03.
       SHA-256 der Datei: 964af192016d33f3e2b617768a7e18afa15e512353786a73b90d4cecdd511693
-    dateien: [quellen/dateien/Q0017_knueppel_sehnert_husum_wird_garnison.pdf]
+    dateien: [workbench/quellen/Q0017_knueppel_sehnert_husum_wird_garnison.pdf]
     exzerpt: quellen/exzerpte/Q0017.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -593,7 +593,7 @@ quellen:
       intern. Abgelegt, weil die Website offline ist. Registriert auf Vorschlag V-095,
       Freigabe Projektleitung 2026-12-03.
       SHA-256 der Datei: f103907a20b437222d28622b6218576e37794ca8019b1bab105b9ba715387cb2
-    dateien: [quellen/dateien/Q0018_iben_erste_nachrichten_hafen_deichbau.pdf]
+    dateien: [workbench/quellen/Q0018_iben_erste_nachrichten_hafen_deichbau.pdf]
     exzerpt: quellen/exzerpte/Q0018.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -615,7 +615,7 @@ quellen:
       Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline ist.
       Registriert auf Vorschlag V-096, Freigabe Projektleitung 2026-12-03.
       SHA-256 der Datei: 4403b465da6c4eced73e691b6d930473e4e560adef3fb1781db0ac5da19f92a4
-    dateien: [quellen/dateien/Q0019_iben_hafeneinrichtungen.pdf]
+    dateien: [workbench/quellen/Q0019_iben_hafeneinrichtungen.pdf]
     exzerpt: quellen/exzerpte/Q0019.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -636,7 +636,7 @@ quellen:
       geschützt, nur intern. Abgelegt, weil die Website offline ist. Registriert auf
       Vorschlag V-042, Freigabe Projektleitung 2026-12-03.
       SHA-256 der Datei: 7440b36f4829d9dd01a6b273531d8927f69f7dc5ad1cc51bc4c05ad7e5576226
-    dateien: [quellen/dateien/Q0020_hielmcrone_altes_amtshaus.pdf]
+    dateien: [workbench/quellen/Q0020_hielmcrone_altes_amtshaus.pdf]
     exzerpt: quellen/exzerpte/Q0020.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -697,7 +697,7 @@ quellen:
       (Regel 9). Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline
       ist. Registriert auf Vorschlag V-091, Freigabe Projektleitung 2026-12-03.
       SHA-256 der Datei: c944bec2573a3cf354d4a75d7b025eb432523b8372ec315dd57e3ed46281084c
-    dateien: [quellen/dateien/Q0023_hielmcrone_bracken_baraquen.pdf]
+    dateien: [workbench/quellen/Q0023_hielmcrone_bracken_baraquen.pdf]
     exzerpt: quellen/exzerpte/Q0023.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -720,7 +720,7 @@ quellen:
       (Regel 9). Urheberrechtlich geschützt, nur intern. Abgelegt, weil die Website offline
       ist. Registriert auf Vorschlag V-093, Freigabe Projektleitung 2026-12-03.
       SHA-256 der Datei: 988698bf857c901ee72b23626597c8b8de4a2337e2dcc65f6baed3fe034e25f9
-    dateien: [quellen/dateien/Q0024_schumacher_krach_im_quartier.pdf]
+    dateien: [workbench/quellen/Q0024_schumacher_krach_im_quartier.pdf]
     exzerpt: quellen/exzerpte/Q0024.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -800,7 +800,7 @@ quellen:
       intern; die Bibliothek erlaubt den Download nur zum persönlichen Gebrauch. Datei
       SHA-256 23ea9452ecb71867357093ae3bb244f2aacefb3e756034edae92abc1d4549821.
       Registriert auf Vorschlag V-072, Freigabe Projektleitung 2026-12-03.
-    dateien: [quellen/dateien/Q0028_momsen_1969.pdf]
+    dateien: [workbench/quellen/Q0028_momsen_1969.pdf]
     exzerpt: quellen/exzerpte/Q0028.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -893,7 +893,7 @@ quellen:
       ODbL 1.0: Namensnennung „© OpenStreetMap-Mitwirkende“. Registriert auf Anweisung der
       Projektleitung 2026-12-04 (E-039).
       SHA-256 der Datei: 626f61873bc18a667cc5b977d1cdf75f432dfabb9d06a34477102ca2ab8ccbb2
-    dateien: [quellen/dateien/Q0032_osm_husum_stadtgebiet_2026-12-04.osm.gz]
+    dateien: [workbench/quellen/Q0032_osm_husum_stadtgebiet_2026-12-04.osm.gz]
     exzerpt: quellen/exzerpte/Q0032.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
@@ -918,7 +918,7 @@ quellen:
       sind eigene Schlüsse. OCR des PDFs schlecht; Zitate am Bild prüfen. Lizenz CC BY-NC-ND
       4.0. Registriert auf Vorschlag V-143, Freigabe Projektleitung 2026-12-04.
       SHA-256 der Datei: 45394d62027123901b78b31df0b600e0d3ec99025fa263fae33a47fd5dcb3525
-    dateien: [quellen/dateien/Q0033_wohlenberg_1991_seedeich_porrenkoog.pdf]
+    dateien: [workbench/quellen/Q0033_wohlenberg_1991_seedeich_porrenkoog.pdf]
     exzerpt: quellen/exzerpte/Q0033.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
@@ -942,7 +942,7 @@ quellen:
       Titelfassung in HENRY abweichend („Wattenberg (1682 bis 1977)“). Lizenz CC BY-NC-ND 4.0.
       Registriert auf Vorschlag V-144, Freigabe Projektleitung 2026-12-04.
       SHA-256 der Datei: 893c5253c8404aef37de369e7992a632bc7a383a86400c15b2631763f1d9366a
-    dateien: [quellen/dateien/Q0034_wohlenberg_1989_lundenberg_harde.pdf]
+    dateien: [workbench/quellen/Q0034_wohlenberg_1989_lundenberg_harde.pdf]
     exzerpt: quellen/exzerpte/Q0034.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
@@ -964,7 +964,7 @@ quellen:
       1955/56 (V-149) und Wohlenberg (Q0033, Q0034). Lizenz CC BY-NC-ND 4.0. Registriert auf
       Vorschlag V-146, Freigabe Projektleitung 2026-12-04.
       SHA-256 der Datei: 6e117e34cf1a6f08e1ff57b18141d06e4ba75289a160734f9c52efa61700d62c
-    dateien: [quellen/dateien/Q0035_meier_2011_weihnachtsflut_1717.pdf]
+    dateien: [workbench/quellen/Q0035_meier_2011_weihnachtsflut_1717.pdf]
     exzerpt: quellen/exzerpte/Q0035.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
@@ -985,7 +985,7 @@ quellen:
       Osterkoog bedeicht. Ohne Einzelbelege; nennt Koop 1923 (V-148). Lizenz CC BY-NC-ND 4.0.
       Registriert auf Vorschlag V-147, Freigabe Projektleitung 2026-12-04.
       SHA-256 der Datei: 857dd1351a828bc13b9bb31c41597326988276b493b73769042f609a04f9950e
-    dateien: [quellen/dateien/Q0036_dittmer_1953_finkhaushallig.pdf]
+    dateien: [workbench/quellen/Q0036_dittmer_1953_finkhaushallig.pdf]
     exzerpt: quellen/exzerpte/Q0036.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-04
@@ -1016,13 +1016,13 @@ quellen:
       SHA-256 Q0037_petersen_1988_S238-239.jpg: 56ab57e666374744a028a39de5795059d18db6ffa2275c5c0b08a553064c1127
       SHA-256 Q0037_petersen_1988_S252-253.jpg: 6b86251ab206725f2be62fe1f0dac8f98fe301368ab0b4f739241b10cc115009
     dateien:
-      - quellen/dateien/Q0037_petersen_1988_umschlag.jpg
-      - quellen/dateien/Q0037_petersen_1988_impressum.jpg
-      - quellen/dateien/Q0037_petersen_1988_S078-079.jpg
-      - quellen/dateien/Q0037_petersen_1988_S080-081.jpg
-      - quellen/dateien/Q0037_petersen_1988_S236-237.jpg
-      - quellen/dateien/Q0037_petersen_1988_S238-239.jpg
-      - quellen/dateien/Q0037_petersen_1988_S252-253.jpg
+      - workbench/quellen/Q0037_petersen_1988_umschlag.jpg
+      - workbench/quellen/Q0037_petersen_1988_impressum.jpg
+      - workbench/quellen/Q0037_petersen_1988_S078-079.jpg
+      - workbench/quellen/Q0037_petersen_1988_S080-081.jpg
+      - workbench/quellen/Q0037_petersen_1988_S236-237.jpg
+      - workbench/quellen/Q0037_petersen_1988_S238-239.jpg
+      - workbench/quellen/Q0037_petersen_1988_S252-253.jpg
     exzerpt: quellen/exzerpte/Q0037.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-05
@@ -1071,31 +1071,31 @@ quellen:
       SHA-256 Q0038_nissenhaus_24_kupferkanne_hr_1712_gravur.jpg: 91d92253e56697fd7f84e665be70fc61d6278f9cc86a940ee506d859a772b2c7
       SHA-256 Q0038_nissenhaus_25_tafel_bauernhaeuser_nordfriesland.jpg: b1f4acee00e27e9c26b9f3fca264ca0cba0824de394e09b962abc13c7ee57d34
     dateien:
-      - quellen/dateien/Q0038_nissenhaus_01_graupenmuehle_osterhusum_tafel.jpg
-      - quellen/dateien/Q0038_nissenhaus_02_graupenmuehle_modell_aussen.jpg
-      - quellen/dateien/Q0038_nissenhaus_03_graupenmuehle_modell_schnitt.jpg
-      - quellen/dateien/Q0038_nissenhaus_04_graupenmuehle_modell_innen.jpg
-      - quellen/dateien/Q0038_nissenhaus_05_graupenmuehle_modell_galerie.jpg
-      - quellen/dateien/Q0038_nissenhaus_06_utlandfriesisches_haus_tafel.jpg
-      - quellen/dateien/Q0038_nissenhaus_07_utlandfriesisches_haus_modell_aussen.jpg
-      - quellen/dateien/Q0038_nissenhaus_08_utlandfriesisches_haus_modell_dachwerk_wohnteil.jpg
-      - quellen/dateien/Q0038_nissenhaus_09_utlandfriesisches_haus_modell_dachwerk_stall.jpg
-      - quellen/dateien/Q0038_nissenhaus_10_utlandfriesisches_haus_modell_querdiele.jpg
-      - quellen/dateien/Q0038_nissenhaus_11_haubarg_trindamm_tafel.jpg
-      - quellen/dateien/Q0038_nissenhaus_12_haubarg_trindamm_modell_dachwerk.jpg
-      - quellen/dateien/Q0038_nissenhaus_13_haubarg_trindamm_modell_aussen.jpg
-      - quellen/dateien/Q0038_nissenhaus_14_bockmuehle_ockholm_tafel.jpg
-      - quellen/dateien/Q0038_nissenhaus_15_bockmuehle_ockholm_modell_vorn.jpg
-      - quellen/dateien/Q0038_nissenhaus_16_bockmuehle_ockholm_modell_schnitt.jpg
-      - quellen/dateien/Q0038_nissenhaus_17_truhe_schild.jpg
-      - quellen/dateien/Q0038_nissenhaus_18_truhe_front.jpg
-      - quellen/dateien/Q0038_nissenhaus_19_truhe_seite.jpg
-      - quellen/dateien/Q0038_nissenhaus_20_schenkschieve_cornelissen_1642_schild.jpg
-      - quellen/dateien/Q0038_nissenhaus_21_schenkschieve_cornelissen_1642_front.jpg
-      - quellen/dateien/Q0038_nissenhaus_22_schenkschieve_cornelissen_1642_seite.jpg
-      - quellen/dateien/Q0038_nissenhaus_23_kupferkanne_hr_1712.jpg
-      - quellen/dateien/Q0038_nissenhaus_24_kupferkanne_hr_1712_gravur.jpg
-      - quellen/dateien/Q0038_nissenhaus_25_tafel_bauernhaeuser_nordfriesland.jpg
+      - workbench/quellen/Q0038_nissenhaus_01_graupenmuehle_osterhusum_tafel.jpg
+      - workbench/quellen/Q0038_nissenhaus_02_graupenmuehle_modell_aussen.jpg
+      - workbench/quellen/Q0038_nissenhaus_03_graupenmuehle_modell_schnitt.jpg
+      - workbench/quellen/Q0038_nissenhaus_04_graupenmuehle_modell_innen.jpg
+      - workbench/quellen/Q0038_nissenhaus_05_graupenmuehle_modell_galerie.jpg
+      - workbench/quellen/Q0038_nissenhaus_06_utlandfriesisches_haus_tafel.jpg
+      - workbench/quellen/Q0038_nissenhaus_07_utlandfriesisches_haus_modell_aussen.jpg
+      - workbench/quellen/Q0038_nissenhaus_08_utlandfriesisches_haus_modell_dachwerk_wohnteil.jpg
+      - workbench/quellen/Q0038_nissenhaus_09_utlandfriesisches_haus_modell_dachwerk_stall.jpg
+      - workbench/quellen/Q0038_nissenhaus_10_utlandfriesisches_haus_modell_querdiele.jpg
+      - workbench/quellen/Q0038_nissenhaus_11_haubarg_trindamm_tafel.jpg
+      - workbench/quellen/Q0038_nissenhaus_12_haubarg_trindamm_modell_dachwerk.jpg
+      - workbench/quellen/Q0038_nissenhaus_13_haubarg_trindamm_modell_aussen.jpg
+      - workbench/quellen/Q0038_nissenhaus_14_bockmuehle_ockholm_tafel.jpg
+      - workbench/quellen/Q0038_nissenhaus_15_bockmuehle_ockholm_modell_vorn.jpg
+      - workbench/quellen/Q0038_nissenhaus_16_bockmuehle_ockholm_modell_schnitt.jpg
+      - workbench/quellen/Q0038_nissenhaus_17_truhe_schild.jpg
+      - workbench/quellen/Q0038_nissenhaus_18_truhe_front.jpg
+      - workbench/quellen/Q0038_nissenhaus_19_truhe_seite.jpg
+      - workbench/quellen/Q0038_nissenhaus_20_schenkschieve_cornelissen_1642_schild.jpg
+      - workbench/quellen/Q0038_nissenhaus_21_schenkschieve_cornelissen_1642_front.jpg
+      - workbench/quellen/Q0038_nissenhaus_22_schenkschieve_cornelissen_1642_seite.jpg
+      - workbench/quellen/Q0038_nissenhaus_23_kupferkanne_hr_1712.jpg
+      - workbench/quellen/Q0038_nissenhaus_24_kupferkanne_hr_1712_gravur.jpg
+      - workbench/quellen/Q0038_nissenhaus_25_tafel_bauernhaeuser_nordfriesland.jpg
     exzerpt: quellen/exzerpte/Q0038.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-05
@@ -1124,8 +1124,8 @@ quellen:
       SHA-256 Q0039_erichsen_1996_auswahl.pdf: 482ea9cef3589014ff21f68f0a091f49927548ee32f4169110b1530b9d8df162
       SHA-256 Q0039_erichsen_1996_S072-073.jpg: 6aa380d04ee1dadabbcfa146f61c81c065f38f27938bc552889f424b4a0a8aaf
     dateien:
-      - quellen/dateien/Q0039_erichsen_1996_auswahl.pdf
-      - quellen/dateien/Q0039_erichsen_1996_S072-073.jpg
+      - workbench/quellen/Q0039_erichsen_1996_auswahl.pdf
+      - workbench/quellen/Q0039_erichsen_1996_S072-073.jpg
     exzerpt: quellen/exzerpte/Q0039.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-07

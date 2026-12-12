@@ -1,7 +1,7 @@
 # Passpunkte für die Georeferenzierung von Q0039 (Erichsen 1996), hinteres Vorsatzblatt (Süderstraße Ost bis Schöneweg).
 # Flurkarte der Süderstraße, Stand um 1990 (Vorsatzblatt des Buchs).
-# Bild: gis/georef/Q0039_vorsatz_hinten.jpg – verlustfrei mit `pdfimages -j` aus
-# quellen/dateien/Q0039_erichsen_1996_auswahl.pdf gezogen (eingebettetes JPEG, unverändert).
+# Bild: workbench/abgeleitet/Q0039_vorsatz_hinten.jpg (lokal, nicht im Repository) – verlustfrei mit `pdfimages -j` aus
+# workbench/quellen/Q0039_erichsen_1996_auswahl.pdf gezogen (eingebettetes JPEG, unverändert).
 # Pixel: Ursprung oben links, x nach rechts, y nach unten. Ziel EPSG:25832 aus Q0003 (OSM-Knoten).
 # Passpunkte G..: automatischer Abgleich der OSM-Gebäudeumrisse mit den Kartenlinien
 # (Chamfer-Abgleich, robuste Polynomausgleichung mit RANSAC), je Gebäude zwei
@@ -9,7 +9,7 @@
 # Erfasst: claude-opus-5-5, 2026-12-09, ungeprüft.
 
 quelle: Q0039
-bild: gis/georef/Q0039_vorsatz_hinten.jpg
+bild: workbench/abgeleitet/Q0039_vorsatz_hinten.jpg
 ziel_quelle: Q0003
 transformation: affin
 passpunkte:

@@ -168,7 +168,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 | V-156 | Preußische Landesaufnahme, TK25 Blatt 1520 Husum, 1878–1880, im Open-Data-Portal der Uni Kiel (opendataportal.lsh.uni-kiel.de, Datensatz tk25-blatt-1520-husum); ergänzt V-073 (Messtischblatt 1910/1931) | Älteste vermessene topografische Karte mit Deichen; Bezugskarte zur Georeferenzierung von V-142, V-145, V-154. Spätere Bedeichungen (Dockkoog 1847/48, Finkhaushalligkoog 1935) dort zu erkennen | Recherche Deichlinie 2026-12-04 (claude-opus-5-5) | offen; Lizenz prüfen, dann Registervorschlag |
 | V-157 | Hans Petersen: *Geschichte der Mühlen zwischen Eider und Königsau*, unter Mitarbeit von Albert Panten, Neumünster: Wachholtz 1988, ISBN 3-529-02690-5. Stadtbibliothek Husum (Inv.-Nr. 67099); Husum S. 236–238, Mühlentypen S. 78–81 | Wassermühle Osterhusum mit Windmühlen (GEB-0293–0297), Mühlenteich (WAS-0007), Stampfmühle 1691–1706, Bockmühle vs. Holländer um 1710 | Fotos der Projektleitung 2026-12-05 | **registriert als Q0037** (2026-12-05), eingearbeitet |
 | V-158 | Mühlenakten im LASH nach Petersen (Q0037): Abt. 7 Nr. 4716 (Stampfmühle „auf der alten Mühlenstelle“ bei Rosendahl, 1691–1706); Abt. 163 Nr. 2189 (Rentekammer an Amt Husum, Mühlen um 1799–1801); Abt. 163 Nr. 1547 (Verkauf der Wassermühle mit Holländer und Bockmühle 1862); Abt. 163 Nr. 2174 (Verzeichnis der Zwangspflichtigen 1811). Signaturen bei Petersen ohne Titel; in Arcinsys ungeprüft. Ergänzt V-080 (Abt. 7 Nr. 5670 „Fürstliche Mühlen in Husum 1692–1712“) | Stampfmühle im Stichjahr; Standorte der Windmühlen (1862 Bockmühle „im Norden der Stadt“) | Q0037 S. 237–238 (claude-opus-5-5, 2026-12-05) | offen; zusammen mit V-080 beim LASH-Besuch |
-| V-159 | **Ausstellungstafeln und Modelle im Nordfriesland Museum Nissenhaus**, Dauerausstellung (Bauernhäuser, Mühlen, Möbel), 25 Fotos der Projektleitung (jetzt `quellen/dateien/Q0038_nissenhaus_*.jpg`). Darin: Tafeln „Das utlandfriesische Haus“, „Der Haubarg Trindamm“, „Bockwindmühle Ockholm“, „Graupenmühle bei Osterhusum“, „Bauernhäuser in Nordfriesland“; Möbelschilder. Tafeltexte ohne Datum und Autor; Mühlentechnik nach *Molens van Nederland* (1974) und Balk, *Kijk op molens* (1979) | Regionalform `laendlich_wohnwirtschaft` (vier Hausformen, Grundriss des utlandfriesischen Hauses mit Maßstab, Ständerbau um 1710); Bockmühle Ockholm als Vergleichsbau für GEB-0294–0297; Ortsname Dreimühlen | Museumsbesuch Projektleitung 2026-12-05, Sichtung claude-opus-5-5 | **registriert als Q0038** (2026-12-05), eingearbeitet |
+| V-159 | **Ausstellungstafeln und Modelle im Nordfriesland Museum Nissenhaus**, Dauerausstellung (Bauernhäuser, Mühlen, Möbel), 25 Fotos der Projektleitung (jetzt `workbench/quellen/Q0038_nissenhaus_*.jpg`). Darin: Tafeln „Das utlandfriesische Haus“, „Der Haubarg Trindamm“, „Bockwindmühle Ockholm“, „Graupenmühle bei Osterhusum“, „Bauernhäuser in Nordfriesland“; Möbelschilder. Tafeltexte ohne Datum und Autor; Mühlentechnik nach *Molens van Nederland* (1974) und Balk, *Kijk op molens* (1979) | Regionalform `laendlich_wohnwirtschaft` (vier Hausformen, Grundriss des utlandfriesischen Hauses mit Maßstab, Ständerbau um 1710); Bockmühle Ockholm als Vergleichsbau für GEB-0294–0297; Ortsname Dreimühlen | Museumsbesuch Projektleitung 2026-12-05, Sichtung claude-opus-5-5 | **registriert als Q0038** (2026-12-05), eingearbeitet |
 | V-160 | Gerd Kühnast: „Nordfriesland – eine vielfältige Bauernhauslandschaft“, in: Thomas Steensen (Hg.): *Das große Nordfrieslandbuch*, Hamburg 2000 (Vorname des Herausgebers KI-Weltwissen, ungeprüft) | **Hausformen am Übergang Geest/Marsch um Husum**, Geesthardenhaus und utlandfriesisches Haus; wichtigste Quelle für `regionalform` | Literaturangabe der Tafel „Das utlandfriesische Haus“ (V-159) | offen; **hohe Priorität**, Stadtbibliothek prüfen |
 | V-161 | A. Bantelmann u. a.: *Geschichte Nordfrieslands*, Heide 1995 | Überblick, Hausformen, Wirtschaft | Literaturangabe der Tafel „Das utlandfriesische Haus“ (V-159) | offen |
 | V-162 | Gustav Wolf: *Haus und Hof deutscher Bauern*, Berlin 1940 (welcher Band, ungeprüft) | Grundrisse nordfriesischer Bauernhäuser; zeitbedingt ideologisch gefärbt, Grundrisse und Maße brauchbar | Literaturangabe der Tafel „Das utlandfriesische Haus“ (V-159) | offen; nachrangig |
@@ -180,7 +180,7 @@ ob sie Husum zeigen, ist **ungeprüft**.
 ## Vorschlag Registereintrag zu V-072 (Momsen, Bevölkerung der Stadt Husum 1769–1860, 1969) (erledigt)
 
 Registriert als Q0028 am 2026-12-03 (Freigabe Projektleitung im Chat), PDF abgelegt als
-`quellen/dateien/Q0028_momsen_1969.pdf`.
+`workbench/quellen/Q0028_momsen_1969.pdf`.
 
 Gesichtet von claude-opus-5-5 am 2026-12-03 (Digitalisat von der Projektleitung). Volltext per
 OCR (ABBYY, sauberer Schreibmaschinensatz); PDF-Seite = Druckseite (geprüft für S. 31, 47, 123,
@@ -230,7 +230,7 @@ urheberrechtlich geschützte Werke nur für den persönlichen Gebrauch.
 **Bewertung:** Wissenschaftliche Dissertation aus Zähllisten und Archivalien mit genauen
 Signaturen. Für 1769–1860 zuverlässig; für 1710 nur die wenigen ausdrücklich aus Akten von 1710
 zitierten Zahlen. Die Archivsignaturen (V-109 bis V-111) sind der eigentliche Gewinn für das
-Stichjahr. Vorschlag: PDF unter `quellen/dateien/` ablegen (Vermerk „nur intern“), weil der
+Stichjahr. Vorschlag: PDF unter `workbench/quellen/` ablegen (Vermerk „nur intern“), weil der
 Download auf persönlichen Gebrauch beschränkt ist und das Angebot sich ändern kann.
 
 ```yaml
@@ -249,7 +249,7 @@ Download auf persönlichen Gebrauch beschränkt ist und das Angebot sich ändern
       aus dem Steuersetzungsregister der Generalvisitation 1710 (LAS Abt. 7 Nr. 338) und der
       Extrasteuer 1743; Reskripte 1754/1758 zu Ziegeldächern; 723 bebaute Grundstücke 1770.
       Fundstellen mit eigener Bezugszeit angeben (E-036). Urheberrechtlich geschützt, nur intern.
-    dateien: [quellen/dateien/Q00??_momsen_1969.pdf]
+    dateien: [workbench/quellen/Q00??_momsen_1969.pdf]
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: null
 ```
@@ -558,7 +558,7 @@ Registriert als Q0001 am 2026-11-15. Der Vorschlag bleibt zur Nachvollziehbarkei
       Handkolorierter Druck; Exemplar, Auflage und Farbgebung ungeklärt. Bezugszeit
       1651 liegt vor dem Stichjahr, Belege daher höchstens `wahrscheinlich` (Regel 9).
       Soll später durch ein kuratiertes Exemplar ersetzt werden.
-    dateien: [quellen/dateien/Q0001_mejer_grundriss_husum_1651.jpg]
+    dateien: [workbench/quellen/Q0001_mejer_grundriss_husum_1651.jpg]
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
 ```
@@ -590,7 +590,7 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
       Zeitgenössischer Bericht eines Husumer Geistlichen; für Kirche, Schule und Personal
       seiner Amtszeit nahe am Stichjahr. Für ältere Zeit Kompilation. [17] Bl., 621 S.
       Lizenz Digitalisat NoC-NC. Registriert auf Vorschlag V-001.
-    dateien: [quellen/dateien/Q0005_krafft_kirchen_schulhistorie_1723_mdz.pdf]
+    dateien: [workbench/quellen/Q0005_krafft_kirchen_schulhistorie_1723_mdz.pdf]
     exzerpt: quellen/exzerpte/Q0005.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -607,7 +607,7 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
     anmerkung: >
       Chronik aus Manuskripten und Dokumenten, Flensburg: Holwein. Für die Zeit vor 1700
       Kompilation; Quellen von Laß nur teilweise genannt. Lizenz NoC-NC. Vorschlag V-023.
-    dateien: [quellen/dateien/Q0006_lass_husumische_nachrichten_1089-1700_mdz.pdf]
+    dateien: [workbench/quellen/Q0006_lass_husumische_nachrichten_1089-1700_mdz.pdf]
     exzerpt: quellen/exzerpte/Q0006.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -624,7 +624,7 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
     anmerkung: >
       Annalistische Chronik, für die Jahrzehnte nach 1720 vermutlich zeitgenössisch.
       Deckt beide Stichjahr-Kandidaten ab. Lizenz NoC-NC. Vorschlag V-024.
-    dateien: [quellen/dateien/Q0007_lass_husumische_nachrichten_1701-1750_mdz.pdf]
+    dateien: [workbench/quellen/Q0007_lass_husumische_nachrichten_1701-1750_mdz.pdf]
     exzerpt: quellen/exzerpte/Q0007.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -642,7 +642,7 @@ Fundstellen: Seite = gedruckte Seitenzahl, Scan = Bildnummer im MDZ-Viewer.
       Beschreibung von Stadt, Kirchen und Ämtern. S. 15 Turmhöhen 1602–1731 (Rechnung
       in Fuß; welches Fußmaß, ist offen). Ob dies die „Zweyte Fortsetzung“ ist, am
       Titelblatt prüfen. Lizenz NoC-NC. Registriert auf Vorschlag V-017.
-    dateien: [quellen/dateien/Q0008_lass_husumische_nachrichten_fortsetzung_1752_mdz.pdf]
+    dateien: [workbench/quellen/Q0008_lass_husumische_nachrichten_fortsetzung_1752_mdz.pdf]
     exzerpt: quellen/exzerpte/Q0008.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-11-15
@@ -673,7 +673,7 @@ Alternative: nur Link und Prüfsumme.
       offen. Lichtdruck-Faksimile 1972, laut Bibliothek bei geschützten Werken nur zum
       persönlichen Gebrauch; nur intern. Registriert auf Vorschlag V-070.
       SHA-256 der Datei: cea2a113ac53172b704b958cecbf868ff480581db7b36627efceb81b9338ca48
-    dateien: [quellen/dateien/Q0012_pontoppidan_danske_atlas_VII_faksimile1972.pdf]
+    dateien: [workbench/quellen/Q0012_pontoppidan_danske_atlas_VII_faksimile1972.pdf]
     exzerpt: quellen/exzerpte/Q0012.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-02
@@ -686,7 +686,7 @@ Registriert als Q0013 am 2026-12-03 (Freigabe Projektleitung), mit Bezugszeit
 
 Die Datei hat die Projektleitung am 2026-12-03 bei der UB Heidelberg heruntergeladen
 (gemeinfrei, Public Domain Mark). Vorschlag: unverändert ablegen als
-`quellen/dateien/Q0013_braun_hogenberg_bd4_heidelberg_0077.jpg`. Die nächste freie ID
+`workbench/quellen/Q0013_braun_hogenberg_bd4_heidelberg_0077.jpg`. Die nächste freie ID
 vergibt die Projektleitung; Q0013 ist nur ein Platzhalter.
 
 ```yaml
@@ -709,7 +709,7 @@ vergibt die Projektleitung; Q0013 ist nur ein Platzhalter.
       1588/1594) und am Bild zu prüfen. Datei: Viewer-Export mit Fußleiste der UB
       Heidelberg, 5088 × 4175 px.
       SHA-256 der Datei: 3e42d073eb18da1f8f54ea33e70ebd41914e336ed89d475c7128b6b427df6165
-    dateien: [quellen/dateien/Q0013_braun_hogenberg_bd4_heidelberg_0077.jpg]
+    dateien: [workbench/quellen/Q0013_braun_hogenberg_bd4_heidelberg_0077.jpg]
     exzerpt: quellen/exzerpte/Q0013.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -723,7 +723,7 @@ Datei von der Projektleitung am 2026-12-03 bei der UB Heidelberg geladen
 (`braun1599bd5_0129.jpg`, 4363 × 3767 px, Viewer-Export mit Fußleiste, SHA-256
 0468d4af024939af945ab82d0500a5e6dc42d27f7f8374ea01b43d763c6ccc66). Eigene Quelle neben
 Q0013, weil anderer Blickpunkt und andere Zeichnung. Vorschlag: unverändert ablegen als
-`quellen/dateien/Q0014_braun_hogenberg_bd5_heidelberg_0129.jpg`; Q0014 ist ein Platzhalter.
+`workbench/quellen/Q0014_braun_hogenberg_bd5_heidelberg_0129.jpg`; Q0014 ist ein Platzhalter.
 
 ```yaml
   - id: Q0014
@@ -745,7 +745,7 @@ Q0013, weil anderer Blickpunkt und andere Zeichnung. Vorschlag: unverändert abl
       Band [1599?]. Für das Stichjahr höchstens wahrscheinlich, nur bei Kontinuität
       (Regel 9). Datei von der Projektleitung am 2026-12-03 geladen (Bot-Schutz).
       SHA-256 der Datei: 0468d4af024939af945ab82d0500a5e6dc42d27f7f8374ea01b43d763c6ccc66
-    dateien: [quellen/dateien/Q0014_braun_hogenberg_bd5_heidelberg_0129.jpg]
+    dateien: [workbench/quellen/Q0014_braun_hogenberg_bd5_heidelberg_0129.jpg]
     exzerpt: quellen/exzerpte/Q0014.md
     erfasst_von: {typ: mensch, name: "Sebastian Michaelsen"}
     erfasst_am: 2026-12-03
@@ -897,7 +897,7 @@ Finkhaushallig (V-147) liegen in Simonsberg, außerhalb des Modellgebiets.
    (Torhaus, Kupferstecher von Q0001) und Heft 17 (V-028), Schloss vor Husum 1990 (V-029).
    Giese 1998 und Iben 2013 sind seit 15.10.2024 ausgeliehen (vermutlich verschollen).
    Für gelieferte Scans/Fotos: Registereintrag vorschlagen, nach Freigabe Exzerpt.
-   Urheberrechtlich geschützte Literatur: Scans und Fotos dürfen unter `quellen/dateien/`
+   Urheberrechtlich geschützte Literatur: Scans und Fotos dürfen unter `workbench/quellen/`
    abgelegt werden, weil das Repo privat bleibt (Entscheidung Projektleitung 2026-12-02).
    Wird das Repo je veröffentlicht, müssen diese Dateien vorher heraus (auch aus der
    Git-Historie). Im Register in `anmerkung` vermerken: „urheberrechtlich geschützt,
@@ -934,7 +934,7 @@ Finkhaushallig (V-147) liegen in Simonsberg, außerhalb des Modellgebiets.
   (xdfz=2 = Rechtehinweis NoC-NC bestätigt). Die Antwort ist HTML mit einem Link
   `/pdf/<…>.pdf`, nach etwa einer Minute. **Nur nacheinander anfragen:** Parallele
   Anfragen bekommen vertauschte Dateien. Jedes PDF hat ein Deckblatt, also b−a+2 Seiten.
-  Ablage als `quellen/dateien/<Q>_<kurz>_mdz_scanAAAA-BBBB.pdf`, SHA-256 in die
+  Ablage als `workbench/quellen/<Q>_<kurz>_mdz_scanAAAA-BBBB.pdf`, SHA-256 in die
   `anmerkung`. **Inhalt prüfen:** `pdfimages -list <pdf>` liefert die Pixelmaße jeder
   Bildseite; sie müssen mit `width`/`height` des Scans im IIIF-Manifest übereinstimmen
   (jeder Scan hat eigene Maße). Bei Abweichungen von wenigen Pixeln (anderer Beschnitt,

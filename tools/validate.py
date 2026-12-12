@@ -13,6 +13,7 @@ Exit-Code 0 = keine Fehler, 1 = Fehler gefunden.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -131,6 +132,31 @@ def kanonisch(obj) -> str:
 # ---------------------------------------------------------------------------
 
 
+PRUEFSUMMEN = ROOT / "quellen" / "pruefsummen.sha256"
+
+
+def parse_pruefsummen(text: str) -> dict[str, str]:
+    """Zeilen im Format von `shasum -a 256`: <sha256>  <pfad>."""
+    ergebnis = {}
+    for zeile in text.splitlines():
+        if zeile.strip() and not zeile.startswith("#"):
+            summe, pfad = zeile.split(None, 1)
+            ergebnis[pfad.strip()] = summe
+    return ergebnis
+
+
+def lade_pruefsummen() -> dict[str, str]:
+    return parse_pruefsummen(PRUEFSUMMEN.read_text(encoding="utf-8")) if PRUEFSUMMEN.exists() else {}
+
+
+def sha256(pfad) -> str:
+    h = hashlib.sha256()
+    with open(pfad, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
 def pruefe_quellen(validatoren, b: Befunde, jahr: int) -> dict[str, dict]:
     ort = "quellen/quellen.yaml"
     try:
@@ -141,6 +167,7 @@ def pruefe_quellen(validatoren, b: Befunde, jahr: int) -> dict[str, dict]:
     if not schema_pruefen(validatoren["quellen"], daten, ort, b):
         return {q["id"]: q for q in (daten or {}).get("quellen", []) if isinstance(q, dict) and "id" in q}
 
+    pruefsummen = lade_pruefsummen()
     register: dict[str, dict] = {}
     for q in daten["quellen"]:
         qid = q["id"]
@@ -150,8 +177,13 @@ def pruefe_quellen(validatoren, b: Befunde, jahr: int) -> dict[str, dict]:
         if q.get("bezugszeit") is not None and zeitraum(q["bezugszeit"]) is None:
             b.w(ort, f"{qid}: bezugszeit {q['bezugszeit']!r} ist nicht maschinenlesbar (\"1651\" oder \"1648-1652\")")
         for datei in q.get("dateien", []):
-            if not (ROOT / datei).exists():
-                b.w(ort, f"{qid}: Datei {datei} fehlt")
+            # Quelldateien liegen nur lokal in workbench/ (E-040). Fehlt eine, ist das kein
+            # Fehler; ihre Prüfsumme muss aber im Register der Prüfsummen stehen (Regel 10).
+            soll = pruefsummen.get(datei)
+            if soll is None:
+                b.f(ort, f"{qid}: Datei {datei} hat keine Prüfsumme in {PRUEFSUMMEN.relative_to(ROOT)} (Regel 10)")
+            elif (ROOT / datei).exists() and sha256(ROOT / datei) != soll:
+                b.f(datei, "Originalquelle verändert: Prüfsumme weicht ab (Regel 10)")
         if q.get("exzerpt") and not (ROOT / q["exzerpt"]).exists():
             b.w(ort, f"{qid}: Exzerpt {q['exzerpt']} fehlt")
     return register
@@ -346,12 +378,14 @@ def pruefe_git(basis: str, dateien: list[Datei], b: Befunde) -> None:
     if not common.git_ref_existiert(basis):
         return  # erster Commit: nichts zu vergleichen
 
-    # Regel 10
-    diff = common.git("diff", "--name-status", basis, "--", "quellen/dateien")
-    for zeile in diff.stdout.splitlines():
-        status, *pfade = zeile.split("\t")
-        if not status.startswith("A") and not pfade[-1].endswith(".gitkeep"):
-            b.f(pfade[-1], f"Originalquelle verändert/gelöscht (Status {status}); quellen/dateien/ ist unveränderlich (Regel 10)")
+    # Regel 10: Prüfsummen dürfen hinzukommen, aber nicht wegfallen oder sich ändern.
+    pfad = str(PRUEFSUMMEN.relative_to(ROOT))
+    alt = common.git("show", f"{basis}:{pfad}")
+    if alt.returncode == 0:
+        jetzt = lade_pruefsummen()
+        for datei, summe in parse_pruefsummen(alt.stdout).items():
+            if jetzt.get(datei) != summe:
+                b.f(pfad, f"Prüfsumme von {datei} entfernt oder geändert; Originalquellen sind unveränderlich (Regel 10)")
 
     # Regel 7
     alt = {d.id: d for d in common.lade_entitaeten(basis) if d.id}

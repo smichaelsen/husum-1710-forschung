@@ -54,7 +54,7 @@ for teil, titel in (("vorn", "vorn: Markt bis Plan, Polynom 2. Ordnung"), ("hint
         flur.renderer().setOpacity(0.6)
         projekt.addMapLayer(flur)
 
-osm = GIS.parent / "quellen" / "dateien" / "Q0002_osm_husum_markt_2026-11-15.osm"
+osm = GIS.parent / "workbench" / "quellen" / "Q0002_osm_husum_markt_2026-11-15.osm"
 for teil, name in (("multipolygons", "Q0002 OSM Flächen"), ("lines", "Q0002 OSM Linien")):
     lyr = QgsVectorLayer(f"{osm}|layername={teil}", name, "ogr")
     if lyr.isValid():
