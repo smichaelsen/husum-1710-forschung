@@ -42,6 +42,9 @@ den Status **verworfen** und einen Verweis auf die neue Entscheidung.
 | E-035 | 2026-12-03 | Massivbau: Material der Haustypen | entschieden (Projektleitung 2026-12-03) |
 | E-036 | 2026-12-03 | Stichjahr 1710 | entschieden (Projektleitung 2026-12-03), Validator-Anpassungen bestätigt |
 | E-037 | 2026-12-03 | Dachdeckung als eigenes Attribut | entschieden (Projektleitung 2026-12-03) |
+| E-038 | 2026-12-04 | Datierte Bürgerhäuser als eigene Features, Lage über heutige Hausnummern | entschieden (Projektleitung 2026-12-04) |
+| E-039 | 2026-12-04 | Modellgebiet: heutiges Stadtgebiet Husum | entschieden (Projektleitung 2026-12-04) |
+| E-040 | 2026-12-12 | Aufteilung in Forschungs-, Welt- und Spiel-Repository mit versionierten Paketen | Grundsatz entschieden (Projektleitung 2026-12-12), Einzelheiten vorgelegt |
 
 ---
 
@@ -852,3 +855,93 @@ rund 25 km² vor allem erfundene Flächen entstehen.
 - `jurisdiktion` wird für bestehende Features schrittweise nachgetragen, zuerst für Orte am
   Stadtrand und Amtsgründe (Momsen, Q0028 S. 37, 44, 52).
 - Q0003 bleibt für die Innenstadt in Gebrauch; Verweise werden nicht umgestellt.
+
+## E-040 – Aufteilung in Forschungs-, Welt- und Spiel-Repository mit versionierten Paketen
+
+Datum: 2026-12-12. Autor: claude-opus-5-5. Status: **Grundsatz entschieden** durch die
+Projektleitung (2026-12-12, im Chat: drei Repositories für Forschung, ergänzte Welt und Spiel;
+„Deine Regeln zur Aufteilung der Features nach Belegstufen finde ich sinnvoll. Jedes Repository
+sollte eigene Packages mit Versionierung veröffentlichen und Updates downstream sollten dann
+bewusst passieren.“). Die Einzelheiten unten, soweit nicht so zitiert, sind **vorgelegt**.
+
+**Problem:** Belegtes und Erfundenes stehen in denselben Feature-Dateien, oft im selben Feature
+(Stand 2026-12-12: 410 Features, davon 26 vollständig belegt, 94 gemischt, 290 ohne belegtes
+Attribut; bei 294 ist schon die Existenz im Stichjahr erfunden). Die harten Regeln sind für die
+Forschung gemacht und stehen dem Ergänzen im Weg. Spielcode und große Binärdateien (`unity/`
+370 MB) liegen neben den Daten.
+
+**Entscheidung (Grundsatz):**
+- **Drei Repositories**, Datenfluss nur in eine Richtung:
+  1. *Forschung*: Quellen, Exzerpte, Auswertung; nur Belegtes.
+  2. *Welt*: ein mögliches, vollständiges Husum 1710; ergänzt die Forschung um Erfindungen.
+  3. *Spiel*: macht aus der Welt ein Spiel (Engine offen, im Gespräch: Unreal).
+- **Grenze nach Belegstufe:** Ins Forschungs-Repo gehören Attribute mit `gesichert` oder
+  `wahrscheinlich`, ins Welt-Repo Attribute mit `historisch_erfunden` oder `erfunden`.
+  Gemischte Features werden geteilt: Der belegte Kern behält seine ID in der Forschung, die
+  Welt ergänzt ihn über dieselbe ID.
+- **Versionierte Pakete:** Jedes Repository veröffentlicht seine Ergebnisse als versioniertes
+  Paket. Das nachgelagerte Repository bindet eine **feste Version** ein. Ein Upgrade ist eine
+  **bewusste Entscheidung** mit Migration der eigenen Daten, nie ein automatisches Nachziehen.
+
+**Einzelheiten (vorgelegt):**
+- **Lücken sind Daten:** Die Forschung erfasst ausdrücklich, was unbekannt ist (Wert `null`
+  mit Begründung). Daraus entsteht die Arbeitsliste der Welt.
+- **Vorrang:** Belegte Werte gehen vor. Die Welt überschreibt sie nicht. Hält die Welt einen
+  belegten Wert für falsch, meldet sie das an die Forschung, wie bei
+  `docs/quellen_vorschlaege.md`, und ändert ihn nicht selbst.
+- **Herkunft bleibt erhalten:** Das Zusammenführen in der Welt erzeugt die vollständige Welt.
+  Jedes Attribut behält dabei Belegstufe, Autor, Quellen und Herkunft (Repository und
+  Paketversion), damit der Belegstufen-Modus im Spiel weiter funktioniert.
+- **IDs:** Die Forschung vergibt `GEB-0001` usw., die Welt einen eigenen Bereich (Vorschlag
+  `GEB-W0001`). IDs werden in keinem Repository wiederverwendet.
+- **Versionsnummern** nach Semantic Versioning, auf Daten übertragen:
+  - MAJOR: Schemabruch, entfernte oder zusammengelegte IDs.
+  - MINOR: neue Features oder Attribute, geänderte Werte oder Belegstufen.
+  - PATCH: Korrekturen ohne inhaltliche Wirkung (Tippfehler, Fundstellen-Format).
+
+  Zu jedem Release gehören ein Changelog und eine maschinenlesbare Änderungsliste (neue,
+  geänderte, entfernte IDs und Attribute mit altem und neuem Wert).
+- **Upgrade-Werkzeug** im Welt-Repo: Es vergleicht die eingebundene mit der neuen
+  Forschungsversion und listet auf:
+  - Erfindungen, die jetzt belegt sind; sie entfallen und kommen in die `historie`.
+  - Erfindungen, die neuen Belegen widersprechen.
+  - Entfernte oder zusammengelegte IDs.
+  - Nötige Schemamigrationen.
+
+  Das Upgrade ist ein eigener Commit mit Changelog-Eintrag. Dasselbe gilt zwischen Welt und
+  Spiel.
+- **Schema:** Das gemeinsame Attributschema und die Belegstufen-Definition liegen in der
+  Forschung und werden mit ihrem Paket versioniert. Die Welt erweitert das Schema, ändert es
+  aber nicht. Der geplante Wechsel auf die Apollonio-Skala ist damit ein MAJOR-Release der
+  Forschung.
+- **Zuordnung der heutigen Inhalte:**
+
+  | Repository | Inhalt |
+  |---|---|
+  | Forschung | Quellenregister, Exzerpte, GIS und Georeferenzierung, belegte Personen, Statistik, Schema, `validate.py`, `report.py`, methodische Entscheidungen |
+  | Welt | Haustypen, Seeds, erfundene Features und Attribute, NPC-Generator, generierte Personen, `darstellung` |
+  | Spiel | Engine-Projekt und Spielmechanik |
+
+  Die Blender-Pipeline gehört zur Welt oder zum Spiel. Vorschlag: zur Welt, mit einem neutralen
+  Austauschformat (JSON plus glTF oder FBX mit Belegstufen als Metadaten). Dann ist die
+  Engine austauschbar.
+
+**Offen (Projektleitung):**
+1. Form der Pakete: Git-Tag mit Release-Archiv und Manifest (Hashes), ein Python-Paket für die
+   Werkzeuge oder beides.
+2. Öffentlich oder privat. Gelieferte Scans stehen teils nur nach §60c UrhG zur Verfügung
+   (z. B. Q0039). Ein öffentliches Forschungs-Repo enthält dann nur Register, Hashes und
+   Exzerpte; die Dateien liegen in einem privaten Speicher.
+3. Engine: Unreal statt Unity. Das ist eine eigene Entscheidung; Unity-Projekt und
+   Build-Pipeline bestehen bereits.
+4. Reihenfolge der Umsetzung. Vorschlag:
+   1. Zuerst das Spiel abtrennen, weil das der einfachste Schnitt ist.
+   2. Dann Forschung und Welt per Skript nach Belegstufe teilen, mit erhaltener Git-Historie
+      (`git filter-repo`).
+   3. Abnahme: Das Zusammenführen ergibt dieselbe Welt wie vor der Teilung (Attribut für
+      Attribut gleich).
+
+**Begründung:** Getrennte Repositories erlauben eigene Regeln und Prüfungen je Aufgabe, eine
+zitierfähige Veröffentlichung der Forschung und eine austauschbare Engine. Feste Versionen mit
+bewusstem Upgrade verhindern, dass neue Belege die Welt unbemerkt verändern. Jede Ersetzung
+einer Erfindung durch einen Beleg wird dadurch selbst zu Paradaten.
